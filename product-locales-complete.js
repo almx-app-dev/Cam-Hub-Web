@@ -354,7 +354,7 @@
             "선택한 기기가 삭제되었거나 LiveView Mix가 설정되지 않았다면 앱은 잘못된 위치를 유지하지 않고 사용할 수 있는 화면으로 돌아갑니다."
           ]],
           ["요금제와 표시 카메라", [
-            "‘설정’ → ‘요금제’에서 지금 사용할 수 있는 카메라와 녹화기 수(무료 사용 한도, 한 번 구매 또는 구독)를 확인합니다.",
+            "‘설정’ → ‘요금제’에서 지금 사용할 수 있는 카메라와 녹화기 수(무료 사용 한도, 평생 이용 또는 구독)를 확인합니다.",
             "요금제로 사용할 수 있는 카메라 수가 기기의 카메라보다 적으면 ‘표시할 카메라 선택’으로 사용할 카메라를 정합니다. 요금제에 포함되지 않는 카메라에는 정지 화면 한 장과 ‘라이선스가 부족해 실시간 영상을 볼 수 없습니다.’만 표시됩니다. 두 종류의 구독이 모두 무제한이면 이 행은 숨겨집니다.",
             "구매와 ‘구매 복원’은 Apple이 제공하는 상태를 따릅니다. 요금제는 카메라 자체가 제공하는 프로토콜, 권한이나 재생 기능을 바꾸지 않습니다."
           ]],
@@ -752,7 +752,7 @@
             "Si se elimina el equipo elegido o LiveView Mix no está configurado, la app abre una pantalla disponible."
           ]],
           ["Planes y cámaras visibles", [
-            "Ajustes → Planes muestra cuántas cámaras y grabadores se pueden usar ahora: el uso gratuito, la compra única o tus suscripciones.",
+            "Ajustes → Planes muestra cuántas cámaras y grabadores se pueden usar ahora: el uso gratuito, la compra de por vida o tus suscripciones.",
             "Cuando el plan permite menos cámaras de las que tienen tus dispositivos, «Elige qué cámaras se muestran» decide qué cámaras se usan. Una cámara que el plan no cubre solo muestra una imagen fija con «Límite de licencias alcanzado. Vídeo en directo no disponible.». Si los dos tipos de suscripción son ilimitados, la fila se oculta.",
             "Las compras y Restaurar compras siguen el estado comunicado por Apple. Un plan no cambia los protocolos, permisos ni funciones de reproducción del equipo."
           ]],
@@ -951,7 +951,7 @@
             "Si el equipo elegido se eliminó o LiveView Mix no está configurado, la app abre una pantalla disponible en lugar de conservar un destino que ya no es válido."
           ]],
           ["Planes y cámaras visibles", [
-            "Configuración → Planes muestra cuántas cámaras y grabadores se pueden usar ahora: el uso gratuito, la compra única o tus suscripciones.",
+            "Configuración → Planes muestra cuántas cámaras y grabadores se pueden usar ahora: el uso gratuito, la compra de por vida o tus suscripciones.",
             "Cuando el plan permite menos cámaras de las que tienen tus dispositivos, “Elige qué cámaras se muestran” decide qué cámaras se usan. Una cámara que el plan no cubre solo muestra una imagen fija con “Se alcanzó el límite de licencias. Video en vivo no disponible.”. Si los dos tipos de suscripción son ilimitados, la fila se oculta.",
             "Las compras y Restaurar compras se rigen por el estado que informa Apple. Un plan no cambia los protocolos, los permisos ni las funciones de reproducción que ofrece la propia cámara."
           ]],
@@ -1150,7 +1150,7 @@
             "Si cet appareil est supprimé ou si LiveView Mix n’est pas configuré, l’app ouvre un écran disponible."
           ]],
           ["Formules et caméras visibles", [
-            "Réglages → Formules indique combien de caméras et d’enregistreurs peuvent être utilisés maintenant : utilisation gratuite, achat unique ou abonnements.",
+            "Réglages → Formules indique combien de caméras et d’enregistreurs peuvent être utilisés maintenant : utilisation gratuite, achat à vie ou abonnements.",
             "Lorsque la formule permet moins de caméras que vos appareils n’en ont, Choisissez les caméras à afficher décide des caméras utilisées. Une caméra non couverte par la formule n’affiche qu’une image fixe avec « Limite de licences atteinte. Direct indisponible. ». Si les deux types d’abonnement sont illimités, la ligne est masquée.",
             "Achats et Restaurer les achats suivent l’état fourni par Apple. Une formule ne modifie ni les protocoles, ni les autorisations, ni la lecture offerte par l’appareil."
           ]],
@@ -1349,7 +1349,7 @@
             "Če je bila izbrana oprema izbrisana ali pogled LiveView Mix ni nastavljen, se aplikacija vrne na razpoložljiv zaslon, namesto da bi ohranila neveljaven cilj."
           ]],
           ["Paketi in prikazane kamere", [
-            "„Nastavitve“ → „Paketi“ prikazuje, koliko kamer in snemalnikov lahko trenutno uporabljate: brezplačno uporabo, enkratni nakup ali naročnine.",
+            "„Nastavitve“ → „Paketi“ prikazuje, koliko kamer in snemalnikov lahko trenutno uporabljate: brezplačno uporabo, doživljenjski nakup ali naročnine.",
             "Kadar paket dovoli manj kamer, kot jih imajo vaše naprave, z „Izberi prikazane kamere“ določite, katere kamere se uporabljajo. Kamera, ki je paket ne pokriva, prikazuje le mirujočo sliko z opombo „Ni dovolj licenc za prikaz slike v živo.“ Če sta obe vrsti naročnine neomejeni, je vrstica skrita.",
             "Nakupi in „Obnovi nakupe“ sledijo stanju, ki ga posreduje Apple. Paket ne spremeni protokolov, dovoljenj ali funkcij predvajanja, ki jih zagotavlja kamera sama."
           ]],
@@ -1548,7 +1548,7 @@
             "إذا حُذف الجهاز أو لم يُضبط LiveView Mix ينتقل التطبيق إلى شاشة متاحة."
           ]],
           ["الخطط والكاميرات الظاهرة", [
-            "تعرض «الإعدادات» ← «الخطط» عدد الكاميرات والمسجّلات التي يمكن استخدامها الآن: الحصة المجانية أو الشراء لمرة واحدة أو اشتراكاتك.",
+            "تعرض «الإعدادات» ← «الخطط» عدد الكاميرات والمسجّلات التي يمكن استخدامها الآن: الحصة المجانية أو الشراء مدى الحياة أو اشتراكاتك.",
             "عندما تسمح الخطة بعدد كاميرات أقل مما في أجهزتك، يحدد «اختَر الكاميرات التي تظهر» الكاميرات المستخدمة. والكاميرا التي لا تشملها الخطة لا تعرض إلا صورة ثابتة مع «بلغت الحد الأقصى للتراخيص. البث المباشر غير متاح.». وعندما يكون نوعا الاشتراك كلاهما غير محدودين، يُخفى هذا الصف.",
             "تتبع المشتريات واستعادتها الحالة التي تقدمها Apple. لا تغيّر الخطة بروتوكولات الجهاز أو صلاحياته أو قدرته على التشغيل."
           ]],
@@ -1637,19 +1637,19 @@
     },
     ko: {
       title: "요금제와 한도",
-      summary: "Cam Hub에는 무료 사용 한도가 있습니다. 한 번 구매로 이 한도를 영구히 늘릴 수 있고, 카메라 요금제와 NVR 요금제는 각각 한쪽의 수를 정합니다.",
+      summary: "Cam Hub에는 무료 사용 한도가 있습니다. 평생 이용으로 이 한도를 영구히 늘릴 수 있고, 카메라 요금제와 NVR 요금제는 각각 한쪽의 수를 정합니다.",
       caption: "요금제별로 사용할 수 있는 것",
       columns: ["요금제", "결제 방식", "사용할 수 있는 것"],
       rows: [
         ["무료", "결제 없음", "앱 전체에서 카메라 최대 2대(독립형 카메라와 녹화기 카메라 합계), 녹화기 최대 1대."],
-        ["한 번 구매: 카메라 6대와 녹화기 2대", "한 번, 영구", "녹화기에 연결된 카메라를 포함해 합계 최대 6대의 카메라와 최대 2대의 녹화기. 무료 사용 한도를 대신합니다."],
+        ["평생 이용: 카메라 6대와 녹화기 2대", "한 번, 영구", "녹화기에 연결된 카메라를 포함해 합계 최대 6대의 카메라와 최대 2대의 녹화기. 무료 사용 한도를 대신합니다."],
         ["카메라 요금제", "연간 결제", "독립형 카메라를 8대(<span class='keep-phrase'>Cam Home</span>), 16대(<span class='keep-phrase'>Cam Plus</span>)까지 또는 대수 제한 없이(<span class='keep-phrase'>Cam Max</span>) 사용할 수 있습니다."],
         ["NVR 요금제", "월간 결제", "녹화기를 2대(<span class='keep-phrase'>NVR Starter</span>), 4대(<span class='keep-phrase'>NVR Pro</span>)까지 또는 대수 제한 없이(<span class='keep-phrase'>NVR Max</span>) 사용할 수 있으며, 연결된 모든 카메라를 사용할 수 있습니다."]
       ],
       notes: [
-        ["수는 합산되지 않습니다", "카메라 요금제는 독립형 카메라 수를, NVR 요금제는 녹화기 수를 정하며, 한 번 구매는 구독이 적용되지 않는 부분에만 적용됩니다. 카메라 요금제와 한 번 구매: 녹화기 2대, 그 카메라는 합계 최대 6대. NVR 요금제와 한 번 구매: 독립형 카메라 6대. 두 구독이 모두 있으면 한 번 구매는 아무것도 바꾸지 않습니다. 예를 들어 <span class='keep-phrase'>Cam Home</span>과 한 번 구매로는 독립형 카메라를 14대가 아니라 8대 사용할 수 있습니다. 가격은 앱의 요금제 페이지에 표시됩니다."],
+        ["수는 합산되지 않습니다", "카메라 요금제는 독립형 카메라 수를, NVR 요금제는 녹화기 수를 정하며, 평생 이용은 구독이 적용되지 않는 부분에만 적용됩니다. 카메라 요금제와 평생 이용: 녹화기 2대, 그 카메라는 합계 최대 6대. NVR 요금제와 평생 이용: 독립형 카메라 6대. 두 구독이 모두 있으면 평생 이용은 아무것도 바꾸지 않습니다. 예를 들어 <span class='keep-phrase'>Cam Home</span>과 평생 이용으로는 독립형 카메라를 14대가 아니라 8대 사용할 수 있습니다. 가격은 앱의 요금제 페이지에 표시됩니다."],
         ["조합 예시", "<span class='keep-phrase'>Cam Plus</span>와 <span class='keep-phrase'>NVR Pro</span>를 함께 사용하면 녹화기 4대에 연결된 모든 카메라와 최대 16대의 독립형 카메라를 사용할 수 있습니다."],
-        ["요금제에 포함되지 않는 카메라", "켜져 있지만 요금제에 포함되지 않는 카메라는 기기 페이지와 비디오 월에 남지만, 정지 화면 한 장과 ‘라이선스가 부족해 실시간 영상을 볼 수 없습니다.’만 표시하며 실시간 영상과 녹화를 재생하지 않습니다. 기기와 설정은 유지됩니다. 구독이 끝나면 그 구독이 적용되던 부분은 한 번 구매(보유한 경우)의 한도로, 없으면 무료 사용 한도로 돌아갑니다."]
+        ["요금제에 포함되지 않는 카메라", "켜져 있지만 요금제에 포함되지 않는 카메라는 기기 페이지와 비디오 월에 남지만, 정지 화면 한 장과 ‘라이선스가 부족해 실시간 영상을 볼 수 없습니다.’만 표시하며 실시간 영상과 녹화를 재생하지 않습니다. 기기와 설정은 유지됩니다. 구독이 끝나면 그 구독이 적용되던 부분은 평생 이용(보유한 경우)의 한도로, 없으면 무료 사용 한도로 돌아갑니다."]
       ],
       more: "전체 규칙과 더 많은 예시는 설명서에서 확인하세요",
       calc: "라이선스 계산기로 내 카메라에 맞는 요금제 찾기"
@@ -1675,95 +1675,95 @@
     },
     es: {
       title: "Planes y límites",
-      summary: "Cam Hub incluye un uso gratuito. Una compra única lo amplía para siempre; los planes de cámaras y los planes NVR fijan cada uno un límite.",
+      summary: "Cam Hub incluye un uso gratuito. Una compra de por vida lo amplía para siempre; los planes de cámaras y los planes NVR fijan cada uno un límite.",
       caption: "Planes y qué permite cada uno",
       columns: ["Plan", "Forma de pago", "Qué se puede usar"],
       rows: [
         ["Gratis", "Sin pago", "Hasta 2 cámaras en toda la app (se cuentan juntas las cámaras independientes y las de un grabador) y hasta 1 grabador."],
-        ["Compra única: 6 cámaras y 2 grabadores", "Una vez, para siempre", "Hasta 6 cámaras en total, incluidas las conectadas a los grabadores, y hasta 2 grabadores. Sustituye al uso gratuito."],
+        ["Compra de por vida: 6 cámaras y 2 grabadores", "Una vez, para siempre", "Hasta 6 cámaras en total, incluidas las conectadas a los grabadores, y hasta 2 grabadores. Sustituye al uso gratuito."],
         ["Planes de cámaras", "Anual", "Usa hasta 8 (<span class='keep-phrase'>Cam Home</span>), 16 (<span class='keep-phrase'>Cam Plus</span>) o un número ilimitado (<span class='keep-phrase'>Cam Max</span>) de cámaras independientes."],
         ["Planes NVR", "Mensual", "Usa hasta 2 (<span class='keep-phrase'>NVR Starter</span>), 4 (<span class='keep-phrase'>NVR Pro</span>) o un número ilimitado (<span class='keep-phrase'>NVR Max</span>) de grabadores, con todas las cámaras conectadas a ellos."]
       ],
       notes: [
-        ["Nunca se suman", "Los planes de cámaras fijan el límite de cámaras independientes y los planes NVR el de grabadores; la compra única solo cubre lo que no cubre ninguna suscripción. Plan de cámaras y compra única: 2 grabadores con hasta 6 cámaras en total. Plan NVR y compra única: 6 cámaras independientes. Con los dos tipos de suscripción, la compra única no cambia nada. Por ejemplo, <span class='keep-phrase'>Cam Home</span> con la compra única permite 8 cámaras independientes, no 14. Los precios aparecen en la página de planes de la app."],
+        ["Nunca se suman", "Los planes de cámaras fijan el límite de cámaras independientes y los planes NVR el de grabadores; la compra de por vida solo cubre lo que no cubre ninguna suscripción. Plan de cámaras y compra de por vida: 2 grabadores con hasta 6 cámaras en total. Plan NVR y compra de por vida: 6 cámaras independientes. Con los dos tipos de suscripción, la compra de por vida no cambia nada. Por ejemplo, <span class='keep-phrase'>Cam Home</span> con la compra de por vida permite 8 cámaras independientes, no 14. Los precios aparecen en la página de planes de la app."],
         ["Ejemplo", "Con <span class='keep-phrase'>Cam Plus</span> y <span class='keep-phrase'>NVR Pro</span>: todas las cámaras de 4 grabadores y hasta 16 cámaras independientes."],
-        ["Cámaras fuera del plan", "Una cámara activada que el plan no cubre permanece en la página del dispositivo y en los murales, pero solo muestra una imagen fija con «Límite de licencias alcanzado. Vídeo en directo no disponible.» y no reproduce vídeo en directo ni grabaciones; los dispositivos y ajustes se conservan. Cuando termina una suscripción, lo que cubría vuelve a la compra única si la tienes y, si no, al uso gratuito."]
+        ["Cámaras fuera del plan", "Una cámara activada que el plan no cubre permanece en la página del dispositivo y en los murales, pero solo muestra una imagen fija con «Límite de licencias alcanzado. Vídeo en directo no disponible.» y no reproduce vídeo en directo ni grabaciones; los dispositivos y ajustes se conservan. Cuando termina una suscripción, lo que cubría vuelve a la compra de por vida si la tienes y, si no, al uso gratuito."]
       ],
       more: "Ver las reglas completas y más ejemplos en el manual",
       calc: "Averigua qué plan cubre tus cámaras con la calculadora de licencias"
     },
     "es-MX": {
       title: "Planes y límites",
-      summary: "Cam Hub incluye un uso gratuito. Una compra única lo amplía para siempre; los planes de cámaras y los planes NVR fijan cada uno un límite.",
+      summary: "Cam Hub incluye un uso gratuito. Una compra de por vida lo amplía para siempre; los planes de cámaras y los planes NVR fijan cada uno un límite.",
       caption: "Planes y qué permite cada uno",
       columns: ["Plan", "Forma de pago", "Qué se puede usar"],
       rows: [
         ["Gratis", "Sin pago", "Hasta 2 cámaras en toda la app (se cuentan juntas las cámaras independientes y las de un grabador) y hasta 1 grabador."],
-        ["Compra única: 6 cámaras y 2 grabadores", "Una vez, para siempre", "Hasta 6 cámaras en total, incluidas las conectadas a los grabadores, y hasta 2 grabadores. Reemplaza al uso gratuito."],
+        ["Compra de por vida: 6 cámaras y 2 grabadores", "Una vez, para siempre", "Hasta 6 cámaras en total, incluidas las conectadas a los grabadores, y hasta 2 grabadores. Reemplaza al uso gratuito."],
         ["Planes de cámaras", "Anual", "Usa hasta 8 (<span class='keep-phrase'>Cam Home</span>), 16 (<span class='keep-phrase'>Cam Plus</span>) o un número ilimitado (<span class='keep-phrase'>Cam Max</span>) de cámaras independientes."],
         ["Planes NVR", "Mensual", "Usa hasta 2 (<span class='keep-phrase'>NVR Starter</span>), 4 (<span class='keep-phrase'>NVR Pro</span>) o un número ilimitado (<span class='keep-phrase'>NVR Max</span>) de grabadores, con todas las cámaras conectadas a ellos."]
       ],
       notes: [
-        ["Nunca se suman", "Los planes de cámaras fijan el límite de cámaras independientes y los planes NVR el de grabadores; la compra única solo cubre lo que no cubre ninguna suscripción. Plan de cámaras y compra única: 2 grabadores con hasta 6 cámaras en total. Plan NVR y compra única: 6 cámaras independientes. Con los dos tipos de suscripción, la compra única no cambia nada. Por ejemplo, <span class='keep-phrase'>Cam Home</span> con la compra única permite 8 cámaras independientes, no 14. Los precios aparecen en la página de planes de la app."],
+        ["Nunca se suman", "Los planes de cámaras fijan el límite de cámaras independientes y los planes NVR el de grabadores; la compra de por vida solo cubre lo que no cubre ninguna suscripción. Plan de cámaras y compra de por vida: 2 grabadores con hasta 6 cámaras en total. Plan NVR y compra de por vida: 6 cámaras independientes. Con los dos tipos de suscripción, la compra de por vida no cambia nada. Por ejemplo, <span class='keep-phrase'>Cam Home</span> con la compra de por vida permite 8 cámaras independientes, no 14. Los precios aparecen en la página de planes de la app."],
         ["Ejemplo", "Con <span class='keep-phrase'>Cam Plus</span> y <span class='keep-phrase'>NVR Pro</span>: todas las cámaras de 4 grabadores y hasta 16 cámaras independientes."],
-        ["Cámaras fuera del plan", "Una cámara activada que el plan no cubre permanece en la página del dispositivo y en los muros, pero solo muestra una imagen fija con “Se alcanzó el límite de licencias. Video en vivo no disponible.” y no reproduce video en vivo ni grabaciones; los dispositivos y la configuración se conservan. Cuando termina una suscripción, lo que cubría vuelve a la compra única si la tienes y, si no, al uso gratuito."]
+        ["Cámaras fuera del plan", "Una cámara activada que el plan no cubre permanece en la página del dispositivo y en los muros, pero solo muestra una imagen fija con “Se alcanzó el límite de licencias. Video en vivo no disponible.” y no reproduce video en vivo ni grabaciones; los dispositivos y la configuración se conservan. Cuando termina una suscripción, lo que cubría vuelve a la compra de por vida si la tienes y, si no, al uso gratuito."]
       ],
       more: "Consulta las reglas completas y más ejemplos en el manual",
       calc: "Averigua qué plan cubre tus cámaras con la calculadora de licencias"
     },
     fr: {
       title: "Formules et limites",
-      summary: "Cam Hub inclut une utilisation gratuite. Un achat unique l’étend définitivement ; les formules caméra et les formules NVR fixent chacune une limite.",
+      summary: "Cam Hub inclut une utilisation gratuite. Un achat à vie l’étend définitivement ; les formules caméra et les formules NVR fixent chacune une limite.",
       caption: "Formules et ce que chacune permet",
       columns: ["Formule", "Mode de paiement", "Ce qui peut être utilisé"],
       rows: [
         ["Gratuit", "Rien à payer", "Jusqu’à 2 caméras dans toute l’app (caméras autonomes et caméras d’un enregistreur comptées ensemble) et jusqu’à 1 enregistreur."],
-        ["Achat unique : 6 caméras et 2 enregistreurs", "Une seule fois, définitivement", "Jusqu’à 6 caméras au total, y compris les caméras raccordées aux enregistreurs, et jusqu’à 2 enregistreurs. Il remplace l’utilisation gratuite."],
+        ["Achat à vie : 6 caméras et 2 enregistreurs", "Une seule fois, définitivement", "Jusqu’à 6 caméras au total, y compris les caméras raccordées aux enregistreurs, et jusqu’à 2 enregistreurs. Il remplace l’utilisation gratuite."],
         ["Formules caméra", "Annuel", "Utilisez jusqu’à 8 (<span class='keep-phrase'>Cam Home</span>), 16 (<span class='keep-phrase'>Cam Plus</span>) ou un nombre illimité (<span class='keep-phrase'>Cam Max</span>) de caméras autonomes."],
         ["Formules NVR", "Mensuel", "Utilisez jusqu’à 2 (<span class='keep-phrase'>NVR Starter</span>), 4 (<span class='keep-phrase'>NVR Pro</span>) ou un nombre illimité (<span class='keep-phrase'>NVR Max</span>) d’enregistreurs, avec toutes les caméras qui y sont raccordées."]
       ],
       notes: [
-        ["Jamais additionnées", "Les formules caméra fixent la limite des caméras autonomes et les formules NVR celle des enregistreurs ; l’achat unique ne couvre que ce qu’aucun abonnement ne couvre. Formule caméra et achat unique : 2 enregistreurs avec jusqu’à 6 caméras au total. Formule NVR et achat unique : 6 caméras autonomes. Avec les deux types d’abonnement, l’achat unique ne change rien. Ainsi, <span class='keep-phrase'>Cam Home</span> avec l’achat unique permet 8 caméras autonomes, et non 14. Les prix figurent sur la page des formules de l’app."],
+        ["Jamais additionnées", "Les formules caméra fixent la limite des caméras autonomes et les formules NVR celle des enregistreurs ; l’achat à vie ne couvre que ce qu’aucun abonnement ne couvre. Formule caméra et achat à vie : 2 enregistreurs avec jusqu’à 6 caméras au total. Formule NVR et achat à vie : 6 caméras autonomes. Avec les deux types d’abonnement, l’achat à vie ne change rien. Ainsi, <span class='keep-phrase'>Cam Home</span> avec l’achat à vie permet 8 caméras autonomes, et non 14. Les prix figurent sur la page des formules de l’app."],
         ["Exemple", "Avec <span class='keep-phrase'>Cam Plus</span> et <span class='keep-phrase'>NVR Pro</span> : toutes les caméras de 4 enregistreurs et jusqu’à 16 caméras autonomes."],
-        ["Caméras non couvertes", "Une caméra activée mais non couverte par la formule reste sur la page de l’appareil et sur les murs, mais n’affiche qu’une image fixe avec « Limite de licences atteinte. Direct indisponible. » et ne lit ni vidéo en direct ni enregistrements ; appareils et réglages sont conservés. Quand un abonnement prend fin, ce qu’il couvrait revient à l’achat unique si vous le possédez, sinon à l’utilisation gratuite."]
+        ["Caméras non couvertes", "Une caméra activée mais non couverte par la formule reste sur la page de l’appareil et sur les murs, mais n’affiche qu’une image fixe avec « Limite de licences atteinte. Direct indisponible. » et ne lit ni vidéo en direct ni enregistrements ; appareils et réglages sont conservés. Quand un abonnement prend fin, ce qu’il couvrait revient à l’achat à vie si vous le possédez, sinon à l’utilisation gratuite."]
       ],
       more: "Voir les règles complètes et d’autres exemples dans le manuel",
       calc: "Trouvez la formule qui couvre vos caméras avec le calculateur de licence"
     },
     sl: {
       title: "Paketi in omejitve",
-      summary: "Cam Hub vključuje brezplačno uporabo. Enkratni nakup jo trajno razširi; paketi za kamere in paketi NVR pa vsak določa eno omejitev.",
+      summary: "Cam Hub vključuje brezplačno uporabo. Doživljenjski nakup jo trajno razširi; paketi za kamere in paketi NVR pa vsak določa eno omejitev.",
       caption: "Paketi in kaj omogoča posamezni",
       columns: ["Paket", "Način plačila", "Kaj lahko uporabljate"],
       rows: [
         ["Brezplačno", "Brez plačila", "Največ 2 kameri v celotni aplikaciji (samostojne kamere in kamere snemalnika štete skupaj) in največ 1 snemalnik."],
-        ["Enkratni nakup: 6 kamer in 2 snemalnika", "Enkrat, za vedno", "Skupaj do 6 kamer, vključno s kamerami, priključenimi na snemalnike, in največ 2 snemalnika. Nadomesti brezplačno uporabo."],
+        ["Doživljenjski nakup: 6 kamer in 2 snemalnika", "Enkrat, za vedno", "Skupaj do 6 kamer, vključno s kamerami, priključenimi na snemalnike, in največ 2 snemalnika. Nadomesti brezplačno uporabo."],
         ["Paketi za kamere", "Letno", "Uporabljate lahko do 8 (<span class='keep-phrase'>Cam Home</span>), 16 (<span class='keep-phrase'>Cam Plus</span>) ali neomejeno število (<span class='keep-phrase'>Cam Max</span>) samostojnih kamer."],
         ["Paketi NVR", "Mesečno", "Uporabljate lahko do 2 (<span class='keep-phrase'>NVR Starter</span>), 4 (<span class='keep-phrase'>NVR Pro</span>) ali neomejeno število (<span class='keep-phrase'>NVR Max</span>) snemalnikov, z vsemi nanje priključenimi kamerami."]
       ],
       notes: [
-        ["Nikoli se ne seštevajo", "Paketi za kamere določajo omejitev samostojnih kamer, paketi NVR omejitev snemalnikov; enkratni nakup pokriva le tisto, česar ne pokriva nobena naročnina. Paket za kamere in enkratni nakup: 2 snemalnika s skupaj do 6 kamerami na njih. Paket NVR in enkratni nakup: 6 samostojnih kamer. Z obema vrstama naročnine enkratni nakup ne spremeni ničesar. <span class='keep-phrase'>Cam Home</span> z enkratnim nakupom tako omogoča 8 samostojnih kamer, ne 14. Cene so prikazane na strani s paketi v aplikaciji."],
+        ["Nikoli se ne seštevajo", "Paketi za kamere določajo omejitev samostojnih kamer, paketi NVR omejitev snemalnikov; doživljenjski nakup pokriva le tisto, česar ne pokriva nobena naročnina. Paket za kamere in doživljenjski nakup: 2 snemalnika s skupaj do 6 kamerami na njih. Paket NVR in doživljenjski nakup: 6 samostojnih kamer. Z obema vrstama naročnine doživljenjski nakup ne spremeni ničesar. <span class='keep-phrase'>Cam Home</span> z doživljenjskim nakupom tako omogoča 8 samostojnih kamer, ne 14. Cene so prikazane na strani s paketi v aplikaciji."],
         ["Primer", "S paketoma <span class='keep-phrase'>Cam Plus</span> in <span class='keep-phrase'>NVR Pro</span>: vse kamere 4 snemalnikov in do 16 samostojnih kamer."],
-        ["Kamere zunaj paketa", "Vklopljena kamera, ki je paket ne pokriva, ostane na strani naprave in na stenah, vendar prikazuje le mirujočo sliko z opombo „Ni dovolj licenc za prikaz slike v živo.“ in ne predvaja videa v živo ali posnetkov; naprave in nastavitve se ohranijo. Ko se naročnina konča, se tisto, kar je pokrivala, vrne na enkratni nakup, če ga imate, sicer na brezplačno uporabo."]
+        ["Kamere zunaj paketa", "Vklopljena kamera, ki je paket ne pokriva, ostane na strani naprave in na stenah, vendar prikazuje le mirujočo sliko z opombo „Ni dovolj licenc za prikaz slike v živo.“ in ne predvaja videa v živo ali posnetkov; naprave in nastavitve se ohranijo. Ko se naročnina konča, se tisto, kar je pokrivala, vrne na doživljenjski nakup, če ga imate, sicer na brezplačno uporabo."]
       ],
       more: "Celotna pravila in več primerov najdete v priročniku",
       calc: "Z licenčnim kalkulatorjem poiščite paket, ki pokrije vaše kamere"
     },
     ar: {
       title: "الخطط والحدود",
-      summary: "يتضمن Cam Hub حصة مجانية. ويوسّعها الشراء لمرة واحدة بشكل دائم؛ وتحدد كل من خطط الكاميرات وخطط NVR حدًا واحدًا.",
+      summary: "يتضمن Cam Hub حصة مجانية. ويوسّعها الشراء مدى الحياة بشكل دائم؛ وتحدد كل من خطط الكاميرات وخطط NVR حدًا واحدًا.",
       caption: "الخطط وما تسمح به كل خطة",
       columns: ["الخطة", "طريقة الدفع", "ما يمكن استخدامه"],
       rows: [
         ["مجاني", "بلا دفع", "حتى كاميرتين في التطبيق كله (تُحتسب الكاميرات المستقلة وكاميرات المسجّل معًا) وحتى مسجّل واحد."],
-        ["شراء لمرة واحدة: 6 كاميرات ومسجّلان", "مرة واحدة، دائمًا", "حتى 6 كاميرات إجمالًا، بما فيها الكاميرات المتصلة بالمسجّلات، وحتى مسجّلين. ويحل محل الحصة المجانية."],
+        ["شراء مدى الحياة: 6 كاميرات ومسجّلان", "مرة واحدة، دائمًا", "حتى 6 كاميرات إجمالًا، بما فيها الكاميرات المتصلة بالمسجّلات، وحتى مسجّلين. ويحل محل الحصة المجانية."],
         ["خطط الكاميرات", "سنوية", "استخدم حتى 8 (<span class='keep-phrase'>Cam Home</span>) أو 16 (<span class='keep-phrase'>Cam Plus</span>) كاميرا مستقلة، أو عددًا غير محدود منها (<span class='keep-phrase'>Cam Max</span>)."],
         ["خطط NVR", "شهرية", "استخدم حتى مسجّلَين (<span class='keep-phrase'>NVR Starter</span>) أو 4 مسجّلات (<span class='keep-phrase'>NVR Pro</span>)، أو عددًا غير محدود منها (<span class='keep-phrase'>NVR Max</span>)، مع كل الكاميرات المتصلة بها."]
       ],
       notes: [
-        ["لا تُجمع أبدًا", "تحدد خطط الكاميرات حد الكاميرات المستقلة، وتحدد خطط NVR حد المسجّلات؛ ولا يغطي الشراء لمرة واحدة إلا ما لا يغطيه أي اشتراك. خطة كاميرات مع الشراء لمرة واحدة: مسجّلان عليهما حتى 6 كاميرات إجمالًا. خطة NVR مع الشراء لمرة واحدة: 6 كاميرات مستقلة. ومع نوعي الاشتراك معًا لا يغيّر الشراء لمرة واحدة شيئًا. فمثلًا يسمح <span class='keep-phrase'>Cam Home</span> مع الشراء لمرة واحدة بـ 8 كاميرات مستقلة، لا 14. تظهر الأسعار في صفحة الخطط في التطبيق."],
+        ["لا تُجمع أبدًا", "تحدد خطط الكاميرات حد الكاميرات المستقلة، وتحدد خطط NVR حد المسجّلات؛ ولا يغطي الشراء مدى الحياة إلا ما لا يغطيه أي اشتراك. خطة كاميرات مع الشراء مدى الحياة: مسجّلان عليهما حتى 6 كاميرات إجمالًا. خطة NVR مع الشراء مدى الحياة: 6 كاميرات مستقلة. ومع نوعي الاشتراك معًا لا يغيّر الشراء مدى الحياة شيئًا. فمثلًا يسمح <span class='keep-phrase'>Cam Home</span> مع الشراء مدى الحياة بـ 8 كاميرات مستقلة، لا 14. تظهر الأسعار في صفحة الخطط في التطبيق."],
         ["مثال", "مع <span class='keep-phrase'>Cam Plus</span> و<span class='keep-phrase'>NVR Pro</span>: كل كاميرات 4 مسجّلات وما يصل إلى 16 كاميرا مستقلة."],
-        ["الكاميرات خارج الخطة", "الكاميرا المشغّلة التي لا تشملها الخطة تبقى في صفحة الجهاز وعلى الجدران، لكنها لا تعرض إلا صورة ثابتة مع «بلغت الحد الأقصى للتراخيص. البث المباشر غير متاح.» ولا تشغّل بثًا مباشرًا ولا تسجيلات؛ وتبقى الأجهزة والإعدادات محفوظة. وعند انتهاء الاشتراك يعود ما كان يشمله إلى الشراء لمرة واحدة إن كنت تملكه، وإلا إلى الحصة المجانية."]
+        ["الكاميرات خارج الخطة", "الكاميرا المشغّلة التي لا تشملها الخطة تبقى في صفحة الجهاز وعلى الجدران، لكنها لا تعرض إلا صورة ثابتة مع «بلغت الحد الأقصى للتراخيص. البث المباشر غير متاح.» ولا تشغّل بثًا مباشرًا ولا تسجيلات؛ وتبقى الأجهزة والإعدادات محفوظة. وعند انتهاء الاشتراك يعود ما كان يشمله إلى الشراء مدى الحياة إن كنت تملكه، وإلا إلى الحصة المجانية."]
       ],
       more: "اطّلع على القواعد الكاملة والمزيد من الأمثلة في الدليل",
       calc: "اعرف الخطة التي تغطي كاميراتك باستخدام حاسبة الترخيص"

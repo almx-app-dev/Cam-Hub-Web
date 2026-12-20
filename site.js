@@ -725,7 +725,7 @@ const translations = {
         columns: ["Plan", "How it is paid", "What can be used"],
         rows: [
           ["Free", "Nothing to pay", "Up to 2 cameras in the whole app (standalone cameras and cameras on a recorder count together) and up to 1 recorder."],
-          ["One-time purchase: 6 cameras and 2 recorders", "Once, for good", "Up to 6 cameras in total, cameras connected to the recorders included, and up to 2 recorders. It replaces the free allowance."],
+          ["Lifetime: 6 cameras and 2 recorders", "Once, for good", "Up to 6 cameras in total, cameras connected to the recorders included, and up to 2 recorders. It replaces the free allowance."],
           ["Camera plans", "Yearly", "Use up to 8 (<span class='keep-phrase'>Cam Home</span>), 16 (<span class='keep-phrase'>Cam Plus</span>) or unlimited (<span class='keep-phrase'>Cam Max</span>) standalone cameras."],
           ["NVR plans", "Monthly", "Use up to 2 (<span class='keep-phrase'>NVR Starter</span>), 4 (<span class='keep-phrase'>NVR Pro</span>) or unlimited (<span class='keep-phrase'>NVR Max</span>) recorders, with every camera connected to them."]
         ],

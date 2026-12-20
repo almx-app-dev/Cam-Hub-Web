@@ -54,7 +54,7 @@
       nvrStarter: { name: "NVR Starter", billing: "Subscription (NVR plans)", detail: "Use up to 2 recorders, with every camera connected to them" },
       nvrPro: { name: "NVR Pro", billing: "Subscription (NVR plans)", detail: "Use up to 4 recorders, with every camera connected to them" },
       nvrMax: { name: "NVR Max", billing: "Subscription (NVR plans)", detail: "Use unlimited recorders, with every camera connected to them" },
-      home62: { name: "One-time purchase: 6 cameras and 2 recorders", billing: "Once, for good", detail: "Up to 6 cameras in total, the cameras connected to the recorders included, and up to 2 recorders" }
+      home62: { name: "Lifetime: 6 cameras and 2 recorders", billing: "Once, for good", detail: "Up to 6 cameras in total, the cameras connected to the recorders included, and up to 2 recorders" }
     }
   };
 
@@ -222,7 +222,7 @@
       nvrStarter: { name: "NVR Starter", billing: "구독(NVR 요금제)", detail: "녹화기를 2대까지 사용할 수 있습니다, 연결된 모든 카메라 포함" },
       nvrPro: { name: "NVR Pro", billing: "구독(NVR 요금제)", detail: "녹화기를 4대까지 사용할 수 있습니다, 연결된 모든 카메라 포함" },
       nvrMax: { name: "NVR Max", billing: "구독(NVR 요금제)", detail: "녹화기를 대수 제한 없이 사용할 수 있습니다, 연결된 모든 카메라 포함" },
-      home62: { name: "한 번 구매: 카메라 6대와 녹화기 2대", billing: "한 번, 영구", detail: "녹화기에 연결된 카메라를 포함해 합계 최대 6대의 카메라와 최대 2대의 녹화기" }
+      home62: { name: "평생 이용: 카메라 6대와 녹화기 2대", billing: "한 번, 영구", detail: "녹화기에 연결된 카메라를 포함해 합계 최대 6대의 카메라와 최대 2대의 녹화기" }
     }
   };
 
@@ -231,27 +231,27 @@
   const deRecsDative = (n) => `${n} ${one(n, "Recorder", "Recordern")}`;
   const de = {
     title: "Lizenzrechner",
-    intro: "Geben Sie Ihre Kameras und Recorder ein, um zu sehen, mit welchem Abo Sie alle nutzen können. Der Rechner zählt nur Kameras und Recorder; die Preise für Ihre Region zeigt die Abo-Seite der App.",
+    intro: "Gib deine Kameras und Recorder ein, um zu sehen, mit welchem Abo du alle nutzen kannst. Der Rechner zählt nur Kameras und Recorder; die Preise für deine Region zeigt die Abo-Seite der App.",
     standalone: "Eigenständige Kameras (nicht an einem Recorder)",
     recordersLegend: "Recorder (NVR / DVR)",
-    orderHint: "Geben Sie die Recorder in der Reihenfolge ein, in der sie der App hinzugefügt wurden: Reicht das Kontingent nicht, werden die ersten verwendet.",
+    orderHint: "Gib die Recorder in der Reihenfolge ein, in der sie der App hinzugefügt wurden: Reicht das Kontingent nicht, werden die ersten verwendet.",
     recorderName: "Recorder {n}",
     recorderQuestion: "Wie viele Kameras sind an diesem Recorder angeschlossen?",
     addRecorder: "Recorder hinzufügen",
     removeRecorder: "Entfernen",
     removeRecorderLabel: "Recorder {n} entfernen",
     noRecorders: "Noch keine Recorder.",
-    startHint: "Geben Sie die Anzahl Ihrer Kameras ein, um das Ergebnis zu sehen.",
+    startHint: "Gib die Anzahl deiner Kameras ein, um das Ergebnis zu sehen.",
     summary: (v) => (v.s === 0
       ? `${deCams(v.total)} insgesamt, ${one(v.total, "an", "alle an")} ${deRecsDative(v.r)}.`
       : `${deCams(v.total)} insgesamt: ${v.s} eigenständig und ${v.rc} an ${deRecsDative(v.r)}.`),
     summaryNoRecorders: (v) => `${deCams(v.total)} insgesamt, ${one(v.total, "eigenständig", "alle eigenständig")}.`,
     freeTitle: "Kostenlos",
-    freeAll: (v) => `Schon kostenlos können Sie ${one(v.total, "Ihre Kamera", `alle ${v.total} Kameras`)} nutzen. Kein Kauf nötig.`,
-    freeSome: (v) => `Kostenlos können Sie derzeit ${v.used} von ${deCams(v.total)} nutzen.`,
+    freeAll: (v) => `Schon kostenlos kannst du ${one(v.total, "deine Kamera", `alle ${v.total} Kameras`)} nutzen. Kein Kauf nötig.`,
+    freeSome: (v) => `Kostenlos kannst du derzeit ${v.used} von ${deCams(v.total)} nutzen.`,
     suggestedTitle: "Empfehlung",
     othersTitle: "Weitere Kombinationen, mit denen alles nutzbar ist",
-    coversAll: (v) => (v.total === 1 ? "Ihre Kamera nutzbar" : `Alle ${v.total} Kameras nutzbar`),
+    coversAll: (v) => (v.total === 1 ? "Deine Kamera nutzbar" : `Alle ${v.total} Kameras nutzbar`),
     uses: (v) => `Nutzbar: ${v.s} ${one(v.s, "eigenständige Kamera", "eigenständige Kameras")} sowie ${v.r} Recorder mit ${deCams(v.rc)}.`,
     usesStandaloneOnly: (v) => `Nutzbar: ${v.s} ${one(v.s, "eigenständige Kamera", "eigenständige Kameras")}.`,
     usesRecordersOnly: (v) => `Nutzbar: ${v.r} Recorder mit ${deCams(v.rc)}.`,
@@ -311,7 +311,7 @@
       nvrStarter: { name: "NVR Starter", billing: "Abonnement (formules NVR)", detail: "Utilisez jusqu’à 2 enregistreurs, avec toutes les caméras qui y sont raccordées" },
       nvrPro: { name: "NVR Pro", billing: "Abonnement (formules NVR)", detail: "Utilisez jusqu’à 4 enregistreurs, avec toutes les caméras qui y sont raccordées" },
       nvrMax: { name: "NVR Max", billing: "Abonnement (formules NVR)", detail: "Utilisez un nombre illimité d’enregistreurs, avec toutes les caméras qui y sont raccordées" },
-      home62: { name: "Achat unique : 6 caméras et 2 enregistreurs", billing: "Une seule fois, définitivement", detail: "Jusqu’à 6 caméras au total, y compris les caméras raccordées aux enregistreurs, et jusqu’à 2 enregistreurs" }
+      home62: { name: "Achat à vie : 6 caméras et 2 enregistreurs", billing: "Une seule fois, définitivement", detail: "Jusqu’à 6 caméras au total, y compris les caméras raccordées aux enregistreurs, et jusqu’à 2 enregistreurs" }
     }
   };
 
@@ -355,7 +355,7 @@
       nvrStarter: { name: "NVR Starter", billing: "Suscripción (planes NVR)", detail: "Usa hasta 2 grabadores, con todas las cámaras conectadas a ellos" },
       nvrPro: { name: "NVR Pro", billing: "Suscripción (planes NVR)", detail: "Usa hasta 4 grabadores, con todas las cámaras conectadas a ellos" },
       nvrMax: { name: "NVR Max", billing: "Suscripción (planes NVR)", detail: "Usa grabadores sin límite, con todas las cámaras conectadas a ellos" },
-      home62: { name: "Compra única: 6 cámaras y 2 grabadores", billing: "Una vez, para siempre", detail: "Hasta 6 cámaras en total, incluidas las conectadas a los grabadores, y hasta 2 grabadores" }
+      home62: { name: "Compra de por vida: 6 cámaras y 2 grabadores", billing: "Una vez, para siempre", detail: "Hasta 6 cámaras en total, incluidas las conectadas a los grabadores, y hasta 2 grabadores" }
     }
   };
   const esMX = {
@@ -403,7 +403,7 @@
       nvrStarter: { name: "NVR Starter", billing: "اشتراك (خطط NVR)", detail: "استخدم حتى مسجّلَين، مع كل الكاميرات المتصلة بها" },
       nvrPro: { name: "NVR Pro", billing: "اشتراك (خطط NVR)", detail: "استخدم حتى 4 مسجّلات، مع كل الكاميرات المتصلة بها" },
       nvrMax: { name: "NVR Max", billing: "اشتراك (خطط NVR)", detail: "استخدم عددًا غير محدود من المسجّلات، مع كل الكاميرات المتصلة بها" },
-      home62: { name: "شراء لمرة واحدة: 6 كاميرات ومسجّلان", billing: "مرة واحدة، دائمًا", detail: "حتى 6 كاميرات إجمالًا، بما فيها الكاميرات المتصلة بالمسجّلات، وحتى مسجّلين" }
+      home62: { name: "شراء مدى الحياة: 6 كاميرات ومسجّلان", billing: "مرة واحدة، دائمًا", detail: "حتى 6 كاميرات إجمالًا، بما فيها الكاميرات المتصلة بالمسجّلات، وحتى مسجّلين" }
     }
   };
 
@@ -445,7 +445,7 @@
       nvrStarter: { name: "NVR Starter", billing: "Naročnina (paketi NVR)", detail: "Uporabljate lahko do dveh snemalnikov, z vsemi nanje priključenimi kamerami" },
       nvrPro: { name: "NVR Pro", billing: "Naročnina (paketi NVR)", detail: "Uporabljate lahko do štirih snemalnikov, z vsemi nanje priključenimi kamerami" },
       nvrMax: { name: "NVR Max", billing: "Naročnina (paketi NVR)", detail: "Uporabljate lahko neomejeno število snemalnikov, z vsemi nanje priključenimi kamerami" },
-      home62: { name: "Enkratni nakup: 6 kamer in 2 snemalnika", billing: "Enkrat, za vedno", detail: "Skupaj do 6 kamer, vključno s kamerami, priključenimi na snemalnike, in največ 2 snemalnika" }
+      home62: { name: "Doživljenjski nakup: 6 kamer in 2 snemalnika", billing: "Enkrat, za vedno", detail: "Skupaj do 6 kamer, vključno s kamerami, priključenimi na snemalnike, in največ 2 snemalnika" }
     }
   };
 

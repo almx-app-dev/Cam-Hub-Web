@@ -47,7 +47,7 @@ Suscripciones y compras
 
 Apple procesa las compras dentro de la app y las suscripciones. Los precios, la renovación, la cancelación, los reembolsos y la administración de la cuenta se rigen por la información que muestra Apple y por la configuración de tu cuenta de Apple. Las compras y suscripciones activas determinan los límites o las funciones disponibles en la app.
 
-Si una suscripción vence, lo que cubría vuelve a tu compra única, si la tienes, o si no al uso gratuito; las cámaras que excedan ese límite dejan de transmitir y muestran una imagen fija; tus equipos, nombres y configuración permanecen en el dispositivo y vuelven a estar disponibles cuando se renueve una suscripción aplicable. Los precios y el contenido de los planes pueden cambiar conforme a los avisos de Apple y a la ley aplicable. Cualquier cambio de precio de una suscripción entra en vigor solo como Apple lo indique, para una renovación futura.
+Si una suscripción vence, lo que cubría vuelve a tu compra de por vida, si la tienes, o si no al uso gratuito; las cámaras que excedan ese límite dejan de transmitir y muestran una imagen fija; tus equipos, nombres y configuración permanecen en el dispositivo y vuelven a estar disponibles cuando se renueve una suscripción aplicable. Los precios y el contenido de los planes pueden cambiar conforme a los avisos de Apple y a la ley aplicable. Cualquier cambio de precio de una suscripción entra en vigor solo como Apple lo indique, para una renovación futura.
 
 Privacidad
 

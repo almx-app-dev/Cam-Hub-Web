@@ -683,6 +683,9 @@
   .guide td { display: block; min-width: 0; padding: 6px 0; border: 0; }
   .guide td:not(:has(p, ul, ol, figure, div)):is(:first-child, :last-child:not(:first-child)) { min-width: 0; }
   .guide td:first-child { font-weight: 650; }
+  /* 2026-12-20: a row header (<th scope="row">, the brands comparison) is the card's title like a first cell; kept on one
+     line it pushed the page sideways (to 558px in French). */
+  .guide tbody th { display: block; min-width: 0; padding: 6px 0; color: var(--text); white-space: normal; background: none; border: 0; }
   .guide td[data-label]::before { content: attr(data-label); display: block; margin-block-end: 1px; color: var(--muted); font-size: 12px; font-weight: 650; letter-spacing: 0.02em; }
   .guide td:first-child[data-label]::before { content: none; }
   .guide td code { overflow-wrap: anywhere; }

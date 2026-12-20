@@ -47,7 +47,7 @@ Achats et abonnements
 
 Les achats intégrés et les abonnements sont traités par Apple. Les prix, les renouvellements, les résiliations, les remboursements et la gestion du compte suivent les informations affichées par Apple et les réglages de votre compte Apple. Les droits actifs déterminent les limites ou les fonctionnalités disponibles dans l’app.
 
-Si un abonnement expire, ce qu’il couvrait revient à votre achat unique si vous en possédez un, sinon au quota gratuit ; les caméras au-delà cessent de diffuser et affichent une image fixe. Les équipements, noms et réglages restent sur l’appareil et redeviennent disponibles après le renouvellement d’un abonnement applicable. Les prix et contenus des offres peuvent changer selon les avis d’Apple et le droit applicable. Tout changement de prix d’un abonnement ne prend effet que lors d’un renouvellement futur indiqué par Apple.
+Si un abonnement expire, ce qu’il couvrait revient à votre achat à vie si vous en possédez un, sinon au quota gratuit ; les caméras au-delà cessent de diffuser et affichent une image fixe. Les équipements, noms et réglages restent sur l’appareil et redeviennent disponibles après le renouvellement d’un abonnement applicable. Les prix et contenus des offres peuvent changer selon les avis d’Apple et le droit applicable. Tout changement de prix d’un abonnement ne prend effet que lors d’un renouvellement futur indiqué par Apple.
 
 Confidentialité
 
