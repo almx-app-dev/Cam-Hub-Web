@@ -1404,11 +1404,11 @@
   </ol>
   <p>此切換開關只在即時模式、且設備對該攝影機提供兩路串流時才會顯示。回放時，<span class="ui">回到即時</span>取代此開關的位置。起始畫質取自<span class="path"><span class="ui">設定</span> › <span class="ui">預設畫質</span> › <span class="ui">單支攝影機</span></span>。HD 較清晰，使用較多頻寬與 iPhone 的資源。每支攝影機只提供一路串流的設備，SD 與 HD 是同一個畫面。各畫面的規則見<a class="xref" href="#devices-quality">「設備畫面上的 SD 與 HD」</a>。</p>
 
-  <h4 id="single-hd-busy">高畫質被其他裝置使用時</h4>
-  <p>部分攝影機的 HD 串流同時只提供給一個觀看者。其他手機、App 或錄影主機已在使用時，Cam Hub 改為顯示 SD 串流，聲音照常，並在畫面上說明：<span class="ui">這支攝影機的高畫質正在被其他裝置使用，已改用標準畫質。</span></p>
+  <h4 id="single-hd-busy">HD 畫面被其他裝置使用時</h4>
+  <p>部分攝影機的 HD 串流同時只提供給一個觀看者。其他手機、App 或錄影主機已在使用時，Cam Hub 改為顯示 SD 串流，聲音照常，並在畫面上說明：<span class="ui">這支攝影機的 HD 畫面正被其他裝置使用，已改用 SD。</span></p>
   <ol class="steps">
     <li class="step">
-      <p>先關閉這支攝影機的其他觀看端，再點選訊息旁的<span class="ui">重試高畫質</span>。</p>
+      <p>先關閉這支攝影機的其他觀看端，再點選訊息旁的<span class="ui">重試 HD</span>。</p>
       <p class="check"><b class="check-label">確認：</b>Cam Hub 立即向攝影機要求 HD。HD 可用時，畫面改以 HD 繼續播放，訊息消失；仍被使用時，畫面回到 SD，訊息保留。</p>
     </li>
   </ol>
@@ -1734,7 +1734,7 @@
       <tr><td><span class="ui">此錄影主機的影像經過加密，Cam Hub 無法透過它專用的協定讀取。請重新新增，並在「連線方式」選擇 ONVIF。</span></td><td>錄影主機以其專用的協定傳送加密的影像。請以 ONVIF 作為連線方式重新加入，見<a class="xref" href="#add-methods">「連線方式的選擇」</a>。</td></tr>
       <tr><td><span class="ui">錄影主機沒有播放這段錄影，可能已被覆寫——請選擇其他時間。</span></td><td>錄影主機拒絕播放該段錄影，例如錄影已被覆寫。請在時間軸上選擇其他時間。</td></tr>
       <tr><td>靜態畫面與<span class="ui">由於授權數量不足，無法播放</span>、<span class="ui">查看方案</span></td><td>方案未涵蓋這支攝影機，例如單機畫面開啟期間訂閱已到期，見<a class="xref" href="#plans-locked">「方案未涵蓋的攝影機」</a>。點選<span class="ui">查看方案</span>開啟方案頁，或依<a class="xref" href="#devices-plan">「方案限額與啟用攝影機」</a>的說明釋出名額。方案重新涵蓋該攝影機時，錄影從停止時的位置繼續播放。</td></tr>
-      <tr><td><span class="ui">這支攝影機的高畫質正在被其他裝置使用，已改用標準畫質。</span>與<span class="ui">重試高畫質</span></td><td>其他裝置正在使用這支攝影機的 HD 串流，見<a class="xref" href="#single-hd-busy">「高畫質被其他裝置使用時」</a>。</td></tr>
+      <tr><td><span class="ui">這支攝影機的 HD 畫面正被其他裝置使用，已改用 SD。</span>與<span class="ui">重試 HD</span></td><td>其他裝置正在使用這支攝影機的 HD 串流，見<a class="xref" href="#single-hd-busy">「HD 畫面被其他裝置使用時」</a>。</td></tr>
       <tr><td><span class="ui">錄影已播完</span>與<span class="ui">回到即時</span></td><td>播放中的錄影沒有後續內容，見<a class="xref" href="#playback-playing">「播放錄影期間」</a>。</td></tr>
       <tr><td><span class="ui">選取的時間點沒有錄影。</span>與<span class="ui">重試</span></td><td>在時間軸上選取的時間點沒有錄影，見<a class="xref" href="#playback-timeline">「使用時間軸」</a>。</td></tr>
     </tbody>
@@ -3940,6 +3940,32 @@ Content-Type: application/json
     </tbody>
   </table></div>
 
+  <h3 id="plans-tools">App 內的授權計算機與方案組合範例</h3>
+  <p>方案頁的購買項目下方有兩個按鈕：<span class="ui">授權計算機</span>與<span class="ui">方案組合範例</span>。兩個頁面不需要網路連線，點<span class="ui">完成</span>關閉。</p>
+  <ol class="steps">
+    <li class="step">
+      <p>在方案頁點<span class="ui">授權計算機</span>。</p>
+      <p class="check"><b class="check-label">確認：</b>計算機開啟，顯示<span class="ui">獨立攝影機（不經過錄影主機）</span>與<span class="ui">錄影主機（NVR／DVR）</span>兩欄；錄影主機下方顯示<span class="ui">尚未加入錄影主機。</span></p>
+    </li>
+    <li class="step">
+      <p>用減號與加號按鈕輸入獨立攝影機的數量；iPhone 與 iPad 也可以直接輸入數字。</p>
+      <p class="check"><b class="check-label">確認：</b>表單下方的結果隨即更新。</p>
+    </li>
+    <li class="step">
+      <p>每台錄影主機點一次<span class="ui">新增錄影主機</span>，依加入 App 的順序排列，並為每台在<span class="ui">這台錄影主機接了幾支攝影機？</span>一欄填入數量。點<span class="ui">移除</span>可把錄影主機從清單拿掉。</p>
+      <p class="check"><b class="check-label">確認：</b>結果顯示攝影機合計、免費方案可使用的數量，並在<span class="ui">建議方案</span>下列出能使用全部攝影機的方案或方案組合，標示<span class="ui">全部攝影機都可使用</span>。其他也能全部使用的組合列在<span class="ui">其他也能全部使用的組合</span>下方。</p>
+    </li>
+    <li class="step">
+      <p>在要購買的組合下方點<span class="ui">前往方案頁</span>，或點<span class="ui">完成</span>。</p>
+      <p class="check"><b class="check-label">確認：</b>計算機關閉，回到方案頁。</p>
+    </li>
+  </ol>
+  <ul>
+    <li>計算機依本章的規則計算，包含免費額度與一次買斷。結果中的每個方案顯示名稱與可使用的數量；App Store 回應後，名稱與金額以 App Store 為準。</li>
+    <li><span class="ui">方案組合範例</span>在 App 內以卡片逐列顯示本章的<a class="xref" href="#plans-stack">「方案如何組合」</a>與<a class="xref" href="#plans-examples">「組合範例」</a>兩張表。</li>
+    <li>兩個頁面最下方都有<span class="ui">在官網查看完整說明</span>，以 App 的語言開啟本章。Apple TV 沒有瀏覽器，改為顯示網址。</li>
+  </ul>
+
   <h3 id="plans-choose">選擇顯示哪些攝影機</h3>
   <p>路徑：<span class="path"><span class="ui">設定</span> › <span class="ui">選擇顯示哪些攝影機</span></span>。方案可使用的攝影機少於設備上的攝影機時，以此頁決定使用哪些攝影機。此頁把所有設備的攝影機集中在一個畫面，每支一個開關，操作步驟見<a class="xref" href="#devices-choose">「選擇顯示哪些攝影機」</a>。</p>
   <figure class="phone"><img src="guide/img/license-choose-cameras.jpg" alt="免費方案的「選擇顯示哪些攝影機」頁：您的方案區塊列出攝影機與錄影主機數量、免費方案說明，以及各示範錄影主機的攝影機與開關" loading="lazy" decoding="async" width="900" height="1619"><figcaption>選擇顯示哪些攝影機</figcaption></figure>
@@ -3981,6 +4007,7 @@ Content-Type: application/json
     <li><b>訂閱方案</b>會自動續訂，直到取消為止：<span class="ui">訂閱方案會自動續訂，可隨時取消。</span>設定中的<span class="ui">管理訂閱項目</span>開啟系統的訂閱頁面，可在其中更換或取消方案，並查看續訂日期。</li>
     <li><b>一次買斷</b>沒有續訂。按鈕下方再次說明買斷與訂閱不會相加：<span class="ui">買斷會取代免費額度。另有訂閱時，訂閱涵蓋的部分照訂閱計算，其餘照買斷計算，不會相加。</span></li>
     <li>方案頁底部有<span class="ui">還原購買項目</span>、<span class="ui">使用條款</span>與<span class="ui">隱私權政策</span>。</li>
+    <li>購買項目下方有<span class="ui">授權計算機</span>與<span class="ui">方案組合範例</span>，見<a class="xref" href="#plans-tools">「App 內的授權計算機與方案組合範例」</a>。</li>
   </ul>
 
   <h4>在 Apple TV 上購買</h4>
@@ -4001,6 +4028,7 @@ Content-Type: application/json
   <ul>
     <li>方案頁底部有<span class="ui">還原購買項目</span>、<span class="ui">使用條款</span>與<span class="ui">隱私權政策</span>，條文顯示在電視上。在 Apple TV 上，只有方案頁有<span class="ui">還原購買項目</span>。</li>
     <li>Apple TV 沒有<span class="ui">管理訂閱項目</span>，請在 iPhone 或 iPad 上操作，見<a class="xref" href="#appletv-settings">「設定分頁」</a>。</li>
+    <li>Apple TV 的方案頁同樣有<span class="ui">授權計算機</span>與<span class="ui">方案組合範例</span>。</li>
   </ul>
 
   <h4>還原購買</h4>
@@ -4079,7 +4107,7 @@ Content-Type: application/json
     <li><b>保持 Cam Hub 開啟並接上電源</b>：Cam Hub 開啟期間攝影機持續運作，切到其他分頁也一樣。</li>
     <li><b>黑畫面待命</b>：<span class="ui">黑畫面待命</span>讓螢幕變黑、亮度降到最低，並保持裝置不休眠。一個顯示攝影機名稱與位址的小方框會不時移動，兩分鐘後隱藏。點一下螢幕會亮起幾秒，並顯示<span class="ui">返回</span>與<span class="ui">停止攝影機</span>。在 iPhone 上，螢幕朝向近處的物體（例如牆面或支架）時，顯示器會完全關閉。</li>
     <li><b>停止</b>：點選<span class="ui">停止攝影機</span>。正在觀看的裝置會顯示這支攝影機無法連線。</li>
-    <li>沒有網路時，頁面顯示<span class="ui">尚未連上網路。請連上 Wi-Fi,其他裝置才能連到這台攝影機。</span></li>
+    <li>沒有網路時，頁面顯示<span class="ui">尚未連上網路。請連上 Wi-Fi，其他裝置才能連到這支攝影機。</span></li>
   </ul>
 
   <h4>觀看使用攝影機模式的裝置</h4>
@@ -4297,7 +4325,7 @@ Content-Type: application/json
   <div class="table-wrap"><table>
     <thead><tr><th>項目</th><th>作用</th></tr></thead>
     <tbody>
-      <tr><td><span class="ui">方案</span></td><td>在設定上方開啟方案頁。<span class="ui">方案</span>下方顯示可使用的數量，例如<span class="ui">6 支攝影機（含錄影主機上的）</span>，第三行以加號連接持有項目的名稱；沒有任何購買時只顯示<span class="ui">免費</span>。攝影機與錄影主機的數量來自不同的購買項目時，每個數量後方註明來源：<span class="ui">（訂閱）</span>、<span class="ui">（買斷）</span>或<span class="ui">（免費）</span>。名稱尚未從 App Store 載入時，顯示<span class="ui">攝影機方案</span>、<span class="ui">NVR 方案</span>或<span class="ui">一次性購買</span>。</td></tr>
+      <tr><td><span class="ui">方案</span></td><td>在設定上方開啟方案頁。<span class="ui">方案</span>下方顯示可使用的數量，例如<span class="ui">6 支攝影機（含錄影主機上的）</span>，第三行以加號連接持有項目的名稱；沒有任何購買時只顯示<span class="ui">免費</span>。攝影機與錄影主機的數量來自不同的購買項目時，每個數量後方註明來源：<span class="ui">（訂閱）</span>、<span class="ui">（買斷）</span>或<span class="ui">（免費）</span>。名稱尚未從 App Store 載入時，顯示<span class="ui">攝影機方案</span>、<span class="ui">NVR 方案</span>或<span class="ui">一次買斷</span>。</td></tr>
       <tr><td><span class="ui">管理訂閱項目</span></td><td>開啟系統的訂閱頁面，可在其中變更或取消方案，並查看續訂日期。</td></tr>
       <tr><td><span class="ui">還原購買項目</span></td><td>將 Apple 帳號的購買項目與 App 同步，並顯示結果。</td></tr>
       <tr><td><span class="ui">選擇顯示哪些攝影機</span></td><td>開啟同名的頁面，逐一開啟或關閉每台設備的每支攝影機。方案的兩項限額都是不限時，不提供此列，見<a class="xref" href="#plans-choose">「選擇顯示哪些攝影機」</a>。</td></tr>
@@ -4785,7 +4813,7 @@ Content-Type: application/json
       <tr><td><span class="ui">關閉</span></td><td>一律出現。</td><td>回到牆面。</td></tr>
     </tbody>
   </table></div>
-  <p>除了 SD 或 HD 之外，每個按鈕只顯示圖示；按鈕成為選取位置時，圖示旁才出現名稱。約 5 秒沒有按鍵時，按鈕與時間軸隱藏；在遙控器上滑動即再次顯示。按返回鍵關閉畫面。連線期間顯示<span class="ui">連線中…</span>或<span class="ui">重新連線中…</span>；串流失敗時顯示原因與<span class="ui">重試</span>。方案未包含的攝影機顯示變暗的靜態畫面、皇冠與<span class="ui">由於授權數量不足，無法播放</span>，並有<span class="ui">選擇顯示哪些攝影機</span>按鈕，開啟同名頁面；攝影機的 HD 串流正被其他裝置使用時，畫面依<a class="xref" href="#single-hd-busy">「高畫質被其他裝置使用時」</a>改為 SD；見<a class="xref" href="#appletv-settings">「設定分頁」</a>。沒有快照、錄製片段、對講、PTZ 與縮放。</p>
+  <p>除了 SD 或 HD 之外，每個按鈕只顯示圖示；按鈕成為選取位置時，圖示旁才出現名稱。約 5 秒沒有按鍵時，按鈕與時間軸隱藏；在遙控器上滑動即再次顯示。按返回鍵關閉畫面。連線期間顯示<span class="ui">連線中…</span>或<span class="ui">重新連線中…</span>；串流失敗時顯示原因與<span class="ui">重試</span>。方案未包含的攝影機顯示變暗的靜態畫面、皇冠與<span class="ui">由於授權數量不足，無法播放</span>，並有<span class="ui">選擇顯示哪些攝影機</span>按鈕，開啟同名頁面；攝影機的 HD 串流正被其他裝置使用時，畫面依<a class="xref" href="#single-hd-busy">「HD 畫面被其他裝置使用時」</a>改為 SD；見<a class="xref" href="#appletv-settings">「設定分頁」</a>。沒有快照、錄製片段、對講、PTZ 與縮放。</p>
   <h4>播放錄影</h4>
   <p>支援回放的設備，畫面底部有一條時間軸。藍色長條代表連續錄影，紅色長條代表事件錄影。時間軸左上角顯示日期，固定的中心線所在的時間顯示在上方中央。時間軸一開始顯示 4 小時。</p>
   <ol class="steps">

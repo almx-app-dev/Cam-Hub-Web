@@ -1405,10 +1405,10 @@
   <p>Stikalo je prikazano samo v načinu v živo in samo, ko naprava za kamero ponuja dva pretoka. Med predvajanjem je na njegovem mestu <span class="ui">Nazaj v živo</span>. Začetna kakovost je določena v <span class="path"><span class="ui">Nastavitve</span> › <span class="ui">Privzeta kakovost</span> › <span class="ui">Posamezna kamera</span></span>. HD je ostrejši ter porabi več pasovne širine in več virov iPhona. Pri napravah, ki za kamero zagotavljajo en pretok, sta SD in HD enaka slika. Pravila za vse zaslone so v razdelku <a class="xref" href="#devices-quality">„SD in HD na zaslonih naprav“</a>.</p>
 
   <h4 id="single-hd-busy">Ko HD uporablja druga naprava</h4>
-  <p>Nekatere kamere pošiljajo prenos HD le enemu gledalcu naenkrat. Če ga že ima drug telefon, aplikacija ali snemalnik, Cam Hub namesto tega prikaže prenos SD, ohrani zvok in to sporoči nad sliko: <span class="ui">busyMain.notice</span></p>
+  <p>Nekatere kamere pošiljajo prenos HD le enemu gledalcu naenkrat. Če ga že ima drug telefon, aplikacija ali snemalnik, Cam Hub namesto tega prikaže prenos SD, ohrani zvok in to sporoči nad sliko: <span class="ui">Ločljivost HD te kamere trenutno uporablja druga naprava. Preklopljeno na SD.</span></p>
   <ol class="steps">
     <li class="step">
-      <p>Ustavite predvajanje kamere na drugi napravi ali v drugi aplikaciji, nato tapnite <span class="ui">busyMain.retry</span> ob sporočilu.</p>
+      <p>Ustavite predvajanje kamere na drugi napravi ali v drugi aplikaciji, nato tapnite <span class="ui">Znova poskusi HD</span> ob sporočilu.</p>
       <p class="check"><b class="check-label">Rezultat:</b> Cam Hub takoj zahteva HD od kamere. Če je HD prost, se slika nadaljuje v HD in sporočilo izgine; če je še v uporabi, se slika vrne na SD in sporočilo ostane.</p>
     </li>
   </ol>
@@ -1714,7 +1714,7 @@
   <p>Kamera, dodana samostojno prek ONVIF, ki sporoča lastna zaznavanja, jih prikazuje, dokler je njen pogled ene kamere odprt. Cam Hub bere, kar zazna kamera sama; slike ne analizira in ne pošilja obvestil.</p>
   <ul>
     <li><b>Oznaka</b>: dokler kamera sporoča zaznavo, oznaka nad sliko v živo prikazuje <span class="ui">Zaznano gibanje</span> ali <span class="ui">Zaznana oseba</span>, z enakimi simboli kot dogodki na seznamu posnetkov; glejte <a class="xref" href="#playback-list">„Seznam posnetkov in dogodkov“</a>.</li>
-    <li><b>Seznam</b>: ko naprava nima posnetkov za prikaz, so zadnja zaznavanja pod kontrolniki pod <span class="ui">Recent detections</span>, najnovejše najprej, s časom iPhona ali iPada.</li>
+    <li><b>Seznam</b>: ko naprava nima posnetkov za prikaz, so zadnja zaznavanja pod kontrolniki pod <span class="ui">Nedavne zaznave</span>, najnovejše najprej, s časom iPhona ali iPada.</li>
     <li>Naprava, ki ne objavlja dogodkov, in kamere snemalnika ne prikazujejo ničesar.</li>
   </ul>
 
@@ -1734,7 +1734,7 @@
       <tr><td><span class="ui">Ta snemalnik šifrira video, ki ga aplikacija Cam Hub prek njegovega lastnega protokola ne more prebrati. Znova ga dodajte in pod „Poveži prek“ izberite ONVIF.</span></td><td>Snemalnik prek lastnega protokola pošilja šifriran video. Znova ga dodajte z ONVIF kot načinom povezave; glejte <a class="xref" href="#add-methods">„Izbira načina povezave“</a>.</td></tr>
       <tr><td><span class="ui">Snemalnik tega posnetka ni mogel predvajati. Morda je bil prepisan – izberite drug čas.</span></td><td>Snemalnik je posnetek zavrnil, na primer ker je bil prepisan. Na časovnici izberite drug čas.</td></tr>
       <tr><td>Mirujoča slika z <span class="ui">Ni dovolj licenc za prikaz slike v živo.</span> in <span class="ui">Prikaži pakete</span></td><td>Paket kamere ne pokriva, na primer ker se je naročnina končala, medtem ko je bil pogled odprt; glejte <a class="xref" href="#plans-locked">„Kamere, ki jih paket ne pokriva“</a>. Tapnite <span class="ui">Prikaži pakete</span>, da odprete stran s paketi, ali sprostite mesto, kot je opisano v <a class="xref" href="#devices-plan">„Omejitve paketa in omogočanje kamer“</a>. Ko paket kamero spet pokriva, se posnetek nadaljuje tam, kjer je bil.</td></tr>
-      <tr><td><span class="ui">busyMain.notice</span> z <span class="ui">busyMain.retry</span></td><td>Druga naprava ima prenos HD kamere; glejte <a class="xref" href="#single-hd-busy">„Ko HD uporablja druga naprava“</a>.</td></tr>
+      <tr><td><span class="ui">Ločljivost HD te kamere trenutno uporablja druga naprava. Preklopljeno na SD.</span> z <span class="ui">Znova poskusi HD</span></td><td>Druga naprava ima prenos HD kamere; glejte <a class="xref" href="#single-hd-busy">„Ko HD uporablja druga naprava“</a>.</td></tr>
       <tr><td><span class="ui">Konec posnetka</span> z gumbom <span class="ui">Nazaj v živo</span></td><td>Posnetek, ki se je predvajal, nima nadaljevanja; glejte <a class="xref" href="#playback-playing">„Med predvajanjem posnetka“</a>.</td></tr>
       <tr><td><span class="ui">Ob izbranem času ni posnetka.</span> z gumbom <span class="ui">Poskusi znova</span></td><td>Ob času, izbranem na časovnici, ni posnetka; glejte <a class="xref" href="#playback-timeline">„Uporaba časovnice“</a>.</td></tr>
     </tbody>
@@ -3940,6 +3940,32 @@ Content-Type: application/json
     </tbody>
   </table></div>
 
+  <h3 id="plans-tools">Kalkulator licenc in primeri paketov v aplikaciji</h3>
+  <p>Pod nakupi ima stran s paketi dva gumba: <span class="ui">Kalkulator licenc</span> in <span class="ui">Kako se paketi združujejo</span>. Obe strani delujeta brez internetne povezave in ju zaprete z gumbom <span class="ui">Končano</span>.</p>
+  <ol class="steps">
+    <li class="step">
+      <p>Na strani s paketi tapnite <span class="ui">Kalkulator licenc</span>.</p>
+      <p class="check"><b class="check-label">Rezultat:</b> Odpre se kalkulator s poljema <span class="ui">Samostojne kamere (niso na snemalniku)</span> in <span class="ui">Snemalniki (NVR / DVR)</span>; pod snemalniki je prikazano <span class="ui">Snemalnikov še ni.</span></p>
+    </li>
+    <li class="step">
+      <p>Število samostojnih kamer vnesite z gumboma minus in plus; v iPhonu in iPadu lahko število tudi vtipkate.</p>
+      <p class="check"><b class="check-label">Rezultat:</b> Rezultati pod obrazcem se takoj spremenijo.</p>
+    </li>
+    <li class="step">
+      <p>Za vsak snemalnik enkrat tapnite <span class="ui">Dodaj snemalnik</span>, v vrstnem redu, v katerem so bili snemalniki dodani v aplikacijo, in za vsakega vnesite število pri <span class="ui">Koliko kamer je priključenih na ta snemalnik?</span> Z gumbom <span class="ui">Odstrani</span> snemalnik odstranite s seznama.</p>
+      <p class="check"><b class="check-label">Rezultat:</b> Rezultati prikažejo skupno število kamer, kaj omogoča brezplačni paket, pod <span class="ui">Predlog</span> pa paket ali kombinacijo paketov, s katero lahko uporabljate vse kamere, z oznako <span class="ui">Uporabite lahko vse kamere</span>. Druge kombinacije, ki prav tako pokrijejo vse, sledijo pod <span class="ui">Druge kombinacije, ki prav tako pokrijejo vse</span>.</p>
+    </li>
+    <li class="step">
+      <p>Tapnite <span class="ui">Na stran s paketi</span> pod kombinacijo, ki jo želite kupiti, ali <span class="ui">Končano</span>.</p>
+      <p class="check"><b class="check-label">Rezultat:</b> Kalkulator se zapre in znova se prikaže stran s paketi.</p>
+    </li>
+  </ol>
+  <ul>
+    <li>Kalkulator uporablja pravila tega poglavja, vključno z brezplačno uporabo in doživljenjskim nakupom. Vsak paket v rezultatih prikaže svoje ime in kaj omogoča; ko App Store odgovori, sta ime in znesek tista iz trgovine App Store.</li>
+    <li><span class="ui">Kako se paketi združujejo</span> v aplikaciji prikaže tabeli <a class="xref" href="#plans-stack">„Kako se paketi združujejo“</a> in <a class="xref" href="#plans-examples">„Primeri“</a> iz tega poglavja, z eno kartico za vsako vrstico.</li>
+    <li>Obe strani se končata s povezavo <span class="ui">Celoten priročnik na spletnem mestu</span>, ki odpre to poglavje v jeziku aplikacije. Apple TV nima brskalnika, zato namesto tega prikaže naslov.</li>
+  </ul>
+
   <h3 id="plans-choose">Izbira prikazanih kamer</h3>
   <p>Pot: <span class="path"><span class="ui">Nastavitve</span> › <span class="ui">Izberi prikazane kamere</span></span>. Ko paket dovoljuje manj kamer, kot jih imajo naprave, ta stran določa, katere kamere se uporabljajo. Na enem zaslonu navede kamere vseh naprav, vsako s svojim stikalom; za korake glejte <a class="xref" href="#devices-choose">„Izbira prikazanih kamer“</a>.</p>
   <figure class="phone"><img src="guide/img/license-choose-cameras.jpg" alt="Stran Izberite kamere za prikaz v brezplačnem paketu: Vaš paket s Kamerami in Snemalniki, opomba o brezplačnem paketu in kamere vsakega vzorčnega snemalnika, vsaka s stikalom" loading="lazy" decoding="async" width="900" height="1619"><figcaption>Izberite kamere za prikaz</figcaption></figure>
@@ -3981,6 +4007,7 @@ Content-Type: application/json
     <li><b>Naročnine</b> se samodejno podaljšujejo, dokler jih ne prekličete: <span class="ui">Naročnine se samodejno podaljšujejo. Kadar koli jih lahko prekličete.</span> <span class="ui">Upravljaj naročnino</span> v nastavitvah odpre sistemsko stran, na kateri naročnino spremenite ali prekličete in kjer je prikazan datum podaljšanja.</li>
     <li><b>Doživljenjski nakup</b> se ne podaljšuje. Pod njegovim gumbom stran ponovi, da se naročnine in doživljenjski nakup nikoli ne seštevajo: <span class="ui">Omejitve doživljenjskega nakupa nadomestijo omejitve brezplačnega paketa. Če imate tudi naročnino, za naprave, ki jih vključuje, veljajo omejitve naročnine. Za druge naprave veljajo omejitve doživljenjskega nakupa. Omejitve se ne seštevajo.</span></li>
     <li>Na dnu strani so <span class="ui">Obnovi nakupe</span>, <span class="ui">Pogoji uporabe</span> in <span class="ui">Pravilnik o zasebnosti</span>.</li>
+    <li>Pod nakupi sta <span class="ui">Kalkulator licenc</span> in <span class="ui">Kako se paketi združujejo</span>; glejte <a class="xref" href="#plans-tools">„Kalkulator licenc in primeri paketov v aplikaciji“</a>.</li>
   </ul>
 
   <h4>Na Apple TV</h4>
@@ -4001,6 +4028,7 @@ Content-Type: application/json
   <ul>
     <li>Na dnu strani so <span class="ui">Obnovi nakupe</span>, <span class="ui">Pogoji uporabe</span> in <span class="ui">Pravilnik o zasebnosti</span>; obe besedili se prikažeta na televizorju. Na Apple TV je stran s paketi edino mesto z <span class="ui">Obnovi nakupe</span>.</li>
     <li><span class="ui">Upravljaj naročnino</span> na Apple TV ni na voljo; uporabite iPhone ali iPad. Glejte <a class="xref" href="#appletv-settings">„Zavihek Nastavitve“</a>.</li>
+    <li>Stran s paketi v Apple TV ima prav tako <span class="ui">Kalkulator licenc</span> in <span class="ui">Kako se paketi združujejo</span>.</li>
   </ul>
 
   <h4>Obnovitev nakupov</h4>
@@ -4039,7 +4067,7 @@ Content-Type: application/json
       <tr><td><span class="ui">Ta naprava kot kamera</span></td><td>V razdelku <span class="ui">Način kamere</span>, označeno z <span class="ui">Novo</span>. Ta iPhone ali iPad spremeni v kamero, ki jo lahko gledajo druge naprave s Cam Hub. Prikazano le na iPhonu in iPadu, ne na Macu in ne na Apple TV.</td><td><a class="xref" href="#tools-camera">„Uporaba iPhona ali iPada kot kamere“</a></td></tr>
       <tr><td><span class="ui">Kamere Cam Hub</span></td><td>V istem razdelku. Doda drug iPhone ali iPad, na katerem teče način kamere, da ga lahko gledate tukaj.</td><td><a class="xref" href="#tools-camera">„Uporaba iPhona ali iPada kot kamere“</a></td></tr>
       <tr><td><span class="ui">Merilnik hitrosti</span></td><td>Odpre merilnik hitrosti s kompasom. Ponujen glede na regijo in jezik naprave.</td><td><a class="xref" href="#tools-speedometer">„Merilnik hitrosti in kompas“</a></td></tr>
-      <tr><td><span class="ui">Widgets</span></td><td>Oblikuje pripomočke za začetni zaslon iz gumbov nadzornih plošč LiveView Mix.</td><td><a class="xref" href="#tools-widgets">„Pripomočki za začetni zaslon in nadzorno središče“</a></td></tr>
+      <tr><td><span class="ui">Pripomočki</span></td><td>Oblikuje pripomočke za začetni zaslon iz gumbov nadzornih plošč LiveView Mix.</td><td><a class="xref" href="#tools-widgets">„Pripomočki za začetni zaslon in nadzorno središče“</a></td></tr>
       <tr><td><span class="ui">Dodaj predstavitvene naprave (App Review)</span></td><td>Doda vzorčne naprave, na koncu menija.</td><td><a class="xref" href="#tools-demo">„Dodajanje vzorčnih naprav“</a></td></tr>
     </tbody>
   </table></div>
@@ -4194,29 +4222,29 @@ Content-Type: application/json
   </ul>
 
   <h3 id="tools-widgets">Pripomočki za začetni zaslon in nadzorno središče</h3>
-  <p>Gumbe nadzornih plošč LiveView Mix lahko pritisnete tudi z začetnega zaslona, iz nadzornega središča, z zaklenjenega zaslona in z gumbom za dejanja, ne da bi odprli Cam Hub. Cam Hub za to ponuja dva sistemska pripomočka: pripomoček <span class="ui">Control Panel</span> za začetni zaslon, ki prikaže gumbe plošče, in kontrolnik <span class="ui">Gumb Cam Hub</span>, ki pošlje zahtevo enega gumba. Glejte <a class="xref" href="#webhook">poglavje 9, „Nadzorne plošče in webhooki“</a>.</p>
+  <p>Gumbe nadzornih plošč LiveView Mix lahko pritisnete tudi z začetnega zaslona, iz nadzornega središča, z zaklenjenega zaslona in z gumbom za dejanja, ne da bi odprli Cam Hub. Cam Hub za to ponuja dva sistemska pripomočka: pripomoček <span class="ui">Nadzorna plošča</span> za začetni zaslon, ki prikaže gumbe plošče, in kontrolnik <span class="ui">Gumb Cam Hub</span>, ki pošlje zahtevo enega gumba. Glejte <a class="xref" href="#webhook">poglavje 9, „Nadzorne plošče in webhooki“</a>.</p>
 
   <h4>Oblikovanje pripomočka za začetni zaslon</h4>
-  <p>Pogoj: LiveView Mix ima vsaj eno nadzorno ploščo. Sicer stran prikaže <span class="ui">Add a control panel to LiveView Mix first. Its buttons appear here.</span></p>
+  <p>Pogoj: LiveView Mix ima vsaj eno nadzorno ploščo. Sicer stran prikaže <span class="ui">Najprej v LiveView Mix dodajte nadzorno ploščo. Njeni gumbi bodo prikazani tukaj.</span></p>
   <ol class="steps">
     <li class="step">
-      <p>V zavihku <span class="ui">Orodja</span> tapnite <span class="ui">Widgets</span>, nato tapnite <span class="ui">New Widget</span>.</p>
-      <p class="check"><b class="check-label">Rezultat:</b> Urejevalnik se odpre s <span class="ui">Predogled</span> pripomočka v <span class="ui">Light Mode</span> in <span class="ui">Dark Mode</span>.</p>
+      <p>V zavihku <span class="ui">Orodja</span> tapnite <span class="ui">Pripomočki</span>, nato tapnite <span class="ui">Nov pripomoček</span>.</p>
+      <p class="check"><b class="check-label">Rezultat:</b> Urejevalnik se odpre s <span class="ui">Predogled</span> pripomočka v <span class="ui">Svetli način</span> in <span class="ui">Temni način</span>.</p>
     </li>
     <li class="step">
-      <p>Tapnite <span class="ui">Add or Remove Buttons</span>, označite gumbe za prikaz in tapnite <span class="ui">Končano</span>.</p>
+      <p>Tapnite <span class="ui">Dodaj ali odstrani gumbe</span>, označite gumbe za prikaz in tapnite <span class="ui">Končano</span>.</p>
       <p class="check"><b class="check-label">Rezultat:</b> Gumbi se prikažejo v predogledu. Opomba navede, koliko gumbov prikaže izbrana velikost.</p>
     </li>
     <li class="step">
-      <p>Pod <span class="ui">Look</span> nastavite velikost gumbov, <span class="ui">Show Labels</span>, <span class="ui">Solid Buttons</span>, <span class="ui">One Colour for All Buttons</span> in <span class="ui">Custom Background</span>. Tapnite gumb, da spremenite njegovo <span class="ui">Oznaka</span> ali mu dodelite <span class="ui">Own Colour</span>.</p>
+      <p>Pod <span class="ui">Videz</span> nastavite velikost gumbov, <span class="ui">Pokaži oznake</span>, <span class="ui">Polni gumbi</span>, <span class="ui">Ena barva za vse gumbe</span> in <span class="ui">Lastno ozadje</span>. Tapnite gumb, da spremenite njegovo <span class="ui">Oznaka</span> ali mu dodelite <span class="ui">Lastna barva</span>.</p>
       <p class="check"><b class="check-label">Rezultat:</b> Predogled sledi vsaki spremembi. Spremembe se shranjujejo sproti.</p>
     </li>
     <li class="step">
-      <p>Na začetnem zaslonu dodajte pripomoček Cam Hub <span class="ui">Control Panel</span> v velikosti zasnove, ga pridržite, izberite <span class="ui" data-ui="system">Uredi pripomoček</span> in pod <span class="ui">Plošča</span> izberite zasnovo.</p>
+      <p>Na začetnem zaslonu dodajte pripomoček Cam Hub <span class="ui">Nadzorna plošča</span> v velikosti zasnove, ga pridržite, izberite <span class="ui" data-ui="system">Uredi pripomoček</span> in pod <span class="ui">Plošča</span> izberite zasnovo.</p>
       <p class="check"><b class="check-label">Rezultat:</b> Pripomoček prikaže gumbe. Tap na gumb pošlje njegovo zahtevo, kot na steni.</p>
     </li>
   </ol>
-  <p><span class="ui">Delete Widget</span> na koncu urejevalnika odstrani zasnovo. Gumb, ki je bil odstranjen s stene, v urejevalniku prikaže <span class="ui">No longer on your LiveView Mix wall</span>.</p>
+  <p><span class="ui">Izbriši pripomoček</span> na koncu urejevalnika odstrani zasnovo. Gumb, ki je bil odstranjen s stene, v urejevalniku prikaže <span class="ui">Ni več na vaši steni LiveView Mix</span>.</p>
 
   <h4>Gumb v nadzornem središču</h4>
   <ol class="steps">
@@ -4229,7 +4257,7 @@ Content-Type: application/json
       <p class="check"><b class="check-label">Rezultat:</b> Kontrolnik prikaže oznako in simbol gumba. Tap nanj pošlje zahtevo gumba, ne da bi odprli Cam Hub.</p>
     </li>
   </ol>
-  <p>Isti kontrolnik lahko postavite na gumbe na dnu zaklenjenega zaslona ali na gumb za dejanja. Gumb, nastavljen tako, da pred pošiljanjem vpraša, ob prvem tapu prikaže <span class="ui">Tap again to confirm</span> in ob drugem pošlje svojo zahtevo.</p>
+  <p>Isti kontrolnik lahko postavite na gumbe na dnu zaklenjenega zaslona ali na gumb za dejanja. Gumb, nastavljen tako, da pred pošiljanjem vpraša, ob prvem tapu prikaže <span class="ui">Tapnite znova za potrditev</span> in ob drugem pošlje svojo zahtevo.</p>
 
   <h3 id="tools-demo">Dodajanje vzorčnih naprav</h3>
   <p>Gumb <span class="ui">Dodaj predstavitvene naprave (App Review)</span> je na koncu menija. Njegova opomba pravi, da so naprave namenjene pregledu aplikacije in jih vsakdanja uporaba ne potrebuje. Uporabi jih lahko kdor koli, da aplikacijo preizkusi brez opreme. Vzorčne naprave ustvarjajo lastne slike in ne potrebujejo omrežja ne prijave.</p>

@@ -1312,10 +1312,10 @@
   <p>此切换开关只在实时模式、且设备对该摄像头提供两路视频流时才会显示。回放时，<span class="ui">返回实时</span>取代此开关的位置。起始画质取自<span class="path"><span class="ui">设置</span> › <span class="ui">默认画质</span> › <span class="ui">单个摄像头</span></span>。HD 较清晰，使用较多带宽与 iPhone 的资源。每台摄像头只提供一路视频流的设备，SD 与 HD 是同一个画面。各画面的规则见<a class="xref" href="#devices-quality">“设备画面上的 SD 与 HD”</a>。</p>
 
   <h4 id="single-hd-busy">高清被其他设备使用时</h4>
-  <p>部分摄像头的 HD 视频流同时只提供给一个观看者。其他手机、App 或录像机已在使用时，Cam Hub 改为显示 SD 视频流，声音照常，并在画面上说明：<span class="ui">busyMain.notice</span></p>
+  <p>部分摄像头的 HD 视频流同时只提供给一个观看者。其他手机、App 或录像机已在使用时，Cam Hub 改为显示 SD 视频流，声音照常，并在画面上说明：<span class="ui">这个摄像头的 HD 画面正被其他设备使用，已切换为 SD。</span></p>
   <ol class="steps">
     <li class="step">
-      <p>先关闭这台摄像头的其他观看端，再点击消息旁的<span class="ui">busyMain.retry</span>。</p>
+      <p>先关闭这台摄像头的其他观看端，再点击消息旁的<span class="ui">重试 HD</span>。</p>
       <p class="check"><b class="check-label">确认：</b>Cam Hub 立即向摄像头要求 HD。HD 可用时，画面改以 HD 继续播放，消息消失；仍被使用时，画面回到 SD，消息保留。</p>
     </li>
   </ol>
@@ -1579,7 +1579,7 @@
   <p>以 ONVIF 单独添加、且会报告自身检测结果的摄像头，在单摄像头视图打开期间显示这些检测。Cam Hub 读取的是摄像头自己检测到的结果，本身不分析画面，也不发送通知。</p>
   <ul>
     <li><b>标记</b>：摄像头报告检测期间，实时画面上方显示<span class="ui">检测到移动</span>或<span class="ui">检测到人员</span>，符号与录像列表的事件相同，见<a class="xref" href="#playback-list">“录像列表与事件”</a>。</li>
-    <li><b>列表</b>：设备没有可列出的录像时，最新的检测显示在控制栏下方的<span class="ui">Recent detections</span>，最新的在前，时间为 iPhone 或 iPad 的时间。</li>
+    <li><b>列表</b>：设备没有可列出的录像时，最新的检测显示在控制栏下方的<span class="ui">最近的检测</span>，最新的在前，时间为 iPhone 或 iPad 的时间。</li>
     <li>不发布事件的设备，以及录像机上的摄像头，不显示任何检测。</li>
   </ul>
 
@@ -1599,7 +1599,7 @@
       <tr><td><span class="ui">此录像机对视频进行了加密，Cam Hub 无法通过其自有协议读取。请重新添加，并在“连接方式”中选择 ONVIF。</span></td><td>录像机以其专用的协议发送加密的画面。请以 ONVIF 作为连接方式重新添加，见<a class="xref" href="#add-methods">“连接方式的选择”</a>。</td></tr>
       <tr><td><span class="ui">录像机没有播放这段录像，可能已被覆盖——请选择其他时间。</span></td><td>录像机拒绝播放该段录像，例如录像已被覆盖。请在时间轴上选择其他时间。</td></tr>
       <tr><td>静态画面与<span class="ui">授权数量不足，无法播放实时画面。</span>、<span class="ui">查看套餐</span></td><td>套餐未涵盖这台摄像头，例如单摄像头视图打开期间订阅已到期，见<a class="xref" href="#plans-locked">“套餐未涵盖的摄像头”</a>。点击<span class="ui">查看套餐</span>打开套餐页，或依<a class="xref" href="#devices-plan">“套餐限额与启用摄像头”</a>的说明释放名额。套餐重新涵盖该摄像头时，录像从停止时的位置继续播放。</td></tr>
-      <tr><td><span class="ui">busyMain.notice</span>与<span class="ui">busyMain.retry</span></td><td>其他设备正在使用这台摄像头的 HD 视频流，见<a class="xref" href="#single-hd-busy">“高清被其他设备使用时”</a>。</td></tr>
+      <tr><td><span class="ui">这个摄像头的 HD 画面正被其他设备使用，已切换为 SD。</span>与<span class="ui">重试 HD</span></td><td>其他设备正在使用这台摄像头的 HD 视频流，见<a class="xref" href="#single-hd-busy">“高清被其他设备使用时”</a>。</td></tr>
       <tr><td><span class="ui">录像已播完</span>与<span class="ui">返回实时</span></td><td>播放中的录像没有后续内容，见<a class="xref" href="#playback-playing">“播放录像期间”</a>。</td></tr>
       <tr><td><span class="ui">所选时间没有录像。</span>与<span class="ui">重试</span></td><td>在时间轴上选取的时间点没有录像，见<a class="xref" href="#playback-timeline">“使用时间轴”</a>。</td></tr>
     </tbody>
@@ -3783,6 +3783,32 @@ Content-Type: application/json
     </tbody>
   </table></div>
 
+  <h3 id="plans-tools">App 内的授权计算器与套餐组合示例</h3>
+  <p>套餐页的购买项目下方有两个按钮：<span class="ui">授权计算器</span>与<span class="ui">套餐组合示例</span>。两个页面无需网络连接，点击<span class="ui">完成</span>即可关闭。</p>
+  <ol class="steps">
+    <li class="step">
+      <p>在套餐页点击<span class="ui">授权计算器</span>。</p>
+      <p class="check"><b class="check-label">确认：</b>计算器打开，显示<span class="ui">独立摄像头（不经过录像机）</span>与<span class="ui">录像机（NVR／DVR）</span>两栏；录像机下方显示<span class="ui">尚未添加录像机。</span></p>
+    </li>
+    <li class="step">
+      <p>用减号和加号按钮输入独立摄像头的数量；在 iPhone 和 iPad 上也可以直接输入数字。</p>
+      <p class="check"><b class="check-label">确认：</b>表单下方的结果随即更新。</p>
+    </li>
+    <li class="step">
+      <p>每台录像机点击一次<span class="ui">添加录像机</span>，按添加到 App 的顺序排列，并为每台在<span class="ui">这台录像机接了几个摄像头？</span>一栏中填写数量。点击<span class="ui">移除</span>可将录像机从列表中移除。</p>
+      <p class="check"><b class="check-label">确认：</b>结果显示摄像头合计、免费版可使用的数量，并在<span class="ui">建议套餐</span>下列出能使用全部摄像头的套餐或套餐组合，标注<span class="ui">全部摄像头都可使用</span>。其他也能全部使用的组合列在<span class="ui">其他也能全部使用的组合</span>下方。</p>
+    </li>
+    <li class="step">
+      <p>在要购买的组合下方点击<span class="ui">前往套餐页面</span>，或点击<span class="ui">完成</span>。</p>
+      <p class="check"><b class="check-label">确认：</b>计算器关闭，回到套餐页。</p>
+    </li>
+  </ol>
+  <ul>
+    <li>计算器按本章的规则计算，包括免费额度与一次买断。结果中的每个套餐显示名称与可使用的数量；App Store 响应后，名称与金额以 App Store 为准。</li>
+    <li><span class="ui">套餐组合示例</span>在 App 内以卡片逐行显示本章的<a class="xref" href="#plans-stack">“套餐如何组合”</a>与<a class="xref" href="#plans-examples">“组合示例”</a>两张表。</li>
+    <li>两个页面底部都有<span class="ui">在官网查看完整说明</span>，以 App 的语言打开本章。Apple TV 没有浏览器，改为显示网址。</li>
+  </ul>
+
   <h3 id="plans-choose">选择显示哪些摄像头</h3>
   <p>路径：<span class="path"><span class="ui">设置</span> › <span class="ui">选择要显示的摄像头</span></span>。套餐可使用的摄像头少于设备上的摄像头时，以此页决定使用哪些摄像头。此页把所有设备的摄像头集中在一个画面，每个一个开关，操作步骤见<a class="xref" href="#devices-choose">“选择显示哪些摄像头”</a>。</p>
   <figure class="phone"><img src="guide/img/license-choose-cameras.jpg" alt="免费套餐的“选择显示哪些摄像头”页：您的套餐区域列出摄像头与录像机数量、免费套餐说明，以及各演示录像机的摄像头与开关" loading="lazy" decoding="async" width="900" height="1619"><figcaption>选择显示哪些摄像头</figcaption></figure>
@@ -3824,6 +3850,7 @@ Content-Type: application/json
     <li><b>订阅套餐</b>会自动续订，直到取消为止：<span class="ui">订阅会自动续订，您可以随时取消。</span>设置中的<span class="ui">管理订阅</span>打开系统的订阅页面，可在其中更换或取消套餐，并查看续订日期。</li>
     <li><b>一次买断</b>没有续订。按钮下方再次说明买断与订阅不会相加：<span class="ui">买断方案的额度会取代免费额度。如果您还有订阅，订阅范围内的设备按订阅方案计算，其余设备按买断方案计算。两种方案的额度不相加。</span></li>
     <li>套餐页底部有<span class="ui">恢复购买</span>、<span class="ui">使用条款</span>与<span class="ui">隐私政策</span>。</li>
+    <li>购买项目下方有<span class="ui">授权计算器</span>与<span class="ui">套餐组合示例</span>，见<a class="xref" href="#plans-tools">“App 内的授权计算器与套餐组合示例”</a>。</li>
   </ul>
 
   <h4>在 Apple TV 上购买</h4>
@@ -3844,6 +3871,7 @@ Content-Type: application/json
   <ul>
     <li>套餐页底部有<span class="ui">恢复购买</span>、<span class="ui">使用条款</span>与<span class="ui">隐私政策</span>，条文显示在电视上。在 Apple TV 上，只有套餐页有<span class="ui">恢复购买</span>。</li>
     <li>Apple TV 没有<span class="ui">管理订阅</span>，请在 iPhone 或 iPad 上操作，见<a class="xref" href="#appletv-settings">“设置标签页”</a>。</li>
+    <li>Apple TV 的套餐页同样有<span class="ui">授权计算器</span>与<span class="ui">套餐组合示例</span>。</li>
   </ul>
 
   <h4>恢复购买</h4>
@@ -4140,7 +4168,7 @@ Content-Type: application/json
   <div class="table-wrap"><table>
     <thead><tr><th>项目</th><th>作用</th></tr></thead>
     <tbody>
-      <tr><td><span class="ui">套餐</span></td><td>在设置上方打开套餐页。<span class="ui">套餐</span>下方显示可使用的数量，例如<span class="ui">共 6 个摄像头（含连接到录像机的摄像头）</span>，第三行以加号连接持有项目的名称；没有任何购买时只显示<span class="ui">免费</span>。摄像头与录像机的数量来自不同的购买项目时，每个数量后面注明来源：<span class="ui">（订阅）</span>、<span class="ui">（买断）</span>或<span class="ui">（免费）</span>。名称尚未从 App Store 加载时，显示<span class="ui">摄像头套餐</span>、<span class="ui">NVR 套餐</span>或<span class="ui">一次性购买</span>。</td></tr>
+      <tr><td><span class="ui">套餐</span></td><td>在设置上方打开套餐页。<span class="ui">套餐</span>下方显示可使用的数量，例如<span class="ui">共 6 个摄像头（含连接到录像机的摄像头）</span>，第三行以加号连接持有项目的名称；没有任何购买时只显示<span class="ui">免费</span>。摄像头与录像机的数量来自不同的购买项目时，每个数量后面注明来源：<span class="ui">（订阅）</span>、<span class="ui">（买断）</span>或<span class="ui">（免费）</span>。名称尚未从 App Store 加载时，显示<span class="ui">摄像头套餐</span>、<span class="ui">NVR 套餐</span>或<span class="ui">一次买断</span>。</td></tr>
       <tr><td><span class="ui">管理订阅</span></td><td>打开系统的订阅页面，可在其中变更或取消套餐，并查看续订日期。</td></tr>
       <tr><td><span class="ui">恢复购买</span></td><td>将 Apple 账户的购买项目与 App 同步，并显示结果。</td></tr>
       <tr><td><span class="ui">选择要显示的摄像头</span></td><td>打开同名的页面，逐一打开或关闭每台设备的每台摄像头。套餐的两项限额都是不限时，不提供此列，见<a class="xref" href="#plans-choose">“选择显示哪些摄像头”</a>。</td></tr>

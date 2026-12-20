@@ -1405,10 +1405,10 @@
   <p>لا يظهر المفتاح إلا في الوضع المباشر وعندما يوفّر الجهاز بثّين للكاميرا. وأثناء التشغيل يحل محله <span class="ui">العودة إلى البث المباشر</span>. وتؤخذ الجودة الابتدائية من <span class="path"><span class="ui">الإعدادات</span> › <span class="ui">الجودة الافتراضية</span> › <span class="ui">كاميرا واحدة</span></span>. تكون HD أوضح لكنها تستخدم نطاقاً ترددياً أكبر وموارد أكثر من iPhone. في الأجهزة التي توفّر بثاً واحداً لكل كاميرا، تكون SD وHD الصورة نفسها. وترد القواعد الخاصة بجميع الشاشات في <a class="xref" href="#devices-quality">«SD وHD في شاشات الأجهزة»</a>.</p>
 
   <h4 id="single-hd-busy">عندما يستخدم جهاز آخر جودة HD</h4>
-  <p>ترسل بعض الكاميرات بث HD إلى مشاهد واحد في كل مرة. إذا كان هاتف أو تطبيق أو مسجّل آخر يستخدمه بالفعل، يعرض Cam Hub بث SD بدلًا منه، ويحتفظ بالصوت، ويذكر ذلك فوق الصورة: <span class="ui">busyMain.notice</span></p>
+  <p>ترسل بعض الكاميرات بث HD إلى مشاهد واحد في كل مرة. إذا كان هاتف أو تطبيق أو مسجّل آخر يستخدمه بالفعل، يعرض Cam Hub بث SD بدلًا منه، ويحتفظ بالصوت، ويذكر ذلك فوق الصورة: <span class="ui">يستخدم جهاز آخر دقة HD لهذه الكاميرا، لذا تم التبديل إلى SD.</span></p>
   <ol class="steps">
     <li class="step">
-      <p>أوقف مشاهدة الكاميرا على الجهاز الآخر أو في التطبيق الآخر، ثم اضغط على <span class="ui">busyMain.retry</span> بجانب الرسالة.</p>
+      <p>أوقف مشاهدة الكاميرا على الجهاز الآخر أو في التطبيق الآخر، ثم اضغط على <span class="ui">إعادة محاولة HD</span> بجانب الرسالة.</p>
       <p class="check"><b class="check-label">التحقق:</b> يطلب Cam Hub جودة HD من الكاميرا فورًا. إذا كانت HD متاحة، تستمر الصورة بجودة HD وتختفي الرسالة؛ وإذا كانت لا تزال قيد الاستخدام، تعود الصورة إلى SD وتبقى الرسالة.</p>
     </li>
   </ol>
@@ -1714,7 +1714,7 @@
   <p>تعرض الكاميرا المضافة وحدها عبر ONVIF والتي تبلغ عن اكتشافاتها هذه الاكتشافات ما دام عرض الكاميرا الواحدة مفتوحًا. يقرأ Cam Hub ما تكتشفه الكاميرا نفسها؛ ولا يحلّل الصورة ولا يرسل إشعارات.</p>
   <ul>
     <li><b>الشارة</b>: ما دامت الكاميرا تبلغ عن اكتشاف، تعرض شارة فوق الصورة المباشرة <span class="ui">تم اكتشاف حركة</span> أو <span class="ui">تم اكتشاف شخص</span>، بالرموز نفسها المستخدمة لأحداث قائمة التسجيلات؛ راجع <a class="xref" href="#playback-list">«قائمة التسجيلات والأحداث»</a>.</li>
-    <li><b>القائمة</b>: إذا لم يكن لدى الجهاز تسجيلات لعرضها، تظهر أحدث الاكتشافات أسفل عناصر التحكم تحت <span class="ui">Recent detections</span>، الأحدث أولًا، بتوقيت iPhone أو iPad.</li>
+    <li><b>القائمة</b>: إذا لم يكن لدى الجهاز تسجيلات لعرضها، تظهر أحدث الاكتشافات أسفل عناصر التحكم تحت <span class="ui">آخر عمليات الاكتشاف</span>، الأحدث أولًا، بتوقيت iPhone أو iPad.</li>
     <li>لا يعرض شيئًا الجهاز الذي لا ينشر أحداثًا، ولا كاميرات المسجّل.</li>
   </ul>
 
@@ -1734,7 +1734,7 @@
       <tr><td><span class="ui">يشفّر هذا المسجّل الفيديو الخاص به، ولا يستطيع Cam Hub قراءته عبر بروتوكوله الخاص. أضِفه مجددًا واختر ONVIF ضمن «طريقة الاتصال».</span></td><td>يرسل المسجّل فيديو مشفّراً عبر بروتوكوله الخاص. أضِفه مرة أخرى مع ONVIF طريقةً للاتصال؛ راجع <a class="xref" href="#add-methods">«اختيار طريقة الاتصال»</a>.</td></tr>
       <tr><td><span class="ui">رفض المسجّل تشغيل هذا التسجيل. ربما تمت الكتابة فوقه — اختر وقتًا آخر.</span></td><td>رفض المسجّل التسجيل، مثلاً لأنه كُتب فوقه. اختر وقتاً آخر على الخط الزمني.</td></tr>
       <tr><td>صورة ثابتة مع <span class="ui">بلغت الحد الأقصى للتراخيص. البث المباشر غير متاح.</span> و<span class="ui">عرض الخطط</span></td><td>الخطة لا تشمل الكاميرا، مثلًا لأن اشتراكًا انتهى والعرض مفتوح؛ راجع <a class="xref" href="#plans-locked">«الكاميرات التي لا تشملها الخطة»</a>. اضغط على <span class="ui">عرض الخطط</span> لفتح صفحة الخطط، أو أفرغ مكانًا كما هو موضّح في <a class="xref" href="#devices-plan">«حدود الخطة وتفعيل الكاميرات»</a>. عندما تشمل الخطة الكاميرا مجددًا، يستمر التسجيل من حيث توقف.</td></tr>
-      <tr><td><span class="ui">busyMain.notice</span> مع <span class="ui">busyMain.retry</span></td><td>جهاز آخر يستخدم بث HD للكاميرا؛ راجع <a class="xref" href="#single-hd-busy">«عندما يستخدم جهاز آخر جودة HD»</a>.</td></tr>
+      <tr><td><span class="ui">يستخدم جهاز آخر دقة HD لهذه الكاميرا، لذا تم التبديل إلى SD.</span> مع <span class="ui">إعادة محاولة HD</span></td><td>جهاز آخر يستخدم بث HD للكاميرا؛ راجع <a class="xref" href="#single-hd-busy">«عندما يستخدم جهاز آخر جودة HD»</a>.</td></tr>
       <tr><td><span class="ui">نهاية التسجيل</span> مع <span class="ui">العودة إلى البث المباشر</span></td><td>ليس للتسجيل الذي كان قيد التشغيل تتمة؛ راجع <a class="xref" href="#playback-playing">«أثناء تشغيل تسجيل»</a>.</td></tr>
       <tr><td><span class="ui">لا يوجد تسجيل في الوقت المحدد.</span> مع <span class="ui">إعادة المحاولة</span></td><td>لا يوجد تسجيل في الوقت الذي اختير على الخط الزمني؛ راجع <a class="xref" href="#playback-timeline">«استخدام الخط الزمني»</a>.</td></tr>
     </tbody>
@@ -3940,6 +3940,32 @@ Content-Type: application/json
     </tbody>
   </table></div>
 
+  <h3 id="plans-tools">حاسبة الترخيص وأمثلة الخطط داخل التطبيق</h3>
+  <p>أسفل المشتريات، تضم صفحة الخطط زرّين: <span class="ui">حاسبة الترخيص</span> و<span class="ui">كيف تُجمع الخطط</span>. تعمل الصفحتان دون اتصال بالإنترنت وتُغلقان بالزر <span class="ui">تم</span>.</p>
+  <ol class="steps">
+    <li class="step">
+      <p>في صفحة الخطط، اضغط على <span class="ui">حاسبة الترخيص</span>.</p>
+      <p class="check"><b class="check-label">التحقق:</b> تُفتح الحاسبة بالحقلين <span class="ui">الكاميرات المستقلة (غير المتصلة بمسجّل)</span> و<span class="ui">المسجّلات (NVR / DVR)</span>، ويظهر أسفل المسجّلات <span class="ui">لا توجد مسجّلات بعد.</span></p>
+    </li>
+    <li class="step">
+      <p>أدخل عدد الكاميرات المستقلة بزرّي الطرح والإضافة؛ ويمكن أيضًا كتابة العدد على iPhone وiPad.</p>
+      <p class="check"><b class="check-label">التحقق:</b> تتغير النتائج أسفل النموذج فورًا.</p>
+    </li>
+    <li class="step">
+      <p>اضغط على <span class="ui">إضافة مسجّل</span> مرة لكل مسجّل، بالترتيب الذي أُضيفت به المسجّلات إلى التطبيق، وأدخل لكل مسجّل العدد في <span class="ui">كم كاميرا متصلة بهذا المسجّل؟</span> ويزيل <span class="ui">إزالة</span> المسجّل من القائمة.</p>
+      <p class="check"><b class="check-label">التحقق:</b> تعرض النتائج إجمالي الكاميرات، وما تسمح به الخطة المجانية، وتحت <span class="ui">الخيار المقترح</span> الخطة أو مجموعة الخطط التي تتيح استخدام كل الكاميرات، مع العلامة <span class="ui">يمكن استخدام كل الكاميرات</span>. وتليها تحت <span class="ui">مجموعات أخرى تغطي كل شيء أيضًا</span> مجموعات أخرى تغطي كل شيء أيضًا.</p>
+    </li>
+    <li class="step">
+      <p>اضغط على <span class="ui">الانتقال إلى الخطط</span> أسفل المجموعة التي تريد شراءها، أو على <span class="ui">تم</span>.</p>
+      <p class="check"><b class="check-label">التحقق:</b> تُغلق الحاسبة وتظهر صفحة الخطط من جديد.</p>
+    </li>
+  </ol>
+  <ul>
+    <li>تطبّق الحاسبة قواعد هذا الفصل، بما فيها الحصة المجانية والشراء مدى الحياة. تعرض كل خطة في النتائج اسمها وما تسمح به؛ وبعد أن يستجيب App Store يصبح الاسم والمبلغ كما يعرضهما App Store.</li>
+    <li>يعرض <span class="ui">كيف تُجمع الخطط</span> داخل التطبيق جدولَي <a class="xref" href="#plans-stack">«كيف تجتمع الخطط»</a> و<a class="xref" href="#plans-examples">«أمثلة»</a> من هذا الفصل، بطاقة لكل صف.</li>
+    <li>تنتهي الصفحتان بالرابط <span class="ui">عرض الدليل الكامل على الموقع</span>، الذي يفتح هذا الفصل بلغة التطبيق. لا يوجد متصفح على Apple TV، لذا يُعرض العنوان بدلًا منه.</li>
+  </ul>
+
   <h3 id="plans-choose">اختيار الكاميرات التي تظهر</h3>
   <p>المسار: <span class="path"><span class="ui">الإعدادات</span> › <span class="ui">اختَر الكاميرات التي تظهر</span></span>. عندما تسمح الخطة بكاميرات أقل مما لدى الأجهزة، تحدد هذه الصفحة الكاميرات المستخدمة. تعرض كاميرات كل الأجهزة في شاشة واحدة، مع مفتاح لكل كاميرا؛ وللخطوات راجع <a class="xref" href="#devices-choose">«اختيار الكاميرات التي تظهر»</a>.</p>
   <figure class="phone"><img src="guide/img/license-choose-cameras.jpg" alt="صفحة اختيار الكاميرات المعروضة في الخطة المجانية: خطتك مع الكاميرات والمسجّلات، والملاحظة عن الخطة المجانية، وكاميرات كل مسجّل نموذجي مع مفتاح لكلٍّ منها" loading="lazy" decoding="async" width="900" height="1619"><figcaption>اختيار الكاميرات المعروضة</figcaption></figure>
@@ -3981,6 +4007,7 @@ Content-Type: application/json
     <li><b>الاشتراكات</b> تتجدد تلقائيًا حتى تُلغى: <span class="ui">تتجدد الاشتراكات تلقائيًا. يمكنك إلغاؤها في أي وقت.</span> ويفتح <span class="ui">إدارة الاشتراك</span> في الإعدادات صفحة النظام التي يُغيّر فيها الاشتراك أو يُلغى ويظهر فيها تاريخ تجديده.</li>
     <li><b>الشراء مدى الحياة</b> لا يتجدد. أسفل زره تكرر الصفحة أن الاشتراكات والشراء مدى الحياة لا تُجمع أبدًا: <span class="ui">تحلّ حدود الشراء مدى الحياة محلّ حدود الخطة المجانية. إذا كان لديك اشتراك أيضًا، فتسري حدود الاشتراك على الأجهزة التي يشملها، وتسري حدود الشراء مدى الحياة على بقية الأجهزة. لا تُجمع الحدود معًا.</span></li>
     <li>في أسفل الصفحة يوجد <span class="ui">استعادة المشتريات</span> و<span class="ui">شروط الاستخدام</span> و<span class="ui">سياسة الخصوصية</span>.</li>
+    <li>أسفل المشتريات يوجد <span class="ui">حاسبة الترخيص</span> و<span class="ui">كيف تُجمع الخطط</span>؛ راجع <a class="xref" href="#plans-tools">«حاسبة الترخيص وأمثلة الخطط داخل التطبيق»</a>.</li>
   </ul>
 
   <h4>على Apple TV</h4>
@@ -4001,6 +4028,7 @@ Content-Type: application/json
   <ul>
     <li>في أسفل الصفحة يوجد <span class="ui">استعادة المشتريات</span> و<span class="ui">شروط الاستخدام</span> و<span class="ui">سياسة الخصوصية</span>؛ ويُعرض النصان على التلفاز. على Apple TV، صفحة الخطط هي المكان الوحيد الذي يوجد فيه <span class="ui">استعادة المشتريات</span>.</li>
     <li>لا يتوفر <span class="ui">إدارة الاشتراك</span> على Apple TV؛ ويُستخدم على iPhone أو iPad. راجع <a class="xref" href="#appletv-settings">«علامة التبويب «الإعدادات»»</a>.</li>
+    <li>تضم صفحة الخطط على Apple TV أيضًا <span class="ui">حاسبة الترخيص</span> و<span class="ui">كيف تُجمع الخطط</span>.</li>
   </ul>
 
   <h4>استعادة المشتريات</h4>
@@ -4039,7 +4067,7 @@ Content-Type: application/json
       <tr><td><span class="ui">استخدام هذا الجهاز ككاميرا</span></td><td>في القسم <span class="ui">وضع الكاميرا</span>، مع العلامة <span class="ui">جديد</span>. يحوّل iPhone أو iPad هذا إلى كاميرا يمكن للأجهزة الأخرى التي عليها Cam Hub مشاهدتها. يظهر على iPhone وiPad فقط؛ لا على Mac ولا على Apple TV.</td><td><a class="xref" href="#tools-camera">«استخدام iPhone أو iPad ككاميرا»</a></td></tr>
       <tr><td><span class="ui">كاميرات Cam Hub</span></td><td>في القسم نفسه. يضيف iPhone أو iPad آخر يعمل في وضع الكاميرا، لمشاهدته هنا.</td><td><a class="xref" href="#tools-camera">«استخدام iPhone أو iPad ككاميرا»</a></td></tr>
       <tr><td><span class="ui">عداد السرعة</span></td><td>يفتح عدّاد السرعة مع البوصلة. يتوفر بحسب منطقة الجهاز وإعداد اللغة.</td><td><a class="xref" href="#tools-speedometer">«عداد السرعة والبوصلة»</a></td></tr>
-      <tr><td><span class="ui">Widgets</span></td><td>يصمّم أدوات الشاشة الرئيسية من أزرار لوحات التحكم في LiveView Mix.</td><td><a class="xref" href="#tools-widgets">«أدوات الشاشة الرئيسية ومركز التحكم»</a></td></tr>
+      <tr><td><span class="ui">الأدوات</span></td><td>يصمّم أدوات الشاشة الرئيسية من أزرار لوحات التحكم في LiveView Mix.</td><td><a class="xref" href="#tools-widgets">«أدوات الشاشة الرئيسية ومركز التحكم»</a></td></tr>
       <tr><td><span class="ui">إضافة منظومة تجريبية (للمراجعة)</span></td><td>يضيف أجهزة نموذجية، في نهاية القائمة.</td><td><a class="xref" href="#tools-demo">«إضافة أجهزة نموذجية»</a></td></tr>
     </tbody>
   </table></div>
@@ -4194,29 +4222,29 @@ Content-Type: application/json
   </ul>
 
   <h3 id="tools-widgets">أدوات الشاشة الرئيسية ومركز التحكم</h3>
-  <p>يمكن أيضًا ضغط أزرار لوحات التحكم في LiveView Mix من الشاشة الرئيسية ومركز التحكم وشاشة القفل وبزر الإجراءات، دون فتح Cam Hub. يقدّم Cam Hub لذلك أداتي نظام: الأداة <span class="ui">Control Panel</span> للشاشة الرئيسية، التي تعرض أزرار لوحة، وعنصر التحكم <span class="ui">زر Cam Hub</span>، الذي يرسل طلب زر واحد. راجع <a class="xref" href="#webhook">الفصل 9، «لوحات التحكم وWebhook»</a>.</p>
+  <p>يمكن أيضًا ضغط أزرار لوحات التحكم في LiveView Mix من الشاشة الرئيسية ومركز التحكم وشاشة القفل وبزر الإجراءات، دون فتح Cam Hub. يقدّم Cam Hub لذلك أداتي نظام: الأداة <span class="ui">لوحة التحكم</span> للشاشة الرئيسية، التي تعرض أزرار لوحة، وعنصر التحكم <span class="ui">زر Cam Hub</span>، الذي يرسل طلب زر واحد. راجع <a class="xref" href="#webhook">الفصل 9، «لوحات التحكم وWebhook»</a>.</p>
 
   <h4>تصميم أداة للشاشة الرئيسية</h4>
-  <p>المتطلب: في LiveView Mix لوحة تحكم واحدة على الأقل. وإلا تعرض الصفحة <span class="ui">Add a control panel to LiveView Mix first. Its buttons appear here.</span></p>
+  <p>المتطلب: في LiveView Mix لوحة تحكم واحدة على الأقل. وإلا تعرض الصفحة <span class="ui">أضف أولًا لوحة تحكم إلى LiveView Mix. ستظهر أزرارها هنا.</span></p>
   <ol class="steps">
     <li class="step">
-      <p>في علامة التبويب <span class="ui">الأدوات</span>، اضغط على <span class="ui">Widgets</span>، ثم اضغط على <span class="ui">New Widget</span>.</p>
-      <p class="check"><b class="check-label">التحقق:</b> يُفتح المحرر مع <span class="ui">معاينة</span> للأداة في <span class="ui">Light Mode</span> و<span class="ui">Dark Mode</span>.</p>
+      <p>في علامة التبويب <span class="ui">الأدوات</span>، اضغط على <span class="ui">الأدوات</span>، ثم اضغط على <span class="ui">أداة جديدة</span>.</p>
+      <p class="check"><b class="check-label">التحقق:</b> يُفتح المحرر مع <span class="ui">معاينة</span> للأداة في <span class="ui">الوضع الفاتح</span> و<span class="ui">الوضع الداكن</span>.</p>
     </li>
     <li class="step">
-      <p>اضغط على <span class="ui">Add or Remove Buttons</span>، وحدّد الأزرار المراد عرضها، ثم اضغط على <span class="ui">تم</span>.</p>
+      <p>اضغط على <span class="ui">إضافة أزرار أو إزالتها</span>، وحدّد الأزرار المراد عرضها، ثم اضغط على <span class="ui">تم</span>.</p>
       <p class="check"><b class="check-label">التحقق:</b> تظهر الأزرار في المعاينة. وتذكر ملاحظة عدد الأزرار التي يعرضها الحجم المختار.</p>
     </li>
     <li class="step">
-      <p>ضمن <span class="ui">Look</span>، اضبط حجم الأزرار، و<span class="ui">Show Labels</span> و<span class="ui">Solid Buttons</span> و<span class="ui">One Colour for All Buttons</span> و<span class="ui">Custom Background</span>. اضغط على زر لتغيير <span class="ui">تسمية</span> أو منحه <span class="ui">Own Colour</span>.</p>
+      <p>ضمن <span class="ui">المظهر</span>، اضبط حجم الأزرار، و<span class="ui">إظهار التسميات</span> و<span class="ui">أزرار مصمتة</span> و<span class="ui">لون واحد لكل الأزرار</span> و<span class="ui">خلفية مخصصة</span>. اضغط على زر لتغيير <span class="ui">تسمية</span> أو منحه <span class="ui">لون خاص</span>.</p>
       <p class="check"><b class="check-label">التحقق:</b> تتبع المعاينة كل تغيير. وتُحفظ التغييرات فور إجرائها.</p>
     </li>
     <li class="step">
-      <p>على الشاشة الرئيسية، أضف أداة Cam Hub <span class="ui">Control Panel</span> بحجم التصميم، واضغط عليها مطولًا، واختر <span class="ui" data-ui="system">تعديل الأداة</span>، ثم اختر التصميم ضمن <span class="ui">لوحة</span>.</p>
+      <p>على الشاشة الرئيسية، أضف أداة Cam Hub <span class="ui">لوحة التحكم</span> بحجم التصميم، واضغط عليها مطولًا، واختر <span class="ui" data-ui="system">تعديل الأداة</span>، ثم اختر التصميم ضمن <span class="ui">لوحة</span>.</p>
       <p class="check"><b class="check-label">التحقق:</b> تعرض الأداة الأزرار. والضغط على زر يرسل طلبه، كما على الجدار.</p>
     </li>
   </ol>
-  <p>يحذف <span class="ui">Delete Widget</span> في نهاية المحرر تصميمًا. والزر الذي أُزيل من الجدار يعرض <span class="ui">No longer on your LiveView Mix wall</span> في المحرر.</p>
+  <p>يحذف <span class="ui">حذف الأداة</span> في نهاية المحرر تصميمًا. والزر الذي أُزيل من الجدار يعرض <span class="ui">لم يعد على جدار LiveView Mix</span> في المحرر.</p>
 
   <h4>زر في مركز التحكم</h4>
   <ol class="steps">
@@ -4229,7 +4257,7 @@ Content-Type: application/json
       <p class="check"><b class="check-label">التحقق:</b> يعرض عنصر التحكم تسمية الزر ورمزه. والضغط عليه يرسل طلب الزر دون فتح Cam Hub.</p>
     </li>
   </ol>
-  <p>يمكن وضع عنصر التحكم نفسه على الأزرار أسفل شاشة القفل أو على زر الإجراءات. والزر المضبوط على السؤال قبل الإرسال يعرض <span class="ui">Tap again to confirm</span> عند الضغطة الأولى ويُرسل طلبه عند الثانية.</p>
+  <p>يمكن وضع عنصر التحكم نفسه على الأزرار أسفل شاشة القفل أو على زر الإجراءات. والزر المضبوط على السؤال قبل الإرسال يعرض <span class="ui">اضغط مرة أخرى للتأكيد</span> عند الضغطة الأولى ويُرسل طلبه عند الثانية.</p>
 
   <h3 id="tools-demo">إضافة أجهزة نموذجية</h3>
   <p>الزر <span class="ui">إضافة منظومة تجريبية (للمراجعة)</span> في نهاية القائمة. تذكر ملاحظته أن الأجهزة مخصصة لمراجعة التطبيق وأن الاستخدام اليومي لا يحتاج إليها. ويمكن لأي شخص استخدامها لتجربة التطبيق دون معدات. تولّد الأجهزة النموذجية صورها الخاصة ولا تحتاج إلى شبكة ولا إلى تسجيل دخول.</p>

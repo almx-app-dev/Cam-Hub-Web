@@ -1404,10 +1404,10 @@
   <p>El selector se muestra solo en modo en vivo y solo cuando el dispositivo ofrece dos transmisiones para la cámara. Durante la reproducción, <span class="ui">Ver en vivo</span> ocupa su lugar. La calidad inicial viene de <span class="path"><span class="ui">Configuración</span> › <span class="ui">Calidad predeterminada</span> › <span class="ui">Una sola cámara</span></span>. HD es más nítida y usa más ancho de banda y más recursos del iPhone. En los dispositivos que ofrecen una transmisión por cámara, SD y HD son la misma imagen. Las reglas para todas las pantallas están en <a class="xref" href="#devices-quality">“SD y HD en las pantallas de los dispositivos”</a>.</p>
 
   <h4 id="single-hd-busy">Cuando otro dispositivo usa la HD</h4>
-  <p>Algunas cámaras envían su transmisión HD a un solo espectador a la vez. Si otro teléfono, otra app o un grabador ya la tiene, Cam Hub muestra la transmisión SD, conserva el sonido y lo indica sobre la imagen: <span class="ui">busyMain.notice</span></p>
+  <p>Algunas cámaras envían su transmisión HD a un solo espectador a la vez. Si otro teléfono, otra app o un grabador ya la tiene, Cam Hub muestra la transmisión SD, conserva el sonido y lo indica sobre la imagen: <span class="ui">Otro dispositivo está usando la HD de esta cámara. Se cambió a SD.</span></p>
   <ol class="steps">
     <li class="step">
-      <p>Detén la reproducción de la cámara en el otro dispositivo o en la otra app y toca <span class="ui">busyMain.retry</span> junto al mensaje.</p>
+      <p>Detén la reproducción de la cámara en el otro dispositivo o en la otra app y toca <span class="ui">Volver a intentar en HD</span> junto al mensaje.</p>
       <p class="check"><b class="check-label">Resultado:</b> Cam Hub pide la HD a la cámara de inmediato. Si la HD está libre, la imagen sigue en HD y el mensaje desaparece; si sigue en uso, la imagen regresa a SD y el mensaje se mantiene.</p>
     </li>
   </ol>
@@ -1713,7 +1713,7 @@
   <p>Una cámara agregada por sí sola mediante ONVIF que reporta sus propias detecciones las muestra mientras su vista de una cámara está abierta. Cam Hub lee lo que detecta la propia cámara; no analiza la imagen ni envía notificaciones.</p>
   <ul>
     <li><b>Insignia</b>: mientras la cámara reporta una detección, una insignia sobre la imagen en vivo muestra <span class="ui">Movimiento detectado</span> o <span class="ui">Persona detectada</span>, con los mismos símbolos que los eventos de la lista de grabaciones; consulta <a class="xref" href="#playback-list">“La lista de grabaciones y eventos”</a>.</li>
-    <li><b>Lista</b>: si el dispositivo no tiene grabaciones que mostrar, las últimas detecciones aparecen debajo de los controles en <span class="ui">Recent detections</span>, la más reciente primero, con la hora del iPhone o iPad.</li>
+    <li><b>Lista</b>: si el dispositivo no tiene grabaciones que mostrar, las últimas detecciones aparecen debajo de los controles en <span class="ui">Detecciones recientes</span>, la más reciente primero, con la hora del iPhone o iPad.</li>
     <li>Un dispositivo que no publica eventos y las cámaras de un grabador no muestran nada.</li>
   </ul>
 
@@ -1733,7 +1733,7 @@
       <tr><td><span class="ui">Este grabador cifra su video y Cam Hub no puede leerlo con su protocolo propio. Agrégalo de nuevo y elige ONVIF en “Conectar mediante”.</span></td><td>El grabador envía video cifrado con su protocolo propio. Agrégalo de nuevo con ONVIF como método de conexión; consulta <a class="xref" href="#add-methods">“Elegir el método de conexión”</a>.</td></tr>
       <tr><td><span class="ui">El grabador no quiso reproducir esta grabación. Puede que se haya sobrescrito: elige otra hora.</span></td><td>El grabador rechazó la grabación, por ejemplo porque se sobrescribió. Elige otra hora en la línea de tiempo.</td></tr>
       <tr><td>Una imagen fija con <span class="ui">Se alcanzó el límite de licencias. Video en vivo no disponible.</span> y <span class="ui">Ver planes</span></td><td>El plan no cubre la cámara, por ejemplo porque una suscripción terminó mientras la vista estaba abierta; consulta <a class="xref" href="#plans-locked">“Cámaras que el plan no cubre”</a>. Toca <span class="ui">Ver planes</span> para abrir la página de planes, o libera un lugar como se describe en <a class="xref" href="#devices-plan">“Límites del plan y activación de cámaras”</a>. Cuando el plan vuelve a cubrir la cámara, una grabación continúa donde estaba.</td></tr>
-      <tr><td><span class="ui">busyMain.notice</span> con <span class="ui">busyMain.retry</span></td><td>Otro dispositivo tiene la transmisión HD de la cámara; consulta <a class="xref" href="#single-hd-busy">“Cuando otro dispositivo usa la HD”</a>.</td></tr>
+      <tr><td><span class="ui">Otro dispositivo está usando la HD de esta cámara. Se cambió a SD.</span> con <span class="ui">Volver a intentar en HD</span></td><td>Otro dispositivo tiene la transmisión HD de la cámara; consulta <a class="xref" href="#single-hd-busy">“Cuando otro dispositivo usa la HD”</a>.</td></tr>
       <tr><td><span class="ui">Fin de la grabación</span> con <span class="ui">Ver en vivo</span></td><td>La grabación que se estaba reproduciendo no tiene continuación; consulta <a class="xref" href="#playback-playing">“Mientras se reproduce una grabación”</a>.</td></tr>
       <tr><td><span class="ui">No hay grabación a la hora seleccionada.</span> con <span class="ui">Reintentar</span></td><td>No existe ninguna grabación a la hora que se eligió en la línea de tiempo; consulta <a class="xref" href="#playback-timeline">“Usar la línea de tiempo”</a>.</td></tr>
     </tbody>
@@ -3939,6 +3939,32 @@ Content-Type: application/json
     </tbody>
   </table></div>
 
+  <h3 id="plans-tools">Calculadora de licencias y ejemplos de planes en la app</h3>
+  <p>Debajo de las compras, la página de planes tiene dos botones: <span class="ui">Calculadora de licencias</span> y <span class="ui">Cómo se combinan los planes</span>. Las dos páginas funcionan sin conexión a internet y se cierran con <span class="ui">Listo</span>.</p>
+  <ol class="steps">
+    <li class="step">
+      <p>En la página de planes, toca <span class="ui">Calculadora de licencias</span>.</p>
+      <p class="check"><b class="check-label">Resultado:</b> Se abre la calculadora con los campos <span class="ui">Cámaras independientes (no conectadas a un grabador)</span> y <span class="ui">Grabadores (NVR / DVR)</span>; debajo de los grabadores aparece <span class="ui">Todavía no hay grabadores.</span></p>
+    </li>
+    <li class="step">
+      <p>Indica el número de cámaras independientes con los botones menos y más; en el iPhone y el iPad también puedes escribir el número.</p>
+      <p class="check"><b class="check-label">Resultado:</b> Los resultados debajo del formulario cambian al instante.</p>
+    </li>
+    <li class="step">
+      <p>Toca <span class="ui">Agregar grabador</span> una vez por cada grabador, en el orden en que se agregaron a la app, e indica en cada uno el número en <span class="ui">¿Cuántas cámaras tiene conectadas este grabador?</span> <span class="ui">Eliminar</span> quita un grabador de la lista.</p>
+      <p class="check"><b class="check-label">Resultado:</b> Los resultados muestran el total de cámaras, lo que permite el plan gratis y, bajo <span class="ui">Recomendación</span>, el plan o la combinación de planes con la que se pueden usar todas las cámaras, marcado con <span class="ui">Puedes usar todas las cámaras</span>. Otras combinaciones que también lo cubren todo siguen bajo <span class="ui">Otras combinaciones que también lo cubren todo</span>.</p>
+    </li>
+    <li class="step">
+      <p>Toca <span class="ui">Ir a los planes</span> debajo de la combinación que quieres comprar, o <span class="ui">Listo</span>.</p>
+      <p class="check"><b class="check-label">Resultado:</b> La calculadora se cierra y vuelve a verse la página de planes.</p>
+    </li>
+  </ol>
+  <ul>
+    <li>La calculadora aplica las reglas de este capítulo, incluidos el uso gratuito y la compra de por vida. Cada plan de los resultados muestra su nombre y lo que permite; en cuanto responde el App Store, el nombre y el importe son los del App Store.</li>
+    <li><span class="ui">Cómo se combinan los planes</span> muestra en la app las tablas <a class="xref" href="#plans-stack">“Cómo se combinan los planes”</a> y <a class="xref" href="#plans-examples">“Ejemplos”</a> de este capítulo, una tarjeta por fila.</li>
+    <li>Las dos páginas terminan con <span class="ui">Ver la guía completa en el sitio web</span>, que abre este capítulo en el idioma de la app. El Apple TV no tiene navegador y muestra la dirección en su lugar.</li>
+  </ul>
+
   <h3 id="plans-choose">Elegir qué cámaras se muestran</h3>
   <p>Ruta: <span class="path"><span class="ui">Configuración</span> › <span class="ui">Elige qué cámaras se muestran</span></span>. Cuando el plan permite menos cámaras de las que tienen los dispositivos, esta página decide qué cámaras se usan. Muestra las cámaras de todos los dispositivos en una sola pantalla, con un interruptor cada una; para los pasos, consulta <a class="xref" href="#devices-choose">“Elegir qué cámaras se muestran”</a>.</p>
   <figure class="phone"><img src="guide/img/license-choose-cameras.jpg" alt="La página Elegir las cámaras que mostrar en el plan gratuito: Tu plan con Cámaras y Grabadores, la nota sobre el plan gratuito y las cámaras de cada grabador de ejemplo con un interruptor cada una" loading="lazy" decoding="async" width="900" height="1619"><figcaption>Elegir las cámaras que mostrar</figcaption></figure>
@@ -3980,6 +4006,7 @@ Content-Type: application/json
     <li><b>Las suscripciones</b> se renuevan automáticamente hasta que se cancelan: <span class="ui">Tu suscripción se renueva automáticamente. Puedes cancelarla cuando quieras.</span> <span class="ui">Administrar suscripción</span> en Configuración abre la página del sistema donde se cambia o cancela una suscripción y se muestra su fecha de renovación.</li>
     <li><b>La compra de por vida</b> no se renueva. Debajo de su botón, la página recuerda que las suscripciones y la compra de por vida nunca se suman: <span class="ui">Los límites de la compra de por vida reemplazan los del plan gratuito. Si también tienes una suscripción, se aplican sus límites a los dispositivos incluidos en ella. Para el resto se aplican los de la compra de por vida. Los límites no se suman.</span></li>
     <li>En la parte inferior de la página están <span class="ui">Restaurar compras</span>, <span class="ui">Términos de uso</span> y <span class="ui">Política de privacidad</span>.</li>
+    <li>Debajo de las compras están <span class="ui">Calculadora de licencias</span> y <span class="ui">Cómo se combinan los planes</span>; consulta <a class="xref" href="#plans-tools">“Calculadora de licencias y ejemplos de planes en la app”</a>.</li>
   </ul>
 
   <h4>En Apple TV</h4>
@@ -4000,6 +4027,7 @@ Content-Type: application/json
   <ul>
     <li>En la parte inferior de la página están <span class="ui">Restaurar compras</span>, <span class="ui">Términos de uso</span> y <span class="ui">Política de privacidad</span>; los dos textos se muestran en la televisión. En Apple TV, la página de planes es el único lugar con <span class="ui">Restaurar compras</span>.</li>
     <li><span class="ui">Administrar suscripción</span> no se ofrece en Apple TV; se usa en un iPhone o iPad. Consulta <a class="xref" href="#appletv-settings">“La pestaña Configuración”</a>.</li>
+    <li>La página de planes del Apple TV también tiene <span class="ui">Calculadora de licencias</span> y <span class="ui">Cómo se combinan los planes</span>.</li>
   </ul>
 
   <h4>Restaurar compras</h4>
@@ -4193,29 +4221,29 @@ Content-Type: application/json
   </ul>
 
   <h3 id="tools-widgets">Widgets de la pantalla de inicio y centro de control</h3>
-  <p>Los botones de los paneles de control de LiveView Mix también se pueden presionar desde la pantalla de inicio, el centro de control, la pantalla bloqueada y con el botón de acción, sin abrir Cam Hub. Cam Hub ofrece para ello dos widgets del sistema: el widget <span class="ui">Control Panel</span> para la pantalla de inicio, que muestra los botones de un panel, y el control <span class="ui">Botón de Cam Hub</span>, que envía la solicitud de un botón. Consulta <a class="xref" href="#webhook">el capítulo 9, “Paneles de control y webhooks”</a>.</p>
+  <p>Los botones de los paneles de control de LiveView Mix también se pueden presionar desde la pantalla de inicio, el centro de control, la pantalla bloqueada y con el botón de acción, sin abrir Cam Hub. Cam Hub ofrece para ello dos widgets del sistema: el widget <span class="ui">Panel de control</span> para la pantalla de inicio, que muestra los botones de un panel, y el control <span class="ui">Botón de Cam Hub</span>, que envía la solicitud de un botón. Consulta <a class="xref" href="#webhook">el capítulo 9, “Paneles de control y webhooks”</a>.</p>
 
   <h4>Diseñar un widget de la pantalla de inicio</h4>
-  <p>Requisito: LiveView Mix tiene al menos un panel de control. Si no, la página muestra <span class="ui">Add a control panel to LiveView Mix first. Its buttons appear here.</span></p>
+  <p>Requisito: LiveView Mix tiene al menos un panel de control. Si no, la página muestra <span class="ui">Primero agrega un panel de control a LiveView Mix. Sus botones aparecerán aquí.</span></p>
   <ol class="steps">
     <li class="step">
-      <p>En la pestaña <span class="ui">Herramientas</span>, toca <span class="ui">Widgets</span> y luego <span class="ui">New Widget</span>.</p>
-      <p class="check"><b class="check-label">Resultado:</b> El editor se abre con una <span class="ui">Vista previa</span> del widget en <span class="ui">Light Mode</span> y <span class="ui">Dark Mode</span>.</p>
+      <p>En la pestaña <span class="ui">Herramientas</span>, toca <span class="ui">Widgets</span> y luego <span class="ui">Nuevo widget</span>.</p>
+      <p class="check"><b class="check-label">Resultado:</b> El editor se abre con una <span class="ui">Vista previa</span> del widget en <span class="ui">Modo claro</span> y <span class="ui">Modo oscuro</span>.</p>
     </li>
     <li class="step">
-      <p>Toca <span class="ui">Add or Remove Buttons</span>, marca los botones que quieres mostrar y toca <span class="ui">Listo</span>.</p>
+      <p>Toca <span class="ui">Agregar o quitar botones</span>, marca los botones que quieres mostrar y toca <span class="ui">Listo</span>.</p>
       <p class="check"><b class="check-label">Resultado:</b> Los botones aparecen en la vista previa. Una nota indica cuántos botones muestra el tamaño elegido.</p>
     </li>
     <li class="step">
-      <p>En <span class="ui">Look</span>, ajusta el tamaño de los botones, <span class="ui">Show Labels</span>, <span class="ui">Solid Buttons</span>, <span class="ui">One Colour for All Buttons</span> y <span class="ui">Custom Background</span>. Toca un botón para cambiar su <span class="ui">Etiqueta</span> o darle su <span class="ui">Own Colour</span>.</p>
+      <p>En <span class="ui">Aspecto</span>, ajusta el tamaño de los botones, <span class="ui">Mostrar etiquetas</span>, <span class="ui">Botones rellenos</span>, <span class="ui">Un color para todos los botones</span> y <span class="ui">Fondo personalizado</span>. Toca un botón para cambiar su <span class="ui">Etiqueta</span> o darle su <span class="ui">Color propio</span>.</p>
       <p class="check"><b class="check-label">Resultado:</b> La vista previa sigue cada cambio. Los cambios se guardan al hacerlos.</p>
     </li>
     <li class="step">
-      <p>En la pantalla de inicio, agrega el widget <span class="ui">Control Panel</span> de Cam Hub en el tamaño del diseño, mantenlo presionado, elige <span class="ui" data-ui="system">Editar widget</span> y selecciona el diseño en <span class="ui">Panel</span>.</p>
+      <p>En la pantalla de inicio, agrega el widget <span class="ui">Panel de control</span> de Cam Hub en el tamaño del diseño, mantenlo presionado, elige <span class="ui" data-ui="system">Editar widget</span> y selecciona el diseño en <span class="ui">Panel</span>.</p>
       <p class="check"><b class="check-label">Resultado:</b> El widget muestra los botones. Al tocar uno se envía su solicitud, como en el muro.</p>
     </li>
   </ol>
-  <p><span class="ui">Delete Widget</span> al final del editor elimina un diseño. Un botón que se quitó del muro muestra <span class="ui">No longer on your LiveView Mix wall</span> en el editor.</p>
+  <p><span class="ui">Eliminar widget</span> al final del editor elimina un diseño. Un botón que se quitó del muro muestra <span class="ui">Ya no está en tu muro de LiveView Mix</span> en el editor.</p>
 
   <h4>Un botón en el centro de control</h4>
   <ol class="steps">
@@ -4228,7 +4256,7 @@ Content-Type: application/json
       <p class="check"><b class="check-label">Resultado:</b> El control muestra la etiqueta y el símbolo del botón. Al tocarlo se envía la solicitud del botón sin abrir Cam Hub.</p>
     </li>
   </ol>
-  <p>El mismo control se puede poner en los botones de la parte inferior de la pantalla bloqueada o en el botón de acción. Un botón configurado para pedir confirmación antes de enviarse muestra <span class="ui">Tap again to confirm</span> al primer toque y envía su solicitud al segundo.</p>
+  <p>El mismo control se puede poner en los botones de la parte inferior de la pantalla bloqueada o en el botón de acción. Un botón configurado para pedir confirmación antes de enviarse muestra <span class="ui">Toca otra vez para confirmar</span> al primer toque y envía su solicitud al segundo.</p>
 
   <h3 id="tools-demo">Agregar dispositivos de ejemplo</h3>
   <p>El botón <span class="ui">Agregar instalación de demostración (revisión de apps)</span> está al final del menú. Su nota indica que los dispositivos están pensados para la revisión de la app y que el uso diario no los necesita. Cualquiera puede usarlos para probar la app sin equipo. Los dispositivos de ejemplo generan sus propias imágenes y no necesitan red ni inicio de sesión.</p>

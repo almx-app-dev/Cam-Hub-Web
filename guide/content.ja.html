@@ -1405,10 +1405,10 @@
   <p>このスイッチは、ライブモードで、かつデバイスがそのカメラに 2 つのストリームを提供している場合にのみ表示されます。再生中は、代わりに<span class="ui">ライブに戻る</span>が表示されます。初期の画質は、<span class="path"><span class="ui">設定</span> › <span class="ui">デフォルトの画質</span> › <span class="ui">1 台のカメラ</span></span>で決まります。HD は鮮明ですが、帯域幅と iPhone のリソースを多く使います。カメラごとに 1 つのストリームを提供するデバイスでは、SD と HD は同じ映像です。すべての画面に共通のルールは、<a class="xref" href="#devices-quality">「デバイスの画面での SD と HD」</a>にあります。</p>
 
   <h4 id="single-hd-busy">HD がほかのデバイスで使用中の場合</h4>
-  <p>一部のカメラは、HD ストリームを同時に 1 つの接続先にしか送りません。ほかの電話、アプリ、レコーダーがすでに使用している場合、Cam Hub は代わりに SD ストリームを表示し、音声はそのままにして、映像の上に<span class="ui">busyMain.notice</span>と表示します。</p>
+  <p>一部のカメラは、HD ストリームを同時に 1 つの接続先にしか送りません。ほかの電話、アプリ、レコーダーがすでに使用している場合、Cam Hub は代わりに SD ストリームを表示し、音声はそのままにして、映像の上に<span class="ui">このカメラの HD 映像はほかのデバイスで使用中のため、SD に切り替えました。</span>と表示します。</p>
   <ol class="steps">
     <li class="step">
-      <p>ほかの端末やアプリでカメラの視聴を終了してから、メッセージの横の<span class="ui">busyMain.retry</span>をタップします。</p>
+      <p>ほかの端末やアプリでカメラの視聴を終了してから、メッセージの横の<span class="ui">HD を再試行</span>をタップします。</p>
       <p class="check"><b class="check-label">確認：</b>Cam Hub はすぐにカメラに HD を要求します。HD が空いていれば映像は HD で続き、メッセージは消えます。まだ使用中であれば映像は SD に戻り、メッセージは残ります。</p>
     </li>
   </ol>
@@ -1714,7 +1714,7 @@
   <p>ONVIF で単体として追加され、自身の検知を報告するカメラは、単一カメラ表示を開いている間、その検知を表示します。Cam Hub はカメラ自身が検知した内容を読み取るだけで、映像の解析や通知の送信は行いません。</p>
   <ul>
     <li><b>バッジ</b>：カメラが検知を報告している間、ライブ映像の上のバッジに<span class="ui">動きを検出</span>または<span class="ui">人物を検出</span>が、録画リストのイベントと同じ記号とともに表示されます。<a class="xref" href="#playback-list">「録画とイベントの一覧」</a>を参照してください。</li>
-    <li><b>リスト</b>：デバイスに一覧表示する録画がない場合、最近の検知が操作部の下の<span class="ui">Recent detections</span>に、新しい順に iPhone または iPad の時刻とともに表示されます。</li>
+    <li><b>リスト</b>：デバイスに一覧表示する録画がない場合、最近の検知が操作部の下の<span class="ui">最近の検出</span>に、新しい順に iPhone または iPad の時刻とともに表示されます。</li>
     <li>イベントを公開しないデバイスと、レコーダーのカメラには何も表示されません。</li>
   </ul>
 
@@ -1734,7 +1734,7 @@
       <tr><td><span class="ui">このレコーダーは映像を暗号化しているため、Cam Hub は独自のプロトコルでは読み取れません。もう一度追加し、「接続方法」で ONVIF を選んでください。</span></td><td>レコーダーが、独自のプロトコルで暗号化された映像を送っています。接続方法に ONVIF を選んで、もう一度追加します。詳しくは<a class="xref" href="#add-methods">「接続方法の選び方」</a>を参照してください。</td></tr>
       <tr><td><span class="ui">レコーダーがこの録画を再生しませんでした。上書きされた可能性があります。別の時間を選んでください。</span></td><td>上書きされたなどの理由で、レコーダーがこの録画を拒否しました。タイムラインで別の時刻を選びます。</td></tr>
       <tr><td>静止画と<span class="ui">ライセンスが不足しているため、ライブ映像を表示できません。</span>、<span class="ui">プランを表示</span></td><td>カメラがプランの対象外です。たとえば、表示を開いている間にサブスクリプションが終了した場合です。<a class="xref" href="#plans-locked">「プランの対象外のカメラ」</a>を参照してください。<span class="ui">プランを表示</span>をタップしてプランのページを開くか、<a class="xref" href="#devices-plan">「プランの上限とカメラの有効化」</a>の説明に従って枠を空けます。プランが再びカメラを対象とすると、録画は途中から再生が続きます。</td></tr>
-      <tr><td><span class="ui">busyMain.notice</span>と<span class="ui">busyMain.retry</span></td><td>別のデバイスがカメラの HD ストリームを使用しています。<a class="xref" href="#single-hd-busy">「HD がほかのデバイスで使用中の場合」</a>を参照してください。</td></tr>
+      <tr><td><span class="ui">このカメラの HD 映像はほかのデバイスで使用中のため、SD に切り替えました。</span>と<span class="ui">HD を再試行</span></td><td>別のデバイスがカメラの HD ストリームを使用しています。<a class="xref" href="#single-hd-busy">「HD がほかのデバイスで使用中の場合」</a>を参照してください。</td></tr>
       <tr><td><span class="ui">録画はここまでです</span>と<span class="ui">ライブに戻る</span></td><td>再生していた録画には、続きがありません。詳しくは<a class="xref" href="#playback-playing">「録画の再生中」</a>を参照してください。</td></tr>
       <tr><td><span class="ui">選択した時刻に録画がありません。</span>と<span class="ui">再試行</span></td><td>タイムラインで選択した時刻に、録画がありません。詳しくは<a class="xref" href="#playback-timeline">「タイムラインの使い方」</a>を参照してください。</td></tr>
     </tbody>
@@ -3940,6 +3940,32 @@ Content-Type: application/json
     </tbody>
   </table></div>
 
+  <h3 id="plans-tools">アプリ内のライセンス計算ツールとプランの組み合わせ例</h3>
+  <p>プランのページの購入項目の下に、<span class="ui">ライセンス計算ツール</span>と<span class="ui">プランの組み合わせ例</span>の 2 つのボタンがあります。どちらのページもインターネット接続なしで使え、<span class="ui">完了</span>で閉じます。</p>
+  <ol class="steps">
+    <li class="step">
+      <p>プランのページで<span class="ui">ライセンス計算ツール</span>をタップします。</p>
+      <p class="check"><b class="check-label">確認：</b>計算ツールが開き、<span class="ui">単体カメラ（レコーダーを経由しないカメラ）</span>と<span class="ui">レコーダー（NVR／DVR）</span>の欄が表示されます。レコーダーの下には<span class="ui">レコーダーはまだありません。</span>と表示されます。</p>
+    </li>
+    <li class="step">
+      <p>マイナスとプラスのボタンで単体カメラの台数を入力します。iPhone と iPad では数字を直接入力することもできます。</p>
+      <p class="check"><b class="check-label">確認：</b>フォームの下の結果がすぐに更新されます。</p>
+    </li>
+    <li class="step">
+      <p>レコーダーごとに<span class="ui">レコーダーを追加</span>を 1 回タップし、アプリに追加した順に、それぞれの<span class="ui">このレコーダーに接続しているカメラの台数</span>を入力します。<span class="ui">削除</span>でレコーダーを一覧から外せます。</p>
+      <p class="check"><b class="check-label">確認：</b>結果には、カメラの合計、無料プランで使える台数、そして<span class="ui">おすすめ</span>の下にすべてのカメラを使えるプランまたはプランの組み合わせが<span class="ui">すべてのカメラを使えます</span>と表示されます。ほかにもすべてを使える組み合わせは<span class="ui">ほかにもすべて使える組み合わせ</span>の下に続きます。</p>
+    </li>
+    <li class="step">
+      <p>購入する組み合わせの下の<span class="ui">プランページへ</span>、または<span class="ui">完了</span>をタップします。</p>
+      <p class="check"><b class="check-label">確認：</b>計算ツールが閉じ、プランのページに戻ります。</p>
+    </li>
+  </ol>
+  <ul>
+    <li>計算ツールは、無料の利用枠と買い切りを含め、この章のルールに沿って計算します。結果の各プランには名前と使える台数が表示され、App Store の応答後は名前と金額が App Store のものになります。</li>
+    <li><span class="ui">プランの組み合わせ例</span>は、この章の<a class="xref" href="#plans-stack">「プランの組み合わせ」</a>と<a class="xref" href="#plans-examples">「例」</a>の表を、1 行ずつカードにしてアプリ内に表示します。</li>
+    <li>どちらのページも最後に<span class="ui">詳しくはウェブサイトのガイドへ</span>があり、アプリの言語でこの章を開きます。Apple TV にはブラウザがないため、代わりにアドレスが表示されます。</li>
+  </ul>
+
   <h3 id="plans-choose">表示するカメラを選択する</h3>
   <p>パス：<span class="path"><span class="ui">設定</span> › <span class="ui">表示するカメラを選択</span></span>。プランで使えるカメラの台数がデバイスのカメラより少ない場合に、どのカメラを使うかをこのページで決めます。すべてのデバイスのカメラが 1 つの画面に並び、それぞれにスイッチがあります。手順は<a class="xref" href="#devices-choose">「表示するカメラを選択する」</a>を参照してください。</p>
   <figure class="phone"><img src="guide/img/license-choose-cameras.jpg" alt="無料プランでの「表示するカメラを選択」ページ：カメラとレコーダーを示す「ご利用のプラン」、無料プランについての注記、各サンプルレコーダーのカメラとそれぞれのスイッチ" loading="lazy" decoding="async" width="900" height="1619"><figcaption>表示するカメラを選択</figcaption></figure>
@@ -3981,6 +4007,7 @@ Content-Type: application/json
     <li><b>サブスクリプション</b>は解約するまで自動的に更新されます：<span class="ui">サブスクリプションは自動更新されます。いつでも解約できます。</span> 設定の<span class="ui">サブスクリプションを管理</span>から、サブスクリプションの変更や解約を行い、更新日を確認できるシステムのページが開きます。</li>
     <li><b>買い切り</b>は更新されません。ボタンの下に、サブスクリプションと買い切りが合算されないことが再度示されます：<span class="ui">購入後は、無料プランに代わって買い切りプランの上限が適用されます。サブスクリプションもご利用の場合は、対象の機器にはサブスクリプションの上限が、それ以外の機器には買い切りプランの上限が適用されます。上限は合算されません。</span></li>
     <li>ページの下部には<span class="ui">購入を復元</span>、<span class="ui">利用規約</span>、<span class="ui">プライバシーポリシー</span>があります。</li>
+    <li>購入項目の下に<span class="ui">ライセンス計算ツール</span>と<span class="ui">プランの組み合わせ例</span>があります。<a class="xref" href="#plans-tools">「アプリ内のライセンス計算ツールとプランの組み合わせ例」</a></li>
   </ul>
 
   <h4>Apple TV の場合</h4>
@@ -4001,6 +4028,7 @@ Content-Type: application/json
   <ul>
     <li>ページの下部には<span class="ui">購入を復元</span>、<span class="ui">利用規約</span>、<span class="ui">プライバシーポリシー</span>があり、2 つのテキストはテレビに表示されます。Apple TV で<span class="ui">購入を復元</span>があるのはプランのページだけです。</li>
     <li><span class="ui">サブスクリプションを管理</span>は Apple TV にはありません。iPhone または iPad で行います。<a class="xref" href="#appletv-settings">「設定タブ」</a>を参照してください。</li>
+    <li>Apple TV のプランのページにも<span class="ui">ライセンス計算ツール</span>と<span class="ui">プランの組み合わせ例</span>があります。</li>
   </ul>
 
   <h4>購入の復元</h4>
@@ -4039,7 +4067,7 @@ Content-Type: application/json
       <tr><td><span class="ui">このデバイスをカメラにする</span></td><td><span class="ui">カメラモード</span>セクションにあり、<span class="ui">新機能</span>の印が付いています。この iPhone または iPad を、Cam Hub を使うほかのデバイスから見られるカメラにします。iPhone と iPad でのみ表示され、Mac と Apple TV にはありません。</td><td><a class="xref" href="#tools-camera">「iPhone や iPad をカメラとして使う」</a></td></tr>
       <tr><td><span class="ui">Cam Hub カメラ</span></td><td>同じセクションにあります。カメラモードで動作しているほかの iPhone または iPad を追加し、ここで見られるようにします。</td><td><a class="xref" href="#tools-camera">「iPhone や iPad をカメラとして使う」</a></td></tr>
       <tr><td><span class="ui">スピードメーター</span></td><td>コンパス付きスピードメーターを開きます。デバイスの地域と言語の設定によって表示されます。</td><td><a class="xref" href="#tools-speedometer">「スピードメーターとコンパス」</a></td></tr>
-      <tr><td><span class="ui">Widgets</span></td><td>LiveView Mix のコントロールパネルのボタンから、ホーム画面ウィジェットをデザインします。</td><td><a class="xref" href="#tools-widgets">「ホーム画面ウィジェットとコントロールセンター」</a></td></tr>
+      <tr><td><span class="ui">ウィジェット</span></td><td>LiveView Mix のコントロールパネルのボタンから、ホーム画面ウィジェットをデザインします。</td><td><a class="xref" href="#tools-widgets">「ホーム画面ウィジェットとコントロールセンター」</a></td></tr>
       <tr><td><span class="ui">デモ環境を追加（審査用）</span></td><td>サンプルデバイスを追加します。メニューの最後にあります。</td><td><a class="xref" href="#tools-demo">「サンプルデバイスを追加する」</a></td></tr>
     </tbody>
   </table></div>
@@ -4194,29 +4222,29 @@ Content-Type: application/json
   </ul>
 
   <h3 id="tools-widgets">ホーム画面ウィジェットとコントロールセンター</h3>
-  <p>LiveView Mix のコントロールパネルのボタンは、Cam Hub を開かずに、ホーム画面、コントロールセンター、ロック画面、アクションボタンからも押せます。そのために Cam Hub には 2 つのシステムウィジェットがあります。パネルのボタンを表示するホーム画面用の<span class="ui">Control Panel</span>ウィジェットと、1 つのボタンのリクエストを送る<span class="ui">Cam Hub ボタン</span>コントロールです。<a class="xref" href="#webhook">第9章「コントロールパネルと Webhook」</a>を参照してください。</p>
+  <p>LiveView Mix のコントロールパネルのボタンは、Cam Hub を開かずに、ホーム画面、コントロールセンター、ロック画面、アクションボタンからも押せます。そのために Cam Hub には 2 つのシステムウィジェットがあります。パネルのボタンを表示するホーム画面用の<span class="ui">コントロールパネル</span>ウィジェットと、1 つのボタンのリクエストを送る<span class="ui">Cam Hub ボタン</span>コントロールです。<a class="xref" href="#webhook">第9章「コントロールパネルと Webhook」</a>を参照してください。</p>
 
   <h4>ホーム画面ウィジェットをデザインする</h4>
-  <p>前提条件：LiveView Mix にコントロールパネルが 1 つ以上あること。ない場合は<span class="ui">Add a control panel to LiveView Mix first. Its buttons appear here.</span>と表示されます。</p>
+  <p>前提条件：LiveView Mix にコントロールパネルが 1 つ以上あること。ない場合は<span class="ui">先に LiveView Mix にコントロールパネルを追加してください。そのボタンがここに表示されます。</span>と表示されます。</p>
   <ol class="steps">
     <li class="step">
-      <p><span class="ui">ツール</span>タブで<span class="ui">Widgets</span>をタップし、<span class="ui">New Widget</span>をタップします。</p>
-      <p class="check"><b class="check-label">確認：</b>エディタが開き、<span class="ui">Light Mode</span>と<span class="ui">Dark Mode</span>のウィジェットの<span class="ui">プレビュー</span>が表示されます。</p>
+      <p><span class="ui">ツール</span>タブで<span class="ui">ウィジェット</span>をタップし、<span class="ui">新規ウィジェット</span>をタップします。</p>
+      <p class="check"><b class="check-label">確認：</b>エディタが開き、<span class="ui">ライトモード</span>と<span class="ui">ダークモード</span>のウィジェットの<span class="ui">プレビュー</span>が表示されます。</p>
     </li>
     <li class="step">
-      <p><span class="ui">Add or Remove Buttons</span>をタップし、表示するボタンにチェックを付けて、<span class="ui">完了</span>をタップします。</p>
+      <p><span class="ui">ボタンを追加または削除</span>をタップし、表示するボタンにチェックを付けて、<span class="ui">完了</span>をタップします。</p>
       <p class="check"><b class="check-label">確認：</b>ボタンがプレビューに表示されます。選んだサイズで表示できるボタンの数がメモで示されます。</p>
     </li>
     <li class="step">
-      <p><span class="ui">Look</span>で、ボタンのサイズ、<span class="ui">Show Labels</span>、<span class="ui">Solid Buttons</span>、<span class="ui">One Colour for All Buttons</span>、<span class="ui">Custom Background</span>を設定します。ボタンをタップすると、<span class="ui">ラベル</span>を変えたり、<span class="ui">Own Colour</span>を付けたりできます。</p>
+      <p><span class="ui">外観</span>で、ボタンのサイズ、<span class="ui">ラベルを表示</span>、<span class="ui">塗りつぶしボタン</span>、<span class="ui">すべてのボタンを同じ色に</span>、<span class="ui">カスタム背景</span>を設定します。ボタンをタップすると、<span class="ui">ラベル</span>を変えたり、<span class="ui">個別の色</span>を付けたりできます。</p>
       <p class="check"><b class="check-label">確認：</b>プレビューは変更のたびに更新されます。変更はその都度保存されます。</p>
     </li>
     <li class="step">
-      <p>ホーム画面で、デザインと同じサイズの Cam Hub の<span class="ui">Control Panel</span>ウィジェットを追加し、長押しして<span class="ui" data-ui="system">ウィジェットを編集</span>を選び、<span class="ui">パネル</span>でデザインを選びます。</p>
+      <p>ホーム画面で、デザインと同じサイズの Cam Hub の<span class="ui">コントロールパネル</span>ウィジェットを追加し、長押しして<span class="ui" data-ui="system">ウィジェットを編集</span>を選び、<span class="ui">パネル</span>でデザインを選びます。</p>
       <p class="check"><b class="check-label">確認：</b>ウィジェットにボタンが表示されます。ボタンをタップすると、ウォールと同じように送信されます。</p>
     </li>
   </ol>
-  <p>エディタの最後にある<span class="ui">Delete Widget</span>でデザインを削除します。ウォールから削除されたボタンには、エディタで<span class="ui">No longer on your LiveView Mix wall</span>と表示されます。</p>
+  <p>エディタの最後にある<span class="ui">ウィジェットを削除</span>でデザインを削除します。ウォールから削除されたボタンには、エディタで<span class="ui">LiveView Mix のウォールにありません</span>と表示されます。</p>
 
   <h4>コントロールセンターのボタン</h4>
   <ol class="steps">
@@ -4229,7 +4257,7 @@ Content-Type: application/json
       <p class="check"><b class="check-label">確認：</b>コントロールにボタンのラベルと記号が表示されます。タップすると、Cam Hub を開かずにボタンのリクエストが送信されます。</p>
     </li>
   </ol>
-  <p>同じコントロールを、ロック画面下部のボタンやアクションボタンにも割り当てられます。送信前に確認するよう設定したボタンは、1 回目のタップで<span class="ui">Tap again to confirm</span>と表示され、2 回目で送信されます。</p>
+  <p>同じコントロールを、ロック画面下部のボタンやアクションボタンにも割り当てられます。送信前に確認するよう設定したボタンは、1 回目のタップで<span class="ui">もう一度タップして確定</span>と表示され、2 回目で送信されます。</p>
 
   <h3 id="tools-demo">サンプルデバイスを追加する</h3>
   <p><span class="ui">デモ環境を追加（審査用）</span>ボタンはメニューの最後にあります。そのメモには、これらのデバイスはアプリの審査用で、普段の使用には必要ないと書かれています。機器がなくてもアプリを試すために、誰でも使えます。サンプルデバイスは独自の映像を生成し、ネットワークもサインインも不要です。</p>
