@@ -1,0 +1,78 @@
+TERMS OF USE
+Nutzungsbedingungen
+
+Mit der Nutzung von Cam Hub stimmen Sie diesen Bedingungen sowie den anwendbaren Lizenz- und Kaufregeln des Apple App Store zu.
+
+Gültig ab: 20. Dezember 2026
+App: Cam Hub
+Kontakt: app-dev@almx.cc
+
+Apple Standard-EULA
+
+Für Cam Hub gilt die Apple Standard-Endnutzer-Lizenzvereinbarung. Widersprechen diese Bedingungen Apples anwendbarer EULA oder den Regeln des App Store, gehen Apples anwendbare Bedingungen vor.
+
+Apple Standard End User License Agreement: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+
+Zweck und autorisierte Nutzung
+
+Cam Hub ist ein Werkzeug zum Ansehen und Verwalten kompatibler Kameras und Recorder. Sie dürfen sich nur mit Geräten und Netzwerken verbinden, die Sie besitzen oder verwalten oder für deren Zugriff Sie ausdrücklich berechtigt sind. Sie sind für die Einhaltung der anwendbaren Datenschutz-, Überwachungs-, Aufzeichnungs-, Arbeitsplatz- und Eigentumsvorschriften verantwortlich.
+
+Gerätezugriff und Sicherheit
+
+Sie müssen gültige Geräteadressen und Zugangsdaten angeben. Cam Hub umgeht keine Zugriffskontrollen. Sie sind für die Absicherung von Geräten, Netzwerk, Konten, Passwörtern, Fernzugriff und exportierten oder geteilten Medien verantwortlich.
+
+Webhook-Tasten und verbundene Geräte
+
+Webhook-Tasten im LiveView Mix senden eine von Ihnen konfigurierte Anfrage an einen von Ihnen gewählten Endpunkt. Cam Hub prüft nicht, was dieser Endpunkt ausführt, bestätigt nicht den Abschluss einer Aktion und kann die Zustellung nicht garantieren. Eine Taste kann unbeabsichtigt auslösen oder im benötigten Moment ausfallen.
+
+Sie sind dafür verantwortlich, womit eine Taste verbunden ist und welche Folgen ihre Betätigung hat. Verwenden Sie diese Tasten nicht, wenn Ausfall, Verzögerung, doppelte Ausführung oder versehentliche Betätigung zu Verletzungen, Einschließen, Sachschäden oder Sicherheitsverlust führen könnten. Dazu zählen Türen, Tore, Schlösser, Rollläden und Geräte, in denen Personen oder Fahrzeuge eingeklemmt werden können. Halten Sie stets eine unabhängige Bedienmöglichkeit bereit.
+
+Netzwerkscan
+
+Der Bereich „Werkzeuge“ prüft Adressen und Ports in einem von Ihnen gewählten Netzwerk. Scannen Sie nur Netzwerke, die Sie besitzen, verwalten oder ausdrücklich scannen dürfen. Ein Scan ohne Erlaubnis kann gegen Gesetze zum Missbrauch von Computersystemen, Bedingungen Ihres Netzbetreibers oder Richtlinien Ihres Arbeitgebers oder Ihrer Organisation verstoßen.
+
+Codes zum Teilen
+
+Sie sind dafür verantwortlich, wer einen Code zum Teilen erhält, und dafür, die Passwörter der betroffenen Geräte zu ändern, falls ein Code offengelegt worden sein könnte. Inhalt, Verschlüsselung und Gültigkeitsdauer des Codes beschreibt die Datenschutzerklärung.
+
+Kompatibilität und Verfügbarkeit
+
+Funktionen variieren nach Gerätemodell, Firmware, Protokollimplementierung, Berechtigungen, Codec, Aufzeichnungskonfiguration und Netzwerkbedingungen. Die Unterstützung von ONVIF, RTSP oder einer benannten Produktfamilie garantiert nicht, dass jedes Modell oder jede Funktion arbeitet.
+
+Die Unterstützung einiger Marken wurde aus veröffentlichten Herstellerunterlagen abgeleitet und nicht mit jedem Modell praktisch geprüft. Cam Hub bestätigt beim Hinzufügen eines Geräts einen funktionierenden Stream-Pfad; bis dahin ist die Kompatibilität nicht garantiert.
+
+Cam Hub ist kein Notfallüberwachungsdienst und garantiert weder unterbrechungsfreie Videos, verfügbare Aufzeichnungen, zugestellte Meldungen noch bestimmte Sicherheitsergebnisse.
+
+Käufe und Abonnements
+
+In-App-Käufe und Abonnements werden von Apple abgewickelt. Preise, Verlängerung, Kündigung, Erstattungen und Kontoverwaltung richten sich nach den von Apple angezeigten Informationen und den Einstellungen Ihres Apple Accounts. Aktive Berechtigungen bestimmen, welche Limits oder Funktionen in der App verfügbar sind.
+
+Endet ein Abonnement, fällt das, was es abgedeckt hat, auf Ihren Einmalkauf zurück, falls Sie einen besitzen, andernfalls auf das kostenlose Kontingent; Kameras darüber hinaus beenden das Streaming und zeigen ein Standbild. Geräte, Namen und Einstellungen bleiben auf dem Gerät und werden nach Erneuerung eines passenden Abonnements wieder verfügbar. Preise und Abo-Inhalte können nach Apples Mitteilungen und dem anwendbaren Recht geändert werden. Eine Preisänderung des Abonnements gilt erst für eine von Apple angegebene künftige Verlängerung.
+
+Datenschutz
+
+Die Datenverarbeitung ist in einer gesonderten Datenschutzerklärung beschrieben.
+
+Datenschutzerklärung von Cam Hub
+
+Namen und Dienste Dritter
+
+Hikvision, Dahua, Synology, ONVIF und andere zugehörige Namen sind Marken oder Kennzeichen ihrer jeweiligen Inhaber. Cam Hub wird unabhängig entwickelt.
+
+Eine erfolgreiche Verbindung bedeutet, dass das Gerät und die von Cam Hub verwendeten Protokolle oder Funktionen technisch kompatibel sind; sie impliziert keine Zugehörigkeit, Partnerschaft, kein Sponsoring und keine Empfehlung durch diese Inhaber.
+
+YouTube- und Twitch-Streams
+
+YouTube- und Twitch-Streams werden von diesen Diensten bereitgestellt, nicht vom Entwickler von Cam Hub, und können jederzeit eingestellt, geändert oder unverfügbar werden. Indem Sie sie in Cam Hub hinzufügen oder ansehen, erklären Sie sich mit den unten verlinkten YouTube-Nutzungsbedingungen und Twitch-Nutzungsbedingungen einverstanden.
+
+YouTube-Nutzungsbedingungen: https://www.youtube.com/t/terms
+
+Twitch-Nutzungsbedingungen: https://www.twitch.tv/p/legal/terms-of-service/
+
+Gewährleistungsausschluss und Haftungsbeschränkung
+
+Cam Hub wird zusätzlich zu den Haftungsausschlüssen in Apples Standard-EULA ohne Gewährleistung „wie besehen“ und „wie verfügbar“ bereitgestellt. Soweit gesetzlich zulässig, haftet der Entwickler nicht für mittelbare, beiläufige, besondere oder Folgeschäden, einschließlich verlorener Aufnahmen, verpasster Ereignisse, Sachschäden oder Betriebsunterbrechungen. Nichts in diesen Bedingungen schließt eine gesetzlich nicht ausschließbare oder beschränkbare Haftung aus, beschränkt zwingende Verbraucherrechte oder ersetzt Rechte aus Apples Bedingungen.
+
+Änderungen
+
+Wir können diese Bedingungen aktualisieren, wenn sich Funktionen der App, Gesetze oder Store-Anforderungen ändern. Das Datum der Änderung wird auf dieser Seite veröffentlicht.

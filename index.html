@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en" dir="ltr"><head>
+  <meta charset="utf-8"><script>(function () {
+  var codes = ["zh-Hant", "zh-Hans", "ja", "ko", "de", "es", "es-MX", "fr", "sl", "ar"];
+
+  function pickLanguage(preferences) {
+    var direct = { en: "en", ar: "ar", de: "de", es: "es", fr: "fr", ja: "ja", ko: "ko", sl: "sl" };
+    for (var i = 0; i < preferences.length; i += 1) {
+      var tag = String(preferences[i] || "").replace(/_/g, "-");
+      if (/^es-mx(?:-|$)/i.test(tag)) return "es-MX";
+      var base = tag.split("-")[0].toLowerCase();
+      if (direct[base]) return direct[base];
+      if (base !== "zh") continue;
+      try {
+        var locale = new Intl.Locale(tag).maximize();
+        return locale.script === "Hant" || ["TW", "HK", "MO"].indexOf(locale.region) >= 0 ? "zh-Hant" : "zh-Hans";
+      } catch (error) {
+        return /(?:^|-)Hant(?:-|$)|(?:^|-)(?:TW|HK|MO)(?:-|$)/i.test(tag) ? "zh-Hant" : "zh-Hans";
+      }
+    }
+    return "en";
+  }
+  window.__camHubEarlyPick = pickLanguage;
+
+  try {
+    if (window.__camHubPrerender || /[?&](?:lang|chapter)=/i.test(location.search)) return;
+    if (document.referrer && new URL(document.referrer).origin === location.origin) return;
+    var chosen = null;
+    try {
+      if (localStorage.getItem("camHubSiteLanguageManual") === "1") chosen = localStorage.getItem("camHubSiteLanguage");
+    } catch (error) {
+      chosen = null;
+    }
+    var target = chosen === "en" || codes.indexOf(chosen) >= 0 ? chosen
+      : pickLanguage(navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || "en"]);
+    if (codes.indexOf(target) < 0) return;
+    var path = location.pathname === "/index.html" ? "/" : location.pathname;
+    location.replace("/" + target + path + location.search + location.hash);
+  } catch (error) {
+  }
+})();</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1"><meta name="apple-itunes-app" content="app-id=6792057195">
+  <meta name="color-scheme" content="dark light">
+  <meta name="description" content="Watch IP cameras and NVR recorders on iPhone, iPad and Apple TV: live view and playback over ONVIF and RTSP, with no cloud account.">
+  <meta property="og:type" content="website"><meta property="og:site_name" content="Cam Hub"><meta property="og:image" content="https://cam-hub.almx.cc/assets/og.png?v=20261220-1"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+  <title>Cam Hub — Watch IP cameras and NVRs on iPhone, iPad and Apple TV</title>
+  <link rel="icon" href="/assets/icon-48.png" sizes="48x48"><link rel="icon" href="/assets/icon-192.png" sizes="192x192"><link rel="apple-touch-icon" href="/assets/icon-180.png">
+  <link rel="stylesheet" href="/styles.css?v=20261220-3">
+<meta property="og:description" content="Watch IP cameras and NVR recorders on iPhone, iPad and Apple TV: live view and playback over ONVIF and RTSP, with no cloud account."><link rel="canonical" href="https://cam-hub.almx.cc/"><link rel="alternate" hreflang="x-default" href="https://cam-hub.almx.cc/"><link rel="alternate" hreflang="en" href="https://cam-hub.almx.cc/"><link rel="alternate" hreflang="zh-Hant" href="https://cam-hub.almx.cc/zh-Hant/"><link rel="alternate" hreflang="zh-Hans" href="https://cam-hub.almx.cc/zh-Hans/"><link rel="alternate" hreflang="ja" href="https://cam-hub.almx.cc/ja/"><link rel="alternate" hreflang="ko" href="https://cam-hub.almx.cc/ko/"><link rel="alternate" hreflang="de" href="https://cam-hub.almx.cc/de/"><link rel="alternate" hreflang="es" href="https://cam-hub.almx.cc/es/"><link rel="alternate" hreflang="es-MX" href="https://cam-hub.almx.cc/es-MX/"><link rel="alternate" hreflang="fr" href="https://cam-hub.almx.cc/fr/"><link rel="alternate" hreflang="sl" href="https://cam-hub.almx.cc/sl/"><link rel="alternate" hreflang="ar" href="https://cam-hub.almx.cc/ar/"><meta property="og:url" content="https://cam-hub.almx.cc/"><meta property="og:title" content="Cam Hub — Watch IP cameras and NVRs on iPhone, iPad and Apple TV"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://cam-hub.almx.cc/#website","url":"https://cam-hub.almx.cc/","name":"Cam Hub","inLanguage":"en","description":"Watch IP cameras and NVR recorders on iPhone, iPad and Apple TV: live view and playback over ONVIF and RTSP, with no cloud account.","publisher":{"@id":"https://cam-hub.almx.cc/#publisher"}},{"@type":"Organization","@id":"https://cam-hub.almx.cc/#publisher","name":"ALMX","url":"https://cam-hub.almx.cc/","logo":"https://cam-hub.almx.cc/assets/icon-192.png"},{"@type":"SoftwareApplication","@id":"https://cam-hub.almx.cc/#app","name":"Cam Hub","operatingSystem":"iOS, iPadOS, tvOS, watchOS","applicationCategory":"UtilitiesApplication","url":"https://apps.apple.com/app/id6792057195","downloadUrl":"https://apps.apple.com/app/id6792057195","installUrl":"https://apps.apple.com/app/id6792057195","image":"https://cam-hub.almx.cc/assets/icon-192.png","description":"Watch IP cameras and NVR recorders on iPhone, iPad and Apple TV: live view and playback over ONVIF and RTSP, with no cloud account.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@id":"https://cam-hub.almx.cc/#publisher"}},{"@type":"FAQPage","@id":"https://cam-hub.almx.cc/#faq","inLanguage":"en","mainEntity":[{"@type":"Question","name":"Can I watch Hikvision cameras and NVRs on iPhone without Hik-Connect?","acceptedAnswer":{"@type":"Answer","text":"Yes. Cam Hub connects to Hikvision cameras and NVR/DVR recorders directly, with the device's own user name and password: no Hik-Connect and no cloud account. Live view, recording playback and snapshots are always there; PTZ, two-way talk and Disk Health work where the device supports them."}},{"@type":"Question","name":"Which other brands does Cam Hub work with?","acceptedAnswer":{"@type":"Answer","text":"Dahua, Synology Surveillance Station, ACTi and Xiongmai (XMEye) are supported too, with live view and recording playback. Cameras and recorders of other brands, TP-Link Tapo and VIGI among them, connect through ONVIF or RTSP, and Auto-detect knows the RTSP stream paths of many brands."}},{"@type":"Question","name":"Do I need a cloud account or a subscription to start?","acceptedAnswer":{"@type":"Answer","text":"No. Cam Hub talks to your devices directly and needs no account. The free allowance lets you use 2 cameras and 1 recorder. A one-time purchase lets you use 6 cameras, those on recorders included, and 2 recorders for good, and camera plans and NVR plans raise each limit further. A camera beyond your plan shows a still picture instead of live video."}},{"@type":"Question","name":"Can I watch cameras from different recorders and brands on one screen?","acceptedAnswer":{"@type":"Answer","text":"Yes. LiveView Mix puts cameras of different brands, recorders and sites on one wall, in one of 17 layouts or a layout you draw, and any tile can hold webhook buttons for Home Assistant or other services you manage."}},{"@type":"Question","name":"Can I play back recordings from my NVR?","acceptedAnswer":{"@type":"Answer","text":"Yes, on Hikvision, Dahua, Synology Surveillance Station, ACTi and Xiongmai (XMEye), and on recorders of other brands that offer ONVIF recording search. Pick a day, scrub the timeline, switch between continuous and event recordings where the recorder labels them, and play faster where it allows."}},{"@type":"Question","name":"Which Apple devices does Cam Hub run on?","acceptedAnswer":{"@type":"Answer","text":"iPhone, iPhone Duo and iPad, plus Apple TV for a monitoring wall on the television. Apple Watch shows your control-panel buttons and fires one with a tap. It also runs on a Mac with Apple silicon; camera mode, which turns the device into a camera, is offered on iPhone and iPad only."}}]}]}</script></head>
+<body data-page="home">
+  <header class="topbar" aria-label="Site header">
+    <a class="brand" href="/" aria-label="Cam Hub home">
+      <img src="/assets/icon-96.png" alt="" width="42" height="42">
+      <span><strong>Cam&nbsp;Hub</strong><small data-i18n="topline">Direct connection · Unified viewing</small></span>
+    </a>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-controls" data-i18n-aria="menuLabel" aria-label="Open menu">
+      <span></span><span></span><span></span>
+      <span class="sr-only" data-i18n="menuLabel">Open menu</span>
+    </button>
+    <div class="topbar-controls" id="site-controls">
+      <nav class="navlinks" aria-label="Primary">
+        <a href="/" data-nav="home" data-i18n="navHome" aria-current="page">Home</a>
+        <a href="/product.html" data-nav="product" data-i18n="navProduct">Product</a>
+        <a href="/guide.html" data-nav="guide" data-i18n="navGuide">Manual</a>
+        <a href="/support.html" data-nav="support" data-i18n="navSupport">Support</a>
+        <a href="/privacy.html" data-nav="privacy" data-i18n="navPrivacy">Privacy</a>
+        <a href="/terms.html" data-nav="terms" data-i18n="navTerms">Terms</a>
+      </nav>
+      <div class="pickers">
+        <label><span class="sr-only" data-i18n="themeLabel">Appearance</span><select id="themeSelect" aria-label="Theme"><option value="auto" data-i18n="themeAuto" selected="">Auto</option><option value="light" data-i18n="themeLight">Light</option><option value="dark" data-i18n="themeDark">Dark</option></select></label>
+        <label><span class="sr-only" data-i18n="languageLabel">Language</span><select id="languageSelect" aria-label="Language"><option value="en" selected="">English</option><option value="zh-Hant">繁體中文</option><option value="zh-Hans">简体中文</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="de">Deutsch</option><option value="es">Español</option><option value="es-MX">Español (México)</option><option value="fr">Français</option><option value="sl">Slovenščina</option><option value="ar">العربية</option></select></label>
+      </div><a class="store-pill" href="https://apps.apple.com/app/apple-store/id6792057195?pt=129040647&amp;ct=web-home&amp;mt=8" data-i18n="storeShort">Get the app</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="home-hero">
+      <div class="hero-copy">
+        <div class="eyebrow" data-i18n="eyebrow">Connect directly to your equipment</div>
+        <h1 data-i18n="title"><span class="hero-line">Your cameras.</span><span class="hero-line hero-accent">No cloud lock-in.</span></h1>
+        <p class="summary" data-i18n="summary">Cam&nbsp;Hub connects directly to compatible cameras and recorders, without requiring another vendor cloud account just to view your video.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="https://apps.apple.com/app/apple-store/id6792057195?pt=129040647&amp;ct=web-home&amp;mt=8" data-i18n="storeCTA">Download on the App Store</a>
+          <a class="button secondary" href="/product.html" data-i18n="primaryCTA">Explore features</a>
+          <a class="button secondary" href="/support.html#compatibility" data-i18n="secondaryCTA">Check compatibility</a>
+        </div>
+        <ul class="trust-list" aria-label="Highlights">
+          <li data-i18n="trustAccount">No additional account required</li>
+          <li data-i18n="trustProtocol">ONVIF and compatible device protocols</li>
+          <li data-i18n="trustMix">Cross-device LiveView Mix</li>
+        </ul>
+      </div>
+      <div class="hero-visual" aria-label="Cam Hub LiveView Mix preview">
+        <div class="visual-glow"></div>
+        <img class="live-mix-image" src="/assets/live-mix.jpg" data-i18n-alt="heroImageAlt" alt="Six cameras arranged on a Cam Hub monitoring wall">
+        <div class="signal-card signal-card-a"><span></span><b>CAM 01</b><small data-i18n="statusLive">Live</small></div>
+        <div class="signal-card signal-card-b"><span></span><b>CAM 06</b><small>LIVEVIEW MIX</small></div>
+      </div>
+    </section>
+
+    <section class="intro-band" aria-labelledby="intro-title">
+      <p class="section-kicker" data-i18n="introKicker">One less account. More control.</p>
+      <h2 id="intro-title" data-i18n="introTitle">Bring video from different sources into one clear view.</h2>
+      <p data-i18n="introBody">Add an individual camera or connect selected compatible NVR, DVR, and NAS surveillance systems. Cam&nbsp;Hub organizes their cameras in one consistent interface on iPhone, iPhone Duo, iPad, and Apple TV.</p>
+    </section>
+
+    <section class="feature-grid" id="features" aria-label="Features">
+      <article class="feature-card featured">
+        <span class="feature-number">01</span>
+        <div class="feature-icon connection-icon" aria-hidden="true"><i></i><i></i><i></i></div>
+        <h2 data-i18n="featureDirectTitle">Direct connection</h2>
+        <p data-i18n="featureDirectBody">Connect with the address and access information already configured on your equipment, without registering a vendor cloud account just to view video.</p>
+      </article>
+      <article class="feature-card">
+        <span class="feature-number">02</span>
+        <div class="feature-icon grid-icon" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <h2>LiveView Mix</h2>
+        <p data-i18n="featureMixBody">Combine cameras of different brands and recorders on your own wall: 17 layouts or one you draw, an optional portrait page, and pictures, clocks, labels, or control panels in any tile.</p>
+      </article>
+      <article class="feature-card">
+        <span class="feature-number">03</span>
+        <div class="feature-icon protocol-icon" aria-hidden="true"><i></i><i></i><i></i></div>
+        <h2 data-i18n="featureProtocolTitle">Open protocols first</h2>
+        <p data-i18n="featureProtocolBody">Supports ONVIF and RTSP, recognizes many camera brands without you choosing one, and can connect over HTTPS with a certificate check.</p>
+      </article>
+      <article class="feature-card">
+        <span class="feature-number">04</span>
+        <div class="feature-icon playback-icon" aria-hidden="true"><i></i></div>
+        <h2 data-i18n="featurePlaybackTitle">Live and playback</h2>
+        <p data-i18n="featurePlaybackBody">View live video, see on a recording calendar which days have video, and play recordings back at the speed you choose, on equipment that supports it.</p>
+      </article>
+      <article class="feature-card">
+        <span class="feature-number">05</span>
+        <div class="feature-icon tv-icon" aria-hidden="true"><i></i></div>
+        <h2 data-i18n="featureTVTitle">Monitoring on Apple TV</h2>
+        <p data-i18n="featureTVBody">Use LiveView Mix, equipment walls, and full-screen video on Apple TV. Create an encrypted Apple TV backup on iPhone or iPad, then restore it without a PIN.</p>
+      </article>
+      <article class="feature-card">
+        <span class="feature-number">06</span>
+        <div class="feature-icon webhook-icon" aria-hidden="true"><i></i><i></i><i></i></div>
+        <h2 data-i18n="featureWebhookTitle">Webhook control panels</h2>
+        <p data-i18n="featureWebhookBody">Turn a LiveView Mix blank slot into HTTP webhook buttons for access, lighting, scenes, or other services you manage. Sensitive actions can require confirmation.</p>
+      </article>
+      <article class="feature-card">
+        <span class="feature-number">07</span>
+        <div class="feature-icon ptz-icon" aria-hidden="true"><i></i></div>
+        <h2 data-i18n="featurePTZTitle">PTZ and two-way talk</h2>
+        <p data-i18n="featurePTZBody">On supported cameras, tap the picture to turn a PTZ camera there or draw a box to zoom straight in, and hold Talk to speak through the camera's speaker.</p>
+      </article>
+      <article class="feature-card">
+        <span class="feature-number">08</span>
+        <div class="feature-icon disk-icon" aria-hidden="true"><i></i></div>
+        <h2 data-i18n="featureDiskTitle">Disk Health</h2>
+        <p data-i18n="featureDiskBody">See the disks of recorders and NAS units at a glance: verdict, temperature, and S.M.A.R.T. data, and on a NAS also volumes, CPU, memory, and network.</p>
+      </article>
+      <article class="feature-card">
+        <span class="feature-number">09</span>
+        <div class="feature-icon share-icon" aria-hidden="true"><i></i></div>
+        <h2 data-i18n="featureShareTitle">Sharing and backups</h2>
+        <p data-i18n="featureShareBody">Share cameras with an encrypted code, locked with a PIN or a password, and keep several named backups in your own iCloud.</p>
+      </article>
+      <article class="feature-card">
+        <span class="feature-number">10</span>
+        <div class="feature-icon duo-icon" aria-hidden="true"><i></i><i></i></div>
+        <h2 data-i18n="featureDuoTitle">iPhone Duo and Apple Watch</h2>
+        <p data-i18n="featureDuoBody">Half-folded, iPhone Duo splits LiveView Mix into two canvases and puts a camera above its controls. Apple Watch fires your control-panel buttons with a tap.</p>
+      </article>
+      <article class="feature-card">
+        <span class="feature-number">11</span>
+        <div class="feature-icon camera-mode-icon" aria-hidden="true"><i></i></div>
+        <h2 data-i18n="featureCameraModeTitle">iPhone and iPad as a camera</h2>
+        <p data-i18n="featureCameraModeBody">Camera mode turns a spare iPhone or iPad into a camera with picture and sound, and your other devices with Cam&nbsp;Hub on the same network watch it like any other camera. It runs on iPhone and iPad only, and it is new and still being tested.</p>
+      </article>
+      <article class="feature-card">
+        <span class="feature-number">12</span>
+        <div class="feature-icon detect-icon" aria-hidden="true"><i></i></div>
+        <h2 data-i18n="featureDetectTitle">Detections and Picture in Picture</h2>
+        <p data-i18n="featureDetectBody">Cameras added through ONVIF that report their own detections mark motion or a person on the live picture. Picture in Picture keeps a camera's live view playing in a small window over your other apps.</p>
+      </article>
+    </section>
+
+    <section class="compatibility-band" aria-labelledby="compatibility-title">
+      <div>
+        <p class="section-kicker" data-i18n="compatibilityKicker">Current compatibility</p>
+        <h2 id="compatibility-title" data-i18n="compatibilityTitle">Open protocols, plus direct connections to brand equipment.</h2>
+      </div>
+      <div class="compatibility-items" aria-label="Supported connection families">
+        <span>ONVIF</span><span>RTSP</span><span>Hikvision*</span><span>Dahua*</span><span>Synology*</span><span>ACTi*</span><span>Xiongmai</span>
+      </div>
+      <p class="legal-note" data-i18n="compatibilityNote">* Selected equipment and features have been compatibility-tested. Brand names only describe compatibility and do not imply affiliation, sponsorship, or endorsement by the equipment vendor. Features vary by model, firmware, and configuration.</p>
+    </section>
+
+    <section class="faq-band" id="faq" aria-labelledby="faq-title" data-i18n-requires="faqQ1">
+      <p class="section-kicker" data-i18n="faqKicker">Common questions</p>
+      <h2 id="faq-title" data-i18n="faqTitle">What Cam&nbsp;Hub works with</h2>
+      <div class="faq-list">
+        <div class="faq-item"><h3 class="faq-q" data-i18n="faqQ1">Can I watch Hikvision cameras and NVRs on iPhone without Hik-Connect?</h3><p class="faq-a" data-i18n="faqA1">Yes. Cam&nbsp;Hub connects to Hikvision cameras and NVR/DVR recorders directly, with the device's own user name and password: no Hik-Connect and no cloud account. Live view, recording playback and snapshots are always there; PTZ, two-way talk and Disk Health work where the device supports them.</p></div>
+        <div class="faq-item"><h3 class="faq-q" data-i18n="faqQ2">Which other brands does Cam&nbsp;Hub work with?</h3><p class="faq-a" data-i18n="faqA2">Dahua, Synology Surveillance Station, ACTi and Xiongmai (XMEye) are supported too, with live view and recording playback. Cameras and recorders of other brands, TP-Link Tapo and VIGI among them, connect through ONVIF or RTSP, and Auto-detect knows the RTSP stream paths of many brands.</p></div>
+        <div class="faq-item"><h3 class="faq-q" data-i18n="faqQ3">Do I need a cloud account or a subscription to start?</h3><p class="faq-a" data-i18n="faqA3">No. Cam&nbsp;Hub talks to your devices directly and needs no account. The free allowance lets you use 2 cameras and 1 recorder. A one-time purchase lets you use 6 cameras, those on recorders included, and 2 recorders for good, and camera plans and NVR plans raise each limit further. A camera beyond your plan shows a still picture instead of live video.</p></div>
+        <div class="faq-item"><h3 class="faq-q" data-i18n="faqQ4">Can I watch cameras from different recorders and brands on one screen?</h3><p class="faq-a" data-i18n="faqA4">Yes. LiveView Mix puts cameras of different brands, recorders and sites on one wall, in one of 17 layouts or a layout you draw, and any tile can hold webhook buttons for Home Assistant or other services you manage.</p></div>
+        <div class="faq-item"><h3 class="faq-q" data-i18n="faqQ5">Can I play back recordings from my NVR?</h3><p class="faq-a" data-i18n="faqA5">Yes, on Hikvision, Dahua, Synology Surveillance Station, ACTi and Xiongmai (XMEye), and on recorders of other brands that offer ONVIF recording search. Pick a day, scrub the timeline, switch between continuous and event recordings where the recorder labels them, and play faster where it allows.</p></div>
+        <div class="faq-item"><h3 class="faq-q" data-i18n="faqQ6">Which Apple devices does Cam&nbsp;Hub run on?</h3><p class="faq-a" data-i18n="faqA6">iPhone, iPhone Duo and iPad, plus Apple TV for a monitoring wall on the television. Apple Watch shows your control-panel buttons and fires one with a tap. It also runs on a Mac with Apple silicon; camera mode, which turns the device into a camera, is offered on iPhone and iPad only.</p></div>
+      </div>
+    </section>
+
+    <section class="closing-cta">
+      <img src="/assets/icon-192.png" width="96" height="96" alt="Cam Hub app icon">
+      <div><p class="section-kicker">CAM HUB</p><h2 data-i18n="closingTitle">Put your monitoring view back under your control.</h2></div>
+      <div class="closing-actions">
+        <a class="button primary" href="https://apps.apple.com/app/apple-store/id6792057195?pt=129040647&amp;ct=web-home&amp;mt=8" data-i18n="storeCTA">Download on the App Store</a>
+        <a class="button secondary" href="/product.html" data-i18n="closingCTA">Learn how it works</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span data-i18n="footer">Copyright © 2026 ALMX. All rights reserved.</span>
+    <nav aria-label="Footer"><a href="/guide.html" data-i18n="navGuide">Manual</a><a href="/devices.html" data-i18n="navDevices">Device differences</a><a href="/privacy.html" data-i18n="navPrivacy">Privacy</a><a href="/terms.html" data-i18n="navTerms">Terms</a><a class="store-link" href="https://apps.apple.com/app/apple-store/id6792057195?pt=129040647&amp;ct=web-home&amp;mt=8" data-i18n="storeCTA">Download on the App Store</a></nav><nav class="language-links" id="language-links" aria-label="Language" data-i18n-aria="languageLabel"><a href="/" hreflang="en" lang="en" data-language-link="en" aria-current="true">English</a><a href="/zh-Hant/" hreflang="zh-Hant" lang="zh-Hant" data-language-link="zh-Hant">繁體中文</a><a href="/zh-Hans/" hreflang="zh-Hans" lang="zh-Hans" data-language-link="zh-Hans">简体中文</a><a href="/ja/" hreflang="ja" lang="ja" data-language-link="ja">日本語</a><a href="/ko/" hreflang="ko" lang="ko" data-language-link="ko">한국어</a><a href="/de/" hreflang="de" lang="de" data-language-link="de">Deutsch</a><a href="/es/" hreflang="es" lang="es" data-language-link="es">Español</a><a href="/es-MX/" hreflang="es-MX" lang="es-MX" data-language-link="es-MX">Español (México)</a><a href="/fr/" hreflang="fr" lang="fr" data-language-link="fr">Français</a><a href="/sl/" hreflang="sl" lang="sl" data-language-link="sl">Slovenščina</a><a href="/ar/" hreflang="ar" lang="ar" data-language-link="ar">العربية</a></nav>
+  </footer>
+  <script src="/additional-locales.js?v=20261220-4"></script>
+  <script src="/site.js?v=20261220-5"></script>
+
+
+</body></html>
