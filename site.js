@@ -1403,6 +1403,10 @@ const guideLanguages = ["zh-Hant", "zh-Hans", "en", "ja", "ko", "de", "es", "es-
 // same screens shot with the app in that language). The files named in the fragments are the English ones; for these
 // languages the page asks for the local file first and falls back to the English one when it is missing or fails.
 const guideLocalMedia = new Set(["ja"]);
+// Languages that have only a few pictures of their own (2026-12-20, manual for 1.10.1): just these files are asked for in
+// guide/img/<lang>/; every other picture is the English one. build_site.py checks that each listed file exists.
+const guideLocalFiles = Object.fromEntries(["zh-Hant", "zh-Hans", "ko", "de", "es", "es-MX", "fr", "sl", "ar"]
+  .map((language) => [language, new Set(["plans-calculator.jpg", "plans-combine.jpg"])]));
 // Files a language folder does not have (known gaps): the English file is used without asking for the local one first.
 // 2026-11-12: the full list (it had one name, so every reader's browser asked for 35 missing Japanese pictures first);
 // build_site.py compares it with the folder on every build and prints the list to use when they differ.
@@ -1507,6 +1511,8 @@ function guideHeadingText(heading) {
 // their address in data-src; clips keep address and poster in data-*; both are filled in by guideMedia().
 function guideLocalPath(path, language) {
   // guide/img/NAME.jpg -> guide/img/<lang>/NAME.jpg (not the illustration parts in guide/img/src/), guide/vid/NAME.mp4 likewise
+  const own = guideLocalFiles[language];
+  if (own && own.has(path.slice(path.lastIndexOf("/") + 1))) return path.replace(/^(\/?guide\/(?:img|vid)\/)([^/]+)$/, `$1${language}/$2`);
   if (!guideLocalMedia.has(language)) return path;
   const gaps = guideLocalGaps[language];
   if (gaps && gaps.has(path.slice(path.lastIndexOf("/") + 1))) return path;
