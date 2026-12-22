@@ -64,7 +64,7 @@
 
 <section class="chapter" id="tour">
   <h2><span class="num">2</span>タブと基本動作</h2>
-  <p class="lead">画面の下部には、左から LiveView Mix、ライブ、デバイス、ツール、設定の 5 つのタブがあります。この章では、各タブの用途、アプリの起動時と使用中の動作、iPhone Duo のディスプレイの使い方を説明します。</p>
+  <p class="lead">アプリには、左から LiveView Mix、ライブ、デバイス、ツール、設定の 5 つのタブがあります。この章では、各タブの用途、アプリの起動時と使用中の動作、iPhone Duo のディスプレイの使い方を説明します。</p>
 
   <h3 id="tour-tabs">5 つのタブの一覧</h3>
   <div class="table-wrap"><table>
@@ -78,6 +78,7 @@
     </tbody>
   </table></div>
   <figure class="land"><img src="guide/img/tour-tabbar.jpg" alt="画面下部のタブバー。左から LiveView Mix、ライブ、デバイス、ツール、設定の 5 つのタブが並び、ライブタブが選択されている" loading="lazy" decoding="async" width="900" height="194"><figcaption>5 つのタブが並ぶタブバー</figcaption></figure>
+  <p>iPad では、タブバーは画面の上部にあります。ウインドウの幅が狭い場合、文字を大きくしている場合、名前の長い言語を使っている場合などに 5 つのタブの名前が収まらないときは、最後のタブが<span class="ui">その他</span>になり、その中に<span class="ui">ツール</span>と<span class="ui">設定</span>が入ります。文字が特に大きいときは<span class="ui">デバイス</span>も入ります。そのほかの動作は変わりません。このマニュアルでこれらのタブをタップすると書かれている場合は、先に<span class="ui">その他</span>をタップします。</p>
   <p><span class="ui">設定</span>タブの終わり近くにある<span class="ui">マニュアル</span>の行は、Cam Hub の Web サイトでこのマニュアルを開きます。最後の行の<span class="ui">開発チームに問い合わせる</span>は、開発チームへのメールを作成します。詳しくは<a class="xref" href="#settings-contact">「開発チームへの問い合わせ」</a>を参照してください。Cam Hub は iPhone と iPad のほかに、Apple TV でも動作します。詳しくは<a class="xref" href="#appletv">第14章「Apple TV」</a>を参照してください。また、Apple Watch アプリを使うと、LiveView Mix のコントロールパネルのボタンのリクエストを手首から送信できます。詳しくは<a class="xref" href="#webhook-watch">「Apple Watch のボタン」</a>を参照してください。</p>
 
   <h3 id="tour-launch">起動時に開く画面</h3>
@@ -970,7 +971,7 @@
     <li class="step">
       <p><span class="ui">有効にする</span>をタップします。</p>
       <p class="check"><b class="check-label">確認：</b>プランに空きがあれば、サムネイルにライブ映像が表示され、手順はここで終わりです。上限に達している場合は、プランのページがメッセージ付きで開き、カメラは無効のままです。単体カメラの場合、メッセージは無料プランでは<span class="ui">無料プランで有効にできるカメラの上限（2 台）に達しました。</span>、プランの利用中はそのプランのカメラ上限を含む<span class="ui">現在のプランで有効にできるカメラの上限（8 台）に達しました。</span>です。買い切りでは<span class="ui">レコーダーに接続したカメラも含め、上限の6台に達しました。「表示するカメラを選択」でカメラを1台オフにしてから、別のカメラをオンにしてください。</span>です。プランの対象外のレコーダーのカメラでは<span class="ui">NVR プランに登録すると、このレコーダーを Cam Hub で使用できます。</span>です。</p>
-      <figure class="phone"><img src="guide/img/devices-plan-reason.jpg" alt="プランの対象外のレコーダーのカメラから開いたプランのページ：上部に鍵のアイコンと理由のバナー、その下にプランを選ぶ見出し" loading="lazy" decoding="async" width="900" height="1589"><figcaption>上部に理由が表示されたプランのページ</figcaption></figure>
+      <figure class="phone"><img src="guide/img/devices-plan-reason.jpg" alt="プランの対象外のレコーダーのカメラから開いたプランのページ：上部に王冠のアイコンと理由のバナー、その下にプランを選ぶ見出し" loading="lazy" decoding="async" width="900" height="1589"><figcaption>上部に理由が表示されたプランのページ</figcaption></figure>
     </li>
     <li class="step">
       <p><span class="ui">完了</span>をタップしてプランのページを閉じます。</p>
@@ -1019,7 +1020,7 @@
   <p>デバイスを追加していない場合、ページには<span class="ui">デバイスがありません</span>、<span class="ui">先にデバイスを追加し、ここでそのカメラを選んでください。</span>、<span class="ui">デバイスを追加</span>ボタンが表示されます。</p>
 
   <h3 id="devices-fullwall">デバイスのフルスクリーンウォール</h3>
-  <p>フルスクリーンウォールは、1 台のデバイスの有効なすべてのカメラを、画面いっぱいに表示します。デバイスのページと<span class="ui">ライブ</span>タブから開けます（<a class="xref" href="#live-wall">「フルスクリーンウォール」</a>を参照）。表示は iPhone の持ち方に合わせて変わります。縦向きでは、サムネイルは 16:9 の形のまま、1 行に 1 つまたは 2 つずつ積み重ねて表示されます（後述の<span class="ui">レイアウト</span>ボタンを参照）。横向きでは、2 行で画面の高さを埋めます。有効なカメラが 1 台だけのデバイスでは、そのカメラが画面全体に表示されます。</p>
+  <p>フルスクリーンウォールは、1 台のデバイスの有効なすべてのカメラを、画面いっぱいに表示します。デバイスのページと<span class="ui">ライブ</span>タブから開けます（<a class="xref" href="#live-wall">「フルスクリーンウォール」</a>を参照）。表示は iPhone の持ち方に合わせて変わります。縦向きでは、サムネイルは 16:9 の形のまま、1 行に 1 つまたは 2 つずつ積み重ねて表示されます（後述の<span class="ui">レイアウト</span>ボタンを参照）。横向きでは、タイルが画面の高さを埋めます。有効なカメラが 1 台だけのデバイスでは、そのカメラが画面全体に表示されます。</p>
   <ol class="steps">
     <li class="step">
       <p>デバイスのページの右上にある<span class="ui">フルスクリーンウォール</span>ボタン（3 つのボタンの 2 番目）をタップします。</p>
@@ -1203,7 +1204,7 @@
   <ol class="steps">
     <li class="step">
       <p>ライブタブの右上にある<span class="ui">フルスクリーンウォール</span>ボタン（斜めの矢印）をタップします。</p>
-      <p class="check"><b class="check-label">確認：</b>ウォールが画面を覆います。上部の左に閉じるボタン、右に画質、レイアウト、黒帯のボタンが表示されます。ボタンは白い縁取りの付いた円形またはカプセル形で、どのような映像の上でも見えるようになっています。YouTube または Twitch の配信では、閉じるボタンとレイアウトボタンだけが表示されます。デバイスに有効なカメラがない場合は、<span class="ui">有効なカメラがありません</span>と表示されます。</p>
+      <p class="check"><b class="check-label">確認：</b>ウォールが画面を覆います。上部の左に閉じるボタン、右に画質、レイアウト、黒帯のボタンが表示されます。ボタンは白い縁取りの付いた円形またはカプセル形で、どのような映像の上でも見えるようになっています。YouTube または Twitch の配信では、閉じるボタンとレイアウトボタンだけが表示されます。デバイスに有効なカメラがない場合は、<span class="ui">有効なカメラがありません</span>と表示されます。ウォールはこのボタンの列の下から始まり、画面より短いときは中央に表示されます。</p>
       <figure class="phone"><img src="guide/img/fullwall-controls.jpg" alt="レコーダーのフルスクリーンウォール。左上に閉じるボタン、右上に SD ボタン、レイアウトボタン、黒帯ボタンがある" loading="lazy" decoding="async" width="900" height="1956"><figcaption>フルスクリーンウォールとそのボタン</figcaption></figure>
     </li>
   </ol>
@@ -1213,7 +1214,7 @@
     <thead><tr><th>画面</th><th>配置</th><th>カメラの移動</th></tr></thead>
     <tbody>
       <tr><td>縦向き</td><td>タイルは 16:9 の形を保ち、1 行に 2 つずつ積み重ねられます。<span class="ui">レイアウト</span>をタップすると、1 行に 1 つになります。</td><td>縦にスクロールします。ページもドットもありません。</td></tr>
-      <tr><td>横向き</td><td>行が画面の高さを埋めるように、タイルが引き伸ばされます。1 行に 2 つのタイルがある iPhone では、1 ページに 4 台のカメラが入ります。1 行に 1 つの場合は、1 台です。</td><td>ページ間を横にスワイプします。ページが複数ある場合は、下部のドットで現在のページがわかります。</td></tr>
+      <tr><td>横向き</td><td>行が画面の高さを埋めるように、タイルが引き伸ばされます。ほとんどの iPhone では、1 行に 2 つのタイルがある場合、1 ページに 2 台のカメラが入ります。1 行に 1 つの場合は、1 台です。<span class="ui">デフォルト</span>では、映像の上下に黒帯が残ることがあります。</td><td>ページ間を横にスワイプします。ページが複数ある場合は、下部のドットで現在のページがわかります。</td></tr>
       <tr><td>有効なカメラが 1 台</td><td>カメラが画面全体に表示されます。</td><td>なし。</td></tr>
     </tbody>
   </table></div>
@@ -1222,7 +1223,7 @@
     <li class="step">
       <p>iPhone を横向きにします。前提条件：画面の向きのロックがオフで、デバイスの有効なカメラが 5 台以上あること。</p>
       <p class="check"><b class="check-label">確認：</b>タイルが画面の高さを埋め、ウォールがページに分かれます。画面下部のドットが、ページ数を示します。</p>
-      <figure class="land"><img src="guide/img/live-fullscreen-wall.jpg" alt="横向きのフルスクリーンウォール。4 つのライブ映像が画面を埋め、下部にページのドットがある" loading="lazy" decoding="async" width="1600" height="736"><figcaption>横向きのフルスクリーンウォール</figcaption></figure>
+      <figure class="land"><img src="guide/img/live-fullscreen-wall.jpg" alt="横向きのフルスクリーンウォール。2 つのライブ映像が左右に並び、下部にページのドットがある" loading="lazy" decoding="async" width="1600" height="736"><figcaption>横向きのフルスクリーンウォール</figcaption></figure>
     </li>
     <li class="step">
       <p>左にスワイプし、次に右にスワイプします。</p>
@@ -1267,7 +1268,7 @@
     <li class="step">
       <p><span class="ui">設定</span>タブをタップし、<span class="ui">オフラインのカメラを非表示</span>までスクロールします。この行は、<span class="ui">映像</span>の下の独立したセクションにあります。</p>
       <p class="check"><b class="check-label">確認：</b>スイッチはオフです。行の下に、<span class="ui">信号のないカメラはライブウォールに表示されません。デバイスのページには、グレー表示で引き続き表示されます。</span>と表示されます。</p>
-      <figure class="phone"><img src="guide/img/settings-2.jpg" alt="設定のページ。「黒帯」と「画面いっぱいに表示」の行、「オフラインのカメラを非表示」のスイッチ、その下に「起動時に開く」がある LiveView Mix のセクション" loading="lazy" decoding="async" width="900" height="1947"><figcaption>設定の「オフラインのカメラを非表示」のスイッチ</figcaption></figure>
+      <figure class="phone"><img src="guide/img/settings-2.jpg" alt="設定のページ。「黒帯」と「画面いっぱいに表示」の行、「オフラインのカメラを非表示」のスイッチ、その下に「起動時に開く」がある LiveView Mix のセクション" loading="lazy" decoding="async" width="900" height="1956"><figcaption>設定の「オフラインのカメラを非表示」のスイッチ</figcaption></figure>
     </li>
     <li class="step">
       <p><span class="ui">オフラインのカメラを非表示</span>をオンにします。</p>
@@ -1305,7 +1306,7 @@
     </li>
     <li class="step">
       <p>ライブ映像が表示されているカメラのサムネイルをタップします。</p>
-      <p class="check"><b class="check-label">確認：</b>単一カメラ表示が開きます。タイトルはカメラ名（カメラが 1 台だけのデバイスではデバイス名）で、映像の左上に緑のバッジ<span class="ui">ライブ</span>が表示されます。映像は<span class="path"><span class="ui">設定</span> › <span class="ui">デフォルトの画質</span> › <span class="ui">1 台のカメラ</span></span>の画質（変更しなければ HD）で始まります。</p>
+      <p class="check"><b class="check-label">確認：</b>単一カメラ表示が開きます。タイトルはカメラ名（カメラが 1 台だけのデバイスではデバイス名）で、映像の右上に緑のバッジ<span class="ui">ライブ</span>が表示されます。映像は<span class="path"><span class="ui">設定</span> › <span class="ui">デフォルトの画質</span> › <span class="ui">1 台のカメラ</span></span>の画質（変更しなければ HD）で始まります。</p>
       <figure class="phone"><img src="guide/img/single-live.jpg" alt="ライブモードの 1 台表示。ライブのバッジとカメラ操作ボタンが付いた映像、その下に、スナップショット、赤い録画ボタン、SD と HD のスイッチがあるコントロールバー、カレンダーのボタン、日付、タイムライン、一覧がある録画パネル" loading="lazy" decoding="async" width="900" height="1956"><figcaption>ライブモードの 1 台表示</figcaption></figure>
     </li>
   </ol>
@@ -1316,7 +1317,7 @@
     <thead><tr><th>部分</th><th>内容</th></tr></thead>
     <tbody>
       <tr><td>ナビゲーションバー</td><td>戻るボタンとカメラ名。iPad と iPhone Duo の内側のディスプレイでは、右側に<span class="ui">新しいウインドウで開く</span>ボタンがあります。<a class="xref" href="#single-window">「カメラを独立したウインドウで開く」</a>を参照してください。ライブモードでは、対応するデバイスで右側にピクチャ・イン・ピクチャのボタンもあります。<a class="xref" href="#single-pip">「ピクチャ・イン・ピクチャ」</a>を参照してください。</td></tr>
-      <tr><td>映像（縦向き、16:9）</td><td>左上のバッジがモードを示します：<span class="ui">ライブ</span>（緑）または再生時刻付きの<span class="ui">再生 15:00:03</span>（赤）。右下の丸いボタンは、ライブモードでは PTZ のカメラ操作です。<a class="xref" href="#single-ptz">「PTZ 操作：カメラを動かす」</a>を参照してください。録画の再生中は速度ボタンになります。<a class="xref" href="#playback-speed">「再生速度」</a>を参照してください。動きや人物を報告するカメラでは、ライブ映像の上にバッジが表示されます。<a class="xref" href="#single-detections">「カメラが検知した動きと人物」</a>を参照してください。</td></tr>
+      <tr><td>映像（縦向き、16:9）</td><td>右上のバッジがモードを示します：<span class="ui">ライブ</span>（緑）または再生時刻付きの<span class="ui">再生 15:00:03</span>（赤）。右下の丸いボタンは、ライブモードでは PTZ のカメラ操作です。<a class="xref" href="#single-ptz">「PTZ 操作：カメラを動かす」</a>を参照してください。録画の再生中は速度ボタンになります。<a class="xref" href="#playback-speed">「再生速度」</a>を参照してください。動きや人物を報告するカメラでは、ライブ映像の上にバッジが表示されます。<a class="xref" href="#single-detections">「カメラが検知した動きと人物」</a>を参照してください。</td></tr>
       <tr><td>映像の下の線</td><td>短いグレーのハンドルです。上にドラッグすると映像が小さくなり、録画の表示領域が広がります。下にドラッグすると、映像が全幅まで再び大きくなります。高さは表示を開いている間保持されます。トラックパッドやマウス、VoiceOver での上下スワイプでも操作できます。</td></tr>
       <tr><td>コントロールバー</td><td>左に<span class="ui">スナップショット</span>、続いて赤い録画ボタンがあり、その隣に、カメラが音声を送信している場合はスピーカーボタン、トークに対応したカメラではトークボタンがあります。右には、ライブモードでは SD と HD のスイッチ、再生中は<span class="ui">ライブに戻る</span>があります。スピーカーボタンやトークボタンがバーにある場合や、表記の長い言語などでバーの幅が足りない場合、<span class="ui">スナップショット</span>はカメラの記号だけで表示されます。詳しくは<a class="xref" href="#single-controls">「スナップショット、音声、画質」</a>、<a class="xref" href="#single-clip">「クリップの録画」</a>、<a class="xref" href="#single-talk">「双方向のトーク」</a>を参照してください。</td></tr>
       <tr><td>録画パネル</td><td><span class="ui">録画</span>の見出しの下に、日付、タイムライン、録画の一覧があり、対応するデバイスでは録画カレンダーのボタンもあります。このパネルは、再生に対応したデバイスにのみ表示されます。それ以外のデバイスでは、画面は映像とコントロールバーだけで構成されます。詳しくは<a class="xref" href="#playback">第7章「録画の再生と再生速度」</a>を参照してください。</td></tr>
@@ -1338,8 +1339,8 @@
   <ol class="steps">
     <li class="step">
       <p>映像の上で、2 本の指を広げます。</p>
-      <p class="check"><b class="check-label">確認：</b>映像が拡大されます。左上のバッジは、位置が変わりません。</p>
-      <figure class="phone"><img src="guide/img/single-zoom.jpg" alt="映像を拡大した状態の 1 台表示。フェンスと犬の一部だけが見え、左上にライブのバッジが残っている" loading="lazy" decoding="async" width="900" height="1956"><figcaption>拡大した映像</figcaption></figure>
+      <p class="check"><b class="check-label">確認：</b>映像が拡大されます。右上のバッジは、位置が変わりません。</p>
+      <figure class="phone"><img src="guide/img/single-zoom.jpg" alt="映像を拡大した状態の 1 台表示。フェンスと犬の一部だけが見え、右上にライブのバッジが残っている" loading="lazy" decoding="async" width="900" height="1956"><figcaption>拡大した映像</figcaption></figure>
     </li>
     <li class="step">
       <p>映像の上で、1 本の指をドラッグします。</p>
@@ -1424,12 +1425,12 @@
     <li class="step">
       <p><span class="ui">スナップショット</span>の隣にある赤い録画ボタン（<span class="ui">クリップを録画</span>）をタップします。</p>
       <p class="check"><b class="check-label">確認：</b>ボタンが赤い停止ボタン（<span class="ui">録画を停止</span>）に変わり、映像の上部に、赤い点と録画した時間（例：<span class="ui" data-ui="value">0:08</span>）を示すバッジが表示されます。クリップはカメラから届く次の完全なフレームから始まるため、タップしてから 1〜2 秒後に始まることがあります。</p>
-      <figure class="phone"><img src="guide/img/single-clip-recording.jpg" alt="録画の再生中にクリップを録画している 1 台表示。左上に「再生 15:00:11」のバッジ、映像の上部に赤い点と「0:08」のバッジ、スナップショットの隣に赤い停止ボタンがある" loading="lazy" decoding="async" width="900" height="1947"><figcaption>再生中のクリップの録画</figcaption></figure>
+      <figure class="phone"><img src="guide/img/single-clip-recording.jpg" alt="録画の再生中にクリップを録画している 1 台表示。右上に「再生 15:00:12」のバッジ、映像の上部に赤い点と「0:08」のバッジ、スナップショットの隣に赤い停止ボタンがある" loading="lazy" decoding="async" width="900" height="1956"><figcaption>再生中のクリップの録画</figcaption></figure>
     </li>
     <li class="step">
       <p>停止ボタンをタップします。</p>
       <p class="check"><b class="check-label">確認：</b><span class="ui">クリップ</span>のシートが下から表示されます。シートではクリップが再生され、その名前、長さ、<span class="ui">共有</span>ボタンが表示されます。</p>
-      <figure class="phone"><img src="guide/img/single-clip-sheet.jpg" alt="1 台表示の上に重なった「クリップ」シート。プレーヤーで再生されるクリップ、その下にカメラの名前と日時からなる名前、長さ「0:18」、共有ボタンがあり、右上に完了がある" loading="lazy" decoding="async" width="900" height="1947"><figcaption>クリップのシート</figcaption></figure>
+      <figure class="phone"><img src="guide/img/single-clip-sheet.jpg" alt="1 台表示の上に重なった「クリップ」シート。プレーヤーで再生されるクリップ、その下にカメラの名前と日時からなる名前、長さ「0:10」、共有ボタンがあり、右上に完了がある" loading="lazy" decoding="async" width="900" height="1956"><figcaption>クリップのシート</figcaption></figure>
     </li>
     <li class="step">
       <p><span class="ui">共有</span>をタップします。</p>
@@ -1452,7 +1453,7 @@
     <li>クリップは、シートを閉じた後も iPhone または iPad に残ります。新しいクリップを開始すると、1 日以上前に作成したクリップが削除されます。送信または保存したクリップには影響しません。ストレージの空き容量が少なくなったときに、システムが削除することもあります。<span class="ui">すべてのデータを削除</span>を使うと、すぐに削除されます。</li>
     <li>映像がまだ表示されていなかったなど、何も録画できなかった場合は、<span class="ui">何も録画されませんでした。映像が表示されてから、もう一度お試しください。</span>のメッセージが表示されます。カメラがクリップに保存できない形式で映像を送信している場合のメッセージは、<span class="ui">このカメラの映像はクリップとして保存できません。</span>です。クリップを書き込めない場合のメッセージは、<span class="ui">クリップを保存できませんでした。この端末の空き容量を確認して、もう一度お試しください。</span>です。</li>
   </ul>
-  <figure class="land"><img src="guide/img/single-clip-landscape.jpg" alt="再生中に横向きでクリップを録画している画面。上部に赤い点と「0:07」のバッジ、右上に赤い停止ボタン、下部に再生のバーがある" loading="lazy" decoding="async" width="1600" height="736"><figcaption>横向きでのクリップの録画</figcaption></figure>
+  <figure class="land"><img src="guide/img/single-clip-landscape.jpg" alt="再生中に横向きでクリップを録画している画面。上部中央に再生バッジ、右上に赤い停止ボタン、下部に再生のバーがある" loading="lazy" decoding="async" width="1600" height="736"><figcaption>横向きでのクリップの録画</figcaption></figure>
 
   <h3 id="single-talk">双方向のトーク</h3>
   <p>スピーカーを備えた単体カメラでは、カメラを通して話せます。トークはトランシーバーのように使います。ボタンを押し続けている間に話し、離すと聞く側に戻ります。Cam Hub は、画面を開いたときにカメラにトーク用のチャンネルを問い合わせます。カメラがトーク用のチャンネルを報告すると、コントロールバーの録画ボタンとスピーカーボタンに続いて、トークボタン（マイクの記号）が表示されます。</p>
@@ -1498,11 +1499,11 @@
     <li class="step">
       <p>iPhone を横向きにします。</p>
       <p class="check"><b class="check-label">確認：</b>映像が画面全体に表示されます。ナビゲーションバー、タブバー、ステータスバー、コントロールバー、録画パネルは非表示になります。戻るボタンと右上のボタンは、約 5 秒間表示された後、フェードアウトします。バッジと、カメラを動かせる場合の右下のカメラ操作ボタンは、表示されたままです。後で iPhone をもう一度横向きにしたときは、映像をタップするまで、戻るボタンと右上のボタンは非表示のままです。</p>
-      <figure class="land"><img src="guide/img/single-landscape-live.jpg" alt="横向きの 1 台表示。映像が画面全体に表示され、左上に戻るボタンとライブのバッジ、右下にカメラ操作ボタンがある" loading="lazy" decoding="async" width="1600" height="736"><figcaption>横向きの 1 台表示</figcaption></figure>
+      <figure class="land"><img src="guide/img/single-landscape-live.jpg" alt="横向きの 1 台表示。映像が画面全体に表示され、左上に戻るボタン、上部中央にライブのバッジ、右下にカメラ操作ボタンがある" loading="lazy" decoding="async" width="1600" height="736"><figcaption>横向きの 1 台表示</figcaption></figure>
     </li>
     <li class="step">
       <p>映像を 1 回タップします。</p>
-      <p class="check"><b class="check-label">確認：</b>左上のバッジの隣に、戻るボタンが表示されます。右上には、赤い録画ボタンのほか、カメラが音声を送信している場合はスピーカーボタンが、トークに対応したカメラではトークボタンが表示されます。カメラを動かせる場合は、右下にカメラ操作ボタンが表示されます。戻るボタンと右上のボタンは、約 5 秒後にもう一度フェードアウトします。映像をもう一度タップすると、再び表示されます。クリップの録画中やトークボタンを押している間は、右上のボタンは表示されたままです。</p>
+      <p class="check"><b class="check-label">確認：</b>左上に戻るボタンが表示されます。バッジは上部中央にあります。右上には、赤い録画ボタンのほか、カメラが音声を送信している場合はスピーカーボタンが、トークに対応したカメラではトークボタンが表示されます。カメラを動かせる場合は、右下にカメラ操作ボタンが表示されます。戻るボタンと右上のボタンは、約 5 秒後にもう一度フェードアウトします。映像をもう一度タップすると、再び表示されます。クリップの録画中やトークボタンを押している間は、右上のボタンは表示されたままです。</p>
     </li>
     <li class="step">
       <p>左上の戻るボタンをタップするか、iPhone を縦向きに戻します。</p>
@@ -1627,7 +1628,7 @@
   <ol class="steps">
     <li class="step">
       <p>1 台表示を開き、iPhone Duo を半分まで折り曲げます。</p>
-      <p class="check"><b class="check-label">確認：</b>映像が上半分いっぱいに表示されます。コントロールバー、録画パネル、PTZ パッドは、手が届きやすく折り目にかからない下半分にあります。ナビゲーションバー、タブバー、ステータスバーは非表示になります。横向きのときと同様に、映像の左上に戻るボタンとその隣のバッジが表示され、右上に録画ボタンと、カメラが対応している場合はトークボタンとスピーカーボタンが表示されます。ボタンは約 5 秒後にフェードアウトしますが、バッジは表示されたままです。映像をタップすると、再び表示されます。</p>
+      <p class="check"><b class="check-label">確認：</b>映像が上半分いっぱいに表示されます。コントロールバー、録画パネル、PTZ パッドは、手が届きやすく折り目にかからない下半分にあります。ナビゲーションバー、タブバー、ステータスバーは非表示になります。横向きのときと同様に、映像の左上に戻るボタン、上部中央にバッジが表示され、右上に録画ボタンと、カメラが対応している場合はトークボタンとスピーカーボタンが表示されます。ボタンは約 5 秒後にフェードアウトしますが、バッジは表示されたままです。映像をタップすると、再び表示されます。</p>
       <figure class="device tall"><img src="guide/img/duo-single-table.png" alt="半分に折り曲げて立てた iPhone Duo：上半分にカメラの映像、下半分にスナップショット、SD と HD、録画とタイムライン" loading="lazy" decoding="async" width="690" height="852"><figcaption>半分に折り曲げて立てた状態：映像は折り目の上、操作部は下</figcaption></figure>
     </li>
     <li class="step">
@@ -1740,7 +1741,7 @@
     </tbody>
   </table></div>
   <div class="shots pair">
-    <figure class="phone"><img src="guide/img/single-reconnecting.jpg" alt="ストリームの再接続中の 1 台表示。黒い映像領域に「再接続中…」のスピナー、左上にライブのバッジ、右下にカメラ操作ボタン、その下に、左端にスナップショットと赤い録画ボタン、右端に SD と HD のスイッチがあるコントロールバー、「このデバイスに接続できませんでした。」の行、空のタイムラインがある録画パネル" loading="lazy" decoding="async" width="900" height="1956"><figcaption>接続をやり直している間の映像</figcaption></figure>
+    <figure class="phone"><img src="guide/img/single-reconnecting.jpg" alt="ストリームの再接続中の 1 台表示。黒い映像領域に「再接続中…」のスピナー、右上にライブのバッジ、右下にカメラ操作ボタン、その下に、左端にスナップショットと赤い録画ボタン、右端に SD と HD のスイッチがあるコントロールバー、「このデバイスに接続できませんでした。」の行、空のタイムラインがある録画パネル" loading="lazy" decoding="async" width="900" height="1956"><figcaption>接続をやり直している間の映像</figcaption></figure>
     <figure class="phone"><img src="guide/img/single-failed.jpg" alt="暗い映像領域の上に失敗メッセージと再試行ボタンが表示された 1 台表示" loading="lazy" decoding="async" width="900" height="1956"><figcaption>失敗メッセージと再試行</figcaption></figure>
   </div>
   <ol class="steps">
@@ -1942,7 +1943,7 @@
 
   <h3 id="playback-playing">録画の再生中</h3>
   <ul>
-    <li><b>バッジ</b>：映像の左上の赤いバッジには、デバイスの時計での再生時刻が表示され、映像とともに時刻が進みます。カメラが映像に時刻を焼き付けている場合は、その時刻と一致します。再生時刻が選んだ日の前日にある場合は、時刻の前に日付が付きます。</li>
+    <li><b>バッジ</b>：映像の右上の赤いバッジには、デバイスの時計での再生時刻が表示され、映像とともに時刻が進みます。カメラが映像に時刻を焼き付けている場合は、その時刻と一致します。再生時刻が選んだ日の前日にある場合は、時刻の前に日付が付きます。</li>
     <li><b>連続再生</b>：録画ファイルが終わると、再生は次の録画に自動的に続くので、ファイルごとに止まることなく、夕方の映像などを見られます。デバイスがまだ書き込み中の可能性があるため、Cam Hub は先に新しい録画を探します。</li>
     <li><b>音声</b>：スピーカーボタンは、通常の速度でのみ動作します。詳しくは<a class="xref" href="#single-controls">「スナップショット、音声、画質」</a>を参照してください。</li>
     <li><b>スナップショット</b>：デバイスの現在のライブ映像を撮影します。録画のフレームではありません。</li>
@@ -2015,7 +2016,7 @@
     <li class="step">
       <p>録画を開始し、iPhone を横向きにします。</p>
       <p class="check"><b class="check-label">確認：</b>映像が画面全体に表示されます。映像の下端に重なるバーに、<span class="ui">再生 15:00:03</span>のバッジ、速度ボタン、<span class="ui">ライブに戻る</span>、タイムラインが表示されます。</p>
-      <figure class="land"><img src="guide/img/playback-landscape.jpg" alt="横向きでの再生。黒い画面の中央に映像、上部に戻るボタンとその横の再生バッジ、赤い録画ボタン、下端に再生バッジ、速度ボタン、「ライブに戻る」、タイムラインがあるバーが表示されている" loading="lazy" decoding="async" width="1600" height="736"><figcaption>横向きでの再生</figcaption></figure>
+      <figure class="land"><img src="guide/img/playback-landscape.jpg" alt="横向きでの再生。黒い画面の中央に映像、上部に戻るボタン、中央の再生バッジ、赤い録画ボタン、下端に再生バッジ、速度ボタン、「ライブに戻る」、タイムラインがあるバーが表示されている" loading="lazy" decoding="async" width="1600" height="736"><figcaption>横向きでの再生</figcaption></figure>
     </li>
     <li class="step">
       <p>バーのタイムラインをドラッグし、目的の時刻で指を離します。</p>
@@ -2923,7 +2924,7 @@
   </ul>
   <p>行をタップすると、そのウォールのカメラの選択、フルスクリーンのレイアウト、透かし、ページ送りが 1 つにまとまったページが開きます。オプションは、上の各節で説明したとおりに動作します。左上の<span class="ui">キャンセル</span>で、ページに入ってから変更した内容がすべて元に戻り、右上の<span class="ui">完了</span>で変更が保持されます。</p>
   <p><span class="ui">LiveView Mix</span>セクションの下には、<span class="ui">縦向きページ</span>スイッチの独立したセクションがあります（<a class="xref" href="#lvm-pages">「縦向きページ」</a>を参照）。iPhone Duo では、<span class="ui">2 つのキャンバス</span>スイッチにも独立したセクションがあります（<a class="xref" href="#lvm-canvases">「iPhone Duo の 2 つのキャンバス」</a>を参照）。どちらもデフォルトではオフです。</p>
-  <figure class="phone"><img src="guide/img/settings-2.jpg" alt="設定タブ。LiveView Mix セクションの行の末尾にカメラの数が表示され、その下の「起動時に開く」メニューが「前回の画面」になっており、「縦向きページ」スイッチがある" loading="lazy" decoding="async" width="900" height="1947"><figcaption>設定タブの LiveView Mix セクション</figcaption></figure>
+  <figure class="phone"><img src="guide/img/settings-2.jpg" alt="設定タブ。LiveView Mix セクションの行の末尾にカメラの数が表示され、その下の「起動時に開く」メニューが「前回の画面」になっており、「縦向きページ」スイッチがある" loading="lazy" decoding="async" width="900" height="1956"><figcaption>設定タブの LiveView Mix セクション</figcaption></figure>
   <h4>起動時に開く</h4>
   <p><span class="ui">起動時に開く</span>は、アプリの起動時に表示する画面を決めます。</p>
   <ul>
@@ -3766,7 +3767,7 @@ Content-Type: application/json
     <li class="step">
       <p><span class="ui">設定</span>タブをタップし、<span class="ui">リセット</span>セクションの<span class="ui">iCloud バックアップを削除</span>をタップします。</p>
       <p class="check"><b class="check-label">確認：</b><span class="ui">iCloud バックアップを削除しますか？</span>のダイアログが表示され、Apple TV のコピーを含む、暗号化されたすべてのバックアップが iCloud から完全に削除されることが説明されます。バックアップがない間は、この行は使用できません。</p>
-      <figure class="phone"><img src="guide/img/settings-3.jpg" alt="設定のページ。「カメラを共有」「言語」「リセット」のセクションがあり、「リセット」に「設定をデフォルトに戻す」「すべてのデータを削除」「iCloud バックアップを削除」の行がある" loading="lazy" decoding="async" width="900" height="1947"><figcaption>設定ページの「リセット」セクション</figcaption></figure>
+      <figure class="phone"><img src="guide/img/settings-3.jpg" alt="設定のページ。「カメラを共有」「言語」「リセット」のセクションがあり、「リセット」に「設定をデフォルトに戻す」「すべてのデータを削除」「iCloud バックアップを削除」の行がある" loading="lazy" decoding="async" width="900" height="1956"><figcaption>設定ページの「リセット」セクション</figcaption></figure>
     </li>
     <li class="step">
       <p>ダイアログの<span class="ui">iCloud バックアップを削除</span>をタップします。</p>
@@ -3975,7 +3976,7 @@ Content-Type: application/json
     <li><b>機能</b>：オフにしたカメラはストリーミングせず、どこにも数えられません。いつでも再びオンにできます。このページのスイッチは、デバイスページでタイルを長押しして表示される<span class="ui">有効にする</span>と<span class="ui">無効にする</span>と同じ働きをします。<a class="xref" href="#devices-menu">「カメラのオプション（長押し）」</a>を参照してください。YouTube と Twitch のストリームも表示されますが、そのスイッチはプランに数えられません。</li>
     <li><b>ご利用のプラン</b>：<span class="ui">現在のプラン</span>セクションに現在の上限が表示されます。<span class="ui">カメラ</span>（例：<span class="ui">8 台のカメラ</span>、買い切りでは<span class="ui">カメラ合計6台（レコーダーに接続したカメラを含む）</span>）と<span class="ui">レコーダー</span>（例：<span class="ui">レコーダー 4 台</span>、カメラプランと買い切りでは<span class="ui">レコーダー2台に接続したカメラは合計6台まで</span>）、または<span class="ui">無制限</span>。</li>
     <li><b>上限に達したとき</b>は、カメラをオンにできません。スイッチはオフのままで、プランのページが開き、上部に理由が表示されます。例：<span class="ui">無料プランで有効にできるカメラの上限（2 台）に達しました。</span>、<span class="ui">現在のプランで有効にできるカメラの上限（8 台）に達しました。</span>、<span class="ui">無料プランでは、表示するカメラはすべて 1 台のレコーダーに接続されている必要があります。</span>、<span class="ui">レコーダーに接続したカメラの台数が上限の6台に達しました。「表示するカメラを選択」でカメラを1台オフにしてから、別のカメラをオンにしてください。</span>、<span class="ui">NVR プランに登録すると、このレコーダーを Cam Hub で使用できます。</span> カメラをオフにすることはいつでもできます。
-      <figure class="phone"><img src="guide/img/devices-plan-reason.jpg" alt="プランの対象外のカメラから開いたプランのページ：上部に鍵マークと理由を示すバナー、その下に見出し「プランを選択」" loading="lazy" decoding="async" width="900" height="1589"><figcaption>プランのページ上部の理由</figcaption></figure>
+      <figure class="phone"><img src="guide/img/devices-plan-reason.jpg" alt="プランの対象外のカメラから開いたプランのページ：上部に王冠マークと理由を示すバナー、その下に見出し「プランを選択」" loading="lazy" decoding="async" width="900" height="1589"><figcaption>プランのページ上部の理由</figcaption></figure>
     </li>
     <li><b>表示される条件</b>：プランの 2 つの上限のうち少なくとも 1 つが適用されている間だけです。両方のサブスクリプションのグループが無制限の場合は、すべてのカメラがオンになり、この行は非表示になります。デバイスがない場合、ページには<span class="ui">デバイスがありません</span>、<span class="ui">先にデバイスを追加し、ここでそのカメラを選んでください。</span>、<span class="ui">デバイスを追加</span>ボタンが表示されます。</li>
     <li><b>Apple TV</b> では、<span class="ui">設定</span>の同じ名前の行から同じタイトルのページが開き、<span class="ui">現在のプラン</span>セクションと、デバイスごとにまとめられたカメラごとのスイッチがあります。プランで許可されないスイッチはオフのままで、同じ理由のアラートが表示されます。<span class="ui">OK</span>で閉じ、プランのページは開きません。デバイスがない場合は<span class="ui">デバイスがありません</span>が表示され、<span class="ui">デバイスを追加</span>ボタンはありません。<a class="xref" href="#appletv-settings">「設定タブ」</a>を参照してください。</li>
@@ -4391,7 +4392,7 @@ Content-Type: application/json
     <li class="step">
       <p><span class="ui">映像</span>セクションで、<span class="ui">黒帯</span>をタップします。</p>
       <p class="check"><b class="check-label">確認：</b>メニューに、<span class="ui">デフォルト</span>、<span class="ui">拡大して埋める</span>、<span class="ui">引き伸ばして埋める</span>が表示されます。現在の選択にマークが付いています。</p>
-      <figure class="phone"><img src="guide/img/settings-2.jpg" alt="設定のページ。説明の付いた「黒帯」と「画面いっぱいに表示」の行、「オフラインのカメラを非表示」のスイッチ、その下に LiveView Mix のセクションがある" loading="lazy" decoding="async" width="900" height="1947"><figcaption>「映像」セクションの行</figcaption></figure>
+      <figure class="phone"><img src="guide/img/settings-2.jpg" alt="設定のページ。説明の付いた「黒帯」と「画面いっぱいに表示」の行、「オフラインのカメラを非表示」のスイッチ、その下に LiveView Mix のセクションがある" loading="lazy" decoding="async" width="900" height="1956"><figcaption>「映像」セクションの行</figcaption></figure>
     </li>
     <li class="step">
       <p><span class="ui">拡大して埋める</span>をタップします。</p>
@@ -4449,7 +4450,7 @@ Content-Type: application/json
     <li class="step">
       <p><span class="ui">LiveView Mix</span>セクションの下で、<span class="ui">縦向きページ</span>のスイッチをタップします。</p>
       <p class="check"><b class="check-label">確認：</b>スイッチがオンになります。<span class="ui">LiveView Mix</span>セクションに、<span class="ui">横向きページ</span>と<span class="ui">縦向きページ</span>の行が表示されます。2 つ目の行には、カメラやタイルを配置するまで<span class="ui">未設定</span>と表示されます。縦向きページをオフにするには、もう一度スイッチをタップします。その内容は保持されます。</p>
-      <figure class="phone"><img src="guide/img/settings-lvm-pages.jpg" alt="設定タブの LiveView Mix セクション。「横向きページ」、「縦向きページ」（未設定）、「起動時に開く」があり、その下で説明付きの「縦向きページ」スイッチがオンになっている" loading="lazy" decoding="async" width="900" height="1947"><figcaption>縦向きページをオンにした LiveView Mix セクション</figcaption></figure>
+      <figure class="phone"><img src="guide/img/settings-lvm-pages.jpg" alt="設定タブの LiveView Mix セクション。「横向きページ」、「縦向きページ」（未設定）、「起動時に開く」があり、その下で説明付きの「縦向きページ」スイッチがオンになっている" loading="lazy" decoding="async" width="900" height="1956"><figcaption>縦向きページをオンにした LiveView Mix セクション</figcaption></figure>
     </li>
   </ol>
 
@@ -4562,7 +4563,7 @@ Content-Type: application/json
     <li class="step">
       <p><span class="ui">法的情報</span>セクションで、<span class="ui">利用規約</span>または<span class="ui">プライバシーポリシー</span>をタップします。</p>
       <p class="check"><b class="check-label">確認：</b>ブラウザで <code>https://cam-hub.almx.cc/terms.html</code> または <code>https://cam-hub.almx.cc/privacy.html</code> のページが開きます。Cam Hub に戻るには、端末の App スイッチャーを使います。</p>
-      <figure class="phone"><img src="guide/img/settings-legal-about.jpg" alt="設定ページの下部。「利用規約」「プライバシーポリシー」の行がある「法的情報」セクションと、「バージョン」の行がある「情報」セクション" loading="lazy" decoding="async" width="900" height="1947"><figcaption>「法的情報」セクションと「情報」セクション</figcaption></figure>
+      <figure class="phone"><img src="guide/img/settings-legal-about.jpg" alt="設定ページの下部。「利用規約」「プライバシーポリシー」の行がある「法的情報」セクションと、「バージョン」の行がある「情報」セクション" loading="lazy" decoding="async" width="900" height="1956"><figcaption>「法的情報」セクションと「情報」セクション</figcaption></figure>
     </li>
   </ol>
 
@@ -4701,7 +4702,7 @@ Content-Type: application/json
   <p>Apple TV アプリには、画面上部に<span class="ui">LiveView Mix</span>、<span class="ui">ライブ</span>、<span class="ui">デバイス</span>、<span class="ui">設定</span>の 4 つのタブがあります。<span class="ui">ライブ</span>タブには、1 台のデバイスの有効なカメラがウォールとして表示され、右上にデバイスの名前が表示されます。</p>
   <ul>
     <li><b>デバイスの選択</b>：デバイスが複数ある場合は、タイトルの下に、デバイスごとに 1 つのボタンが並びます。ボタンの記号は、レコーダーかカメラかを示します。ボタンを選択すると、そのデバイスのカメラが表示されます。選択したボタンはシアンで塗りつぶされ、この選択はアプリを再び開いたときも保持されます。デバイスが 1 台だけの場合、ボタンの列は表示されません。</li>
-    <li><b>ウォール</b>：カメラが 1 台の場合は領域いっぱいに、2 台から 4 台の場合は 1 行に 2 台ずつ、5 台以上の場合は 1 行に 3 台ずつ表示されます。画面に収まるのは 3 行で、選択を下に移動すると、続きの行が表示されます。各タイルの左下には、カメラの番号と名前が表示されます。</li>
+    <li><b>ウォール</b>：カメラが 1 台の場合は領域いっぱいに、2 台から 4 台の場合は 1 行に 2 台ずつ、5 台以上の場合は 1 行に 3 台ずつ表示されます。画面に収まるのは 3 行で、選択を下に移動すると、続きの行が表示されます。各タイルの右上には、カメラの番号と名前が表示されます。</li>
     <li><b>画質と黒帯</b>：ウォールは、<span class="ui">設定</span>タブの<span class="ui">複数のカメラ</span>と<span class="ui">黒帯</span>に従います。<a class="xref" href="#appletv-settings">「設定タブ」</a>を参照してください。このタブには、どちらについても専用のボタンはありません。</li>
     <li><b>カメラを開く</b>：選択をタイルに移動し、「選択」を押します。カメラが、<span class="ui">1 台のカメラ</span>の画質で 1 台表示で開きます。<a class="xref" href="#appletv-single">「1 台表示、再生、イベント」</a>を参照してください。選択中のタイルはシアンの枠で示されます。枠は、選択が約 5 秒間動かないと薄くなり、選択が再び動くと戻ります。オフライン、一時停止中、プランの対象外のタイルは選択できません。一時停止の設定と解除は、iPhone または iPad で行います。<a class="xref" href="#devices-menu">「カメラのオプション（長押し）」</a>を参照してください。</li>
     <li><b>信号のないカメラ</b>：<span class="ui">オフラインのカメラを非表示</span>がオンの間は、ウォールから除かれます。<a class="xref" href="#appletv-settings">「設定タブ」</a>を参照してください。</li>
@@ -4732,7 +4733,7 @@ Content-Type: application/json
       <p class="check"><b class="check-label">確認：</b>ウォールが閉じ、タブに再びプレビューが表示されます。</p>
     </li>
   </ol>
-  <p>コントロールパネルの各ボタンは、それぞれ個別に選択でき、プランの対象外のパネルは選択の対象になりません。<span class="ui">実行前に確認</span>がオンのボタンでは、先にダイアログが開きます。ダイアログのタイトルはパネルの名前（名前のないパネルでは<span class="ui">この操作を実行しますか？</span>）で、ボタンのラベル（または<span class="ui">実行</span>）と<span class="ui">キャンセル</span>があります。コントロールパネルが表示され、押せるのはフルスクリーンウォールだけで、プレビューには表示されません。また、Apple TV では編集できません。iPhone または iPad で設定した透かしは、タイルに表示されます。ウォールに、この Apple TV にないカメラしかない場合、ウォールには<span class="ui">これらのカメラはこの端末にありません</span>と表示されます。開いていたフルスクリーンウォールは、アプリの再起動後に再び表示されます。</p>
+  <p>コントロールパネルの各ボタンは、それぞれ個別に選択でき、プランの対象外のパネルは選択の対象になりません。<span class="ui">実行前に確認</span>がオンのボタンでは、先にダイアログが開きます。ダイアログのタイトルはパネルの名前（名前のないパネルでは<span class="ui">この操作を実行しますか？</span>）で、ボタンのラベル（または<span class="ui">実行</span>）と<span class="ui">キャンセル</span>があります。コントロールパネルが表示され、押せるのはフルスクリーンウォールだけで、プレビューには表示されません。また、Apple TV では編集できません。iPhone または iPad で設定した透かしは、タイルに表示されます。ウォールに、この Apple TV にないカメラしかない場合、ウォールには<span class="ui">これらのカメラはこの端末にありません</span>と表示されます。開いていたフルスクリーンウォールは、アプリの再起動後に再び表示されます。ウォールにプランの範囲を超えるカメラがある場合は、タイルの上に<span class="ui">現在のプランでは、カメラ2台のライブ映像を表示できます。ほかのカメラは静止画のみ表示されます。</span>などの 1 行が表示されます。この行を選択するとプランのページが開きます。</p>
   <h4>Apple TV でウォールを編集する</h4>
   <p><span class="path"><span class="ui">設定</span> › <span class="ui">LiveView Mix</span></span>のページでは、Apple TV 自体でウォールの横向きページを編集できます。この行には、ウォールのカメラの数、またはウォールが設定されていない間は<span class="ui">オフ</span>が表示されます。</p>
   <ol class="steps">
