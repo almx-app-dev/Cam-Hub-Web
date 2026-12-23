@@ -505,7 +505,7 @@
   <ol class="steps">
     <li class="step">
       <p>點選底部的<span class="ui">工具</span>分頁，再點選<span class="ui">掃描網路</span>。</p>
-      <p class="check"><b class="check-label">確認：</b><span class="ui">掃描網路</span>頁面開啟。<span class="ui">子網路</span>區塊的<span class="ui">本機</span>列顯示目前的網路位址與遮罩，例如 <code>192.168.1.10/24</code>。已選擇<span class="ui">子網路</span>，位址欄位與<span class="ui">範圍</span>已帶入目前所在的網段。</p>
+      <p class="check"><b class="check-label">確認：</b><span class="ui">掃描網路</span>頁面開啟。<span class="ui">子網路</span>區塊的<span class="ui">本機</span>列顯示目前的網路位址與遮罩，例如 <code>192.168.1.10/24</code>。已選擇<span class="ui">子網路</span>，位址欄位與<span class="ui">範圍</span>已帶入目前所在的網段。不會掃描行動網路與 VPN 網路。</p>
       <figure class="phone"><img src="guide/img/tools-scan.jpg" alt="掃描網路頁面：子網路區塊顯示本機位址、網段、範圍與掃描按鈕，其下為顯示尚未找到設備的「找到的設備」" loading="lazy" decoding="async" width="900" height="1956"><figcaption>掃描網路頁面（示意網段）</figcaption></figure>
     </li>
     <li class="step">
@@ -1020,7 +1020,7 @@
   <p>尚未加入任何設備時，此頁顯示<span class="ui">沒有設備</span>、<span class="ui">請先新增設備，再在這裡選擇它的攝影機。</span>與<span class="ui">新增設備</span>按鈕。</p>
 
   <h3 id="devices-fullwall">設備的全螢幕牆</h3>
-  <p>全螢幕牆以滿版方式顯示一台設備所有已啟用的攝影機。可從設備頁開啟，也可從<span class="ui">即時</span>分頁開啟（見<a class="xref" href="#live-wall">「全螢幕牆」</a>）。排列方式隨 iPhone 的握持方向調整：直向時，縮圖維持 16:9 的形狀，每列一個或兩個（見下方的<span class="ui">版面</span>按鈕）；橫向時，縮圖剛好填滿螢幕高度。只有一支已啟用攝影機的設備，會以該攝影機佈滿整個畫面。</p>
+  <p>全螢幕牆以滿版方式顯示一台設備所有已啟用的攝影機。可從設備頁開啟，也可從<span class="ui">即時</span>分頁開啟（見<a class="xref" href="#live-wall">「全螢幕牆」</a>）。排列方式隨 iPhone 的握持方向調整：直向時，縮圖維持 16:9 的形狀，每列一個或兩個（見下方的<span class="ui">版面</span>按鈕）；橫向時，兩列剛好填滿畫面高度。只有一支已啟用攝影機的設備，會以該攝影機佈滿整個畫面。iPhone 橫向握持時，這些按鈕改為在右側排成一欄：關閉按鈕在最上方，其他按鈕在下方；牆面在按鈕旁使用整個畫面高度。</p>
   <ol class="steps">
     <li class="step">
       <p>點選設備頁右上角三個按鈕中的第二個，<span class="ui">全螢幕牆</span>按鈕。</p>
@@ -1041,14 +1041,14 @@
       <p class="check"><b class="check-label">確認：</b>畫面回到牆面。</p>
     </li>
     <li class="step">
-      <p>點選<span class="ui">關閉</span>（牆面左上角的叉號）。</p>
+      <p>點選<span class="ui">關閉</span>（牆面上方的叉號）。</p>
       <p class="check"><b class="check-label">確認：</b>畫面回到設備頁，或回到<span class="ui">即時</span>分頁。</p>
     </li>
   </ol>
   <div class="table-wrap"><table>
-    <thead><tr><th>牆面頂部的按鈕</th><th>功能</th></tr></thead>
+    <thead><tr><th>牆面的按鈕</th><th>功能</th></tr></thead>
     <tbody>
-      <tr><td><span class="ui">關閉</span>（左上角）</td><td>關閉牆面。</td></tr>
+      <tr><td><span class="ui">關閉</span>（左上角；iPhone 橫向握持時在右側按鈕欄的最上方）</td><td>關閉牆面。</td></tr>
       <tr><td><span class="ui" data-ui="value">SD</span>或<span class="ui" data-ui="value">HD</span></td><td>一次切換牆面上所有攝影機的畫質（<span class="ui">將所有攝影機切換為 HD</span>或<span class="ui">將所有攝影機切換為 SD</span>）。按鈕上的文字為目前的畫質。牆面的起始畫質取自<span class="path"><span class="ui">設定</span> › <span class="ui">預設畫質</span> › <span class="ui">多支攝影機</span></span>。此切換不會儲存。</td></tr>
       <tr><td><span class="ui">版面</span></td><td>在每列一個與每列兩個縮圖之間切換。此選擇會儲存。</td></tr>
       <tr><td>黑邊按鈕</td><td>依序切換<span class="ui">預設</span>、<span class="ui">等比例放大</span>與<span class="ui">不等比例拉伸</span>，與設備頁相同。此切換不會儲存。</td></tr>
@@ -1204,7 +1204,7 @@
   <ol class="steps">
     <li class="step">
       <p>點選即時分頁右上角的<span class="ui">全螢幕牆</span>按鈕（斜向箭頭）。</p>
-      <p class="check"><b class="check-label">確認：</b>牆面佈滿畫面。頂部左側是關閉按鈕，右側是畫質、版面與黑邊的按鈕。這些按鈕為圓形或膠囊形並帶白色外框，在任何畫面上都清楚可見。YouTube 或 Twitch 直播只顯示關閉按鈕與版面按鈕。設備沒有已啟用的攝影機時，畫面顯示<span class="ui">沒有已啟用的攝影機</span>。牆面從這排按鈕下方開始；牆面比畫面短時會置中。</p>
+      <p class="check"><b class="check-label">確認：</b>牆面佈滿畫面。頂部左側是關閉按鈕，右側是畫質、版面與黑邊的按鈕。這些按鈕為圓形或膠囊形並帶白色外框，在任何畫面上都清楚可見。YouTube 或 Twitch 直播只顯示關閉按鈕與版面按鈕。設備沒有已啟用的攝影機時，畫面顯示<span class="ui">沒有已啟用的攝影機</span>。牆面從這排按鈕下方開始；牆面比畫面短時會置中。iPhone 橫向握持時，這些按鈕改為在右側排成一欄：關閉按鈕在最上方，其他按鈕在下方；牆面在按鈕旁使用整個畫面高度。</p>
       <figure class="phone"><img src="guide/img/fullwall-controls.jpg" alt="錄影主機的全螢幕牆：左上角為關閉按鈕，右上角依序為 SD 按鈕、版面按鈕與黑邊按鈕" loading="lazy" decoding="async" width="900" height="1956"><figcaption>全螢幕牆與其按鈕</figcaption></figure>
     </li>
   </ol>
@@ -1214,7 +1214,7 @@
     <thead><tr><th>螢幕</th><th>排列</th><th>瀏覽攝影機的方式</th></tr></thead>
     <tbody>
       <tr><td>直向握持</td><td>縮圖維持 16:9 的形狀，每列兩個；點選<span class="ui">版面</span>後改為每列一個。</td><td>垂直捲動。沒有分頁，也沒有圓點。</td></tr>
-      <tr><td>橫向握持</td><td>縮圖被拉伸，使各列剛好填滿螢幕的高度。在多數 iPhone 上，每列兩個時一頁有兩支攝影機，每列一個時一頁有一支攝影機。使用<span class="ui">預設</span>時，畫面上下可能留有黑邊。</td><td>左右滑動以切換頁面。超過一頁時，底部的圓點標示目前的頁數。</td></tr>
+      <tr><td>橫向握持</td><td>縮圖被拉伸，使各列剛好填滿螢幕的高度。在 iPhone 上，每列兩個時一頁有四支攝影機，每列一個時一頁有一支攝影機。</td><td>左右滑動以切換頁面。超過一頁時，底部的圓點標示目前的頁數。</td></tr>
       <tr><td>只有一支已啟用的攝影機</td><td>該攝影機佈滿整個畫面。</td><td>無。</td></tr>
     </tbody>
   </table></div>
@@ -1223,7 +1223,7 @@
     <li class="step">
       <p>將 iPhone 轉為橫向。前提：旋轉鎖定已關閉，且設備有超過四支已啟用的攝影機。</p>
       <p class="check"><b class="check-label">確認：</b>縮圖填滿螢幕的高度，牆面分成數頁。螢幕底部的圓點標示頁數。</p>
-      <figure class="land"><img src="guide/img/live-fullscreen-wall.jpg" alt="橫向握持的全螢幕牆：兩個即時畫面左右並排，底部有頁面圓點" loading="lazy" decoding="async" width="1600" height="736"><figcaption>橫向的全螢幕牆</figcaption></figure>
+      <figure class="land"><img src="guide/img/live-fullscreen-wall.jpg" alt="橫向握持的全螢幕牆：四個即時畫面排成兩列，右側一欄按鈕、關閉按鈕在最上方，底部有頁面圓點" loading="lazy" decoding="async" width="1600" height="736"><figcaption>橫向的全螢幕牆</figcaption></figure>
     </li>
     <li class="step">
       <p>先向左滑動，再向右滑動。</p>
@@ -1235,7 +1235,7 @@
   <div class="table-wrap"><table>
     <thead><tr><th>按鈕</th><th>功能</th><th>是否儲存</th></tr></thead>
     <tbody>
-      <tr><td><span class="ui">關閉</span>（左上角）</td><td>關閉牆面。</td><td>否。</td></tr>
+      <tr><td><span class="ui">關閉</span>（左上角；iPhone 橫向握持時在右側按鈕欄的最上方）</td><td>關閉牆面。</td><td>否。</td></tr>
       <tr><td><span class="ui" data-ui="value">SD</span>或<span class="ui" data-ui="value">HD</span></td><td>一次切換所有攝影機的畫質，見<a class="xref" href="#live-quality">「牆面上的 SD 與 HD」</a>。YouTube 或 Twitch 直播不顯示此按鈕。</td><td>否。牆面從<span class="ui">多支攝影機</span>的設定開始。</td></tr>
       <tr><td><span class="ui">版面</span></td><td>在每列兩個（起始值）與每列一個縮圖之間切換。按鈕上的符號顯示下一次點選所切換到的排列。</td><td>是。設備頁的全螢幕牆使用相同的選擇。</td></tr>
       <tr><td>黑邊按鈕</td><td>依序切換<span class="ui">預設</span>、<span class="ui">等比例放大</span>與<span class="ui">不等比例拉伸</span>。YouTube 或 Twitch 直播不顯示此按鈕。</td><td>否。牆面從設定中的<span class="ui">黑邊</span>開始。</td></tr>
@@ -1257,7 +1257,7 @@
       <p class="check"><b class="check-label">確認：</b>牆面上方開啟該攝影機的近看畫面，頂部有<span class="ui">返回</span>按鈕與攝影機名稱。放大、喇叭、鏡頭控制與錄影的說明見<a class="xref" href="#devices-fullwall">「設備的全螢幕牆」</a>。近看畫面開啟期間，牆面上的其他攝影機暫停。超出方案的攝影機的靜態畫面會開啟方案頁，顯示<span class="ui">無訊號</span>的縮圖沒有反應，YouTube 或 Twitch 直播的縮圖則以全螢幕開啟直播（見<a class="xref" href="#single-streams">「YouTube 與 Twitch 直播」</a>）。</p>
     </li>
     <li class="step">
-      <p>點選<span class="ui">關閉</span>（牆面左上角的叉號）。</p>
+      <p>點選<span class="ui">關閉</span>（牆面上方的叉號）。</p>
       <p class="check"><b class="check-label">確認：</b>畫面回到即時分頁。</p>
     </li>
   </ol>
@@ -1424,8 +1424,8 @@
     </li>
     <li class="step">
       <p>點選<span class="ui">快照</span>旁的紅色錄製按鈕（<span class="ui">錄製片段</span>）。</p>
-      <p class="check"><b class="check-label">確認：</b>按鈕變成紅色的停止按鈕（<span class="ui">停止錄製</span>），影像上方出現帶紅點的標籤與已錄製的時間，例如 <span class="ui" data-ui="value">0:08</span>。片段從攝影機送來的下一個完整畫面開始，可能比點選時晚一兩秒。</p>
-      <figure class="phone"><img src="guide/img/single-clip-recording.jpg" alt="播放錄影時錄製片段的單機畫面：右上角為回放 15:00:12 標籤，影像上方為帶紅點的 0:08 標籤，快照旁為紅色停止按鈕" loading="lazy" decoding="async" width="900" height="1956"><figcaption>回放時錄製片段</figcaption></figure>
+      <p class="check"><b class="check-label">確認：</b>按鈕變成紅色的停止按鈕（<span class="ui">停止錄製</span>），<span class="ui">即時</span>或<span class="ui">回放 15:00:03</span>標籤下方出現帶紅點的標籤與已錄製的時間，例如 <span class="ui" data-ui="value">0:08</span>。片段從攝影機送來的下一個完整畫面開始，可能比點選時晚一兩秒。</p>
+      <figure class="phone"><img src="guide/img/single-clip-recording.jpg" alt="播放錄影時錄製片段的單機畫面：右上角為回放 15:00:12 標籤，其下方為帶紅點的 0:08 標籤，快照旁為紅色停止按鈕" loading="lazy" decoding="async" width="900" height="1956"><figcaption>回放時錄製片段</figcaption></figure>
     </li>
     <li class="step">
       <p>點選停止按鈕。</p>
@@ -1453,7 +1453,7 @@
     <li>頁面關閉後，片段仍保留在 iPhone 或 iPad 上。開始錄製新的片段時，一天以前錄製的片段會被刪除；已傳送或已儲存的片段不受影響。儲存空間不足時，系統也可能刪除這些片段。<span class="ui">刪除所有資料</span>會立即清除。</li>
     <li>什麼都沒錄到時，例如影像還沒出現，會出現訊息<span class="ui">沒有錄到任何畫面。請等畫面出現後再試一次。</span>攝影機傳送的影像格式無法存進片段時，訊息為<span class="ui">這支攝影機的影像無法存成片段。</span>片段無法寫入時，訊息為<span class="ui">無法儲存片段。請檢查這台裝置的可用空間，然後再試一次。</span></li>
   </ul>
-  <figure class="land"><img src="guide/img/single-clip-landscape.jpg" alt="回放時以橫向錄製片段：上方中央為回放標籤，右上角為紅色停止按鈕，下方為回放控制條" loading="lazy" decoding="async" width="1600" height="736"><figcaption>橫向錄製片段</figcaption></figure>
+  <figure class="land"><img src="guide/img/single-clip-landscape.jpg" alt="回放時以橫向錄製片段：上方中央為回放標籤，其下方為帶紅點的已錄製時間，右上角為紅色停止按鈕，下方為回放控制條" loading="lazy" decoding="async" width="1600" height="736"><figcaption>橫向錄製片段</figcaption></figure>
 
   <h3 id="single-talk">雙向對講</h3>
   <p>具備喇叭的獨立攝影機可以對講。對講的方式與無線電對講機相同：按住按鈕說話，放開按鈕聆聽。單機畫面開啟時，Cam Hub 會向攝影機詢問對講通道；攝影機回報有對講通道時，控制列中錄製按鈕與喇叭按鈕之後會出現對講按鈕（麥克風符號）。</p>
@@ -1598,6 +1598,7 @@
     <li><b>旁白</b>：箭頭與變焦按鈕會朗讀為按鈕。點兩下即可讓攝影機移動一小段，並自動停止。</li>
     <li><b>被拒絕的移動</b>：設備拒絕控制板的移動指令時，不會顯示訊息。</li>
     <li><b>已儲存的位置</b>：Cam Hub 只會叫出攝影機上已有的位置。位置在設備本身建立與修改，不在 Cam Hub 中。</li>
+    <li><b>移動失敗時</b>：攝影機無法移到原點位置或已儲存的位置時，會顯示訊息說明原因。</li>
     <li><b>停止</b>：手指放開、離開單機畫面、App 離開前景、收合控制板，以及開始回放時，移動都會停止。全螢幕牆與 LiveView Mix 牆面上的攝影機近看畫面也提供相同的控制板。</li>
   </ul>
 
@@ -2016,7 +2017,7 @@
     <li class="step">
       <p>開始播放一段錄影，並將 iPhone 轉為橫向。</p>
       <p class="check"><b class="check-label">確認：</b>影像佈滿螢幕。影像下緣有一條控制條，包含標籤<span class="ui">回放 15:00:03</span>、速度按鈕、<span class="ui">回到即時</span>與時間軸。</p>
-      <figure class="land"><img src="guide/img/playback-landscape.jpg" alt="橫向的錄影回放：影像位於黑色螢幕的中央，上方有返回按鈕、中央的回放標籤與紅色錄製按鈕；下緣的控制條包含回放標籤、速度按鈕、回到即時與時間軸" loading="lazy" decoding="async" width="1600" height="736"><figcaption>橫向的錄影回放</figcaption></figure>
+      <figure class="land"><img src="guide/img/playback-landscape.jpg" alt="橫向的錄影回放：影像佔滿螢幕高度，上方有返回按鈕、中央的回放標籤與紅色錄製按鈕；下緣的控制條包含回放標籤、速度按鈕、回到即時與時間軸" loading="lazy" decoding="async" width="1600" height="736"><figcaption>橫向的錄影回放</figcaption></figure>
     </li>
     <li class="step">
       <p>在控制條中拖曳時間軸，並在想看的時間放開手指。</p>
@@ -3413,7 +3414,7 @@ Content-Type: application/json
     </li>
     <li class="step">
       <p>點選<span class="ui">分享</span>，選擇傳送方式；或點選<span class="ui">複製</span>。</p>
-      <p class="check"><b class="check-label">確認：</b>點選<span class="ui">分享</span>時出現系統的分享選單，例如訊息、郵件或隔空投送。點選<span class="ui">複製</span>時，按鈕文字變為<span class="ui">已複製</span>，完整的代碼文字已放入剪貼簿。</p>
+      <p class="check"><b class="check-label">確認：</b>點選<span class="ui">分享</span>時出現系統的分享選單，例如訊息、郵件或隔空投送。點選<span class="ui">複製</span>時，按鈕文字變為<span class="ui">已複製</span>，完整的代碼文字已放入剪貼簿。代碼在 10 分鐘後從剪貼簿移除。</p>
     </li>
     <li class="step">
       <p>點選右上角的<span class="ui">完成</span>。</p>
@@ -3954,8 +3955,8 @@ Content-Type: application/json
     </li>
     <li class="step">
       <p>每台錄影主機點一次<span class="ui">新增錄影主機</span>，依加入 App 的順序排列，並為每台在<span class="ui">這台錄影主機接了幾支攝影機？</span>一欄填入數量。點<span class="ui">移除</span>可把錄影主機從清單拿掉。</p>
-      <p class="check"><b class="check-label">確認：</b>結果顯示攝影機合計、免費方案可使用的數量，並在<span class="ui">建議方案</span>下列出能使用全部攝影機的方案或方案組合，標示<span class="ui">全部攝影機都可使用</span>。其他也能全部使用的組合列在<span class="ui">其他也能全部使用的組合</span>下方。</p>
-      <figure class="phone"><img src="guide/img/plans-calculator.jpg" alt="授權計算機：3 支獨立攝影機與 1 台有 8 支攝影機的錄影主機，顯示免費方案可使用的數量、標示全部攝影機都可使用的建議方案，以及其他也能全部使用的組合" loading="lazy" decoding="async" width="900" height="1778"><figcaption>授權計算機</figcaption></figure>
+      <p class="check"><b class="check-label">確認：</b>結果顯示攝影機合計、免費方案可使用的數量，以及每一種能使用全部攝影機的方案或方案組合。每一種都標示<span class="ui">全部攝影機都可使用</span>，並列出其中的方案。</p>
+      <figure class="phone"><img src="guide/img/plans-calculator.jpg" alt="授權計算機：3 支獨立攝影機與 1 台有 8 支攝影機的錄影主機，顯示免費方案可使用的數量，以及兩種標示全部攝影機都可使用的方案組合" loading="lazy" decoding="async" width="900" height="1778"><figcaption>授權計算機</figcaption></figure>
     </li>
     <li class="step">
       <p>在要購買的組合下方點<span class="ui">前往方案頁</span>，或點<span class="ui">完成</span>。</p>
@@ -4110,6 +4111,8 @@ Content-Type: application/json
     <li><b>保持 Cam Hub 開啟並接上電源</b>：Cam Hub 開啟期間攝影機持續運作，切到其他分頁也一樣。</li>
     <li><b>黑畫面待命</b>：<span class="ui">黑畫面待命</span>讓螢幕變黑、亮度降到最低，並保持裝置不休眠。一個顯示攝影機名稱與位址的小方框會不時移動，兩分鐘後隱藏。點一下螢幕會亮起幾秒，並顯示<span class="ui">返回</span>與<span class="ui">停止攝影機</span>。在 iPhone 上，螢幕朝向近處的物體（例如牆面或支架）時，顯示器會完全關閉。</li>
     <li><b>停止</b>：點選<span class="ui">停止攝影機</span>。正在觀看的裝置會顯示這支攝影機無法連線。</li>
+    <li><b>密碼錯誤</b>：同一台裝置連續輸入 6 次錯誤的密碼後，須等待才能再試：第一次 30 秒，之後每次加長，最長 10 分鐘。等待後，再輸入這支攝影機上設定的使用者名稱與密碼。</li>
+    <li><b>錄影主機</b>：錄影主機也可以顯示這支攝影機，但須支援 Digest 登入；只支援 Basic 登入的錄影主機無法連線。</li>
     <li>沒有網路時，頁面顯示<span class="ui">尚未連上網路。請連上 Wi-Fi，其他裝置才能連到這支攝影機。</span></li>
   </ul>
 
@@ -4260,7 +4263,7 @@ Content-Type: application/json
       <p class="check"><b class="check-label">確認：</b>控制項目顯示該按鈕的文字與圖示。點選即可送出該按鈕的請求，不必開啟 Cam Hub。</p>
     </li>
   </ol>
-  <p>同一個控制項目也可以放在鎖定畫面底部的按鈕或動作按鈕上。設定為送出前先詢問的按鈕，第一次點選時顯示<span class="ui">再點一次確認</span>，第二次點選才送出。</p>
+  <p>同一個控制項目也可以放在鎖定畫面底部的按鈕或動作按鈕上。設定為送出前先詢問的按鈕，第一次點選時顯示<span class="ui">再點一次確認</span>，第二次點選才送出。請求失敗時，控制項目會短暫顯示<span class="ui">失敗</span>。</p>
 
   <h3 id="tools-demo">加入示範設備</h3>
   <p><span class="ui">加入示範系統（審核用）</span>按鈕位於選單最後。說明文字指出，這些設備供 App 審核使用，一般使用不需要用到。任何人都可以用它們在沒有設備的情況下試用 App。示範設備自行繪製畫面，不需要網路，也不需要登入。</p>
@@ -4704,10 +4707,10 @@ Content-Type: application/json
     <li><b>選擇設備</b>：有兩台以上的設備時，標題下方有一排按鈕，每台設備一個，圖示標出錄影主機或攝影機。選取按鈕即顯示該設備的攝影機。選中的按鈕以青色填滿；下次開啟 App 時，仍顯示同一台設備。只有一台設備時，不顯示這一排按鈕。</li>
     <li><b>牆面</b>：一支攝影機時占滿整個區域，兩到四支時每列兩格，五支以上時每列三格。畫面一次容納三列，選取框往下移動時，其餘各列依序出現。每個縮圖右上角顯示攝影機的編號與名稱。</li>
     <li><b>畫質與黑邊</b>：牆面採用<span class="ui">設定</span>分頁的<span class="ui">多支攝影機</span>與<span class="ui">黑邊</span>，見<a class="xref" href="#appletv-settings">「設定分頁」</a>。此分頁本身沒有這兩項的按鈕。</li>
-    <li><b>開啟攝影機</b>：以遙控器把選取框移到縮圖上，按下選取鍵。攝影機以<span class="ui">單支攝影機</span>的畫質在單機畫面開啟，見<a class="xref" href="#appletv-single">「單機畫面、錄影回放與事件」</a>。選取中的縮圖以青色框標示；選取框約 5 秒沒有移動時，青色框淡出，再次移動時重新出現。離線、已暫停或方案未包含的縮圖無法選取。暫停的設定與解除在 iPhone 或 iPad 上進行，見<a class="xref" href="#devices-menu">「攝影機選項（長按）」</a>。</li>
+    <li><b>開啟攝影機</b>：以遙控器把選取框移到縮圖上，按下選取鍵。攝影機以<span class="ui">單支攝影機</span>的畫質在單機畫面開啟，見<a class="xref" href="#appletv-single">「單機畫面、錄影回放與事件」</a>。選取中的縮圖以青色框標示；選取框約 5 秒沒有移動時，青色框淡出，再次移動時重新出現。選取框也可以移到離線、已暫停或方案未包含的縮圖上，以便繼續捲動牆面；在這些縮圖上按下選取鍵沒有作用。暫停的設定與解除在 iPhone 或 iPad 上進行，見<a class="xref" href="#devices-menu">「攝影機選項（長按）」</a>。</li>
     <li><b>沒有訊號的攝影機</b>：<span class="ui">隱藏無訊號攝影機</span>開啟時，這些攝影機不會出現在牆面上，見<a class="xref" href="#appletv-settings">「設定分頁」</a>。</li>
   </ul>
-  <p>沒有設備時，分頁顯示<span class="ui">沒有設備</span>與<span class="ui">在「設備」分頁新增攝影機或錄影主機。</span>設備沒有已啟用的攝影機時，顯示<span class="ui">沒有已啟用的攝影機</span>與<span class="ui">請在 iPhone 或 iPad 上為這台設備啟用攝影機。</span>在 Apple TV 上，<span class="path"><span class="ui">設定</span> › <span class="ui">選擇顯示哪些攝影機</span></span>這一列有提供時，也可以在那裡開啟攝影機，見<a class="xref" href="#appletv-settings">「設定分頁」</a>。</p>
+  <p>沒有設備時，分頁顯示<span class="ui">沒有設備</span>與<span class="ui">在「設備」分頁新增攝影機或錄影主機。</span>設備沒有已啟用的攝影機時，顯示<span class="ui">沒有已啟用的攝影機</span>與<span class="ui">在「設定」中選擇要顯示哪些攝影機。</span>在 Apple TV 上，<span class="path"><span class="ui">設定</span> › <span class="ui">選擇顯示哪些攝影機</span></span>這一列有提供時，也可以在那裡開啟攝影機，見<a class="xref" href="#appletv-settings">「設定分頁」</a>。</p>
 
   <h3 id="appletv-lvm">LiveView Mix 分頁</h3>
   <p>App 開啟時顯示<span class="ui">LiveView Mix</span>分頁，內容是牆面的橫向頁面。隨備份帶來的直向頁面或下方畫布會保留，但不會顯示，其中的控制面板也不占用額度。</p>
@@ -4812,11 +4815,11 @@ Content-Type: application/json
       <tr><td><span class="ui">事件錄影</span></td><td>設備提供事件時，見下文。</td><td>開啟所選日期的事件清單。</td></tr>
       <tr><td><span class="ui" data-ui="value">SD</span>或<span class="ui" data-ui="value">HD</span></td><td>即時影像中。</td><td>顯示目前的畫質，並在 SD 與 HD 之間切換。</td></tr>
       <tr><td><span class="ui">靜音</span>或<span class="ui">取消靜音</span></td><td>串流帶有聲音時。</td><td>關閉或開啟聲音。這項選擇套用到所有攝影機。</td></tr>
-      <tr><td><span class="ui">符合畫面</span>或<span class="ui">填滿</span></td><td>一律出現。</td><td>顯示目前的模式並切換。<span class="ui">符合畫面</span>顯示完整畫面；<span class="ui">填滿</span>把畫面拉伸到螢幕邊緣，可能使畫面變形。畫面開啟時一律為<span class="ui">符合畫面</span>。</td></tr>
+      <tr><td><span class="ui">符合畫面</span>或<span class="ui">填滿</span></td><td>一律出現。</td><td>顯示目前的模式並切換。<span class="ui">符合畫面</span>顯示完整畫面；<span class="ui">填滿</span>裁切畫面邊緣以填滿螢幕，<span class="ui">黑邊</span>設為<span class="ui">不等比例拉伸</span>時則改為拉伸。畫面依<span class="ui">黑邊</span>的設定開啟；按鈕只改變這個畫面。</td></tr>
       <tr><td><span class="ui">關閉</span></td><td>一律出現。</td><td>回到牆面。</td></tr>
     </tbody>
   </table></div>
-  <p>除了 SD 或 HD 之外，每個按鈕只顯示圖示；按鈕成為選取位置時，圖示旁才出現名稱。約 5 秒沒有按鍵時，按鈕與時間軸隱藏；在遙控器上滑動即再次顯示。按返回鍵關閉畫面。連線期間顯示<span class="ui">連線中…</span>或<span class="ui">重新連線中…</span>；串流失敗時顯示原因與<span class="ui">重試</span>。方案未包含的攝影機顯示變暗的靜態畫面、皇冠與<span class="ui">由於授權數量不足，無法播放</span>，並有<span class="ui">選擇顯示哪些攝影機</span>按鈕，開啟同名頁面；攝影機的 HD 串流正被其他裝置使用時，畫面依<a class="xref" href="#single-hd-busy">「HD 畫面被其他裝置使用時」</a>改為 SD；見<a class="xref" href="#appletv-settings">「設定分頁」</a>。沒有快照、錄製片段、對講、PTZ 與縮放。</p>
+  <p>除了 SD 或 HD 之外，每個按鈕只顯示圖示；按鈕成為選取位置時，圖示旁才出現名稱。約 5 秒沒有按鍵時，按鈕與時間軸隱藏；在遙控器上滑動，或按下選取鍵或播放／暫停鍵，即再次顯示。按返回鍵關閉畫面。連線期間顯示<span class="ui">連線中…</span>或<span class="ui">重新連線中…</span>；串流失敗時顯示原因與<span class="ui">重試</span>。方案未包含的攝影機顯示變暗的靜態畫面、皇冠與<span class="ui">由於授權數量不足，無法播放</span>，並有<span class="ui">選擇顯示哪些攝影機</span>按鈕，開啟同名頁面；攝影機的 HD 串流正被其他裝置使用時，畫面依<a class="xref" href="#single-hd-busy">「HD 畫面被其他裝置使用時」</a>改為 SD；見<a class="xref" href="#appletv-settings">「設定分頁」</a>。沒有快照、錄製片段、對講、PTZ 與縮放。</p>
   <h4>播放錄影</h4>
   <p>支援回放的設備，畫面底部有一條時間軸。藍色長條代表連續錄影，紅色長條代表事件錄影。時間軸左上角顯示日期，固定的中心線所在的時間顯示在上方中央。時間軸一開始顯示 4 小時。</p>
   <ol class="steps">
@@ -4859,7 +4862,7 @@ Content-Type: application/json
       <tr><td><span class="ui">iCloud 備份</span></td><td><span class="ui">從 iCloud 還原</span>，附 Apple TV 那一份備份的日期與內容；沒有備份時顯示<span class="ui">iCloud 上尚未有備份</span>，見<a class="xref" href="#appletv-bring">「把設定帶到 Apple TV」</a>。</td></tr>
       <tr><td><span class="ui">分享攝影機</span></td><td><span class="ui">匯入攝影機</span>，用於分享代碼，見<a class="xref" href="#appletv-bring">「把設定帶到 Apple TV」</a>。</td></tr>
       <tr><td><span class="ui">方案</span></td><td>顯示使用中的方案及可使用的攝影機與錄影主機數量，並開啟方案頁面（見下文）。</td></tr>
-      <tr><td><span class="ui">選擇顯示哪些攝影機</span></td><td>開啟同名頁面（見下文）。方案的攝影機與錄影主機都不限數量時隱藏。</td></tr>
+      <tr><td><span class="ui">選擇顯示哪些攝影機</span></td><td>開啟同名頁面（見下文）。方案的攝影機與錄影主機都不限數量，且所有攝影機都已開啟時隱藏。</td></tr>
       <tr><td><span class="ui">LiveView Mix</span></td><td>顯示牆面上的攝影機數量或<span class="ui">關閉</span>，並開啟<a class="xref" href="#appletv-lvm">「LiveView Mix 分頁」</a>所述的編輯頁面。</td></tr>
       <tr><td><span class="ui">預設畫質</span></td><td><span class="ui">單支攝影機</span>與<span class="ui">多支攝影機</span>各顯示 SD 與 HD，目前的選擇反白；選取該列即切換。<span class="ui">單支攝影機</span>套用到從即時分頁或設備頁開啟的攝影機，<span class="ui">多支攝影機</span>套用到即時分頁與設備頁的牆面。預設分別為 HD 與 SD。<span class="ui">黑邊</span>設定同樣這些牆面的黑邊，選項見<a class="xref" href="#settings-picture">「畫面：黑邊與滿版」</a>。</td></tr>
       <tr><td><span class="ui" data-ui="value">Language</span></td><td>一排按鈕：<span class="ui">跟隨系統</span>，以及每種語言各一個按鈕，以該語言自己的名稱顯示；選中的按鈕以青色填滿。區塊標題一律以英文顯示。</td></tr>
@@ -5006,7 +5009,7 @@ Content-Type: application/json
       <tr><td>帶警告符號的訊息，以及按鈕<span class="ui">重試</span></td><td>串流無法開啟。訊息指出原因，用字與加入設備時相同。</td><td>在<a class="xref" href="#add-failed">「加入失敗時的檢查清單」</a>或<a class="xref" href="#trouble-errors">「其他錯誤訊息」</a>找到該句，排除原因後，點選<span class="ui">重試</span>。</td></tr>
       <tr><td>原本可用的設備出現<span class="ui">使用者名稱或密碼錯誤。</span></td><td>設備上的密碼已變更，或帳號已被鎖定或移除。遭拒絕一次後，同一台設備的其他縮圖會立即顯示失敗，不再各自登入，以免設備替每個縮圖都記一次登入失敗。約一分鐘後，或 App 回到前景時，才會再詢問設備一次。</td><td>在設備上修正帳號，或等待鎖定結束，通常約 30 分鐘。要儲存新密碼時，點選設備頁的<span class="ui">編輯帳號密碼</span>，見<a class="xref" href="#devices-credentials">「變更設備的使用者名稱與密碼」</a>。</td></tr>
       <tr><td><span class="ui">連線中…</span>停留很久，或<span class="ui">重新連線中…</span>一再出現</td><td>網路訊號弱，或設備沒有回應。Cam Hub 以逐漸拉長的間隔重試，最長約 15 秒；連續失敗十次後，最長約一分鐘。串流約 15 秒沒有任何畫面時，視為中斷並重新連線；攝影機仍有回應、但畫面已凍結時也一樣。設備同時可服務的觀看者數量也可能有限。</td><td>檢查 Wi‑Fi 訊號。關閉同一支攝影機的其他觀看者。攝影機很多的牆面，改用 SD 而非 HD，見<a class="xref" href="#devices-quality">「設備畫面上的 SD 與 HD」</a>。</td></tr>
-      <tr><td>畫面全黑，沒有任何訊息</td><td>攝影機傳送了手機無法解碼的影像格式。Cam Hub 只播放 <code>H.264</code> 與 <code>H.265</code>。iPhone 沒有 <code>H.265</code> 的硬體支援，或畫面尺寸超出解碼器的上限時，不會顯示畫面。</td><td>在攝影機的串流設定中，選擇 <code>H.264</code> 與較低的解析度。畫面要等很久才出現時，將關鍵影格間隔設為一到兩秒會有幫助。見<a class="xref" href="#single-states">「連線狀態與訊息」</a>。</td></tr>
+      <tr><td>畫面全黑，沒有任何訊息，或<span class="ui">Cam Hub 從這支攝影機收不到可以播放的畫面。若攝影機支援，請將其串流改為 H.264 或 H.265。</span></td><td>攝影機傳送了手機無法解碼的影像格式。Cam Hub 只播放 <code>H.264</code> 與 <code>H.265</code>。iPhone 沒有 <code>H.265</code> 的硬體支援，或畫面尺寸超出解碼器的上限時，不會顯示畫面。</td><td>在攝影機的串流設定中，選擇 <code>H.264</code> 與較低的解析度。畫面要等很久才出現時，將關鍵影格間隔設為一到兩秒會有幫助。見<a class="xref" href="#single-states">「連線狀態與訊息」</a>。</td></tr>
       <tr><td>畫面模糊或出現方塊</td><td>牆面或畫面使用 SD，或設備只提供一路串流。部分設備的 SD 與 HD 是同一路串流。</td><td>在單機畫面切換為 HD。預設值在<span class="ui">設定</span>分頁調整，見<a class="xref" href="#devices-quality">「設備畫面上的 SD 與 HD」</a>。</td></tr>
       <tr><td>沒有喇叭按鈕，或沒有聲音</td><td>點選喇叭按鈕之前，聲音一律關閉。只有串流帶有支援格式（<code>G.711</code> 或 <code>AAC-LC</code>）的聲音時，才會出現該按鈕。聲音只在單機畫面與牆面的近看畫面播放，牆面的格子不播放，App 在背景時也不播放。高於 1× 的回放會靜音。有人透過攝影機對講時，攝影機本身的聲音會暫停。</td><td>點選喇叭按鈕。按鈕沒有出現時，表示串流沒有可用的聲音；請在攝影機設定中改用支援的音訊格式。YouTube 與 Twitch 見<a class="xref" href="#trouble-streams">「YouTube 與 Twitch」</a>。</td></tr>
       <tr><td>單機畫面沒有對講按鈕</td><td>對講只在即時影像中提供，攝影機須有 Cam Hub 可以使用的對講通道，且該攝影機不能超出方案額度。錄影主機上的攝影機沒有對講。</td><td>見<a class="xref" href="#single-talk">「雙向對講」</a>。</td></tr>
@@ -5405,7 +5408,7 @@ Content-Type: application/json
     <li><b>事件錄影清單</b>：錄影清單上方<span class="ui">連續錄影</span>與<span class="ui">事件錄影</span>的切換，見<a class="xref" href="#playback-list">「錄影清單與事件」</a>。Hikvision 在設備保有偵測到人員的索引時，會搜尋偵測到的人員（<span class="ui">偵測到人員</span>），並列出設備因事件而產生的錄影（<span class="ui">事件觸發錄影</span>）。Synology <span class="ui" data-ui="value">Surveillance Station</span> 列出移動（<span class="ui">偵測到移動</span>）與警報輸入（<span class="ui">警報輸入</span>）。Dahua 與 Xiongmai 列出設備因事件而產生的錄影（<span class="ui">事件觸發錄影</span>）；只有在所選日期或前一天有這類錄影時，才會出現切換。使用 ONVIF 時，所有錄影都視為連續錄影，因此沒有事件錄影清單。</li>
     <li><b>PTZ</b>：Hikvision 的攝影機須已開啟 PTZ；設備列出已儲存的位置時才會提供，並且一律可回到原點。Dahua 須在該攝影機綁定 PTZ；提供已儲存的位置，但沒有原點。Synology <span class="ui" data-ui="value">Surveillance Station</span> 依系統回報的攝影機功能提供控制：四個方向，以及系統回報時可回到原點。Xiongmai 有雲台的攝影機提供方向、變焦，以及以編號 1 到 16 指定的已儲存位置，沒有原點。ONVIF 依設備回報的軸向提供；只有變焦的攝影機沒有方向盤。見<a class="xref" href="#single-ptz">「PTZ 控制：移動鏡頭」</a>。</li>
     <li><b>對準</b>：Hikvision 攝影機回報支援以畫面中的點或區域定位時提供。</li>
-    <li><b>快照</b>：Xiongmai 的快照取自即時串流的第一個完整畫格。使用 ONVIF 時，設備須提供快照位址。</li>
+    <li><b>快照</b>：Xiongmai 的快照取自即時串流的第一個完整畫格。使用 ONVIF 時，快照取自設備的快照位址；設備拒絕時，改從即時串流取得。</li>
     <li><b>錄製片段</b>：適用於畫面播放的 <code>H.264</code> 與 <code>H.265</code> 影像，見<a class="xref" href="#single-clip">「錄製片段」</a>。使用 Synology <span class="ui" data-ui="value">Surveillance Station</span> 時，沒有權限取得視訊串流的帳號只會收到一張張的靜態影像（<code>MJPEG</code>），其畫面沒有錄製按鈕。Synology <span class="ui" data-ui="value">Surveillance Station</span> 以檔案形式送達的錄影，則可整個分享。</li>
     <li><b>聲音</b>：Synology <span class="ui" data-ui="value">Surveillance Station</span> 走系統通常使用的串流路徑時，只支援 <code>G.711</code>。Xiongmai 設備傳送 <code>G.711</code>。</li>
     <li><b>說話</b>：回報有 <code>G.711</code> 雙向語音通道的 Hikvision 獨立攝影機提供此功能；錄影主機上的攝影機不提供。見<a class="xref" href="#single-talk">「雙向對講」</a>。</li>

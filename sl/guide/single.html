@@ -158,8 +158,8 @@
     </li>
     <li class="step">
       <p>Tapnite rdeči gumb za snemanje zraven gumba <span class="ui">Slika</span> (<span class="ui">Posnemi izrezek</span>).</p>
-      <p class="check"><b class="check-label">Rezultat:</b> Gumb se spremeni v rdeči gumb za ustavitev (<span class="ui">Ustavi snemanje</span>), na vrhu slike pa se prikaže oznaka z rdečo piko in posnetim časom, na primer <span class="ui" data-ui="value">0:08</span>. Izrezek se začne z naslednjo celotno sliko iz kamere, kar je lahko sekundo ali dve po tapu.</p>
-      <figure class="phone"><img src="/guide/img/single-clip-recording.jpg" alt="Pogled posamezne kamere med predvajanjem posnetka in snemanjem izrezka: oznaka PREDVAJANJE 15:00:12 zgoraj desno, oznaka z rdečo piko in 0:08 na vrhu slike ter rdeči gumb za ustavitev zraven gumba Slika" decoding="async" width="900" height="1956" data-src="/guide/img/single-clip-recording.jpg" style="aspect-ratio: 900 / 1956;" loading="lazy"><figcaption>Snemanje izrezka med predvajanjem</figcaption></figure>
+      <p class="check"><b class="check-label">Rezultat:</b> Gumb se spremeni v rdeči gumb za ustavitev (<span class="ui">Ustavi snemanje</span>), pod oznako <span class="ui">V ŽIVO</span> ali <span class="ui">PREDVAJANJE 15:00:03</span> pa se prikaže oznaka z rdečo piko in posnetim časom, na primer <span class="ui" data-ui="value">0:08</span>. Izrezek se začne z naslednjo celotno sliko iz kamere, kar je lahko sekundo ali dve po tapu.</p>
+      <figure class="phone"><img src="/guide/img/single-clip-recording.jpg" alt="Pogled posamezne kamere med predvajanjem posnetka in snemanjem izrezka: oznaka PREDVAJANJE 15:00:12 zgoraj desno, pod njo oznaka z rdečo piko in 0:08 ter rdeči gumb za ustavitev zraven gumba Slika" decoding="async" width="900" height="1956" data-src="/guide/img/single-clip-recording.jpg" style="aspect-ratio: 900 / 1956;" loading="lazy"><figcaption>Snemanje izrezka med predvajanjem</figcaption></figure>
     </li>
     <li class="step">
       <p>Tapnite gumb za ustavitev.</p>
@@ -187,7 +187,7 @@
     <li>Izrezki ostanejo v iPhonu ali iPadu tudi po zaprtju lista. Ko začnete nov izrezek, se odstranijo izrezki, nastali več kot en dan prej; to ne velja za izrezek, ki je bil poslan ali shranjen. Sistem jih lahko odstrani tudi, ko zmanjkuje prostora za shranjevanje. <span class="ui">Izbriši vse podatke</span> jih odstrani takoj.</li>
     <li>Ko ni bilo mogoče posneti ničesar, na primer ker se slika še ni prikazala, se prikaže sporočilo <span class="ui">Nič ni bilo posneto. Počakajte, da se prikaže slika, nato poskusite znova.</span> Ko kamera pošilja sliko v obliki, ki je izrezek ne more vsebovati, se prikaže sporočilo <span class="ui">Videa te kamere ni mogoče shraniti kot izrezek.</span> Ko izrezka ni mogoče shraniti, se prikaže sporočilo <span class="ui">Izrezka ni bilo mogoče shraniti. Preverite prosti prostor v tej napravi in poskusite znova.</span></li>
   </ul>
-  <figure class="land"><img src="/guide/img/single-clip-landscape.jpg" alt="Snemanje izrezka v ležečem položaju med predvajanjem: oznaka predvajanja zgoraj na sredini, rdeči gumb za ustavitev zgoraj desno in trak za predvajanje na dnu" decoding="async" width="1600" height="736" data-src="/guide/img/single-clip-landscape.jpg" style="aspect-ratio: 1600 / 736;" loading="lazy"><figcaption>Snemanje izrezka v ležečem položaju</figcaption></figure>
+  <figure class="land"><img src="/guide/img/single-clip-landscape.jpg" alt="Snemanje izrezka v ležečem položaju med predvajanjem: oznaka predvajanja zgoraj na sredini, pod njo oznaka z rdečo piko in posnetim časom, rdeči gumb za ustavitev zgoraj desno in trak za predvajanje na dnu" decoding="async" width="1600" height="736" data-src="/guide/img/single-clip-landscape.jpg" style="aspect-ratio: 1600 / 736;" loading="lazy"><figcaption>Snemanje izrezka v ležečem položaju</figcaption></figure>
 
   <h3 id="single-talk">Dvosmerno govorjenje</h3>
   <p>Prek samostojne kamere z zvočnikom je mogoče govoriti. Govorjenje deluje kot voki-toki: za govorjenje držite gumb, za poslušanje ga spustite. Aplikacija Cam Hub ob odprtju pogleda vpraša kamero po kanalu za govorjenje; gumb za govorjenje (simbol mikrofona) se prikaže v vrstici s kontrolniki za gumbom za snemanje in gumbom za zvočnik, ko kamera sporoči tak kanal.</p>
@@ -332,6 +332,7 @@
     <li><b>VoiceOver</b>: puščice in gumbi za povečavo so prebrani kot gumbi. Dvojni tap premakne kamero za en kratek korak, ki se ustavi sam.</li>
     <li><b>Zavrnjeni premiki</b>: ko naprava zavrne premik s kontrolnika, sporočilo ni prikazano.</li>
     <li><b>Shranjeni položaji</b>: aplikacija Cam Hub prikliče položaje, ki obstajajo v kameri. Položaji se ustvarjajo in spreminjajo v sami napravi, ne v aplikaciji Cam Hub.</li>
+    <li><b>Ko premik ne uspe</b>: če se kamera ne more premakniti v začetni ali shranjeni položaj, sporočilo navede razlog.</li>
     <li><b>Ustavitev</b>: premik se ustavi, ko dvignete prst, ko zapustite pogled, ko aplikacija ni več v ospredju, ko zaprete kontrolnik in ko se začne predvajanje. Enak kontrolnik je na voljo v povečanem prikazu kamere na celozaslonskih stenah in na stenah LiveView Mix.</li>
   </ul>
 
@@ -506,7 +507,7 @@
   </main>
   <footer class="footer"><span data-i18n="footer">Copyright © 2026 ALMX. All rights reserved.</span><nav><a href="/sl/guide.html" data-i18n="navGuide">Priročnik</a><a href="/sl/devices.html" data-i18n="navDevices">Razlike med napravami</a><a href="/sl/privacy.html" data-i18n="navPrivacy">Zasebnost</a><a href="/sl/terms.html" data-i18n="navTerms">Pogoji</a><a class="store-link" href="https://apps.apple.com/app/apple-store/id6792057195?pt=129040647&amp;ct=web-guide&amp;mt=8" data-i18n="storeCTA">Prenesite v trgovini App Store</a></nav><nav class="language-links" id="language-links" aria-label="Jezik" data-i18n-aria="languageLabel"><a href="/guide/single.html" hreflang="en" lang="en" data-language-link="en">English</a><a href="/zh-Hant/guide/single.html" hreflang="zh-Hant" lang="zh-Hant" data-language-link="zh-Hant">繁體中文</a><a href="/zh-Hans/guide/single.html" hreflang="zh-Hans" lang="zh-Hans" data-language-link="zh-Hans">简体中文</a><a href="/ja/guide/single.html" hreflang="ja" lang="ja" data-language-link="ja">日本語</a><a href="/ko/guide/single.html" hreflang="ko" lang="ko" data-language-link="ko">한국어</a><a href="/de/guide/single.html" hreflang="de" lang="de" data-language-link="de">Deutsch</a><a href="/es/guide/single.html" hreflang="es" lang="es" data-language-link="es">Español</a><a href="/es-MX/guide/single.html" hreflang="es-MX" lang="es-MX" data-language-link="es-MX">Español (México)</a><a href="/fr/guide/single.html" hreflang="fr" lang="fr" data-language-link="fr">Français</a><a href="/sl/guide/single.html" hreflang="sl" lang="sl" data-language-link="sl" aria-current="true">Slovenščina</a><a href="/ar/guide/single.html" hreflang="ar" lang="ar" data-language-link="ar">العربية</a></nav></footer>
   <script src="/additional-locales.js?v=20261223-1"></script>
-  <script src="/site.js?v=20261223-1"></script>
+  <script src="/site.js?v=20261223-2"></script>
 
 
 </body></html>

@@ -89,13 +89,6 @@
 .guide .license-calc .lc-option p { margin: 4px 0 0; }
 .guide .license-calc .lc-free.is-enough { border-color: color-mix(in srgb, var(--g-green) 55%, transparent); background: color-mix(in srgb, var(--g-green) 10%, transparent); }
 .guide .license-calc .lc-none { border-color: color-mix(in srgb, var(--g-amber) 55%, transparent); background: color-mix(in srgb, var(--g-amber) 10%, transparent); }
-.guide .license-calc .lc-option.is-suggested {
-  background: var(--g-card-strong);
-  border: 1px solid var(--line-strong);
-  border-inline-start: 4px solid var(--cyan);
-}
-.guide .license-calc .lc-others { display: grid; gap: 8px; }
-.guide .license-calc .lc-others .lc-option { margin: 0; }
 .guide .license-calc .lc-products { display: grid; gap: 6px; margin: 0; padding: 0; list-style: none; }
 .guide .license-calc .lc-products li { display: flex; flex-wrap: wrap; gap: 2px 10px; align-items: baseline; }
 .guide .license-calc .lc-products strong { color: var(--text); font-size: 16px; }

@@ -80,13 +80,13 @@
       return fill(t.uses, values);
     }
 
-    function optionCard(option, suggested, totals) {
+    function optionCard(option, totals) {
       const products = el("ul", { className: "lc-products" }, option.products.map((p) => el("li", {}, [
         el("strong", { text: t.products[p].name }),
         el("span", { className: "lc-billing", text: t.products[p].billing }),
         el("span", { className: "lc-detail", text: t.products[p].detail })
       ])));
-      return el("div", { className: suggested ? "lc-option is-suggested" : "lc-option" }, [
+      return el("div", { className: "lc-option" }, [
         products,
         el("p", { className: "lc-covers", text: fill(t.coversAll, { total: totals.cameras }) }),
         el("p", { className: "lc-uses", text: usesText(option.result) })
@@ -139,11 +139,7 @@
         el("h4", { text: t.freeTitle }), el("p", { text: freeText })
       ]));
       if (answer.options.length) {
-        parts.push(el("h4", { text: t.suggestedTitle }), optionCard(answer.options[0], true, totals));
-        if (answer.options.length > 1) {
-          parts.push(el("h4", { text: t.othersTitle }),
-            el("div", { className: "lc-others" }, answer.options.slice(1).map((o) => optionCard(o, false, totals))));
-        }
+        parts.push(...answer.options.map((option) => optionCard(option, totals)));
       } else if (answer.best) {
         parts.push(el("div", { className: "lc-none" }, [
           el("h4", { text: t.noneTitle }),

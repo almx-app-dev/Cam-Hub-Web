@@ -39,7 +39,7 @@
       { id: "nvrPro", recorders: 4 },
       { id: "nvrMax", recorders: null }
     ],
-    // Order of the suggestions: fewest products first; then, when preferFewerSubscriptions, fewest subscriptions
+    // Order of the list: fewest products first; then, when preferFewerSubscriptions, fewest subscriptions
     // (the one-time pack before a subscription that does the same); then the lowest tiers (a plan's level is its
     // place in its group, 1 = smallest; the pack's level is buyout.level); then this group order.
     preferFewerSubscriptions: true,

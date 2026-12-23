@@ -158,8 +158,8 @@
     </li>
     <li class="step">
       <p><span class="ui">スナップショット</span>の隣にある赤い録画ボタン（<span class="ui">クリップを録画</span>）をタップします。</p>
-      <p class="check"><b class="check-label">確認：</b>ボタンが赤い停止ボタン（<span class="ui">録画を停止</span>）に変わり、映像の上部に、赤い点と録画した時間（例：<span class="ui" data-ui="value">0:08</span>）を示すバッジが表示されます。クリップはカメラから届く次の完全なフレームから始まるため、タップしてから 1〜2 秒後に始まることがあります。</p>
-      <figure class="phone"><img src="/guide/img/ja/single-clip-recording.jpg" alt="録画の再生中にクリップを録画している 1 台表示。右上に「再生 15:00:12」のバッジ、映像の上部に赤い点と「0:08」のバッジ、スナップショットの隣に赤い停止ボタンがある" decoding="async" width="900" height="1956" data-src="/guide/img/ja/single-clip-recording.jpg" data-fallback="/guide/img/single-clip-recording.jpg" style="aspect-ratio: 900 / 1956;" loading="lazy"><figcaption>再生中のクリップの録画</figcaption></figure>
+      <p class="check"><b class="check-label">確認：</b>ボタンが赤い停止ボタン（<span class="ui">録画を停止</span>）に変わり、<span class="ui">ライブ</span>または<span class="ui">再生 15:00:03</span>のバッジの下に、赤い点と録画した時間（例：<span class="ui" data-ui="value">0:08</span>）を示すバッジが表示されます。クリップはカメラから届く次の完全なフレームから始まるため、タップしてから 1〜2 秒後に始まることがあります。</p>
+      <figure class="phone"><img src="/guide/img/ja/single-clip-recording.jpg" alt="録画の再生中にクリップを録画している 1 台表示。右上に「再生 15:00:12」のバッジ、その下に赤い点と「0:08」のバッジ、スナップショットの隣に赤い停止ボタンがある" decoding="async" width="900" height="1956" data-src="/guide/img/ja/single-clip-recording.jpg" data-fallback="/guide/img/single-clip-recording.jpg" style="aspect-ratio: 900 / 1956;" loading="lazy"><figcaption>再生中のクリップの録画</figcaption></figure>
     </li>
     <li class="step">
       <p>停止ボタンをタップします。</p>
@@ -187,7 +187,7 @@
     <li>クリップは、シートを閉じた後も iPhone または iPad に残ります。新しいクリップを開始すると、1 日以上前に作成したクリップが削除されます。送信または保存したクリップには影響しません。ストレージの空き容量が少なくなったときに、システムが削除することもあります。<span class="ui">すべてのデータを削除</span>を使うと、すぐに削除されます。</li>
     <li>映像がまだ表示されていなかったなど、何も録画できなかった場合は、<span class="ui">何も録画されませんでした。映像が表示されてから、もう一度お試しください。</span>のメッセージが表示されます。カメラがクリップに保存できない形式で映像を送信している場合のメッセージは、<span class="ui">このカメラの映像はクリップとして保存できません。</span>です。クリップを書き込めない場合のメッセージは、<span class="ui">クリップを保存できませんでした。この端末の空き容量を確認して、もう一度お試しください。</span>です。</li>
   </ul>
-  <figure class="land"><img src="/guide/img/ja/single-clip-landscape.jpg" alt="再生中に横向きでクリップを録画している画面。上部中央に再生バッジ、右上に赤い停止ボタン、下部に再生のバーがある" decoding="async" width="1600" height="736" data-src="/guide/img/ja/single-clip-landscape.jpg" data-fallback="/guide/img/single-clip-landscape.jpg" style="aspect-ratio: 1600 / 736;" loading="lazy"><figcaption>横向きでのクリップの録画</figcaption></figure>
+  <figure class="land"><img src="/guide/img/ja/single-clip-landscape.jpg" alt="再生中に横向きでクリップを録画している画面。上部中央に再生バッジ、その下に赤い点と録画した時間のバッジ、右上に赤い停止ボタン、下部に再生のバーがある" decoding="async" width="1600" height="736" data-src="/guide/img/ja/single-clip-landscape.jpg" data-fallback="/guide/img/single-clip-landscape.jpg" style="aspect-ratio: 1600 / 736;" loading="lazy"><figcaption>横向きでのクリップの録画</figcaption></figure>
 
   <h3 id="single-talk">双方向のトーク</h3>
   <p>スピーカーを備えた単体カメラでは、カメラを通して話せます。トークはトランシーバーのように使います。ボタンを押し続けている間に話し、離すと聞く側に戻ります。Cam Hub は、画面を開いたときにカメラにトーク用のチャンネルを問い合わせます。カメラがトーク用のチャンネルを報告すると、コントロールバーの録画ボタンとスピーカーボタンに続いて、トークボタン（マイクの記号）が表示されます。</p>
@@ -332,6 +332,7 @@
     <li><b>VoiceOver</b>：矢印とズームのボタンは、ボタンとして読み上げられます。ダブルタップすると、カメラが短く 1 回動き、自動的に止まります。</li>
     <li><b>拒否された動き</b>：デバイスがパッドによる動きを拒否した場合、メッセージは表示されません。</li>
     <li><b>保存した位置</b>：Cam Hub は、カメラに存在する位置を呼び出します。位置の作成と変更は、Cam Hub ではなく、デバイス自体で行います。</li>
+    <li><b>移動に失敗したとき</b>：カメラがホームポジションや保存した位置に移動できない場合は、理由がメッセージで表示されます。</li>
     <li><b>停止</b>：動きは、指を離したとき、画面を離れたとき、アプリがフォアグラウンドから離れたとき、パッドを閉じたとき、再生を開始したときに止まります。同じパッドは、フルスクリーンウォールと LiveView Mix ウォールでのカメラの拡大表示でも使用できます。</li>
   </ul>
 
@@ -506,7 +507,7 @@
   </main>
   <footer class="footer"><span data-i18n="footer">Copyright<wbr data-phrase-break=""> <wbr data-phrase-break="">©<wbr data-phrase-break=""> <wbr data-phrase-break="">2026<wbr data-phrase-break=""> <wbr data-phrase-break="">ALMX<wbr data-phrase-break="">.<wbr data-phrase-break=""> <wbr data-phrase-break="">All<wbr data-phrase-break=""> <wbr data-phrase-break="">rights<wbr data-phrase-break=""> <wbr data-phrase-break="">reserved<wbr data-phrase-break="">.</span><nav><a href="/ja/guide.html" data-i18n="navGuide">マニュアル</a><a href="/ja/devices.html" data-i18n="navDevices">端末<wbr data-phrase-break="">ごと<wbr data-phrase-break="">の<wbr data-phrase-break="">違い</a><a href="/ja/privacy.html" data-i18n="navPrivacy">プライバシー</a><a href="/ja/terms.html" data-i18n="navTerms">利用<wbr data-phrase-break="">規約</a><a class="store-link" href="https://apps.apple.com/app/apple-store/id6792057195?pt=129040647&amp;ct=web-guide&amp;mt=8" data-i18n="storeCTA">App<wbr data-phrase-break=""> <wbr data-phrase-break="">Store<wbr data-phrase-break=""> <wbr data-phrase-break="">で<wbr data-phrase-break="">ダウンロード</a></nav><nav class="language-links" id="language-links" aria-label="言語" data-i18n-aria="languageLabel"><a href="/guide/single.html" hreflang="en" lang="en" data-language-link="en">English</a><a href="/zh-Hant/guide/single.html" hreflang="zh-Hant" lang="zh-Hant" data-language-link="zh-Hant">繁體中文</a><a href="/zh-Hans/guide/single.html" hreflang="zh-Hans" lang="zh-Hans" data-language-link="zh-Hans">简体中文</a><a href="/ja/guide/single.html" hreflang="ja" lang="ja" data-language-link="ja" aria-current="true">日本語</a><a href="/ko/guide/single.html" hreflang="ko" lang="ko" data-language-link="ko">한국어</a><a href="/de/guide/single.html" hreflang="de" lang="de" data-language-link="de">Deutsch</a><a href="/es/guide/single.html" hreflang="es" lang="es" data-language-link="es">Español</a><a href="/es-MX/guide/single.html" hreflang="es-MX" lang="es-MX" data-language-link="es-MX">Español (México)</a><a href="/fr/guide/single.html" hreflang="fr" lang="fr" data-language-link="fr">Français</a><a href="/sl/guide/single.html" hreflang="sl" lang="sl" data-language-link="sl">Slovenščina</a><a href="/ar/guide/single.html" hreflang="ar" lang="ar" data-language-link="ar">العربية</a></nav></footer>
   <script src="/additional-locales.js?v=20261223-1"></script>
-  <script src="/site.js?v=20261223-1"></script>
+  <script src="/site.js?v=20261223-2"></script>
 
 
 </body></html>

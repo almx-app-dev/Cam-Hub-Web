@@ -433,7 +433,7 @@
   <ol class="steps">
     <li class="step">
       <p>点击底部的<span class="ui">工具</span>标签页，再点击<span class="ui">扫描网络</span>。</p>
-      <p class="check"><b class="check-label">确认：</b><span class="ui">扫描网络</span>页面打开。<span class="ui">子网</span>区域的<span class="ui">本设备</span>列显示当前的网络地址与掩码，例如 <code>192.168.1.10/24</code>。已选择<span class="ui">子网</span>，地址字段与<span class="ui">范围</span>已带入当前所在的网段。</p>
+      <p class="check"><b class="check-label">确认：</b><span class="ui">扫描网络</span>页面打开。<span class="ui">子网</span>区域的<span class="ui">本设备</span>列显示当前的网络地址与掩码，例如 <code>192.168.1.10/24</code>。已选择<span class="ui">子网</span>，地址字段与<span class="ui">范围</span>已带入当前所在的网段。不会扫描移动网络与 VPN 网络。</p>
       <figure class="phone"><img src="guide/img/tools-scan.jpg" alt="扫描网络页面：子网区域显示本机地址、网段、范围与扫描按钮，其下为显示尚未找到设备的“找到的设备”" loading="lazy" decoding="async" width="900" height="1956"><figcaption>扫描网络页面（示意网段）</figcaption></figure>
     </li>
     <li class="step">
@@ -935,7 +935,7 @@
   <p>尚未添加任何设备时，此页显示<span class="ui">没有设备</span>、<span class="ui">请先添加设备，然后在此选择它的摄像头。</span>与<span class="ui">添加设备</span>按钮。</p>
 
   <h3 id="devices-fullwall">设备的全屏墙</h3>
-  <p>全屏墙以铺满屏幕方式显示一台设备所有已启用的摄像头。可从设备页打开，也可从<span class="ui">实时</span>标签页打开（见<a class="xref" href="#live-wall">“全屏墙”</a>）。排列方式随 iPhone 的握持方向调整：竖向时，缩略图维持 16:9 的形状，每行一个或两个（见下方的<span class="ui">布局</span>按钮）；横向时，缩略图刚好填满屏幕高度。只有一个已启用摄像头的设备，会以该摄像头布满整个画面。</p>
+  <p>全屏墙以铺满屏幕方式显示一台设备所有已启用的摄像头。可从设备页打开，也可从<span class="ui">实时</span>标签页打开（见<a class="xref" href="#live-wall">“全屏墙”</a>）。排列方式随 iPhone 的握持方向调整：竖向时，缩略图维持 16:9 的形状，每行一个或两个（见下方的<span class="ui">布局</span>按钮）；横向时，两行刚好填满画面高度。只有一个已启用摄像头的设备，会以该摄像头布满整个画面。iPhone 横向握持时，这些按钮改为在右侧排成一列：关闭按钮在最上方，其他按钮在下方；墙面在按钮旁使用整个屏幕高度。</p>
   <ol class="steps">
     <li class="step">
       <p>点击设备页右上角三个按钮中的第二个，<span class="ui">全屏墙</span>按钮。</p>
@@ -956,14 +956,14 @@
       <p class="check"><b class="check-label">确认：</b>画面回到墙。</p>
     </li>
     <li class="step">
-      <p>点击<span class="ui">关闭</span>（墙左上角的叉号）。</p>
+      <p>点击<span class="ui">关闭</span>（墙上方的叉号）。</p>
       <p class="check"><b class="check-label">确认：</b>画面回到设备页，或回到<span class="ui">实时</span>标签页。</p>
     </li>
   </ol>
   <div class="table-wrap"><table>
-    <thead><tr><th>墙顶部的按钮</th><th>功能</th></tr></thead>
+    <thead><tr><th>墙的按钮</th><th>功能</th></tr></thead>
     <tbody>
-      <tr><td><span class="ui">关闭</span>（左上角）</td><td>关闭墙。</td></tr>
+      <tr><td><span class="ui">关闭</span>（左上角；iPhone 横向握持时在右侧按钮列的最上方）</td><td>关闭墙。</td></tr>
       <tr><td><span class="ui" data-ui="value">SD</span>或<span class="ui" data-ui="value">HD</span></td><td>一次切换墙上所有摄像头的画质（<span class="ui">将所有摄像头切换为 HD</span>或<span class="ui">将所有摄像头切换为 SD</span>）。按钮上的文本为当前的画质。墙的起始画质取自<span class="path"><span class="ui">设置</span> › <span class="ui">默认画质</span> › <span class="ui">多个摄像头</span></span>。此切换不会保存。</td></tr>
       <tr><td><span class="ui">布局</span></td><td>在每行一个与每行两个缩略图之间切换。此选择会保存。</td></tr>
       <tr><td>黑边按钮</td><td>依次切换<span class="ui">默认</span>、<span class="ui">放大填满</span>与<span class="ui">拉伸填满</span>，与设备页相同。此切换不会保存。</td></tr>
@@ -1113,7 +1113,7 @@
   <ol class="steps">
     <li class="step">
       <p>点击实时标签页右上角的<span class="ui">全屏墙</span>按钮（斜向箭头）。</p>
-      <p class="check"><b class="check-label">确认：</b>墙布满画面。顶部左侧是关闭按钮，右侧是画质、布局与黑边的按钮。设备没有已启用的摄像头时，画面显示<span class="ui">没有已启用的摄像头</span>。墙面从这排按钮下方开始；墙面比画面短时会居中。</p>
+      <p class="check"><b class="check-label">确认：</b>墙布满画面。顶部左侧是关闭按钮，右侧是画质、布局与黑边的按钮。设备没有已启用的摄像头时，画面显示<span class="ui">没有已启用的摄像头</span>。墙面从这排按钮下方开始；墙面比画面短时会居中。iPhone 横向握持时，这些按钮改为在右侧排成一列：关闭按钮在最上方，其他按钮在下方；墙面在按钮旁使用整个屏幕高度。</p>
       <figure class="phone"><img src="guide/img/fullwall-controls.jpg" alt="录像机的全屏墙：左上角为关闭按钮，右上角依次为 SD 按钮、布局按钮与黑边按钮" loading="lazy" decoding="async" width="900" height="1956"><figcaption>全屏墙与其按钮</figcaption></figure>
     </li>
   </ol>
@@ -1123,7 +1123,7 @@
     <thead><tr><th>屏幕</th><th>排列</th><th>浏览摄像头的方式</th></tr></thead>
     <tbody>
       <tr><td>竖向握持</td><td>缩略图维持 16:9 的形状，每行两个；点击<span class="ui">布局</span>后改为每行一个。</td><td>垂直滚动。不分页，也没有圆点。</td></tr>
-      <tr><td>横向握持</td><td>缩略图被拉伸，使各行刚好填满屏幕的高度。在多数 iPhone 上，每行两个时一页有两个摄像头，每行一个时一页有一个摄像头。使用<span class="ui">默认</span>时，画面上下可能留有黑边。</td><td>左右滑动以切换页面。超过一页时，底部的圆点标明当前的页数。</td></tr>
+      <tr><td>横向握持</td><td>缩略图被拉伸，使各行刚好填满屏幕的高度。在 iPhone 上，每行两个时一页有四个摄像头，每行一个时一页有一个摄像头。</td><td>左右滑动以切换页面。超过一页时，底部的圆点标明当前的页数。</td></tr>
       <tr><td>只有一个已启用的摄像头</td><td>该摄像头布满整个画面。</td><td>无。</td></tr>
     </tbody>
   </table></div>
@@ -1132,7 +1132,7 @@
     <li class="step">
       <p>将 iPhone 转为横向。前提：旋转锁定已关闭，且设备有超过四个已启用的摄像头。</p>
       <p class="check"><b class="check-label">确认：</b>缩略图填满屏幕的高度，墙分成数页。屏幕底部的圆点标明页数。</p>
-      <figure class="land"><img src="guide/img/live-fullscreen-wall.jpg" alt="横向握持的全屏墙：两个实时画面左右并排，底部有页面圆点" loading="lazy" decoding="async" width="1600" height="736"><figcaption>横向的全屏墙</figcaption></figure>
+      <figure class="land"><img src="guide/img/live-fullscreen-wall.jpg" alt="横向握持的全屏墙：四个实时画面排成两行，右侧一列按钮、关闭按钮在最上方，底部有页面圆点" loading="lazy" decoding="async" width="1600" height="736"><figcaption>横向的全屏墙</figcaption></figure>
     </li>
     <li class="step">
       <p>先向左滑动，再向右滑动。</p>
@@ -1144,7 +1144,7 @@
   <div class="table-wrap"><table>
     <thead><tr><th>按钮</th><th>功能</th><th>是否保存</th></tr></thead>
     <tbody>
-      <tr><td><span class="ui">关闭</span>（左上角）</td><td>关闭墙。</td><td>否。</td></tr>
+      <tr><td><span class="ui">关闭</span>（左上角；iPhone 横向握持时在右侧按钮列的最上方）</td><td>关闭墙。</td><td>否。</td></tr>
       <tr><td><span class="ui">布局</span></td><td>在每行两个（起始值）与每行一个缩略图之间切换。按钮上的符号显示下一次点击所切换到的排列。</td><td>是。设备页的全屏墙使用相同的选择。</td></tr>
     </tbody>
   </table></div>
@@ -1164,7 +1164,7 @@
       <p class="check"><b class="check-label">确认：</b>墙上方打开该摄像头的特写视图，顶部有<span class="ui">返回</span>按钮与摄像头名称。放大、喇叭、镜头控制与录像的说明见<a class="xref" href="#devices-fullwall">“设备的全屏墙”</a>。特写视图打开期间，墙上的其他摄像头暂停。超出套餐的摄像头的静态画面会打开套餐页，显示<span class="ui">无信号</span>的缩略图没有反应。</p>
     </li>
     <li class="step">
-      <p>点击<span class="ui">关闭</span>（墙左上角的叉号）。</p>
+      <p>点击<span class="ui">关闭</span>（墙上方的叉号）。</p>
       <p class="check"><b class="check-label">确认：</b>画面回到实时标签页。</p>
     </li>
   </ol>
@@ -1331,8 +1331,8 @@
     </li>
     <li class="step">
       <p>点击<span class="ui">快照</span>旁的红色录制按钮（<span class="ui">录制片段</span>）。</p>
-      <p class="check"><b class="check-label">确认：</b>按钮变成红色的停止按钮（<span class="ui">停止录制</span>），画面上方出现带红点的标签与已录制的时间，例如 <span class="ui" data-ui="value">0:08</span>。片段从摄像头送来的下一个完整画面开始，可能比点击时晚一两秒。</p>
-      <figure class="phone"><img src="guide/img/single-clip-recording.jpg" alt="播放录像时录制片段的单摄像头视图：右上角为回放 15:00:12 标签，画面上方为带红点的 0:08 标签，快照旁为红色停止按钮" loading="lazy" decoding="async" width="900" height="1956"><figcaption>回放时录制片段</figcaption></figure>
+      <p class="check"><b class="check-label">确认：</b>按钮变成红色的停止按钮（<span class="ui">停止录制</span>），<span class="ui">实时</span>或<span class="ui">回放  15:00:03</span>标签下方出现带红点的标签与已录制的时间，例如 <span class="ui" data-ui="value">0:08</span>。片段从摄像头送来的下一个完整画面开始，可能比点击时晚一两秒。</p>
+      <figure class="phone"><img src="guide/img/single-clip-recording.jpg" alt="播放录像时录制片段的单摄像头视图：右上角为回放 15:00:12 标签，其下方为带红点的 0:08 标签，快照旁为红色停止按钮" loading="lazy" decoding="async" width="900" height="1956"><figcaption>回放时录制片段</figcaption></figure>
     </li>
     <li class="step">
       <p>点击停止按钮。</p>
@@ -1360,7 +1360,7 @@
     <li>页面关闭后，片段仍保留在 iPhone 或 iPad 上。开始录制新的片段时，一天以前录制的片段会被删除；已发送或已保存的片段不受影响。存储空间不足时，系统也可能删除这些片段。<span class="ui">删除所有数据</span>会立即清除。</li>
     <li>什么都没录到时，例如画面还没出现，会出现消息<span class="ui">未录到任何画面。请等画面出现后重试。</span>摄像头发送的画面格式无法保存到片段时，消息为<span class="ui">此摄像头的视频无法保存为片段。</span>片段无法写入时，消息为<span class="ui">无法保存片段。请检查这台设备的可用空间，然后重试。</span></li>
   </ul>
-  <figure class="land"><img src="guide/img/single-clip-landscape.jpg" alt="回放时以横向录制片段：上方中央为回放标签，右上角为红色停止按钮，下方为回放控制条" loading="lazy" decoding="async" width="1600" height="736"><figcaption>横向录制片段</figcaption></figure>
+  <figure class="land"><img src="guide/img/single-clip-landscape.jpg" alt="回放时以横向录制片段：上方中央为回放标签，其下方为带红点的已录制时间，右上角为红色停止按钮，下方为回放控制条" loading="lazy" decoding="async" width="1600" height="736"><figcaption>横向录制片段</figcaption></figure>
 
   <h3 id="single-talk">双向对讲</h3>
   <p>具备喇叭的独立摄像头可以对讲。对讲的方式与无线电对讲机相同：按住按钮说话，放开按钮聆听。单摄像头视图打开时，Cam Hub 会向摄像头询问对讲通道；摄像头报告有对讲通道时，控制栏中录制按钮与喇叭按钮之后会出现对讲按钮（麦克风符号）。</p>
@@ -1505,6 +1505,7 @@
     <li><b>旁白</b>：箭头与变焦按钮会朗读为按钮。点两下即可让摄像头移动一小段，并自动停止。</li>
     <li><b>被拒绝的移动</b>：设备拒绝控制板的移动指令时，不会显示消息。</li>
     <li><b>已保存的位置</b>：Cam Hub 只会叫出摄像头上已有的位置。位置在设备本身创建与修改，不在 Cam Hub 中。</li>
+    <li><b>移动失败时</b>：摄像头无法移到原点位置或已保存的位置时，会显示消息说明原因。</li>
     <li><b>停止</b>：手指放开、离开单摄像头视图、App 离开前景、折叠控制板，以及开始回放时，移动都会停止。全屏墙与 LiveView Mix 墙上的摄像头特写视图也提供相同的控制板。</li>
   </ul>
 
@@ -1881,7 +1882,7 @@
     <li class="step">
       <p>开始播放一段录像，并将 iPhone 转为横向。</p>
       <p class="check"><b class="check-label">确认：</b>画面布满屏幕。画面下缘有一条控制条，包含标签<span class="ui">回放  15:00:03</span>、速度按钮、<span class="ui">返回实时</span>与时间轴。</p>
-      <figure class="land"><img src="guide/img/playback-landscape.jpg" alt="横向的录像回放：画面位于黑色屏幕的中央，上方有返回按钮、中央的回放标签与红色录制按钮；下缘的控制条包含回放标签、速度按钮、回到实时与时间轴" loading="lazy" decoding="async" width="1600" height="736"><figcaption>横向的录像回放</figcaption></figure>
+      <figure class="land"><img src="guide/img/playback-landscape.jpg" alt="横向的录像回放：画面占满屏幕高度，上方有返回按钮、中央的回放标签与红色录制按钮；下缘的控制条包含回放标签、速度按钮、回到实时与时间轴" loading="lazy" decoding="async" width="1600" height="736"><figcaption>横向的录像回放</figcaption></figure>
     </li>
     <li class="step">
       <p>在控制条中拖动时间轴，并在想看的时间放开手指。</p>
@@ -3260,7 +3261,7 @@ Content-Type: application/json
     </li>
     <li class="step">
       <p>点击<span class="ui">共享</span>，选择发送方式；或点击<span class="ui">复制</span>。</p>
-      <p class="check"><b class="check-label">确认：</b>点击<span class="ui">共享</span>时出现系统的分享菜单，例如消息、邮件或隔空投送。点击<span class="ui">复制</span>时，按钮文本变为<span class="ui">已复制</span>，完整的代码文本已放入剪贴板。</p>
+      <p class="check"><b class="check-label">确认：</b>点击<span class="ui">共享</span>时出现系统的分享菜单，例如消息、邮件或隔空投送。点击<span class="ui">复制</span>时，按钮文本变为<span class="ui">已复制</span>，完整的代码文本已放入剪贴板。代码在 10 分钟后从剪贴板移除。</p>
     </li>
     <li class="step">
       <p>点击右上角的<span class="ui">完成</span>。</p>
@@ -3797,8 +3798,8 @@ Content-Type: application/json
     </li>
     <li class="step">
       <p>每台录像机点击一次<span class="ui">添加录像机</span>，按添加到 App 的顺序排列，并为每台在<span class="ui">这台录像机接了几个摄像头？</span>一栏中填写数量。点击<span class="ui">移除</span>可将录像机从列表中移除。</p>
-      <p class="check"><b class="check-label">确认：</b>结果显示摄像头合计、免费版可使用的数量，并在<span class="ui">建议套餐</span>下列出能使用全部摄像头的套餐或套餐组合，标注<span class="ui">全部摄像头都可使用</span>。其他也能全部使用的组合列在<span class="ui">其他也能全部使用的组合</span>下方。</p>
-      <figure class="phone"><img src="guide/img/plans-calculator.jpg" alt="授权计算器：3 个独立摄像头与 1 台有 8 个摄像头的录像机，显示免费版可使用的数量、标注全部摄像头都可使用的建议套餐，以及其他也能全部使用的组合" loading="lazy" decoding="async" width="900" height="1778"><figcaption>授权计算器</figcaption></figure>
+      <p class="check"><b class="check-label">确认：</b>结果显示摄像头合计、免费版可使用的数量，以及每一种能使用全部摄像头的套餐或套餐组合。每一种都标注<span class="ui">全部摄像头都可使用</span>，并列出其中的套餐。</p>
+      <figure class="phone"><img src="guide/img/plans-calculator.jpg" alt="授权计算器：3 个独立摄像头与 1 台有 8 个摄像头的录像机，显示免费版可使用的数量，以及两种标注全部摄像头都可使用的套餐组合" loading="lazy" decoding="async" width="900" height="1778"><figcaption>授权计算器</figcaption></figure>
     </li>
     <li class="step">
       <p>在要购买的组合下方点击<span class="ui">前往套餐页面</span>，或点击<span class="ui">完成</span>。</p>
@@ -3953,6 +3954,8 @@ Content-Type: application/json
     <li><b>保持 Cam Hub 打开并接上电源</b>：Cam Hub 打开期间摄像头持续运作，切到其他标签页也一样。</li>
     <li><b>黑画面待命</b>：<span class="ui">黑屏待机</span>让屏幕变黑、亮度降到最低，并保持设备不休眠。一个显示摄像头名称与地址的小方框会不时移动，两分钟后隐藏。轻点屏幕会亮起几秒，并显示<span class="ui">返回</span>与<span class="ui">停止摄像头</span>。在 iPhone 上，屏幕朝向近处的物体（例如墙或支架）时，显示器会完全关闭。</li>
     <li><b>停止</b>：点击<span class="ui">停止摄像头</span>。正在观看的设备会显示这台摄像头无法连接。</li>
+    <li><b>密码错误</b>：同一台设备连续输入 6 次错误的密码后，须等待才能再试：第一次 30 秒，之后每次加长，最长 10 分钟。等待后，再输入这个摄像头上设置的用户名与密码。</li>
+    <li><b>录像机</b>：录像机也可以显示这个摄像头，但须支持 Digest 登录；只支持 Basic 登录的录像机无法连接。</li>
     <li>没有网络时，页面显示<span class="ui">未连接网络。请连接 Wi-Fi，其他设备才能连接到这台摄像头。</span></li>
   </ul>
 
@@ -4103,7 +4106,7 @@ Content-Type: application/json
       <p class="check"><b class="check-label">确认：</b>控件显示该按钮的文本与图标。点击即可发送该按钮的请求，不必打开 Cam Hub。</p>
     </li>
   </ol>
-  <p>同一个控件也可以放在锁定屏幕底部的按钮或操作按钮上。设置为发送前先询问的按钮，第一次点击时显示<span class="ui">再点一次确认</span>，第二次点击才发送。</p>
+  <p>同一个控件也可以放在锁定屏幕底部的按钮或操作按钮上。设置为发送前先询问的按钮，第一次点击时显示<span class="ui">再点一次确认</span>，第二次点击才发送。请求失败时，控件会短暂显示<span class="ui">失败</span>。</p>
 
   <h3 id="tools-demo">添加演示设备</h3>
   <p><span class="ui">添加演示系统（审核用）</span>按钮位于菜单最后。说明文本指出，这些设备供 App 审核使用，一般使用不需要用到。任何人都可以用它们在没有设备的情况下试用 App。演示设备自行绘制画面，不需要网络，也不需要登录。</p>
@@ -4546,10 +4549,10 @@ Content-Type: application/json
     <li><b>选择设备</b>：有两台以上的设备时，标题下方有一排按钮，每台设备一个，图标标出录像机或摄像头。选取按钮即显示该设备的摄像头。选中的按钮以青色填满；下次打开 App 时，仍显示同一台设备。只有一台设备时，不显示这一排按钮。</li>
     <li><b>墙</b>：一个摄像头时占满整个区域，两到四个时每行两格，五个以上时每行三格。画面一次容纳三行，选取框往下移动时，其余各行依次出现。每个缩略图右上角显示摄像头的编号与名称。</li>
     <li><b>画质与黑边</b>：墙采用<span class="ui">设置</span>标签页的<span class="ui">多个摄像头</span>与<span class="ui">黑边</span>，见<a class="xref" href="#appletv-settings">“设置标签页”</a>。此标签页本身没有这两项的按钮。</li>
-    <li><b>打开摄像头</b>：以遥控器把选取框移到缩略图上，按下选取键。摄像头以<span class="ui">单个摄像头</span>的画质在单摄像头视图打开，见<a class="xref" href="#appletv-single">“单摄像头视图、录像回放与事件”</a>。选取中的缩略图以青色框标明；选取框约 5 秒没有移动时，青色框淡出，再次移动时重新出现。离线、已暂停或套餐未包含的缩略图无法选取。暂停的设置与解除在 iPhone 或 iPad 上进行，见<a class="xref" href="#devices-menu">“摄像头选项（长按）”</a>。</li>
+    <li><b>打开摄像头</b>：以遥控器把选取框移到缩略图上，按下选取键。摄像头以<span class="ui">单个摄像头</span>的画质在单摄像头视图打开，见<a class="xref" href="#appletv-single">“单摄像头视图、录像回放与事件”</a>。选取中的缩略图以青色框标明；选取框约 5 秒没有移动时，青色框淡出，再次移动时重新出现。选取框也可以移到离线、已暂停或套餐未包含的缩略图上，以便继续滚动墙面；在这些缩略图上按下选取键没有作用。暂停的设置与解除在 iPhone 或 iPad 上进行，见<a class="xref" href="#devices-menu">“摄像头选项（长按）”</a>。</li>
     <li><b>没有信号的摄像头</b>：<span class="ui">隐藏离线摄像头</span>打开时，这些摄像头不会出现在墙上，见<a class="xref" href="#appletv-settings">“设置标签页”</a>。</li>
   </ul>
-  <p>没有设备时，标签页显示<span class="ui">没有设备</span>与<span class="ui">在“设备”标签页中添加摄像头或录像机。</span>设备没有已启用的摄像头时，显示<span class="ui">没有已启用的摄像头</span>与<span class="ui">请在 iPhone 或 iPad 上启用此设备的摄像头。</span>在 Apple TV 上，<span class="path"><span class="ui">设置</span> › <span class="ui">选择要显示的摄像头</span></span>这一行有提供时，也可以在那里打开摄像头，见<a class="xref" href="#appletv-settings">“设置标签页”</a>。</p>
+  <p>没有设备时，标签页显示<span class="ui">没有设备</span>与<span class="ui">在“设备”标签页中添加摄像头或录像机。</span>设备没有已启用的摄像头时，显示<span class="ui">没有已启用的摄像头</span>与<span class="ui">在“设置”中选择要显示的摄像头。</span>在 Apple TV 上，<span class="path"><span class="ui">设置</span> › <span class="ui">选择要显示的摄像头</span></span>这一行有提供时，也可以在那里打开摄像头，见<a class="xref" href="#appletv-settings">“设置标签页”</a>。</p>
 
   <h3 id="appletv-lvm">LiveView Mix 标签页</h3>
   <p>App 打开时显示<span class="ui">LiveView Mix</span>标签页，内容是墙的横向页面。随备份带来的竖向页面或下方画布会保留，但不会显示，其中的控制面板也不占用额度。</p>
@@ -4652,11 +4655,11 @@ Content-Type: application/json
       <tr><td><span class="ui">事件</span></td><td>设备提供事件时，见下文。</td><td>打开所选日期的事件列表。</td></tr>
       <tr><td><span class="ui" data-ui="value">SD</span>或<span class="ui" data-ui="value">HD</span></td><td>实时画面中。</td><td>显示当前的画质，并在 SD 与 HD 之间切换。</td></tr>
       <tr><td><span class="ui">静音</span>或<span class="ui">取消静音</span></td><td>视频流带有声音时。</td><td>关闭或打开声音。这项选择套用到所有摄像头。</td></tr>
-      <tr><td><span class="ui">适应</span>或<span class="ui">填满</span></td><td>一律出现。</td><td>显示当前的模式并切换。<span class="ui">适应</span>显示完整画面；<span class="ui">填满</span>把画面拉伸到屏幕边缘，可能使画面变形。画面打开时一律为<span class="ui">适应</span>。</td></tr>
+      <tr><td><span class="ui">适应</span>或<span class="ui">填满</span></td><td>一律出现。</td><td>显示当前的模式并切换。<span class="ui">适应</span>显示完整画面；<span class="ui">填满</span>裁切画面边缘以填满屏幕，<span class="ui">黑边</span>设为<span class="ui">拉伸填满</span>时则改为拉伸。画面依<span class="ui">黑边</span>的设置打开；按钮只改变这个画面。</td></tr>
       <tr><td><span class="ui">关闭</span></td><td>一律出现。</td><td>回到墙。</td></tr>
     </tbody>
   </table></div>
-  <p>除了 SD 或 HD 之外，每个按钮只显示图标；按钮成为选取位置时，图标旁才出现名称。约 5 秒没有按键时，按钮与时间轴隐藏；在遥控器上滑动即再次显示。按返回键关闭画面。连接期间显示<span class="ui">连接中…</span>或<span class="ui">正在重新连接…</span>；视频流失败时显示原因与<span class="ui">重试</span>。套餐未包含的摄像头显示变暗的静态画面、皇冠与<span class="ui">授权数量不足，无法播放实时画面。</span>，并有<span class="ui">选择要显示的摄像头</span>按钮，打开同名页面；摄像头的 HD 视频流正被其他设备使用时，画面依<a class="xref" href="#single-hd-busy">“高清被其他设备使用时”</a>改为 SD；见<a class="xref" href="#appletv-settings">“设置标签页”</a>。没有快照、录制片段、对讲、PTZ 与缩放。</p>
+  <p>除了 SD 或 HD 之外，每个按钮只显示图标；按钮成为选取位置时，图标旁才出现名称。约 5 秒没有按键时，按钮与时间轴隐藏；在遥控器上滑动，或按下选取键或播放/暂停键，即再次显示。按返回键关闭画面。连接期间显示<span class="ui">连接中…</span>或<span class="ui">正在重新连接…</span>；视频流失败时显示原因与<span class="ui">重试</span>。套餐未包含的摄像头显示变暗的静态画面、皇冠与<span class="ui">授权数量不足，无法播放实时画面。</span>，并有<span class="ui">选择要显示的摄像头</span>按钮，打开同名页面；摄像头的 HD 视频流正被其他设备使用时，画面依<a class="xref" href="#single-hd-busy">“高清被其他设备使用时”</a>改为 SD；见<a class="xref" href="#appletv-settings">“设置标签页”</a>。没有快照、录制片段、对讲、PTZ 与缩放。</p>
   <h4>播放录像</h4>
   <p>支持回放的设备，画面底部有一条时间轴。蓝色长条代表连续录像，红色长条代表事件录像。时间轴左上角显示日期，固定的中心线所在的时间显示在上方中央。时间轴一开始显示 4 小时。</p>
   <ol class="steps">
@@ -4699,7 +4702,7 @@ Content-Type: application/json
       <tr><td><span class="ui">iCloud 备份</span></td><td><span class="ui">从 iCloud 恢复</span>，附 Apple TV 那一份备份的日期与内容；没有备份时显示<span class="ui">尚未在 iCloud 中找到备份</span>，见<a class="xref" href="#appletv-bring">“把设置带到 Apple TV”</a>。</td></tr>
       <tr><td><span class="ui">共享摄像头</span></td><td><span class="ui">导入摄像头</span>，用于共享代码，见<a class="xref" href="#appletv-bring">“把设置带到 Apple TV”</a>。</td></tr>
       <tr><td><span class="ui">套餐</span></td><td>显示使用中的套餐及可使用的摄像头与录像机数量，并打开套餐页面（见下文）。</td></tr>
-      <tr><td><span class="ui">选择要显示的摄像头</span></td><td>打开同名页面（见下文）。套餐的摄像头与录像机都不限数量时隐藏。</td></tr>
+      <tr><td><span class="ui">选择要显示的摄像头</span></td><td>打开同名页面（见下文）。套餐的摄像头与录像机都不限数量，且所有摄像头都已打开时隐藏。</td></tr>
       <tr><td><span class="ui">LiveView Mix</span></td><td>显示墙上的摄像头数量或<span class="ui">关闭</span>，并打开<a class="xref" href="#appletv-lvm">“LiveView Mix 标签页”</a>所述的编辑页面。</td></tr>
       <tr><td><span class="ui">默认画质</span></td><td><span class="ui">单个摄像头</span>与<span class="ui">多个摄像头</span>各显示 SD 与 HD，当前的选择高亮；选取该行即切换。<span class="ui">单个摄像头</span>套用到从实时标签页或设备页打开的摄像头，<span class="ui">多个摄像头</span>套用到实时标签页与设备页的墙。默认分别为 HD 与 SD。<span class="ui">黑边</span>设置这些墙的黑边，选项见<a class="xref" href="#settings-picture">“画面：黑边与铺满屏幕”</a>。</td></tr>
       <tr><td><span class="ui" data-ui="value">Language</span></td><td>一排按钮：<span class="ui">跟随系统</span>，以及每种语言各一个按钮，以该语言自己的名称显示；选中的按钮以青色填满。区域标题一律以英文显示。</td></tr>
@@ -4843,7 +4846,7 @@ Content-Type: application/json
       <tr><td>带警告符号的消息，以及按钮<span class="ui">重试</span></td><td>视频流无法打开。消息指出原因，用字与添加设备时相同。</td><td>在<a class="xref" href="#add-failed">“添加失败时的检查列表”</a>或<a class="xref" href="#trouble-errors">“其他错误消息”</a>找到该句，排除原因后，点击<span class="ui">重试</span>。</td></tr>
       <tr><td>原本可用的设备出现<span class="ui">用户名或密码错误。</span></td><td>设备上的密码已变更，或账号已被锁定或移除。遭拒绝一次后，同一台设备的其他缩略图会立即显示失败，不再各自登录，以免设备替每个缩略图都记一次登录失败。约一分钟后，或 App 回到前景时，才会再询问设备一次。</td><td>在设备上修正账号，或等待锁定结束，通常约 30 分钟。要保存新密码时，点击设备页的<span class="ui">编辑凭据</span>，见<a class="xref" href="#devices-credentials">“变更设备的用户名与密码”</a>。</td></tr>
       <tr><td><span class="ui">连接中…</span>停留很久，或<span class="ui">正在重新连接…</span>一再出现</td><td>网络信号弱，或设备没有响应。Cam Hub 以逐渐拉长的间隔重试，最长约 15 秒；连续失败十次后，最长约一分钟。视频流约 15 秒没有任何画面时，视为中断并重新连接；摄像头仍有响应、但画面已冻结时也一样。设备同时可服务的观看者数量也可能有限。</td><td>检查 Wi‑Fi 信号。关闭同一个其他设备或 App 对该摄像头的观看。摄像头很多的墙，改用 SD 而非 HD，见<a class="xref" href="#devices-quality">“设备画面上的 SD 与 HD”</a>。</td></tr>
-      <tr><td>画面全黑，没有任何消息</td><td>摄像头发送了手机无法解码的画面格式。Cam Hub 只播放 <code>H.264</code> 与 <code>H.265</code>。iPhone 没有 <code>H.265</code> 的硬件支持，或画面尺寸超出解码器的上限时，不会显示画面。</td><td>在摄像头的视频流设置中，选择 <code>H.264</code> 与较低的分辨率。画面要等很久才出现时，将关键帧间隔设为一到两秒会有帮助。见<a class="xref" href="#single-states">“连接状态与消息”</a>。</td></tr>
+      <tr><td>画面全黑，没有任何消息，或<span class="ui">Cam Hub 无法从这台摄像头获得可以播放的画面。如果摄像头支持，请将其视频流改为 H.264 或 H.265。</span></td><td>摄像头发送了手机无法解码的画面格式。Cam Hub 只播放 <code>H.264</code> 与 <code>H.265</code>。iPhone 没有 <code>H.265</code> 的硬件支持，或画面尺寸超出解码器的上限时，不会显示画面。</td><td>在摄像头的视频流设置中，选择 <code>H.264</code> 与较低的分辨率。画面要等很久才出现时，将关键帧间隔设为一到两秒会有帮助。见<a class="xref" href="#single-states">“连接状态与消息”</a>。</td></tr>
       <tr><td>画面模糊或出现方块</td><td>墙或画面使用 SD，或设备只提供一路视频流。部分设备的 SD 与 HD 是同一路视频流。</td><td>在单摄像头视图切换为 HD。默认值在<span class="ui">设置</span>标签页调整，见<a class="xref" href="#devices-quality">“设备画面上的 SD 与 HD”</a>。</td></tr>
       <tr><td>单摄像头视图没有对讲按钮</td><td>对讲只在实时画面中提供，摄像头须有 Cam Hub 可以使用的对讲通道，且该摄像头不能超出套餐额度。录像机上的摄像头没有对讲。</td><td>见<a class="xref" href="#single-talk">“双向对讲”</a>。</td></tr>
       <tr><td><span class="ui">Cam Hub 的麦克风访问权限已关闭。请在“设置”中打开，才能通过摄像头说话。</span></td><td>麦克风权限遭拒绝。</td><td>在系统设置中打开权限，见<a class="xref" href="#trouble-permissions">“权限要求与系统对话框”</a>。</td></tr>
@@ -5222,7 +5225,7 @@ Content-Type: application/json
     <li><b>事件录像列表</b>：录像列表上方<span class="ui">连续录像</span>与<span class="ui">事件</span>的切换，见<a class="xref" href="#playback-list">“录像列表与事件”</a>。Hikvision 在设备保有检测到人员的索引时，会搜索检测到的人员（<span class="ui">检测到人员</span>），并列出设备因事件而产生的录像（<span class="ui">事件录像</span>）。Synology <span class="ui" data-ui="value">Surveillance Station</span> 列出移动（<span class="ui">检测到移动</span>）与警报输入（<span class="ui">报警输入</span>）。Dahua 与 Xiongmai 列出设备因事件而产生的录像（<span class="ui">事件录像</span>）；只有在所选日期或前一天有这类录像时，才会出现切换。使用 ONVIF 时，所有录像都视为连续录像，因此没有事件录像列表。</li>
     <li><b>PTZ</b>：Hikvision 的摄像头须已打开 PTZ；设备列出已保存的位置时才会提供，并且一律可回到原点。Dahua 须在该摄像头绑定 PTZ；提供已保存的位置，但没有原点。Synology <span class="ui" data-ui="value">Surveillance Station</span> 依系统报告的摄像头功能提供控制：四个方向，以及系统报告时可回到原点。Xiongmai 有云台的摄像头提供方向、变焦，以及以编号 1 到 16 指定的已保存位置，没有原点。ONVIF 依设备报告的轴向提供；只有变焦的摄像头没有方向盘。见<a class="xref" href="#single-ptz">“PTZ 控制：移动镜头”</a>。</li>
     <li><b>对准</b>：Hikvision 摄像头报告支持以画面中的点或区域定位时提供。</li>
-    <li><b>快照</b>：Xiongmai 的快照取自实时视频流的第一个完整画格。使用 ONVIF 时，设备须提供快照地址。</li>
+    <li><b>快照</b>：Xiongmai 的快照取自实时视频流的第一个完整画格。使用 ONVIF 时，快照取自设备的快照地址；设备拒绝时，改从实时视频流取得。</li>
     <li><b>录制片段</b>：适用于画面播放的 <code>H.264</code> 与 <code>H.265</code> 画面，见<a class="xref" href="#single-clip">“录制片段”</a>。使用 Synology <span class="ui" data-ui="value">Surveillance Station</span> 时，没有权限取得视频流的账号只会收到一张张的静态画面（<code>MJPEG</code>），其画面没有录制按钮。Synology <span class="ui" data-ui="value">Surveillance Station</span> 以文件形式送达的录像，则可整个分享。</li>
     <li><b>声音</b>：Synology <span class="ui" data-ui="value">Surveillance Station</span> 走系统通常使用的视频流路径时，只支持 <code>G.711</code>。Xiongmai 设备发送 <code>G.711</code>。</li>
     <li><b>说话</b>：报告有 <code>G.711</code> 双向语音通道的 Hikvision 独立摄像头提供此功能；录像机上的摄像头不提供。见<a class="xref" href="#single-talk">“双向对讲”</a>。</li>

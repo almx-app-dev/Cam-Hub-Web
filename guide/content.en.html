@@ -505,7 +505,7 @@
   <ol class="steps">
     <li class="step">
       <p>Tap the <span class="ui">Tools</span> tab at the bottom of the screen, then tap <span class="ui">Scan Network</span>.</p>
-      <p class="check"><b class="check-label">Check:</b> The <span class="ui">Scan Network</span> page opens. In the <span class="ui">Subnet</span> section, the <span class="ui">This device</span> row shows the current network address and mask, for example <code>192.168.1.10/24</code>. <span class="ui">Subnet</span> is selected, and the address field and <span class="ui">Range</span> are filled in with the current network.</p>
+      <p class="check"><b class="check-label">Check:</b> The <span class="ui">Scan Network</span> page opens. In the <span class="ui">Subnet</span> section, the <span class="ui">This device</span> row shows the current network address and mask, for example <code>192.168.1.10/24</code>. <span class="ui">Subnet</span> is selected, and the address field and <span class="ui">Range</span> are filled in with the current network. Mobile data and VPN networks are not scanned.</p>
       <figure class="phone"><img src="guide/img/tools-scan.jpg" alt="The Scan Network page: the Subnet section with the address of this device, the network, the range and the Scan button, below it Found Devices with no devices yet" loading="lazy" decoding="async" width="900" height="1956"><figcaption>The Scan Network page (sample network)</figcaption></figure>
     </li>
     <li class="step">
@@ -1020,7 +1020,7 @@
   <p>When no device has been added, the page shows <span class="ui">No Devices</span>, <span class="ui">Add a device first, then choose its cameras here.</span> and the <span class="ui">Add Device</span> button.</p>
 
   <h3 id="devices-fullwall">The full-screen wall of a device</h3>
-  <p>The full-screen wall shows all enabled cameras of one device edge to edge. It opens from the device page and from the <span class="ui">Live</span> tab (see <a class="xref" href="#live-wall">“The Full Screen Wall”</a>), and it follows the way in which the iPhone is held: upright, the thumbnails keep their 16:9 shape and are stacked in rows of one or two (see the <span class="ui">Layout</span> button below); sideways, the tiles fill the height. A device with only one enabled camera shows that camera over the whole screen.</p>
+  <p>The full-screen wall shows all enabled cameras of one device edge to edge. It opens from the device page and from the <span class="ui">Live</span> tab (see <a class="xref" href="#live-wall">“The Full Screen Wall”</a>), and it follows the way in which the iPhone is held: upright, the thumbnails keep their 16:9 shape and are stacked in rows of one or two (see the <span class="ui">Layout</span> button below); sideways, two rows fill the height. A device with only one enabled camera shows that camera over the whole screen. On an iPhone held sideways, the buttons stand in a column at the right edge instead: the close button at the top, the others at the bottom. The wall then uses the full height beside them.</p>
   <ol class="steps">
     <li class="step">
       <p>Tap the <span class="ui">Full Screen Wall</span> button (second of the three buttons) at the top right of the device page.</p>
@@ -1041,14 +1041,14 @@
       <p class="check"><b class="check-label">Check:</b> The wall is shown again.</p>
     </li>
     <li class="step">
-      <p>Tap <span class="ui">Close</span> (the cross at the top left of the wall).</p>
+      <p>Tap <span class="ui">Close</span> (the cross at the top of the wall).</p>
       <p class="check"><b class="check-label">Check:</b> The screen returns to the device page or to the <span class="ui">Live</span> tab.</p>
     </li>
   </ol>
   <div class="table-wrap"><table>
-    <thead><tr><th>Button at the top of the wall</th><th>Function</th></tr></thead>
+    <thead><tr><th>Button of the wall</th><th>Function</th></tr></thead>
     <tbody>
-      <tr><td><span class="ui">Close</span> (top left)</td><td>Closes the wall.</td></tr>
+      <tr><td><span class="ui">Close</span> (top left; on an iPhone held sideways, at the top of the column of buttons)</td><td>Closes the wall.</td></tr>
       <tr><td><span class="ui" data-ui="value">SD</span> or <span class="ui" data-ui="value">HD</span></td><td>Switches all cameras of the wall at once (<span class="ui">Switch all cameras to HD</span> or <span class="ui">Switch all cameras to SD</span>). The text on the button is the current quality. The wall starts with the quality of <span class="path"><span class="ui">Settings</span> › <span class="ui">Default quality</span> › <span class="ui">Multiple cameras</span></span>. The change is not stored.</td></tr>
       <tr><td><span class="ui">Layout</span></td><td>Switches between one and two thumbnails per row. This choice is stored.</td></tr>
       <tr><td>Black-bar button</td><td>Cycles through <span class="ui">Default</span>, <span class="ui">Enlarge to fill</span> and <span class="ui">Stretch to fill</span>, as on the device page. The change is not stored.</td></tr>
@@ -1204,7 +1204,7 @@
   <ol class="steps">
     <li class="step">
       <p>Tap the <span class="ui">Full Screen Wall</span> button (diagonal arrows) at the top right of the Live tab.</p>
-      <p class="check"><b class="check-label">Check:</b> The wall covers the screen. At the top, the close button is on the left and the buttons for the quality, the layout and the black bars are on the right. The buttons are round or capsule-shaped with a white ring, so that they stay visible on any picture. For a YouTube or Twitch stream, only the close button and the layout button are shown. When the device has no enabled camera, the screen shows <span class="ui">No Enabled Cameras</span>. The wall starts below this row, and a wall that is shorter than the screen is centered.</p>
+      <p class="check"><b class="check-label">Check:</b> The wall covers the screen. At the top, the close button is on the left and the buttons for the quality, the layout and the black bars are on the right. The buttons are round or capsule-shaped with a white ring, so that they stay visible on any picture. For a YouTube or Twitch stream, only the close button and the layout button are shown. When the device has no enabled camera, the screen shows <span class="ui">No Enabled Cameras</span>. The wall starts below this row, and a wall that is shorter than the screen is centered. On an iPhone held sideways, the buttons stand in a column at the right edge instead: the close button at the top, the others at the bottom. The wall then uses the full height beside them.</p>
       <figure class="phone"><img src="guide/img/fullwall-controls.jpg" alt="The Full Screen Wall of a recorder with the close button at the top left and, at the top right, the SD button, the layout button and the black-bar button" loading="lazy" decoding="async" width="900" height="1956"><figcaption>The Full Screen Wall and its buttons</figcaption></figure>
     </li>
   </ol>
@@ -1214,7 +1214,7 @@
     <thead><tr><th>Screen</th><th>Arrangement</th><th>Moving through the cameras</th></tr></thead>
     <tbody>
       <tr><td>Held upright</td><td>The tiles keep the 16:9 shape and are stacked in rows of two, or in rows of one after a tap on <span class="ui">Layout</span>.</td><td>Scroll vertically. There are no pages and no dots.</td></tr>
-      <tr><td>Held sideways</td><td>The tiles are stretched so that the rows fill the height of the screen. On most iPhones with two tiles per row, a page holds two cameras; with one tile per row, one camera. With <span class="ui">Default</span>, black bars can remain above and below the pictures.</td><td>Swipe sideways between pages. When there is more than one page, dots at the bottom show the current page.</td></tr>
+      <tr><td>Held sideways</td><td>The tiles are stretched so that the rows fill the height of the screen. With two tiles per row, a page holds four cameras on an iPhone; with one tile per row, one camera.</td><td>Swipe sideways between pages. When there is more than one page, dots at the bottom show the current page.</td></tr>
       <tr><td>One enabled camera</td><td>The camera fills the whole screen.</td><td>None.</td></tr>
     </tbody>
   </table></div>
@@ -1223,7 +1223,7 @@
     <li class="step">
       <p>Turn the iPhone sideways. Prerequisite: the rotation lock is off, and the device has more than four enabled cameras.</p>
       <p class="check"><b class="check-label">Check:</b> The tiles fill the height of the screen, and the wall divides into pages. Dots at the bottom of the screen show the number of pages.</p>
-      <figure class="land"><img src="guide/img/live-fullscreen-wall.jpg" alt="The Full Screen Wall held sideways: two live pictures are side by side and page dots are at the bottom" loading="lazy" decoding="async" width="1600" height="736"><figcaption>The Full Screen Wall held sideways</figcaption></figure>
+      <figure class="land"><img src="guide/img/live-fullscreen-wall.jpg" alt="The Full Screen Wall held sideways: four live pictures in two rows, a column of buttons at the right edge with the close button at the top, and page dots at the bottom" loading="lazy" decoding="async" width="1600" height="736"><figcaption>The Full Screen Wall held sideways</figcaption></figure>
     </li>
     <li class="step">
       <p>Swipe to the left, then to the right.</p>
@@ -1235,7 +1235,7 @@
   <div class="table-wrap"><table>
     <thead><tr><th>Button</th><th>Function</th><th>Stored</th></tr></thead>
     <tbody>
-      <tr><td><span class="ui">Close</span> (top left)</td><td>Closes the wall.</td><td>No.</td></tr>
+      <tr><td><span class="ui">Close</span> (top left; on an iPhone held sideways, at the top of the column of buttons)</td><td>Closes the wall.</td><td>No.</td></tr>
       <tr><td><span class="ui" data-ui="value">SD</span> or <span class="ui" data-ui="value">HD</span></td><td>Switches the quality of all cameras at once; see <a class="xref" href="#live-quality">“SD and HD on a wall”</a>. Not shown for a YouTube or Twitch stream.</td><td>No. The wall starts with <span class="ui">Multiple cameras</span>.</td></tr>
       <tr><td><span class="ui">Layout</span></td><td>Switches between two tiles per row (the starting value) and one tile per row. The symbol shows the arrangement that the next tap selects.</td><td>Yes. The Full Screen Wall of the device page uses the same choice.</td></tr>
       <tr><td>Black-bar button</td><td>Cycles through <span class="ui">Default</span>, <span class="ui">Enlarge to fill</span> and <span class="ui">Stretch to fill</span>. Not shown for a YouTube or Twitch stream.</td><td>No. The wall starts with <span class="ui">Black bars</span> from Settings.</td></tr>
@@ -1257,7 +1257,7 @@
       <p class="check"><b class="check-label">Check:</b> A close-up of the camera opens over the wall, with <span class="ui">Back</span> and the name of the camera at the top. Its zoom, speaker, camera control and recordings are described in <a class="xref" href="#devices-fullwall">“The full-screen wall of a device”</a>. The other cameras of the wall pause while the close-up is open. A tile with a still picture of a camera beyond the plan opens the plans page, a tile with <span class="ui">No signal</span> does nothing, and a tile of a YouTube or Twitch stream opens the stream full screen (see <a class="xref" href="#single-streams">“YouTube and Twitch streams”</a>).</p>
     </li>
     <li class="step">
-      <p>Tap <span class="ui">Close</span> (the cross at the top left of the wall).</p>
+      <p>Tap <span class="ui">Close</span> (the cross at the top of the wall).</p>
       <p class="check"><b class="check-label">Check:</b> The Live tab is shown again.</p>
     </li>
   </ol>
@@ -1424,8 +1424,8 @@
     </li>
     <li class="step">
       <p>Tap the red record button next to <span class="ui">Snapshot</span> (<span class="ui">Record Clip</span>).</p>
-      <p class="check"><b class="check-label">Check:</b> The button becomes a red stop button (<span class="ui">Stop Recording</span>), and a badge with a red dot and the recorded time, for example <span class="ui" data-ui="value">0:08</span>, appears at the top of the picture. The clip begins with the next full picture from the camera, which can be a second or two after the tap.</p>
-      <figure class="phone"><img src="guide/img/single-clip-recording.jpg" alt="The single-camera view while a recording plays and a clip is being recorded: the badge PLAYBACK 15:00:12 at the top right, the badge with a red dot and 0:08 at the top of the picture, and the red stop button next to Snapshot" loading="lazy" decoding="async" width="900" height="1956"><figcaption>A clip being recorded during playback</figcaption></figure>
+      <p class="check"><b class="check-label">Check:</b> The button becomes a red stop button (<span class="ui">Stop Recording</span>), and a badge with a red dot and the recorded time, for example <span class="ui" data-ui="value">0:08</span>, appears under the badge <span class="ui">LIVE</span> or <span class="ui">PLAYBACK 15:00:03</span>. The clip begins with the next full picture from the camera, which can be a second or two after the tap.</p>
+      <figure class="phone"><img src="guide/img/single-clip-recording.jpg" alt="The single-camera view while a recording plays and a clip is being recorded: the badge PLAYBACK 15:00:12 at the top right, below it the badge with a red dot and 0:08, and the red stop button next to Snapshot" loading="lazy" decoding="async" width="900" height="1956"><figcaption>A clip being recorded during playback</figcaption></figure>
     </li>
     <li class="step">
       <p>Tap the stop button.</p>
@@ -1453,7 +1453,7 @@
     <li>Clips stay on the iPhone or iPad after the sheet closes. When a new clip is started, clips made more than one day earlier are removed; a clip that was sent or saved is not affected. The system can also remove them when storage runs low. <span class="ui">Delete All Data</span> removes them at once.</li>
     <li>When nothing could be recorded, for example because the picture had not appeared yet, the message <span class="ui">Nothing was recorded. Wait for the picture to appear, then try again.</span> appears. When the camera sends its picture in a format that a clip cannot hold, the message is <span class="ui">This camera's video can't be saved as a clip.</span> When the clip cannot be written, the message is <span class="ui">Couldn't save the clip. Check the free space on this device and try again.</span></li>
   </ul>
-  <figure class="land"><img src="guide/img/single-clip-landscape.jpg" alt="A clip being recorded in landscape during playback: the playback badge at the top in the middle, the red stop button at the top right, and the playback strip at the bottom" loading="lazy" decoding="async" width="1600" height="736"><figcaption>Recording a clip in landscape</figcaption></figure>
+  <figure class="land"><img src="guide/img/single-clip-landscape.jpg" alt="A clip being recorded in landscape during playback: the playback badge at the top in the middle, the badge with a red dot and the recorded time below it, the red stop button at the top right, and the playback strip at the bottom" loading="lazy" decoding="async" width="1600" height="736"><figcaption>Recording a clip in landscape</figcaption></figure>
 
   <h3 id="single-talk">Two-way talk</h3>
   <p>A standalone camera with a speaker can be talked through. Talk works like a walkie-talkie: hold the button to speak, release it to listen. Cam Hub asks the camera for its talk channel when the view opens; the talk button (a microphone symbol) appears in the controls bar, after the record button and the speaker button, when the camera reports one.</p>
@@ -1598,6 +1598,7 @@
     <li><b>VoiceOver</b>: the arrows and the zoom buttons are read as buttons. A double tap moves the camera one short step, which stops by itself.</li>
     <li><b>Refused movements</b>: when the device refuses a movement of the pad, no message is shown.</li>
     <li><b>Saved positions</b>: Cam Hub recalls positions that exist on the camera. Positions are created and changed on the device itself, not in Cam Hub.</li>
+    <li><b>When a movement fails</b>: when the camera cannot go to its home position or to a saved position, a message gives the reason.</li>
     <li><b>Stopping</b>: a movement stops when the finger is lifted, when the view is left, when the app leaves the foreground, when the pad is closed and when playback starts. The same pad is available in the close-up of a camera on full-screen walls and on LiveView Mix walls.</li>
   </ul>
 
@@ -2016,7 +2017,7 @@
     <li class="step">
       <p>Start a recording and turn the iPhone sideways.</p>
       <p class="check"><b class="check-label">Check:</b> The picture fills the screen. A strip over the lower edge of the picture holds the badge <span class="ui">PLAYBACK 15:00:03</span>, the speed button, <span class="ui">Back to Live</span> and the timeline.</p>
-      <figure class="land"><img src="guide/img/playback-landscape.jpg" alt="Playback in landscape: the picture in the middle of the black screen, the back button, the playback badge in the middle and the red record button at the top, and a strip at the lower edge that holds the playback badge, the speed button, Back to Live and the timeline" loading="lazy" decoding="async" width="1600" height="736"><figcaption>Playback in landscape</figcaption></figure>
+      <figure class="land"><img src="guide/img/playback-landscape.jpg" alt="Playback in landscape: the picture over the full height of the screen, the back button, the playback badge in the middle and the red record button at the top, and a strip at the lower edge that holds the playback badge, the speed button, Back to Live and the timeline" loading="lazy" decoding="async" width="1600" height="736"><figcaption>Playback in landscape</figcaption></figure>
     </li>
     <li class="step">
       <p>Drag the timeline in the strip and lift the finger at the wanted time.</p>
@@ -3413,7 +3414,7 @@ Content-Type: application/json
     </li>
     <li class="step">
       <p>Tap <span class="ui">Share</span> and select a way to send, or tap <span class="ui">Copy</span>.</p>
-      <p class="check"><b class="check-label">Check:</b> Tapping <span class="ui">Share</span> opens the system share sheet, with options such as Messages, Mail or AirDrop. Tapping <span class="ui">Copy</span> changes the button to <span class="ui">Copied</span>, and the complete text of the code is on the clipboard.</p>
+      <p class="check"><b class="check-label">Check:</b> Tapping <span class="ui">Share</span> opens the system share sheet, with options such as Messages, Mail or AirDrop. Tapping <span class="ui">Copy</span> changes the button to <span class="ui">Copied</span>, and the complete text of the code is on the clipboard. The code leaves the clipboard after 10 minutes.</p>
     </li>
     <li class="step">
       <p>Tap <span class="ui">Done</span> in the top-right corner.</p>
@@ -3954,8 +3955,8 @@ Content-Type: application/json
     </li>
     <li class="step">
       <p>Tap <span class="ui">Add recorder</span> once for each recorder, in the order in which the recorders were added to the app, and enter for each the number under <span class="ui">How many cameras are on this recorder?</span> <span class="ui">Remove</span> takes a recorder off the list again.</p>
-      <p class="check"><b class="check-label">Check:</b> The results show the total of cameras, what the free plan allows, and under <span class="ui">Suggested</span> the plan or combination of plans with which every camera can be used, marked <span class="ui">Every camera can be used</span>. Further combinations that also cover everything follow under <span class="ui">Other combinations that also cover everything</span>.</p>
-      <figure class="phone"><img src="guide/img/plans-calculator.jpg" alt="The License Calculator with 3 standalone cameras and one recorder with 8 cameras: what the free plan allows, the suggested combination marked Every camera can be used, and other combinations that also cover everything" loading="lazy" decoding="async" width="900" height="1778"><figcaption>License Calculator</figcaption></figure>
+      <p class="check"><b class="check-label">Check:</b> The results show the total of cameras, what the free plan allows, and every plan or combination of plans with which every camera can be used. Each one is marked <span class="ui">Every camera can be used</span> and lists its plans.</p>
+      <figure class="phone"><img src="guide/img/plans-calculator.jpg" alt="The License Calculator with 3 standalone cameras and one recorder with 8 cameras: what the free plan allows, and two combinations of plans, each marked Every camera can be used" loading="lazy" decoding="async" width="900" height="1778"><figcaption>License Calculator</figcaption></figure>
     </li>
     <li class="step">
       <p>Tap <span class="ui">Go to Plans</span> under the combination to buy, or <span class="ui">Done</span>.</p>
@@ -4110,6 +4111,8 @@ Content-Type: application/json
     <li><b>Keep Cam Hub open and the device plugged in</b>: the camera runs while Cam Hub is open, also while other tabs are used.</li>
     <li><b>Dark Screen Standby</b>: <span class="ui">Dark Screen Standby</span> turns the screen black at the lowest brightness and keeps the device awake. A small box with the name and the address of the camera moves now and then and hides after two minutes. Tap the screen to light it for a few seconds and show <span class="ui">Back</span> and <span class="ui">Stop Camera</span>. On an iPhone, the display switches off completely while the screen faces something close, such as a wall or a mount.</li>
     <li><b>Stopping</b>: tap <span class="ui">Stop Camera</span>. The devices that were watching show the camera as unreachable.</li>
+    <li><b>Wrong passwords</b>: after 6 wrong passwords in a row, a device has to wait before it can try again: 30 seconds at first, then longer each time, up to 10 minutes. Wait, then enter the username and the password set on the camera.</li>
+    <li><b>Recorders</b>: a recorder can also show the camera. It has to support Digest sign-in; a recorder that offers only Basic sign-in is not accepted.</li>
     <li>Without a network, the page shows <span class="ui">Not connected to a network. Connect to Wi-Fi so other devices can reach this camera.</span></li>
   </ul>
 
@@ -4260,7 +4263,7 @@ Content-Type: application/json
       <p class="check"><b class="check-label">Check:</b> The control shows the label and the symbol of the button. Tapping it sends the button’s request without opening Cam Hub.</p>
     </li>
   </ol>
-  <p>The same control can be placed on the buttons at the bottom of the Lock Screen or on the Action button. A button set to ask before it is sent shows <span class="ui">Tap again to confirm</span> on the first tap and is sent on the second.</p>
+  <p>The same control can be placed on the buttons at the bottom of the Lock Screen or on the Action button. A button set to ask before it is sent shows <span class="ui">Tap again to confirm</span> on the first tap and is sent on the second. When a request fails, the control shows <span class="ui">Failed</span> for a moment.</p>
 
   <h3 id="tools-demo">Adding sample devices</h3>
   <p>The button <span class="ui">Add Demo Devices (App Review)</span> is at the end of the menu. Its note states that the devices are meant for the review of the app and that everyday use does not need them. They can be used by anyone to try the app without equipment. The sample devices draw their own pictures and need no network and no sign-in.</p>
@@ -4704,10 +4707,10 @@ Content-Type: application/json
     <li><b>Choosing the device</b>: with more than one device, a row of buttons below the title holds one button per device; its symbol marks a recorder or a camera. Select a button to show the cameras of that device. The selected button is filled in cyan, and the choice is kept when the app is opened again. With a single device, the row is not shown.</li>
     <li><b>The wall</b>: one camera fills the area, two to four cameras are shown two per row, and five or more three per row. Three rows fit on the screen; further rows come into view as the selection moves down. Each tile shows the number and the name of the camera at the top right.</li>
     <li><b>Quality and black bars</b>: the wall uses <span class="ui">Multiple cameras</span> and <span class="ui">Black bars</span> of the <span class="ui">Settings</span> tab; see <a class="xref" href="#appletv-settings">“The Settings tab”</a>. The tab has no button of its own for either.</li>
-    <li><b>Opening a camera</b>: move the selection onto a tile and press Select. The camera opens in the single-camera view at the quality of <span class="ui">Single camera</span>; see <a class="xref" href="#appletv-single">“The single-camera view, playback and events”</a>. A cyan frame marks the selected tile; it fades when the selection has not moved for about 5 seconds and returns when the selection moves again. A tile that is offline, paused or not in the plan cannot be selected. A pause is set and lifted on an iPhone or iPad; see <a class="xref" href="#devices-menu">“Camera options (long press)”</a>.</li>
+    <li><b>Opening a camera</b>: move the selection onto a tile and press Select. The camera opens in the single-camera view at the quality of <span class="ui">Single camera</span>; see <a class="xref" href="#appletv-single">“The single-camera view, playback and events”</a>. A cyan frame marks the selected tile; it fades when the selection has not moved for about 5 seconds and returns when the selection moves again. The selection also moves onto a tile that is offline, paused or not in the plan, so that the wall can be scrolled past it; pressing Select there does nothing. A pause is set and lifted on an iPhone or iPad; see <a class="xref" href="#devices-menu">“Camera options (long press)”</a>.</li>
     <li><b>Cameras without a signal</b>: while <span class="ui">Hide offline cameras</span> is on, they are left out of the wall; see <a class="xref" href="#appletv-settings">“The Settings tab”</a>.</li>
   </ul>
-  <p>Without devices, the tab shows <span class="ui">No Devices</span> with <span class="ui">Add a camera or recorder in the Devices tab.</span> A device without enabled cameras shows <span class="ui">No Enabled Cameras</span> with <span class="ui">Enable cameras for this device on your iPhone or iPad.</span> On the Apple TV itself, cameras are switched on in <span class="path"><span class="ui">Settings</span> › <span class="ui">Choose which cameras to show</span></span> while that row is offered; see <a class="xref" href="#appletv-settings">“The Settings tab”</a>.</p>
+  <p>Without devices, the tab shows <span class="ui">No Devices</span> with <span class="ui">Add a camera or recorder in the Devices tab.</span> A device without enabled cameras shows <span class="ui">No Enabled Cameras</span> with <span class="ui">In Settings, choose which cameras to show.</span> On the Apple TV itself, cameras are switched on in <span class="path"><span class="ui">Settings</span> › <span class="ui">Choose which cameras to show</span></span> while that row is offered; see <a class="xref" href="#appletv-settings">“The Settings tab”</a>.</p>
 
   <h3 id="appletv-lvm">The LiveView Mix tab</h3>
   <p>The app opens on the <span class="ui">LiveView Mix</span> tab. It shows the landscape page of the wall. A portrait page or a lower canvas that arrives with a backup is kept but not shown, and its control panels use no allowance.</p>
@@ -4812,11 +4815,11 @@ Content-Type: application/json
       <tr><td><span class="ui">Events</span></td><td>When the device offers events; see below.</td><td>Opens the list of events of the chosen day.</td></tr>
       <tr><td><span class="ui" data-ui="value">SD</span> or <span class="ui" data-ui="value">HD</span></td><td>In live view.</td><td>Shows the current quality and switches between SD and HD.</td></tr>
       <tr><td><span class="ui">Mute</span> or <span class="ui">Unmute</span></td><td>When the stream carries sound.</td><td>Turns the sound off or on. The choice applies to every camera.</td></tr>
-      <tr><td><span class="ui">Fit</span> or <span class="ui">Fill</span></td><td>Always.</td><td>Shows the current mode and switches it. <span class="ui">Fit</span> shows the whole picture; <span class="ui">Fill</span> stretches it to the edges of the screen, which can distort it. The view always opens in <span class="ui">Fit</span>.</td></tr>
+      <tr><td><span class="ui">Fit</span> or <span class="ui">Fill</span></td><td>Always.</td><td>Shows the current mode and switches it. <span class="ui">Fit</span> shows the whole picture; <span class="ui">Fill</span> covers the screen by cropping the edges of the picture, or by stretching it when <span class="ui">Black bars</span> is set to <span class="ui">Stretch to fill</span>. The view opens with the setting <span class="ui">Black bars</span>; the button changes this view only.</td></tr>
       <tr><td><span class="ui">Close</span></td><td>Always.</td><td>Returns to the wall.</td></tr>
     </tbody>
   </table></div>
-  <p>Apart from SD or HD, each button shows only a symbol; its name appears beside the symbol while the button has the selection. After about 5 seconds without a press, the buttons and the timeline hide; a swipe on the remote shows them again. Menu closes the view. While the picture connects, <span class="ui">Connecting…</span> or <span class="ui">Reconnecting…</span> appears; when the stream fails, the reason appears with <span class="ui">Retry</span>. A camera beyond the plan shows a darkened still picture with a crown and <span class="ui">License limit reached. Live view unavailable.</span>, and the button <span class="ui">Choose which cameras to show</span>, which opens the page of the same name; when another device is using the HD stream of the camera, the picture switches to SD as described in <a class="xref" href="#single-hd-busy">“When HD is in use by another device”</a>; see <a class="xref" href="#appletv-settings">“The Settings tab”</a>. There is no snapshot, no clip recording, no talk, no PTZ and no zoom.</p>
+  <p>Apart from SD or HD, each button shows only a symbol; its name appears beside the symbol while the button has the selection. After about 5 seconds without a press, the buttons and the timeline hide; a swipe on the remote, Select or Play/Pause shows them again. Menu closes the view. While the picture connects, <span class="ui">Connecting…</span> or <span class="ui">Reconnecting…</span> appears; when the stream fails, the reason appears with <span class="ui">Retry</span>. A camera beyond the plan shows a darkened still picture with a crown and <span class="ui">License limit reached. Live view unavailable.</span>, and the button <span class="ui">Choose which cameras to show</span>, which opens the page of the same name; when another device is using the HD stream of the camera, the picture switches to SD as described in <a class="xref" href="#single-hd-busy">“When HD is in use by another device”</a>; see <a class="xref" href="#appletv-settings">“The Settings tab”</a>. There is no snapshot, no clip recording, no talk, no PTZ and no zoom.</p>
   <h4>Playing a recording</h4>
   <p>For a device that supports playback, a timeline runs along the bottom of the picture. Blue bars mark continuous recordings and red bars event recordings. The day appears at the top left of the timeline, and the time under the fixed center line at the top in the middle. The timeline shows 4 hours at first.</p>
   <ol class="steps">
@@ -4859,7 +4862,7 @@ Content-Type: application/json
       <tr><td><span class="ui">iCloud Backup</span></td><td><span class="ui">Restore from iCloud</span> with the date and the contents of the Apple TV copy of the backup, or <span class="ui">No backup found in iCloud yet</span>; see <a class="xref" href="#appletv-bring">“Bringing the setup to the Apple TV”</a>.</td></tr>
       <tr><td><span class="ui">Share Cameras</span></td><td><span class="ui">Import Cameras</span>, for a sharing code; see <a class="xref" href="#appletv-bring">“Bringing the setup to the Apple TV”</a>.</td></tr>
       <tr><td><span class="ui">Plans</span></td><td>Shows the plan in use and how many cameras and recorders it covers, and opens the plans page (below).</td></tr>
-      <tr><td><span class="ui">Choose which cameras to show</span></td><td>Opens the page of the same name (below). Hidden while both allowances of the plan are unlimited.</td></tr>
+      <tr><td><span class="ui">Choose which cameras to show</span></td><td>Opens the page of the same name (below). Hidden while both allowances of the plan are unlimited and every camera is switched on.</td></tr>
       <tr><td><span class="ui">LiveView Mix</span></td><td>Shows the number of cameras of the wall, or <span class="ui">Off</span>, and opens the editor described in <a class="xref" href="#appletv-lvm">“The LiveView Mix tab”</a>.</td></tr>
       <tr><td><span class="ui">Default quality</span></td><td><span class="ui">Single camera</span> and <span class="ui">Multiple cameras</span> each show SD and HD with the current one highlighted; select a row to switch it. <span class="ui">Single camera</span> applies to a camera opened from the Live tab or a device page, <span class="ui">Multiple cameras</span> to the walls of the Live tab and the device pages. The defaults are HD and SD. <span class="ui">Black bars</span> sets the black bars of the same walls, with the choices described in <a class="xref" href="#settings-picture">“Picture: black bars and edge-to-edge”</a>.</td></tr>
       <tr><td><span class="ui" data-ui="value">Language</span></td><td>A row of buttons: <span class="ui">Follow System</span> and one button per language, each written in its own name; the selected one is filled in cyan. The section title is always written in English.</td></tr>
@@ -5006,7 +5009,7 @@ Content-Type: application/json
       <tr><td>A message with a warning symbol and the button <span class="ui">Retry</span></td><td>The stream could not be opened. The message names the cause, with the same wording as when a device is added.</td><td>Find the sentence in <a class="xref" href="#add-failed">“When adding fails: the checklist”</a> or <a class="xref" href="#trouble-errors">“Other error sentences”</a>, correct the cause, then tap <span class="ui">Retry</span>.</td></tr>
       <tr><td><span class="ui">Wrong username or password.</span> for a device that worked before</td><td>The password was changed on the device, or the account was locked or removed. After one refusal, the other tiles of the same device fail at once without signing in, so that the device does not count a refused sign-in for every tile. The device is asked again after about a minute, or when the app returns to the foreground.</td><td>Correct the account on the device, or wait until a lock ends, usually about 30 minutes. To store a new password, tap <span class="ui">Edit Credentials</span> on the device page; see <a class="xref" href="#devices-credentials">“Changing the user name and password of a device”</a>.</td></tr>
       <tr><td><span class="ui">Connecting…</span> for a long time, or <span class="ui">Reconnecting…</span> again and again</td><td>The network is weak, or the device does not answer. Cam Hub tries again at growing intervals of up to about 15 seconds, and after ten failed attempts in a row up to about a minute. A stream that delivers no picture for about 15 seconds is treated as interrupted and connected again, also when the camera still answers but its picture has frozen. A device can also serve only a limited number of viewers at the same time.</td><td>Check the Wi-Fi signal. Close other viewers of the same camera. In a wall with many cameras, use SD instead of HD; see <a class="xref" href="#devices-quality">“SD and HD on device screens”</a>.</td></tr>
-      <tr><td>A black picture without a message</td><td>The camera sends a video format that the phone cannot decode. Cam Hub plays <code>H.264</code> and <code>H.265</code> only. An iPhone without hardware support for <code>H.265</code>, or a picture size above the limit of the decoder, shows no picture.</td><td>In the stream settings of the camera, select <code>H.264</code> and a lower resolution. A key frame interval of one to two seconds helps when the picture appears only after a long delay. See <a class="xref" href="#single-states">“Connection states and messages”</a>.</td></tr>
+      <tr><td>A black picture without a message or <span class="ui">Cam Hub gets no picture it can play from this camera. If the camera allows it, switch its stream to H.264 or H.265.</span></td><td>The camera sends a video format that the phone cannot decode. Cam Hub plays <code>H.264</code> and <code>H.265</code> only. An iPhone without hardware support for <code>H.265</code>, or a picture size above the limit of the decoder, shows no picture.</td><td>In the stream settings of the camera, select <code>H.264</code> and a lower resolution. A key frame interval of one to two seconds helps when the picture appears only after a long delay. See <a class="xref" href="#single-states">“Connection states and messages”</a>.</td></tr>
       <tr><td>The picture is blurred or blocky</td><td>The wall or the view uses SD, or the device offers only one stream. SD and HD are the same stream for some devices.</td><td>Switch to HD in the single-camera view. Default values are set in the <span class="ui">Settings</span> tab; see <a class="xref" href="#devices-quality">“SD and HD on device screens”</a>.</td></tr>
       <tr><td>No speaker button, or no sound</td><td>Sound is off until the speaker button is tapped. The button appears only when the stream carries sound in a supported format (<code>G.711</code> or <code>AAC-LC</code>). Sound plays only in the single-camera view and in the close-up of a wall, never on wall tiles and never in the background. Playback faster than 1× is muted. While someone talks through the camera, its own sound pauses.</td><td>Tap the speaker button. When it is missing, the stream has no usable sound; turn on a supported audio format in the settings of the camera. For YouTube and Twitch, see <a class="xref" href="#trouble-streams">“YouTube and Twitch”</a>.</td></tr>
       <tr><td>No talk button on the camera page</td><td>Talking is offered only in live view, for a camera that has a talk channel which Cam Hub can use, and not while the camera is beyond the plan. The cameras of a recorder have none.</td><td>See <a class="xref" href="#single-talk">“Two-way talk”</a>.</td></tr>
@@ -5405,7 +5408,7 @@ Content-Type: application/json
     <li><b>Events list</b>: the switch between <span class="ui">Continuous</span> and <span class="ui">Events</span> above the list of recordings; see <a class="xref" href="#playback-list">“The list of recordings and events”</a>. With Hikvision, the list shows detected people (<span class="ui">Person detected</span>) where the device keeps an index of them, and the recordings that the device made because of an event (<span class="ui">Event recording</span>). Synology Surveillance Station lists motion (<span class="ui">Motion detected</span>) and alarm inputs (<span class="ui">Alarm input</span>). Dahua and Xiongmai list the recordings that the device made because of an event (<span class="ui">Event recording</span>); for them, the switch appears only when the chosen day or the day before holds such a recording. With ONVIF, every recording counts as continuous, so there is no Events list.</li>
     <li><b>PTZ</b>: with Hikvision, a camera needs PTZ switched on; saved positions appear when the device lists them, and the home position is always available. With Dahua, PTZ must be bound to that camera; saved positions are offered, but there is no home position. With Synology Surveillance Station, the controls follow what the system reports for the camera: four directions, and the home position when it is reported. With Xiongmai, a camera with a head gets directions, zoom and saved positions 1 to 16 by number, without a home position. With ONVIF, the axes follow what the device reports; a camera with zoom only gets no direction pad. See <a class="xref" href="#single-ptz">“PTZ control: moving the camera”</a>.</li>
     <li><b>Aiming</b>: offered when a Hikvision camera reports that it supports positioning by a point or an area of the picture.</li>
-    <li><b>Snapshot</b>: with Xiongmai, the picture is taken from the first full frame of the live stream. With ONVIF, the device must give a snapshot address.</li>
+    <li><b>Snapshot</b>: with Xiongmai, the picture is taken from the first full frame of the live stream. With ONVIF, the picture comes from the snapshot address of the device; when the device refuses it, the picture is taken from the live stream.</li>
     <li><b>Clip recording</b>: works with the pictures in <code>H.264</code> and <code>H.265</code> that the view plays; see <a class="xref" href="#single-clip">“Recording a clip”</a>. With Synology Surveillance Station, an account without permission to fetch the video stream receives single pictures (<code>MJPEG</code>) instead, and its view has no record button. A recording that Synology Surveillance Station delivers as a file is shared whole.</li>
     <li><b>Sound</b>: with Synology Surveillance Station, only <code>G.711</code> plays over its usual streaming path. Xiongmai devices send <code>G.711</code>.</li>
     <li><b>Talking</b>: offered for standalone Hikvision cameras that report a two-way audio channel in <code>G.711</code>; not for the cameras of a recorder. See <a class="xref" href="#single-talk">“Two-way talk”</a>.</li>
