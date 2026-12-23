@@ -1953,7 +1953,7 @@ function guideTableLabels(root) {
 // strings.js its texts in every language, calc.js the form, calc.css its look). Loaded only when that chapter is
 // shown, never while pre-rendering (the saved files keep the manual's own text); it goes right before #plans-count.
 // When it lands above the part being read, the page scrolls by its height so the text on screen stays put.
-const guideCalcVersion = "20261220-3";
+const guideCalcVersion = "20261223-1";
 let guideCalcLoad = null;
 function guideCalcScripts() {
   if (!guideCalcLoad) {

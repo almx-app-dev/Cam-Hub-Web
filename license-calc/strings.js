@@ -311,7 +311,7 @@
       nvrStarter: { name: "NVR Starter", billing: "Abonnement (formules NVR)", detail: "Utilisez jusqu’à 2 enregistreurs, avec toutes les caméras qui y sont raccordées" },
       nvrPro: { name: "NVR Pro", billing: "Abonnement (formules NVR)", detail: "Utilisez jusqu’à 4 enregistreurs, avec toutes les caméras qui y sont raccordées" },
       nvrMax: { name: "NVR Max", billing: "Abonnement (formules NVR)", detail: "Utilisez un nombre illimité d’enregistreurs, avec toutes les caméras qui y sont raccordées" },
-      home62: { name: "Achat à vie : 6 caméras et 2 enregistreurs", billing: "Une seule fois, définitivement", detail: "Jusqu’à 6 caméras au total, y compris les caméras raccordées aux enregistreurs, et jusqu’à 2 enregistreurs" }
+      home62: { name: "Achat à vie : 6 caméras et 2 enregistreurs", billing: "Une seule fois, définitivement", detail: "Jusqu’à 6 caméras au total, y compris les caméras raccordées aux enregistreurs, et jusqu’à 2 enregistreurs" }
     }
   };
 
