@@ -97,6 +97,20 @@ const translations = {
       trustProtocol: "支援 ONVIF 與相容設備協定",
       trustMix: "跨設備 LiveView Mix",
       statusLive: "即時",
+      glanceKicker: "重點整理",
+      glanceTitle: "一分鐘認識 Cam Hub",
+      glanceT1: "這是什麼",
+      glanceB1: "用來看網路攝影機與 NVR／DVR 錄影主機的 App：即時影像、錄影回放，還能把不同品牌的攝影機放在同一面牆上。直接連接您的設備，不需要品牌雲端帳號。",
+      glanceT2: "能連接哪些設備",
+      glanceB2: "Hikvision、Dahua、Synology Surveillance Station、ACTi 與 Xiongmai（XMEye）的設備，其他品牌則透過 ONVIF 或 RTSP。可用的功能依型號、韌體與帳號權限而定。",
+      glanceT3: "在哪些裝置上使用",
+      glanceB3: "iPhone、iPad、Apple TV，以及搭載 Apple 晶片的 Mac。Apple Watch 顯示控制面板的按鈕，不顯示影像。",
+      glanceT4: "費用",
+      glanceB4: "2 支攝影機與 1 台錄影主機以內免費。需要更多時，有一次買斷（6 支攝影機與 2 台錄影主機）、按年計費的攝影機方案，以及按月計費的 NVR 方案。各地區的價格請見 App。",
+      glanceT5: "做不到的事",
+      glanceB5: "只能透過原廠雲端 App 使用的攝影機無法加入。Cam Hub 不會傳送移動偵測通知；回放的是錄影主機、NAS 或攝影機本身錄下的內容。",
+      glanceT6: "人在外面時",
+      glanceB6: "只要從外面連得到您的設備就能看，例如透過您自行設定的 VPN、連接埠轉送或 DDNS 位址。Cam Hub 中間不經過雲端服務，也不會替您開啟路由器的連接埠。",
       introKicker: "少一層帳號，多一點掌控",
       introTitle: "讓不同來源的影像，回到同一個畫面。",
       introBody: "加入單一攝影機，或連接部分相容的 NVR、DVR 與 NAS 監控系統。Cam Hub 會在 iPhone、iPhone Duo、iPad 與 Apple TV 上，把攝影機整理在一致的介面中，讓查看與切換更簡單。",
@@ -140,6 +154,11 @@ const translations = {
       faqA5: "可以。Hikvision、Dahua、Synology Surveillance Station、ACTi 與 Xiongmai（XMEye）的錄影都能回放；其他品牌的錄影主機只要提供 ONVIF 錄影搜尋，也可以。選日期、拖曳時間軸；主機有標示時，可切換連續錄影與事件錄影；主機允許時，還能倍速播放。",
       faqQ6: "Cam Hub 可以在哪些 Apple 裝置上使用？",
       faqA6: "iPhone、iPhone Duo 與 iPad，還有 Apple TV，可在電視上顯示監看牆。Apple Watch 會列出控制面板的按鈕，點一下即可執行。搭載 Apple 晶片的 Mac 也能使用；把裝置當作攝影機的攝影機模式只在 iPhone 與 iPad 上提供。",
+      faqQ7: "Apple TV 上有可以看 ONVIF 或 RTSP 攝影機的 App 嗎？",
+      faqA7: "有，Cam Hub 可在 Apple TV 上使用。ONVIF、RTSP 攝影機與直接支援的品牌，都能以監看牆或全螢幕顯示；設備有提供錄影時，也能回放。可以直接在電視上加入設備，或先在 iPhone 或 iPad 設定好，再用 iCloud 備份帶過去。",
+      faqQ8: "不用原廠 App，也能看 Dahua、Synology、ACTi 或 XMEye 的設備嗎？",
+      faqA8: "可以。輸入設備的位址、使用者名稱與密碼，「自動偵測」會找出連線方式。即時影像與錄影回放會直接在設備與您的 iPhone、iPad 或 Apple TV 之間傳送。",
+      faqMore: "比較各品牌與連線方式能使用的功能",
       closingTitle: "把監看畫面，重新交回自己掌握。",
       closingCTA: "了解如何使用"
     },
@@ -466,7 +485,7 @@ const translations = {
       documentTitle: "Cam Hub — Watch IP cameras and NVRs on iPhone, iPad and Apple TV",
       topline: "Direct connection · Unified viewing",
       eyebrow: "Connect directly to your equipment",
-      title: '<span class="hero-line">Your cameras.</span><span class="hero-line hero-accent">No cloud lock-in.</span>',
+      title: '<span class="hero-line">Your cameras.</span> <span class="hero-line hero-accent">No cloud lock-in.</span>',
       summary: "Cam Hub connects directly to compatible cameras and recorders, without requiring another vendor cloud account just to view your video.",
       primaryCTA: "Explore features",
       secondaryCTA: "Check compatibility",
@@ -474,6 +493,20 @@ const translations = {
       trustProtocol: "ONVIF and compatible device protocols",
       trustMix: "Cross-device LiveView Mix",
       statusLive: "Live",
+      glanceKicker: "In short",
+      glanceTitle: "Cam Hub at a glance",
+      glanceT1: "What it is",
+      glanceB1: "An app for watching IP cameras and NVR/DVR recorders: live view, recording playback, and one wall for cameras of different brands. It connects to your equipment directly, without a vendor cloud account.",
+      glanceT2: "What it works with",
+      glanceB2: "Hikvision, Dahua, Synology Surveillance Station, ACTi and Xiongmai (XMEye) equipment, and other brands through ONVIF or RTSP. What is available depends on the model, the firmware and the account.",
+      glanceT3: "Where it runs",
+      glanceB3: "iPhone, iPad, Apple TV and Macs with Apple silicon. Apple Watch shows your control-panel buttons, not video.",
+      glanceT4: "What it costs",
+      glanceB4: "Free for up to 2 cameras and 1 recorder. For more, there is a one-time purchase (6 cameras and 2 recorders), yearly camera plans and monthly NVR plans. The app shows the prices for your region.",
+      glanceT5: "What it cannot do",
+      glanceB5: "Cameras that work only through their maker's cloud app cannot be added. Cam Hub sends no motion notifications, and playback shows what your recorder, NAS or camera has recorded.",
+      glanceT6: "Away from home",
+      glanceB6: "It works when your equipment can be reached from outside, through a VPN, a forwarded port or a DDNS address that you set up. Cam Hub has no cloud service in between and does not open router ports.",
       introKicker: "One less account. More control.",
       introTitle: "Bring video from different sources into one clear view.",
       introBody: "Add an individual camera or connect selected compatible NVR, DVR, and NAS surveillance systems. Cam Hub organizes their cameras in one consistent interface on iPhone, iPhone Duo, iPad, and Apple TV.",
@@ -517,6 +550,11 @@ const translations = {
       faqA5: "Yes, on Hikvision, Dahua, Synology Surveillance Station, ACTi and Xiongmai (XMEye), and on recorders of other brands that offer ONVIF recording search. Pick a day, scrub the timeline, switch between continuous and event recordings where the recorder labels them, and play faster where it allows.",
       faqQ6: "Which Apple devices does Cam Hub run on?",
       faqA6: "iPhone, iPhone Duo and iPad, plus Apple TV for a monitoring wall on the television. Apple Watch shows your control-panel buttons and fires one with a tap. It also runs on a Mac with Apple silicon; camera mode, which turns the device into a camera, is offered on iPhone and iPad only.",
+      faqQ7: "Is there an ONVIF or RTSP camera viewer for Apple TV?",
+      faqA7: "Yes, Cam Hub runs on Apple TV. It shows ONVIF and RTSP cameras and the directly supported brands as a wall or full screen, and plays recordings where the equipment offers them. Add a device on the television, or set everything up on an iPhone or iPad and bring it over with an iCloud backup.",
+      faqQ8: "Can I watch Dahua, Synology, ACTi or XMEye equipment without the maker's app?",
+      faqA8: "Yes. Enter the address, user name and password of the device, and Auto-detect finds out how to connect. Live view and recording playback then run directly between the device and your iPhone, iPad or Apple TV.",
+      faqMore: "Compare what works with each brand and connection method",
       closingTitle: "Put your monitoring view back under your control.",
       closingCTA: "Learn how it works"
     },
@@ -1132,7 +1170,10 @@ function updateAddressTags() {
 // language folder (as templates and translations write them) get this page's folder; query and #place are kept.
 function updateLanguageAddress(language, pageData) {
   // English keeps the hand-written description of the file; other languages use the page summary in their language.
-  const summary = language !== "en" && typeof pageData.summary === "string" ? snippet(plainText(pageData.summary)) : "";
+  // 2026-12-23: the home page's summary is a slogan in most languages, so its "What it is" answer is used instead
+  // (Traditional Chinese keeps its summary, which already names the devices).
+  const source = page === "home" && language !== "zh-Hant" && pageData.glanceB1 ? pageData.glanceB1 : pageData.summary;
+  const summary = language !== "en" && typeof source === "string" ? snippet(plainText(source)) : "";
   setDescription(summary);
   updateAddressTags();
 
@@ -1276,7 +1317,7 @@ function renderProduct(data) {
         </header>
         <div class="wiki-media-grid wiki-media-${visuals.length}">${visuals.map(([image, label]) => `
           <figure class="wiki-media">
-            <div class="wiki-screen"><img src="${image}" alt="" loading="lazy" decoding="async"></div>
+            <div class="wiki-screen"><img src="${image}" alt="Cam Hub: ${title}" loading="lazy" decoding="async"></div>
             <figcaption>${label}</figcaption>
           </figure>`).join("")}</div>
         ${warning ? `<aside class="wiki-warning"><strong>!</strong><p>${warning}</p></aside>` : ""}
@@ -2328,8 +2369,8 @@ function applyLanguage(language) {
       if (pageData[key] !== undefined) node.innerHTML = pageData[key];
       else if (locale[key] !== undefined) node.innerHTML = locale[key];
     });
-    // v2026-11-18: a block marked data-i18n-requires="key" (the home questions, English and Traditional Chinese
-    // first) is removed for a language that has no text for that key yet, so the page never shows the template's
+    // v2026-11-18: a block marked data-i18n-requires="key" (the home questions; every language has them since
+    // 2026-12-23) is removed for a language that has no text for that key yet, so the page never shows the template's
     // Traditional Chinese fallback or another language. Each language has its own pre-rendered file, so removing is final.
     document.querySelectorAll("[data-i18n-requires]").forEach((node) => {
       if (pageData[node.dataset.i18nRequires] === undefined) node.remove();

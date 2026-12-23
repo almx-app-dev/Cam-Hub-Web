@@ -4625,6 +4625,11 @@ Content-Type: application/json
   <h2><span class="num">14</span>Apple TV</h2>
   <p class="lead">L’app Apple TV affiche les appareils et le mur LiveView Mix configurés sur un iPhone ou un iPad, et permet de regarder la vidéo en direct et les enregistrements à l’aide de la télécommande. L’ordre recommandé consiste à terminer d’abord toute la configuration sur un iPhone ou un iPad, puis à la transférer vers l’Apple TV. Ce chapitre donne les étapes correspondantes, décrit les quatre onglets de l’app Apple TV et énumère les différences par rapport à l’iPhone et à l’iPad.</p>
 
+  <div class="callout note">
+    <strong class="t">En bref</strong>
+    <p>Cam Hub sur Apple TV permet de regarder des caméras IP et des enregistreurs. L’app lit la vidéo en direct des caméras ONVIF et RTSP et des marques que Cam Hub prend directement en charge, sur un mur ou en plein écran, ainsi que les enregistrements lorsque l’appareil les propose. Elle se connecte directement aux appareils, sans service cloud intermédiaire. Ce qu’offre chaque mode de connexion figure dans <a class="xref" href="#brands-matrix">« Ce qui fonctionne avec quel mode »</a>.</p>
+  </div>
+
   <h3 id="appletv-prepare">Configurer d’abord sur un iPhone ou un iPad</h3>
   <p>L’Apple TV se commande à la télécommande. La saisie, le dessin et le choix y sont laborieux, et plusieurs fonctions ne sont pas proposées du tout. Ces tâches se font donc sur un iPhone ou un iPad avant d’utiliser l’Apple TV :</p>
   <ul>
@@ -5335,6 +5340,11 @@ Content-Type: application/json
 <section class="chapter" id="brands">
   <h2><span class="num">16</span>Marques prises en charge et modes de connexion</h2>
   <p class="lead">C’est le seul chapitre qui cite des marques. Il énumère les modes de connexion du formulaire d’ajout d’un appareil, ce que chacun permet, ce qu’un appareil doit offrir, et ce qu’il faut préparer sur un appareil avant de l’ajouter. Tout le reste de ce manuel décrit les fonctions sans citer de marque.</p>
+
+  <div class="callout note">
+    <strong class="t">En bref</strong>
+    <p>Cam Hub se connecte directement aux appareils Hikvision, Dahua, Synology Surveillance Station, ACTi et Xiongmai (XMEye), avec la vidéo en direct et la lecture des enregistrements, et aux appareils d’autres marques via ONVIF ou RTSP. Le RTSP simple n’offre que la vidéo en direct. Un appareil qui ne fonctionne que via l’app cloud de son fabricant ne peut pas être ajouté. Les fonctions de chaque mode sont comparées dans <a class="xref" href="#brands-matrix">« Ce qui fonctionne avec quel mode »</a>.</p>
+  </div>
 
   <h3 id="brands-methods">Modes de connexion</h3>
   <p>La liste <span class="path"><span class="ui">Avancé</span> › <span class="ui">Se connecter via</span></span> du formulaire d’ajout commence par quatre modes : <span class="ui">Détection automatique</span>, <span class="ui">ONVIF</span>, <span class="ui">Xiongmai (XMEye)</span> et RTSP. En dessous, la section <span class="ui">Marques</span> liste 71 marques par ordre alphabétique, avec un champ de recherche qui trouve aussi une marque par les autres noms sous lesquels ses caméras sont vendues. Hikvision, Dahua et Synology ne figurent pas dans la liste : la détection automatique les trouve avec leurs propres protocoles. Le formulaire lui-même est décrit dans <a class="xref" href="#add-form">« Le formulaire d’ajout d’un appareil »</a> et le choix dans <a class="xref" href="#add-methods">« Choisir le mode de connexion »</a>.</p>

@@ -4625,6 +4625,11 @@ Content-Type: application/json
   <h2><span class="num">14</span>Apple TV</h2>
   <p class="lead">Apple TV アプリは、iPhone または iPad で設定したデバイスと LiveView Mix のウォールを表示し、リモコンでライブ映像と録画を再生します。推奨する手順は、先に iPhone または iPad で設定をすべて完成させ、その後で Apple TV に移すことです。この章では、そのための手順と、Apple TV アプリの 4 つのタブを説明し、iPhone および iPad と異なる点を一覧にします。</p>
 
+  <div class="callout note">
+    <strong class="t">要点</strong>
+    <p>Apple TV の Cam Hub は、ネットワークカメラとレコーダーを見るためのアプリです。ONVIF や RTSP のカメラと、Cam Hub が直接対応するブランドのライブ映像を、ウォールまたは全画面で再生し、デバイスが録画を提供する場合は録画も再生します。間にクラウドサービスを挟まず、デバイスに直接接続します。接続方法ごとの機能は<a class="xref" href="#brands-matrix">「方法ごとにできること」</a>を参照してください。</p>
+  </div>
+
   <h3 id="appletv-prepare">先に iPhone または iPad で設定する</h3>
   <p>Apple TV はリモコンで操作します。入力、描画、選択に手間がかかり、まったく提供されていない機能もあります。そのため、次の作業は、Apple TV を使う前に iPhone または iPad で行います。</p>
   <ul>
@@ -5335,6 +5340,11 @@ Content-Type: application/json
 <section class="chapter" id="brands">
   <h2><span class="num">16</span>対応ブランドと接続方法</h2>
   <p class="lead">ブランド名を挙げるのは、この章だけです。デバイス追加フォームの接続方法、各方法でできること、デバイスに必要な条件、デバイスを追加する前にデバイスで準備することを説明します。このマニュアルのほかの部分では、ブランド名を挙げずに機能を説明しています。</p>
+
+  <div class="callout note">
+    <strong class="t">要点</strong>
+    <p>Cam Hub は、Hikvision、Dahua、Synology Surveillance Station、ACTi、Xiongmai (XMEye) のデバイスに直接接続し、ライブ映像と録画の再生を提供します。その他のブランドのデバイスには ONVIF または RTSP で接続します。RTSP だけの接続ではライブ映像のみです。メーカーのクラウドアプリ経由でしか動作しないデバイスは追加できません。接続方法ごとの機能は<a class="xref" href="#brands-matrix">「方法ごとにできること」</a>で比較しています。</p>
+  </div>
 
   <h3 id="brands-methods">接続方法</h3>
   <p>デバイス追加フォームの<span class="path"><span class="ui">詳細</span> › <span class="ui">接続方法</span></span>の一覧は、4 つの方法から始まります：<span class="ui">自動判別</span>、<span class="ui">ONVIF</span>、<span class="ui">Xiongmai (XMEye)</span>、RTSP。その下の<span class="ui">ブランド</span>セクションには 71 のブランドがアルファベット順に並び、検索欄では、そのブランドのカメラが販売されている別の名前でもブランドを探せます。Hikvision、Dahua、Synology は一覧にありません。自動判別が、それぞれ独自のプロトコルで見つけるためです。フォーム自体は<a class="xref" href="#add-form">「デバイス追加フォーム」</a>で、選び方は<a class="xref" href="#add-methods">「接続方法の選び方」</a>で説明しています。</p>

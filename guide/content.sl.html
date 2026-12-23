@@ -4625,6 +4625,11 @@ Content-Type: application/json
   <h2><span class="num">14</span>Apple TV</h2>
   <p class="lead">Aplikacija za Apple TV prikazuje naprave in steno LiveView Mix, ki so bile nastavljene v iPhonu ali iPadu, ter z upravljalnikom predvaja video v živo in posnetke. Priporočeni vrstni red je, da se celotna nastavitev najprej dokonča v iPhonu ali iPadu in se nato prenese na Apple TV. To poglavje navaja korake za prenos, opisuje štiri zavihke aplikacije za Apple TV in navaja razlike v primerjavi z iPhonom in iPadom.</p>
 
+  <div class="callout note">
+    <strong class="t">Na kratko</strong>
+    <p>Cam Hub v Apple TV je pregledovalnik kamer IP in snemalnikov. Video v živo iz kamer ONVIF in RTSP ter iz znamk, ki jih Cam Hub neposredno podpira, predvaja na steni ali čez cel zaslon, predvaja pa tudi posnetke, če jih naprava ponuja. Z napravami se poveže neposredno, brez vmesne storitve v oblaku. Kaj ponuja posamezni način povezave, navaja <a class="xref" href="#brands-matrix">„Kaj deluje s katerim načinom“</a>.</p>
+  </div>
+
   <h3 id="appletv-prepare">Najprej nastavitev v iPhonu ali iPadu</h3>
   <p>Apple TV se upravlja z upravljalnikom. Tipkanje, risanje in izbiranje so tam zamudni, nekatere funkcije pa sploh niso na voljo. Zato se naslednja opravila izvedejo v iPhonu ali iPadu, preden se uporabi Apple TV:</p>
   <ul>
@@ -5335,6 +5340,11 @@ Content-Type: application/json
 <section class="chapter" id="brands">
   <h2><span class="num">16</span>Podprte znamke in načini povezave</h2>
   <p class="lead">To je edino poglavje, ki navaja znamke. Navaja načine povezave v obrazcu za dodajanje naprave, kaj posamezni način omogoča, kaj mora naprava ponujati in kaj je treba v napravi pripraviti, preden jo dodate. Vse drugo v tem priročniku opisuje funkcije, ne da bi navajalo znamke.</p>
+
+  <div class="callout note">
+    <strong class="t">Na kratko</strong>
+    <p>Cam Hub se neposredno poveže z napravami Hikvision, Dahua, Synology Surveillance Station, ACTi in Xiongmai (XMEye), z videom v živo in predvajanjem posnetkov, z napravami drugih znamk pa prek ONVIF ali RTSP. Navadni RTSP ponuja le video v živo. Naprave, ki deluje le prek oblačne aplikacije svojega proizvajalca, ni mogoče dodati. Funkcije posameznih načinov primerja <a class="xref" href="#brands-matrix">„Kaj deluje s katerim načinom“</a>.</p>
+  </div>
 
   <h3 id="brands-methods">Načini povezave</h3>
   <p>Seznam <span class="path"><span class="ui">Napredno</span> › <span class="ui">Poveži prek</span></span> v obrazcu za dodajanje naprave se začne s štirimi načini: <span class="ui">Samodejno zaznavanje</span>, <span class="ui">ONVIF</span>, <span class="ui">Xiongmai (XMEye)</span> in RTSP. Pod njimi razdelek <span class="ui">Znamke</span> navaja 71 znamk v abecednem vrstnem redu, z iskalnim poljem, ki znamko najde tudi po drugih imenih, pod katerimi se prodajajo njene kamere. Znamk Hikvision, Dahua in Synology ni na seznamu: samodejno zaznavanje jih najde z njihovimi lastnimi protokoli. Sam obrazec je opisan v razdelku <a class="xref" href="#add-form">„Obrazec za dodajanje naprave“</a>, izbira načina pa v razdelku <a class="xref" href="#add-methods">„Izbira načina povezave“</a>.</p>

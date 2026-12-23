@@ -1,45 +1,82 @@
 # Cam Hub
 
-> Cam Hub is an app for iPhone, iPhone Duo, iPad, Mac with Apple silicon (the iPad app) and Apple TV (with control buttons on Apple Watch) that connects directly to IP cameras and NVR/DVR recorders, without a vendor cloud account. It works with Hikvision, Dahua, Synology Surveillance Station, ACTi and Xiongmai (XMEye) equipment, and with other brands through ONVIF and RTSP. Developer: ALMX. App Store: https://apps.apple.com/app/id6792057195
+> Cam Hub is an app for people who own IP cameras or an NVR/DVR recorder and want to watch them on iPhone, iPad, Apple TV or a Mac with Apple silicon. It connects directly to Hikvision, Dahua, Synology Surveillance Station, ACTi and Xiongmai (XMEye) equipment, and to other brands through ONVIF or RTSP, for live view and, where the equipment supports it, recording playback, without a vendor cloud account. It is free for up to 2 cameras and 1 recorder; a one-time purchase, yearly camera plans and monthly NVR plans raise the limits. It cannot add cameras that work only through their maker's cloud app, and it sends no motion notifications.
 
-Cam Hub is a third-party viewer: it is not made by, affiliated with or endorsed by any camera vendor. It talks to the equipment itself (on the local network, or through a forwarded port, DDNS or VPN that the owner sets up), so no vendor account, P2P cloud or Cam Hub account is needed. Features depend on the model, firmware and account permissions of the equipment.
+Developer: ALMX. App Store: https://apps.apple.com/app/id6792057195
 
-## Compatibility
+Cam Hub is a third-party viewer: it is not made by, affiliated with or endorsed by any camera vendor. It talks to the equipment itself, on the local network or through a VPN, forwarded port or DDNS address that the owner sets up, so no vendor account, cloud service or Cam Hub account is needed. Features depend on the model, firmware and account permissions of the equipment.
 
-- Hikvision cameras and NVR/DVR recorders (no Hik-Connect needed): live view, recording playback with the recording calendar and faster playback, snapshots, PTZ, two-way talk and Disk Health, where the device supports them.
-- Dahua cameras and recorders, Synology Surveillance Station, ACTi recorders, Xiongmai (XMEye) devices: connected directly, with live view and recording playback (an ACTi recorder is added with Auto-detect).
-- Any brand with ONVIF (live view; recording playback on recorders with ONVIF recording search; motion and person detections that the camera reports) or RTSP (live view; the stream paths of 71 brands are built in), TP-Link Tapo and VIGI among them.
-- Details per brand and method: https://cam-hub.almx.cc/guide/brands.html
+### Compatibility
 
-## What it does
+- Hikvision cameras and NVR/DVR recorders (no Hik-Connect needed): live view, recording playback and snapshots; the recording calendar, faster playback, PTZ, two-way talk with standalone cameras and Disk Health where the device supports them.
+- Dahua cameras and recorders, Synology Surveillance Station, ACTi recorders and Xiongmai (XMEye) devices: connected directly, with live view and recording playback. An ACTi recorder is added with Auto-detect.
+- Any brand with ONVIF: live view; recording playback on recorders with ONVIF recording search; motion and person detections that the camera itself reports, shown while its picture is open.
+- Any brand with RTSP: live view only. The stream paths of 71 brands are built in, TP-Link Tapo and VIGI among them.
 
-- Add equipment: Auto-detect checks which ports answer and tries the built-in brand protocols, ONVIF and the RTSP stream paths of many brands; a network scan in the Tools tab finds cameras and recorders and fills in the form. HTTPS with a pinned certificate is optional per device.
-- Recorders: every camera of an NVR/DVR or NAS, with live view, recording search and playback (timeline, recording calendar, continuous and event recordings, playback speed), and Disk Health (S.M.A.R.T., temperatures; on a NAS also volumes, CPU, memory and network).
-- Single-camera view: zoom, snapshots, recording a clip of up to 10 minutes, SD/HD stream switching, PTZ control (tap to aim and draw-to-zoom on supported cameras) and two-way talk on supported standalone cameras, and Picture in Picture on iPhone and iPad.
-- LiveView Mix: one wall mixing cameras from different devices, brands and sites; 17 ready-made layouts or a custom drawn layout; an optional portrait page; pictures, clocks, labels and HTTP webhook control panels (for Home Assistant, Node-RED or other services) in any tile.
-- Apple TV: LiveView Mix, device walls, full-screen cameras and playback on the television; devices can be added on the TV or brought over from an iPhone or iPad backup.
-- Sharing and backup: share cameras as an encrypted code (open, six-digit PIN or password); several named encrypted backups in the owner's own iCloud.
-- iPhone or iPad as a camera: an iPhone or iPad running Cam Hub can be added as a camera on the same network (camera mode is offered on iPhone and iPad only).
-- Where available, YouTube live streams and channels and Twitch channels can be added and shown like cameras.
-- Languages: English, Traditional Chinese, Simplified Chinese, Japanese, Korean, German, Spanish, Mexican Spanish, French, Slovenian, Arabic.
+### Not supported
 
-## Pricing
+- Cameras that work only through their maker's cloud app, or that offer no connection on the local network.
+- Signing in to a vendor's cloud account.
+- Motion or alarm notifications.
+- Two-way talk with cameras of a recorder, and with brands other than Hikvision.
+- Video on Apple Watch: the watch app shows control-panel buttons only.
+- Camera mode on a Mac or Apple TV: only an iPhone or iPad can act as a camera.
 
-Free: up to 2 cameras in the whole app (standalone cameras and the cameras of a recorder counted together) and 1 recorder. One-time purchase (6 cameras and 2 recorders): paid once, up to 6 cameras in total, the cameras of the recorders included, and up to 2 recorders. Camera plans (yearly) let you use 8, 16 or unlimited standalone cameras; NVR plans (monthly) let you use 2, 4 or unlimited recorders with every camera connected to them. Limits are never added together: standalone cameras follow the camera plan and recorders the NVR plan, and the one-time purchase applies only to what no subscription covers. A camera beyond the plan shows a still picture instead of live video. Prices are shown in the app. A license calculator is in the manual: https://cam-hub.almx.cc/guide/plans.html
+### What it does
 
-## Pages
+- Add equipment: Auto-detect checks which ports answer and tries the built-in brand protocols, ONVIF and the RTSP stream paths of many brands; a network scan finds cameras and recorders and fills in the form. HTTPS with a pinned certificate is optional per device.
+- Recorders: every camera of an NVR/DVR or NAS, with live view, recording search and playback (timeline, continuous and event recordings, playback speed where the recorder allows it), and Disk Health.
+- Single camera: zoom, snapshots, recording a clip of up to 10 minutes, SD/HD switching, PTZ control, and Picture in Picture on iPhone and iPad.
+- LiveView Mix: one wall mixing cameras from different devices, brands and sites; 17 ready-made layouts or a custom drawn layout; pictures, clocks, labels and HTTP webhook control panels (for Home Assistant, Node-RED or other services) in any tile.
+- Apple TV: LiveView Mix, device walls, full-screen cameras and playback on the television. Devices can be added on the TV or brought over from an iPhone or iPad with an iCloud backup.
+- Sharing and backup: cameras shared as an encrypted code (open, six-digit PIN or password); several named encrypted backups in the owner's own iCloud.
+- iPhone or iPad as a camera on the same network. This is new and still being tested.
+- Where available, YouTube live streams and Twitch channels can be shown beside the cameras.
 
-- [Home](https://cam-hub.almx.cc/): overview and common compatibility questions
-- [Features](https://cam-hub.almx.cc/product.html): every feature, step by step, with the plans table
-- [Supported brands and connection methods](https://cam-hub.almx.cc/guide/brands.html): which brand works with which method and feature
-- [Adding a device](https://cam-hub.almx.cc/guide/add.html): Auto-detect, ONVIF, RTSP, HTTPS, network scan, troubleshooting
-- [Recording playback](https://cam-hub.almx.cc/guide/playback.html)
-- [LiveView Mix](https://cam-hub.almx.cc/guide/lvm.html) and [control panels and webhooks](https://cam-hub.almx.cc/guide/webhook.html), including Home Assistant
-- [Apple TV](https://cam-hub.almx.cc/guide/appletv.html)
-- [Plans and limits](https://cam-hub.almx.cc/guide/plans.html)
-- [User manual](https://cam-hub.almx.cc/guide.html): the full manual, 17 chapters, in all eleven languages
-- [Device differences](https://cam-hub.almx.cc/devices.html): iPhone, iPhone Duo, iPad, Apple TV and Apple Watch compared
-- [Support and compatibility](https://cam-hub.almx.cc/support.html)
-- [Privacy Policy](https://cam-hub.almx.cc/privacy.html) and [Terms of Use](https://cam-hub.almx.cc/terms.html)
+### Cost
 
-Other languages live in folders: /zh-Hant/, /zh-Hans/, /ja/, /ko/, /de/, /es/, /es-MX/, /fr/, /sl/, /ar/ (for example https://cam-hub.almx.cc/ja/product.html).
+- Free: up to 2 cameras in the whole app (standalone cameras and the cameras of a recorder counted together) and 1 recorder.
+- One-time purchase: up to 6 cameras in total, the cameras of the recorders included, and up to 2 recorders. Paid once, for good.
+- Camera plans, yearly: up to 8 (Cam Home), 16 (Cam Plus) or unlimited (Cam Max) standalone cameras.
+- NVR plans, monthly: up to 2 (NVR Starter), 4 (NVR Pro) or unlimited (NVR Max) recorders, with every camera connected to them.
+- Every plan has the same functions. Limits are never added together. Prices differ by region and are shown in the app. A camera beyond the plan shows a still picture instead of live video.
+
+### Languages
+
+The app, this website and the manual are in English, Traditional Chinese, Simplified Chinese, Japanese, Korean, German, Spanish, Mexican Spanish, French, Slovenian and Arabic. The links below lead to Markdown copies of the English pages; each copy names its web page. The other languages are in folders: /zh-Hant/, /zh-Hans/, /ja/, /ko/, /de/, /es/, /es-MX/, /fr/, /sl/, /ar/ (for example https://cam-hub.almx.cc/ja/product.html).
+
+## Overview
+
+- [Home](https://cam-hub.almx.cc/index.html.md): what Cam Hub is, and answers to common compatibility questions
+- [Features](https://cam-hub.almx.cc/product.html.md): every feature, step by step, with the plans table
+- [Device differences](https://cam-hub.almx.cc/devices.html.md): iPhone, iPhone Duo, iPad, Apple TV and Apple Watch compared
+- [Support and compatibility](https://cam-hub.almx.cc/support.html.md): requirements, common limitations and contact
+- [Whole site in one file](https://cam-hub.almx.cc/llms-full.txt): all the pages on this list as plain text
+
+## Compatibility and plans
+
+- [Supported brands and connection methods](https://cam-hub.almx.cc/guide/brands.html.md): table of what works with which brand and method, requirements and limits
+- [Adding a device](https://cam-hub.almx.cc/guide/add.html.md): Auto-detect, ONVIF, RTSP, HTTPS, network scan, checklist when adding fails
+- [Apple TV](https://cam-hub.almx.cc/guide/appletv.html.md): what the Apple TV app does and how to bring the setup over
+- [Plans and limits](https://cam-hub.almx.cc/guide/plans.html.md): what each plan allows, with examples
+
+## Manual
+
+- [Quick start](https://cam-hub.almx.cc/guide.html.md): the shortest path to a live picture
+- [The tabs and basic behaviour](https://cam-hub.almx.cc/guide/tour.html.md): how the app is laid out
+- [The Devices tab and cameras](https://cam-hub.almx.cc/guide/devices.html.md): device pages, camera options, Disk Health
+- [The Live tab and the Full Screen Wall](https://cam-hub.almx.cc/guide/live.html.md): the cameras of one device as a wall
+- [Single-camera view](https://cam-hub.almx.cc/guide/single.html.md): zoom, snapshots, clips, PTZ, two-way talk, Picture in Picture
+- [Recording playback and speed](https://cam-hub.almx.cc/guide/playback.html.md): dates, timeline, events, faster playback
+- [LiveView Mix](https://cam-hub.almx.cc/guide/lvm.html.md): one wall for cameras of different brands and sites
+- [Control panels and webhooks](https://cam-hub.almx.cc/guide/webhook.html.md): buttons that send HTTP requests, Home Assistant included
+- [Sharing and backup](https://cam-hub.almx.cc/guide/share.html.md): encrypted codes and iCloud backups
+- [The Tools tab](https://cam-hub.almx.cc/guide/tools.html.md): network scan, camera mode and widgets
+- [Settings](https://cam-hub.almx.cc/guide/settings.html.md): every setting explained
+- [Troubleshooting](https://cam-hub.almx.cc/guide/trouble.html.md): messages and symptoms, with what to do
+
+## Optional
+
+- [About this manual](https://cam-hub.almx.cc/guide/about.html.md): what the manual covers
+- [Privacy Policy](https://cam-hub.almx.cc/privacy.html.md): what is stored on the device and what is sent where
+- [Terms of Use](https://cam-hub.almx.cc/terms.html.md): terms for the app

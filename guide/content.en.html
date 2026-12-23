@@ -4625,6 +4625,11 @@ Content-Type: application/json
   <h2><span class="num">14</span>Apple TV</h2>
   <p class="lead">The Apple TV app shows the devices and the LiveView Mix wall that were set up on an iPhone or an iPad, and it plays live video and recordings with the remote. The recommended order is to finish the whole setup on an iPhone or iPad first and to bring it to the Apple TV afterwards. This chapter gives the steps for that, describes the four tabs of the Apple TV app and lists what differs from the iPhone and iPad.</p>
 
+  <div class="callout note">
+    <strong class="t">In short</strong>
+    <p>Cam Hub on Apple TV is a viewer for IP cameras and recorders. It plays live video from ONVIF and RTSP cameras and from the brands that Cam Hub supports directly, as a wall or full screen, and it plays recordings where the device offers them. It connects to the devices directly, without a cloud service in between. What each connection method offers is listed in <a class="xref" href="#brands-matrix">“What works with which method”</a>.</p>
+  </div>
+
   <h3 id="appletv-prepare">Set up on an iPhone or iPad first</h3>
   <p>The Apple TV is operated with a remote. Typing, drawing and choosing are laborious there, and several functions are not offered at all. These tasks are therefore done on an iPhone or an iPad before the Apple TV is used:</p>
   <ul>
@@ -5335,6 +5340,11 @@ Content-Type: application/json
 <section class="chapter" id="brands">
   <h2><span class="num">16</span>Supported brands and connection methods</h2>
   <p class="lead">This is the only chapter that names brands. It lists the connection methods of the add-device form, what each one makes possible, what a device must offer, and what to prepare on a device before it is added. Everything else in this manual describes functions without naming a brand.</p>
+
+  <div class="callout note">
+    <strong class="t">In short</strong>
+    <p>Cam Hub connects directly to Hikvision, Dahua, Synology Surveillance Station, ACTi and Xiongmai (XMEye) devices, with live view and recording playback, and to devices of other brands through ONVIF or RTSP. Plain RTSP offers live view only. A device that works only through the cloud app of its maker cannot be added. The functions of each method are compared in <a class="xref" href="#brands-matrix">“What works with which method”</a>.</p>
+  </div>
 
   <h3 id="brands-methods">Connection methods</h3>
   <p>The list <span class="path"><span class="ui">Advanced</span> › <span class="ui">Connect using</span></span> in the add-device form starts with four methods: <span class="ui">Auto-detect</span>, <span class="ui">ONVIF</span>, <span class="ui">Xiongmai (XMEye)</span> and RTSP. Below them, the section <span class="ui">Brands</span> lists 71 brands in alphabetical order, with a search field that also finds a brand by other names under which its cameras are sold. Hikvision, Dahua and Synology are not in the list: Auto-detect finds them with their own protocols. The form itself is described in <a class="xref" href="#add-form">“The Add Device form”</a> and the choice in <a class="xref" href="#add-methods">“Choosing the connection method”</a>.</p>

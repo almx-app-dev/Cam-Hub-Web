@@ -4467,6 +4467,11 @@ Content-Type: application/json
   <h2><span class="num">14</span>Apple TV</h2>
   <p class="lead">Apple TV 上的 App 显示先在 iPhone 或 iPad 设置好的设备与 LiveView Mix 墙，以遥控器操作即可观看实时画面与录像。建议的顺序是先在 iPhone 或 iPad 完成全部设置，再带到 Apple TV。本章列出带过去的步骤，说明 Apple TV 版 App 的四个标签页，并列出与 iPhone 及 iPad 的不同之处。</p>
 
+  <div class="callout note">
+    <strong class="t">要点</strong>
+    <p>Apple TV 上的 Cam Hub 可用来看网络摄像头与录像机：以墙面或全屏播放 ONVIF、RTSP 摄像头与直接支持的品牌的实时画面，设备提供录像时也能回放。App 直接连接设备，中间不经过云端服务。各连接方式提供的功能，见<a class="xref" href="#brands-matrix">“各方式可使用的功能”</a>。</p>
+  </div>
+
   <h3 id="appletv-prepare">先在 iPhone 或 iPad 设置</h3>
   <p>Apple TV 以遥控器操作。在电视上输入、绘制与选择都很费时，部分功能也没有提供。因此，下列工作请在使用 Apple TV 之前，先在 iPhone 或 iPad 完成：</p>
   <ul>
@@ -5152,6 +5157,11 @@ Content-Type: application/json
 <section class="chapter" id="brands">
   <h2><span class="num">16</span>支持的品牌与连接方式</h2>
   <p class="lead">本章是整份手册中唯一列出品牌名称的章节，说明添加设备表单的连接方式、各方式能提供哪些功能、设备必须具备什么条件，以及添加设备之前要在设备上准备什么。手册的其他章节描述功能时，都不指名品牌。</p>
+
+  <div class="callout note">
+    <strong class="t">要点</strong>
+    <p>Cam Hub 可直接连接 Hikvision、Dahua、Synology Surveillance Station、ACTi 与 Xiongmai (XMEye) 的设备，看实时画面与录像回放；其他品牌的设备通过 ONVIF 或 RTSP 连接。单纯的 RTSP 只有实时画面。只能通过原厂云端 App 使用的设备无法添加。各连接方式的功能比较，见<a class="xref" href="#brands-matrix">“各方式可使用的功能”</a>。</p>
+  </div>
 
   <h3 id="brands-methods">连接方式</h3>
   <p>添加设备表单中的<span class="path"><span class="ui">高级</span> › <span class="ui">连接方式</span></span>列表，最上方是四种方式：<span class="ui">自动检测</span>、<span class="ui">ONVIF</span>、<span class="ui">Xiongmai (XMEye)</span>与 RTSP。其下的<span class="ui">品牌</span>区域依字母顺序列出 71 个品牌，并附有搜索字段，也能以摄像头销售时使用的其他名称找到品牌。Hikvision、Dahua 与 Synology 不在列表中，由自动检测以各自的通信协议找到。表单的填写见<a class="xref" href="#add-form">“添加设备表单”</a>，选项的选择见<a class="xref" href="#add-methods">“连接方式的选择”</a>。</p>

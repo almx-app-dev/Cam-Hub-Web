@@ -4625,6 +4625,11 @@ Content-Type: application/json
   <h2><span class="num">14</span>Apple TV</h2>
   <p class="lead">La app de Apple TV muestra los dispositivos y el mural de LiveView Mix que se configuraron en un iPhone o un iPad, y reproduce con el mando el vídeo en directo y las grabaciones. Lo recomendable es terminar primero toda la configuración en un iPhone o iPad y llevarla después al Apple TV. Este capítulo da los pasos para ello, describe las cuatro pestañas de la app de Apple TV y enumera lo que difiere respecto al iPhone y el iPad.</p>
 
+  <div class="callout note">
+    <strong class="t">En resumen</strong>
+    <p>Cam Hub en Apple TV es un visor de cámaras IP y grabadores. Reproduce el vídeo en directo de cámaras ONVIF y RTSP y de las marcas que Cam Hub admite directamente, en un mural o a pantalla completa, y también grabaciones si el dispositivo las ofrece. Se conecta directamente a los dispositivos, sin un servicio en la nube de por medio. Lo que ofrece cada método de conexión figura en <a class="xref" href="#brands-matrix">«Qué funciona con cada método»</a>.</p>
+  </div>
+
   <h3 id="appletv-prepare">Configurar primero en un iPhone o iPad</h3>
   <p>El Apple TV se maneja con un mando. Escribir, dibujar y elegir resultan laboriosos con él, y varias funciones no se ofrecen en absoluto. Por eso estas tareas se hacen en un iPhone o un iPad antes de usar el Apple TV:</p>
   <ul>
@@ -5335,6 +5340,11 @@ Content-Type: application/json
 <section class="chapter" id="brands">
   <h2><span class="num">16</span>Marcas compatibles y métodos de conexión</h2>
   <p class="lead">Este es el único capítulo que nombra marcas. Contiene los métodos de conexión del formulario para añadir un dispositivo, qué hace posible cada uno, qué debe ofrecer un dispositivo y qué hay que preparar en un dispositivo antes de añadirlo. Todo lo demás de este manual describe las funciones sin nombrar ninguna marca.</p>
+
+  <div class="callout note">
+    <strong class="t">En resumen</strong>
+    <p>Cam Hub se conecta directamente a dispositivos Hikvision, Dahua, Synology Surveillance Station, ACTi y Xiongmai (XMEye), con vídeo en directo y reproducción de grabaciones, y a dispositivos de otras marcas mediante ONVIF o RTSP. El RTSP simple solo ofrece vídeo en directo. No se puede añadir un dispositivo que solo funciona a través de la app en la nube de su fabricante. Las funciones de cada método se comparan en <a class="xref" href="#brands-matrix">«Qué funciona con cada método»</a>.</p>
+  </div>
 
   <h3 id="brands-methods">Métodos de conexión</h3>
   <p>La lista <span class="path"><span class="ui">Avanzado</span> › <span class="ui">Conectar mediante</span></span> del formulario para añadir un dispositivo empieza con cuatro métodos: <span class="ui">Detección automática</span>, <span class="ui">ONVIF</span>, <span class="ui">Xiongmai (XMEye)</span> y RTSP. Debajo, la sección <span class="ui">Marcas</span> enumera 71 marcas por orden alfabético, con un campo de búsqueda que también encuentra una marca por otros nombres con los que se venden sus cámaras. Hikvision, Dahua y Synology no están en la lista: la detección automática los encuentra con sus propios protocolos. El formulario en sí se describe en <a class="xref" href="#add-form">«El formulario Añadir dispositivo»</a> y la elección, en <a class="xref" href="#add-methods">«Elegir el método de conexión»</a>.</p>
