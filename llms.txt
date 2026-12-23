@@ -1,6 +1,6 @@
 # Cam Hub
 
-> Cam Hub is an app for people who own IP cameras or an NVR/DVR recorder and want to watch them on iPhone, iPad, Apple TV or a Mac with Apple silicon. It connects directly to Hikvision, Dahua, Synology Surveillance Station, ACTi and Xiongmai (XMEye) equipment, and to other brands through ONVIF or RTSP, for live view and, where the equipment supports it, recording playback, without a vendor cloud account. It is free for up to 2 cameras and 1 recorder; a one-time purchase, yearly camera plans and monthly NVR plans raise the limits. It cannot add cameras that work only through their maker's cloud app, and it sends no motion notifications.
+> Cam Hub is an app for people who own IP cameras or an NVR/DVR recorder and want to watch them on iPhone, iPad, Apple TV or a Mac with Apple silicon. It connects directly to Hikvision, Dahua, Synology Surveillance Station, ACTi and Xiongmai (XMEye) equipment, and to other brands through ONVIF or RTSP, for live view and, where the equipment supports it, recording playback, without a vendor cloud account. It is free for up to 2 cameras and 1 recorder; a one-time purchase (up to 2 recorders and 6 cameras in total, including cameras connected to recorders), yearly camera plans and monthly NVR plans raise the limits. It cannot add cameras that work only through their maker's cloud app, and it sends no motion notifications.
 
 Developer: ALMX. App Store: https://apps.apple.com/app/id6792057195
 
@@ -8,8 +8,8 @@ Cam Hub is a third-party viewer: it is not made by, affiliated with or endorsed 
 
 ### Compatibility
 
-- Hikvision cameras and NVR/DVR recorders (no Hik-Connect needed): live view, recording playback and snapshots; the recording calendar, faster playback, PTZ, two-way talk with standalone cameras and Disk Health where the device supports them.
-- Dahua cameras and recorders, Synology Surveillance Station, ACTi recorders and Xiongmai (XMEye) devices: connected directly, with live view and recording playback. An ACTi recorder is added with Auto-detect.
+- Hikvision cameras and NVR/DVR recorders (no Hik-Connect needed): live view, recording playback, snapshots, the recording calendar, faster playback, PTZ, two-way talk with standalone cameras and Disk Health, depending on what the device supports and on the permissions of the account.
+- Dahua cameras and recorders, Synology Surveillance Station, ACTi recorders and Xiongmai (XMEye) devices: connected directly, with live view and recording playback, depending on what the device supports and on the permissions of the account. An ACTi recorder is added with Auto-detect.
 - Any brand with ONVIF: live view; recording playback on recorders with ONVIF recording search; motion and person detections that the camera itself reports, shown while its picture is open.
 - Any brand with RTSP: live view only. The stream paths of 71 brands are built in, TP-Link Tapo and VIGI among them.
 

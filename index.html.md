@@ -28,7 +28,7 @@ iPhone, iPad, Apple TV and Macs with Apple silicon. Apple Watch shows your contr
 
 ### What it costs
 
-Free for up to 2 cameras and 1 recorder. For more, there is a one-time purchase (6 cameras and 2 recorders), yearly camera plans and monthly NVR plans. The app shows the prices for your region.
+You can use up to 2 cameras and 1 recorder for free. A one-time purchase lets you use up to 2 recorders and 6 cameras in total, including cameras connected to recorders. Annual camera plans and monthly NVR plans are also available. See the app for prices in your region.
 
 ### What it cannot do
 
@@ -100,7 +100,7 @@ ONVIFRTSPHikvision\*Dahua\*Synology\*ACTi\*Xiongmai
 
 ### Can I watch Hikvision cameras and NVRs on iPhone without Hik-Connect?
 
-Yes. Cam Hub connects to Hikvision cameras and NVR/DVR recorders directly, with the device's own user name and password: no Hik-Connect and no cloud account. Live view, recording playback and snapshots are always there; PTZ, two-way talk and Disk Health work where the device supports them.
+Yes. Cam Hub connects to Hikvision cameras and NVR/DVR recorders directly, with the device's own user name and password: no Hik-Connect and no cloud account. Live view, recording playback, snapshots, PTZ, two-way talk and Disk Health are available depending on what the device supports and on the permissions of the account.
 
 ### Which other brands does Cam Hub work with?
 
