@@ -234,7 +234,7 @@ ENCRYPTED ICLOUD BACKUP
 ### Restore from iCloud
 
 1. Open Settings → Restore from iCloud, choose a backup under Choose a Backup, and tap Restore. iPhone, iPad, and Apple TV do not require PIN verification.
-2. Use the same app version when possible and confirm that the Apple Account containing the backup is signed in. Backups from an older version may need to be recreated before they appear.
+2. Confirm that the Apple Account containing the backup is signed in. If a backup cannot be read, update the app to the latest version.
 3. Restore is subject to the current plan limits. Afterwards, verify every equipment address, camera, and LiveView Mix against the current network.
 
 04.04
@@ -290,7 +290,7 @@ APP SETTINGS
 1. Restore Default Settings resets language, quality, LiveView Mix, and other preferences while keeping added equipment.
 2. Delete All Data removes local equipment, cameras, and Keychain passwords. It does not affect iCloud backups or subscriptions.
 3. Delete iCloud Backup removes every encrypted cloud backup, the Apple TV copy included, without changing equipment and settings on the current device. To delete a single backup, swipe it in the backup list instead.
-4. Before an irreversible deletion, confirm that iCloud has synchronized and that the backup version can be restored on the destination device.
+4. Before an irreversible deletion, confirm that iCloud has synchronized and that the backup can be restored on the destination device.
 
 05.06
 

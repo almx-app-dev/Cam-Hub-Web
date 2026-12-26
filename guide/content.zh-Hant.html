@@ -3441,8 +3441,8 @@ Content-Type: application/json
       <tr><td>須輸入的內容</td><td>無</td><td>六位數字，使用數字鍵盤</td><td>8 個字元以上，可含任何字元，使用完整鍵盤，須輸入兩次</td></tr>
       <tr><td>代碼開頭</td><td><code>CAMHUB1:</code></td><td><code>CAMHUB1L:</code></td><td><code>CAMHUB2:</code></td></tr>
       <tr><td>匯入時</td><td>直接匯入</td><td>出現<span class="ui">輸入 PIN</span>對話框</td><td>出現<span class="ui">輸入密碼</span>對話框</td></tr>
-      <tr><td>保護強度</td><td>加密金鑰內建在 App 中，版本相同的任何 Cam Hub 都能開啟。只能避免內容被一眼看穿，無法防範同時拿到代碼與 App 的人。</td><td>以 PIN 加密，採用 PBKDF2（600,000 次）與 AES-256-GCM。PIN 只有一百萬種可能，拿到代碼的人可以在自己的電腦上離線逐一嘗試。只能防範隨手查看，無法防範有心人。</td><td>加密方式相同，金鑰由密碼產生。只有夠長且不重複使用的密碼，才能讓猜測變得不切實際。</td></tr>
-      <tr><td>較舊的 App</td><td>版本相同即可匯入</td><td>版本相同即可匯入</td><td>不認得此格式的舊版 App 會顯示<span class="ui">更新 Cam Hub</span>，須先更新</td></tr>
+      <tr><td>保護強度</td><td>加密金鑰內建在 App 中，任何認得此格式的 Cam Hub 都能開啟。只能避免內容被一眼看穿，無法防範同時拿到代碼與 App 的人。</td><td>以 PIN 加密，採用 PBKDF2（600,000 次）與 AES-256-GCM。PIN 只有一百萬種可能，拿到代碼的人可以在自己的電腦上離線逐一嘗試。只能防範隨手查看，無法防範有心人。</td><td>加密方式相同，金鑰由密碼產生。只有夠長且不重複使用的密碼，才能讓猜測變得不切實際。</td></tr>
+      <tr><td>較舊的 App</td><td>認得此格式即可匯入</td><td>認得此格式即可匯入</td><td>不認得此格式的舊版 App 會顯示<span class="ui">更新 Cam Hub</span>，須先更新</td></tr>
     </tbody>
   </table></div>
 
@@ -3552,7 +3552,7 @@ Content-Type: application/json
       <tr><td><span class="ui">已新增 3 支攝影機</span></td><td>匯入完成。數字計入代碼中的每一台設備：新增的設備，以及這台裝置上已有、因而更新的設備。錄影主機也算一台。</td></tr>
       <tr><td><span class="ui">PIN 錯誤</span></td><td>PIN 不正確。向分享的人確認六位數字，回到頁面再點選<span class="ui">匯入攝影機</span>，重新輸入。</td></tr>
       <tr><td><span class="ui">密碼錯誤</span></td><td>密碼不正確。大小寫、空格與符號都須完全一致。</td></tr>
-      <tr><td><span class="ui">更新 Cam Hub</span></td><td>代碼是用不同版本的 Cam Hub 製作的，或代碼採用這個版本不認得的格式。在兩台裝置上都更新 App，再試一次。</td></tr>
+      <tr><td><span class="ui">更新 Cam Hub</span></td><td>代碼採用這個版本的 Cam Hub 不認得的格式。在兩台裝置上都更新 App，再試一次。</td></tr>
       <tr><td><span class="ui">無法讀取該代碼</span></td><td>貼上的內容不是代碼、代碼不完整，或已被破壞。請確認貼上的是完整的代碼。</td></tr>
       <tr><td><span class="ui">無法儲存攝影機，請再試一次。</span></td><td>代碼本身可讀取，但寫入設備時失敗。再試一次。</td></tr>
     </tbody>
@@ -4639,7 +4639,7 @@ Content-Type: application/json
   </ul>
 
   <h3 id="appletv-bring">把設定帶到 Apple TV</h3>
-  <p>前置條件：iPhone 或 iPad 與 Apple TV 以同一個 Apple 帳號登入 iCloud，而且兩者的 Cam Hub 版本相同。舊版本建立的備份不會出現在 Apple TV 上。</p>
+  <p>前置條件：iPhone 或 iPad 與 Apple TV 以同一個 Apple 帳號登入 iCloud。只有以<span class="ui">Apple TV</span>為目的地建立的備份，才會出現在 Apple TV 上。</p>
   <ol class="steps">
     <li class="step">
       <p>在 iPhone 或 iPad 完成設定：設備、LiveView Mix 牆、方案，以及要顯示的攝影機。</p>
@@ -5135,7 +5135,7 @@ Content-Type: application/json
       <tr><td><span class="ui">PIN 錯誤</span></td><td>輸入的六位數字與匯出代碼時設定的 PIN 不符。</td><td>向分享者詢問數字，再點選<span class="ui">匯入攝影機</span>。嘗試次數沒有限制。忘記的 PIN 無法找回，須請分享者重新匯出。</td></tr>
       <tr><td><span class="ui">密碼錯誤</span></td><td>密碼不符。大小寫、空格與符號都會區分。</td><td>向分享者確認密碼，再試一次。忘記的密碼無法找回，須請分享者重新匯出。</td></tr>
       <tr><td><span class="ui">無法讀取該代碼</span></td><td>文字不完整，或在傳送途中被改動，例如被訊息 App 截斷。</td><td>從匯出畫面重新複製完整的代碼，再完整貼上。代碼前後多出的文字不影響匯入。在需要手動輸入代碼的 Apple TV 上，訊息為<span class="ui">請確認您輸入的是 Cam Hub 匯出的完整代碼。</span>請重新輸入完整的代碼。</td></tr>
-      <tr><td><span class="ui">更新 Cam Hub</span></td><td>代碼是以不同版本的 App 製作的。</td><td>在兩台裝置上都更新 App，再試一次。</td></tr>
+      <tr><td><span class="ui">更新 Cam Hub</span></td><td>代碼採用這個版本的 App 不認得的格式。</td><td>在兩台裝置上都更新 App，再試一次。</td></tr>
       <tr><td><span class="ui">無法儲存攝影機，請再試一次。</span></td><td>代碼中的設備無法儲存。</td><td>再試一次。訊息持續出現時，重新啟動 App 再試一次，見<a class="xref" href="#trouble-contact">「聯絡開發者」</a>。</td></tr>
       <tr><td>匯入或還原之後，攝影機顯示靜態畫面與<span class="ui">由於授權數量不足，無法播放</span>，或顯示<span class="ui">已停用</span></td><td>匯入與還原都不檢查錄影主機的數量。在免費方案下，超出免費數量的攝影機維持開啟並顯示靜態畫面，直到方案涵蓋為止；在 <span class="ui" data-ui="system">App Store</span> 尚未回報購買的新裝置上也是如此。已購買或訂閱時，超出可使用數量的攝影機會被關閉。</td><td>等待方案出現，或點選<span class="ui">還原購買項目</span>。方案涵蓋之後，依<a class="xref" href="#plans-choose">「選擇顯示哪些攝影機」</a>重新開啟這些攝影機。</td></tr>
       <tr><td><span class="ui">部分密碼無法儲存到這台裝置。請打開這些設備，使用「編輯帳號密碼」重新輸入。</span></td><td>還原已帶回設備，但其中部分設備的密碼無法儲存在這台裝置上。</td><td>逐一開啟這些設備，以<span class="ui">編輯帳號密碼</span>輸入密碼，見<a class="xref" href="#devices-credentials">「變更設備的使用者名稱與密碼」</a>。</td></tr>
@@ -5146,7 +5146,7 @@ Content-Type: application/json
       <tr><td>備份清單中少了某一份備份</td><td>該備份已在登入相同 Apple 帳號的另一台裝置上刪除，或<span class="ui">設定</span>分頁的<span class="ui">刪除 iCloud 備份</span>移除了所有備份，包括 Apple TV 那一份。</td><td>在存有這些設備的裝置上重新備份。見<a class="xref" href="#share-versions">「多份具名備份：重新命名與刪除」</a>。</td></tr>
       <tr><td><span class="ui">無法讀取這個備份，請重新備份以取代它。</span></td><td>備份已損壞，或由舊版 App 建立。</td><td>在原來的裝置上重新備份。</td></tr>
       <tr><td><span class="ui">還原失敗。請再試一次。</span>或<span class="ui">沒有可還原的備份。</span></td><td>沒有可讀取的備份，或還原過程中斷。</td><td>確認 iCloud 已登入並完成同步，再試一次。</td></tr>
-      <tr><td>Apple TV 顯示<span class="ui">iCloud 上尚未有備份</span></td><td>備份建立在<span class="ui">我的備份</span>、Apple 帳號不同，或兩台裝置的 App 版本不同。舊版本建立的備份不會出現。</td><td>在相同的 App 版本與相同的 Apple 帳號下，以<span class="ui">Apple TV</span>為目的地重新備份，見<a class="xref" href="#appletv">第 14 章「Apple TV」</a>。</td></tr>
+      <tr><td>Apple TV 顯示<span class="ui">iCloud 上尚未有備份</span></td><td>備份建立在<span class="ui">我的備份</span>，或 Apple 帳號不同。</td><td>在相同的 Apple 帳號下，以<span class="ui">Apple TV</span>為目的地重新備份，見<a class="xref" href="#appletv">第 14 章「Apple TV」</a>。</td></tr>
       <tr><td>還原之後，沒有方案</td><td>購買項目不屬於備份的內容，它們跟著 Apple 帳號走。</td><td>點選<span class="ui">還原購買項目</span>，見<a class="xref" href="#plans-subscribe">「購買、訂閱與還原購買」</a>。</td></tr>
     </tbody>
   </table></div>

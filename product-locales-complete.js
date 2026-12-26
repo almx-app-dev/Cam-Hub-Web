@@ -131,7 +131,7 @@
           ]],
           ["从 iCloud 恢复", [
             "打开“设置”→“从 iCloud 恢复”，在“选择备份”中选择一份备份，然后点击“恢复”；iPhone、iPad 与 Apple TV 均不要求 PIN 验证。",
-            "请尽量使用相同 App 版本，并确认已登录保存该备份的 Apple 账户。旧版本备份可能需要重新建立后才会显示。",
+            "请确认已登录保存该备份的 Apple 账户；如果备份无法读取，请将 App 更新到最新版本。",
             "恢复仍受当前套餐上限限制。完成后请按当前网络逐项检查设备地址、摄像头与 LiveView Mix。"
           ]],
           ["用 PIN 或密码共享摄像头", [
@@ -163,7 +163,7 @@
             "“恢复默认设置”会重置外观、语言、画质、LiveView Mix 与其他偏好，但保留已添加设备。",
             "“删除所有数据”会移除本机设备、摄像头与钥匙串密码，不影响 iCloud 备份或订阅。",
             "“删除 iCloud 备份”会移除所有加密云端备份（包括 Apple TV 那一份），不会改变当前设备上的设备与设置。如只想删除一份备份，请在备份列表中滑动该备份。",
-            "执行无法撤销的删除前，请确认 iCloud 已同步，并且目标设备能够恢复该备份版本。"
+            "执行无法撤销的删除前，请确认 iCloud 已同步，并且目标设备能够恢复该备份。"
           ]],
           ["联系开发团队", [
             "在 iPhone 和 iPad 上，“设置”的最后一行“联系开发团队”会新建一封电子邮件，用于反馈工作不正常的设备，或设备具备但 Cam Hub 尚未提供的功能。",
@@ -330,7 +330,7 @@
           ]],
           ["iCloud에서 복원", [
             "‘설정’ → ‘iCloud에서 복원’을 열고 ‘백업 선택’에서 백업을 고른 뒤 ‘복원’을 탭합니다. iPhone, iPad와 Apple TV 모두 PIN 확인을 요구하지 않습니다.",
-            "가능하면 같은 앱 버전을 사용하고 백업을 보유한 Apple 계정으로 로그인했는지 확인하세요. 오래된 버전의 백업은 다시 생성해야 표시될 수 있습니다.",
+            "백업을 보유한 Apple 계정으로 로그인했는지 확인하세요. 백업을 읽을 수 없으면 앱을 최신 버전으로 업데이트하세요.",
             "복원에는 현재 요금제 한도가 적용됩니다. 완료 후 현재 네트워크에 맞게 각 기기 주소, 카메라와 LiveView Mix를 확인하세요."
           ]],
           ["PIN 또는 비밀번호로 카메라 공유", [
@@ -362,7 +362,7 @@
             "‘기본 설정 복원’은 추가한 기기를 유지한 채 언어, 화질, LiveView Mix와 기타 환경설정을 초기화합니다.",
             "‘모든 데이터 삭제’는 로컬 기기, 카메라와 키체인 비밀번호를 제거하며 iCloud 백업이나 구독에는 영향을 주지 않습니다.",
             "‘iCloud 백업 삭제’는 Apple TV 사본을 포함한 모든 암호화 클라우드 백업을 제거하며, 이 iPhone이나 iPad에 등록된 기기와 설정은 바꾸지 않습니다. 백업 하나만 삭제하려면 대신 백업 목록에서 해당 백업을 쓸어넘깁니다.",
-            "되돌릴 수 없는 삭제 전에 iCloud 동기화 여부와 대상 기기에서 해당 백업 버전을 복원할 수 있는지 확인하세요."
+            "되돌릴 수 없는 삭제 전에 iCloud 동기화 여부와 대상 기기에서 해당 백업을 복원할 수 있는지 확인하세요."
           ]],
           ["개발팀에 문의", [
             "iPhone과 iPad에서 ‘설정’의 마지막 행인 ‘개발팀에 문의하기’를 탭하면 제대로 작동하지 않는 기기나 Cam Hub가 아직 제공하지 않는 기기 기능에 관한 이메일을 작성할 수 있습니다.",
@@ -529,7 +529,7 @@
           ]],
           ["Aus iCloud wiederherstellen", [
             "Öffne „Einstellungen“ → „Aus iCloud wiederherstellen“, wähle unter „Backup auswählen“ ein Backup und tippe auf „Wiederherstellen“. Auf iPhone, iPad und Apple TV ist keine PIN-Prüfung erforderlich.",
-            "Verwende möglichst dieselbe App-Version und prüfe, ob derselbe Apple Account wie beim Backup angemeldet ist. Ältere Backups müssen gegebenenfalls neu erstellt werden, bevor sie erscheinen.",
+            "Prüfe, ob derselbe Apple Account wie beim Backup angemeldet ist. Wenn ein Backup nicht gelesen werden kann, aktualisiere die App auf die neueste Version.",
             "Die Wiederherstellung unterliegt den aktuellen Limits des Abos. Prüfe danach Geräteadressen, Kameras und LiveView Mix im derzeitigen Netzwerk."
           ]],
           ["Kameras mit PIN oder Passwort teilen", [
@@ -561,7 +561,7 @@
             "„Standardeinstellungen wiederherstellen“ setzt Sprache, Qualität, LiveView Mix und weitere Einstellungen zurück, behält aber hinzugefügte Geräte.",
             "„Alle Daten löschen“ entfernt lokale Geräte, Kameras und Schlüsselbund-Passwörter, ohne iCloud-Backups oder Abonnements zu verändern.",
             "„iCloud-Backup löschen“ entfernt alle verschlüsselten Cloud-Backups einschließlich der Apple-TV-Kopie, ohne die hinzugefügten Geräte und Einstellungen auf diesem Gerät zu verändern. Um ein einzelnes Backup zu löschen, wische es stattdessen in der Backup-Liste zur Seite.",
-            "Prüfe vor einer endgültigen Löschung die iCloud-Synchronisierung und die Wiederherstellbarkeit der Backup-Version auf dem Zielgerät."
+            "Prüfe vor einer endgültigen Löschung die iCloud-Synchronisierung und die Wiederherstellbarkeit des Backups auf dem Zielgerät."
           ]],
           ["Entwicklungsteam kontaktieren", [
             "Auf iPhone und iPad öffnet „Entwicklungsteam kontaktieren“, die letzte Zeile der Einstellungen, eine E-Mail zu einem Gerät, das nicht wie erwartet funktioniert, oder zu einer Funktion deines Geräts, die Cam Hub noch nicht bietet.",
@@ -728,7 +728,7 @@
           ]],
           ["Restaurar desde iCloud", [
             "Abre Ajustes → Restaurar desde iCloud, elige una copia en Elegir una copia y toca Restaurar. iPhone, iPad y Apple TV no requieren verificación de PIN.",
-            "Usa preferiblemente la misma versión de la app y la Cuenta de Apple que contiene la copia; las copias de versiones antiguas pueden tener que crearse de nuevo para aparecer.",
+            "Usa la Cuenta de Apple que contiene la copia. Si no se puede leer una copia, actualiza la app a la última versión.",
             "La restauración respeta los límites del plan activo. Revisa después direcciones, cámaras y LiveView Mix en la red actual."
           ]],
           ["Compartir cámaras con un PIN o una contraseña", [
@@ -760,7 +760,7 @@
             "Restablecer ajustes predeterminados reinicia apariencia, idioma, calidad, LiveView Mix y otras preferencias, pero conserva los equipos.",
             "Borrar todos los datos elimina equipos, cámaras y contraseñas del Llavero sin afectar a las copias de iCloud ni a las suscripciones.",
             "Borrar copia de iCloud elimina todas las copias cifradas en la nube, incluida la de Apple TV, sin cambiar los equipos ni los ajustes del dispositivo actual. Para borrar una sola copia, deslízala en la lista de copias.",
-            "Antes de una eliminación irreversible, confirma la sincronización de iCloud y que la versión de la copia pueda restaurarse en el destino."
+            "Antes de una eliminación irreversible, confirma la sincronización de iCloud y que la copia pueda restaurarse en el destino."
           ]],
           ["Contactar con el equipo de desarrollo", [
             "En el iPhone y el iPad, Contactar con el equipo de desarrollo, la última fila de Ajustes, inicia un correo electrónico sobre un equipo que no funciona como debería o sobre una función de tu equipo que Cam Hub aún no ofrece.",
@@ -927,7 +927,7 @@
           ]],
           ["Restaurar desde iCloud", [
             "Abre Configuración → Restaurar desde iCloud, elige un respaldo en Elegir un respaldo y toca Restaurar. En iPhone, iPad y Apple TV no se pide verificar ningún PIN.",
-            "Si es posible, usa la misma versión de la app y confirma que hayas iniciado sesión con la cuenta de Apple que contiene el respaldo. Es posible que los respaldos de una versión anterior deban volver a crearse para que aparezcan.",
+            "Confirma que hayas iniciado sesión con la cuenta de Apple que contiene el respaldo. Si no se puede leer un respaldo, actualiza la app a la versión más reciente.",
             "La restauración está sujeta a los límites del plan actual. Después, verifica en la red actual la dirección y las cámaras de cada equipo, así como LiveView Mix."
           ]],
           ["Compartir cámaras con un PIN o una contraseña", [
@@ -959,7 +959,7 @@
             "Restablecer configuración predeterminada reinicia el idioma, la calidad, LiveView Mix y otras preferencias, pero conserva los equipos agregados.",
             "“Eliminar todos los datos” elimina los equipos, las cámaras y las contraseñas del Llavero en este dispositivo. No afecta los respaldos de iCloud ni las suscripciones.",
             "Eliminar respaldo de iCloud quita todos los respaldos cifrados de la nube, incluida la copia para Apple TV, sin cambiar los equipos ni la configuración de este dispositivo. Para eliminar un solo respaldo, deslízalo en la lista de respaldos.",
-            "Antes de una eliminación irreversible, confirma que iCloud ya se sincronizó y que la versión del respaldo se puede restaurar en el dispositivo de destino."
+            "Antes de una eliminación irreversible, confirma que iCloud ya se sincronizó y que el respaldo se puede restaurar en el dispositivo de destino."
           ]],
           ["Contactar al equipo de desarrollo", [
             "En iPhone y iPad, “Contactar al equipo de desarrollo”, la última fila de Configuración, inicia un correo sobre un equipo que no funciona como debería o sobre una función de tu equipo que Cam Hub todavía no ofrece.",
@@ -1126,7 +1126,7 @@
           ]],
           ["Restaurer depuis iCloud", [
             "Ouvrez Réglages → Restaurer depuis iCloud, choisissez une sauvegarde sous Choisir une sauvegarde, puis touchez Restaurer. Aucun PIN n’est demandé sur iPhone, iPad ou Apple TV.",
-            "Utilisez de préférence la même version de l’app et le compte Apple qui contient la sauvegarde ; une ancienne sauvegarde peut devoir être recréée.",
+            "Utilisez le compte Apple qui contient la sauvegarde. Si une sauvegarde ne peut pas être lue, mettez l’app à jour vers la dernière version.",
             "La restauration respecte les limites de la formule active. Vérifiez ensuite les adresses, caméras et LiveView Mix sur le réseau actuel."
           ]],
           ["Partager les caméras avec un PIN ou un mot de passe", [
@@ -1158,7 +1158,7 @@
             "Rétablir les réglages par défaut réinitialise la langue, la qualité, LiveView Mix et les autres préférences, mais conserve les appareils ajoutés.",
             "Supprimer toutes les données efface appareils, caméras et mots de passe du trousseau sans toucher aux sauvegardes iCloud ni aux abonnements.",
             "Supprimer la sauvegarde iCloud efface toutes les sauvegardes chiffrées dans le cloud, y compris la copie Apple TV, sans modifier les appareils ni les réglages sur l’iPhone ou l’iPad utilisé. Pour supprimer une seule sauvegarde, balayez-la plutôt dans la liste des sauvegardes.",
-            "Avant toute suppression irréversible, vérifiez la synchronisation iCloud et la restauration de cette version sur l’appareil de destination."
+            "Avant toute suppression irréversible, vérifiez la synchronisation iCloud et la restauration de cette sauvegarde sur l’appareil de destination."
           ]],
           ["Contacter l’équipe de développement", [
             "Sur iPhone et iPad, Contacter l’équipe de développement, la dernière ligne de Réglages, ouvre un e-mail pour signaler un appareil qui ne fonctionne pas comme prévu, ou une fonction de votre appareil que Cam Hub ne propose pas encore.",
@@ -1325,7 +1325,7 @@
           ]],
           ["Obnovitev iz iClouda", [
             "Odprite „Nastavitve“ → „Obnovi iz iClouda“, pod „Izberite varnostno kopijo“ označite eno od kopij in tapnite „Obnovi“. Naprave iPhone, iPad in Apple TV ne zahtevajo preverjanja kode PIN.",
-            "Po možnosti uporabite isto različico aplikacije in preverite, ali ste prijavljeni z računom Apple Account, v katerem je varnostna kopija. Varnostne kopije iz starejše različice bo morda treba ustvariti znova, preden se prikažejo.",
+            "Preverite, ali ste prijavljeni z računom Apple Account, v katerem je varnostna kopija. Če varnostne kopije ni mogoče prebrati, posodobite aplikacijo na najnovejšo različico.",
             "Za obnovitev veljajo omejitve trenutnega paketa. Nato preverite vse naslove opreme, kamere in pogled LiveView Mix glede na trenutno omrežje."
           ]],
           ["Deljenje kamer s kodo PIN ali geslom", [
@@ -1357,7 +1357,7 @@
             "„Obnovi privzete nastavitve“ ponastavi jezik, kakovost, LiveView Mix in druge nastavitve, dodana oprema pa ostane.",
             "„Izbriši vse podatke“ odstrani lokalno opremo, kamere in gesla v obesku za ključe. To ne vpliva na varnostne kopije iCloud ali naročnine.",
             "„Izbriši varnostno kopijo iCloud“ odstrani vse šifrirane varnostne kopije v oblaku, vključno s kopijo za Apple TV, oprema in nastavitve v trenutni napravi pa ostanejo nespremenjene. Če želite izbrisati posamezno varnostno kopijo, jo namesto tega podrsajte na seznamu varnostnih kopij.",
-            "Pred nepovratnim izbrisom preverite, ali se je iCloud sinhroniziral in ali je različico varnostne kopije mogoče obnoviti v ciljni napravi."
+            "Pred nepovratnim izbrisom preverite, ali se je iCloud sinhroniziral in ali je varnostno kopijo mogoče obnoviti v ciljni napravi."
           ]],
           ["Stik z razvojno ekipo", [
             "V napravah iPhone in iPad z zadnjo vrstico zavihka „Nastavitve“, „Stik z razvojno ekipo“, začnete e-poštno sporočilo o opremi, ki ne deluje, kot bi morala, ali o funkciji vaše opreme, ki je aplikacija Cam Hub še ne ponuja.",
@@ -1524,7 +1524,7 @@
           ]],
           ["الاستعادة من iCloud", [
             "افتح «الإعدادات» ← «الاستعادة من iCloud»، واختر نسخة ضمن «اختر نسخة احتياطية»، ثم اضغط «استعادة». لا يطلب iPhone أو iPad أو Apple TV التحقق من رمز PIN.",
-            "يُفضّل استخدام إصدار التطبيق نفسه وحساب Apple الذي يحوي النسخة؛ وقد يلزم إنشاء نسخة أحدث من البيانات القديمة.",
+            "استخدم حساب Apple الذي يحوي النسخة. وإذا تعذّرت قراءة نسخة احتياطية، فحدّث التطبيق إلى أحدث إصدار.",
             "تلتزم الاستعادة بحدود الخطة الحالية. راجع بعدها العناوين والكاميرات وLiveView Mix على الشبكة الجديدة."
           ]],
           ["مشاركة الكاميرات برمز PIN أو بكلمة مرور", [
@@ -1556,7 +1556,7 @@
             "يعيد خيار «استعادة الإعدادات الافتراضية» ضبط اللغة والجودة وLiveView Mix والتفضيلات الأخرى، مع إبقاء الأجهزة.",
             "يمسح «حذف كل البيانات» الأجهزة والكاميرات وكلمات سلسلة المفاتيح دون التأثير في نسخ iCloud أو الاشتراكات.",
             "يحذف خيار «حذف نسخة iCloud الاحتياطية» كل النسخ الاحتياطية المشفرة في السحابة، بما فيها نسخة Apple TV، دون تغيير الأجهزة والإعدادات على الجهاز الحالي. ولحذف نسخة واحدة فقط، اسحبها في قائمة النسخ الاحتياطية بدلاً من ذلك.",
-            "قبل الحذف النهائي، تحقق من مزامنة iCloud وإمكان استعادة إصدار النسخة على الجهاز المستهدف."
+            "قبل الحذف النهائي، تحقق من مزامنة iCloud وإمكان استعادة النسخة على الجهاز المستهدف."
           ]],
           ["التواصل مع فريق التطوير", [
             "على iPhone وiPad، يبدأ «تواصل مع فريق التطوير»، وهو الصف الأخير في «الإعدادات»، رسالة بريد إلكتروني عن جهاز لا يعمل كما ينبغي، أو عن ميزة في جهازك لا يقدّمها Cam Hub بعد.",

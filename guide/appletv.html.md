@@ -20,7 +20,7 @@ The Apple TV is operated with a remote. Typing, drawing and choosing are laborio
 
 ## Bringing the setup to the Apple TV
 
-Prerequisites: the iPhone or iPad and the Apple TV are signed in to iCloud with the same Apple Account, and both run the same version of Cam Hub. A backup that an older version made does not appear on the Apple TV.
+Prerequisites: the iPhone or iPad and the Apple TV are signed in to iCloud with the same Apple Account. Only a backup made with Apple TV as the destination appears on the Apple TV.
 
 1. On the iPhone or iPad, finish the setup: the devices, the LiveView Mix wall, the plans and the choice of cameras that show.
    **Check:** The devices and the wall appear on the iPhone or iPad the way they are to appear on the television.

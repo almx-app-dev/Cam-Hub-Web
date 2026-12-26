@@ -293,7 +293,7 @@ const translations = {
           ]],
           ["從 iCloud 還原", [
             "開啟「設定」→「從 iCloud 還原」，在「選擇備份」中點選一份備份，再按「還原」；iPhone、iPad 與 Apple TV 都不會要求 PIN 驗證。",
-            "建議來源與目標使用相同 App 版本，並先確認登入的是保存該備份的 Apple 帳號；舊版本建立的備份可能需要重新備份後才會顯示。",
+            "請先確認登入的是保存該備份的 Apple 帳號；如果備份無法讀取，請將 App 更新到最新版本。",
             "還原會受目前方案可用上限影響。完成後請逐一確認設備位址、攝影機與 LiveView Mix 是否符合目前網路環境。"
           ]],
           ["用 PIN 或密碼分享攝影機", [
@@ -325,7 +325,7 @@ const translations = {
             "「還原預設設定」：只把外觀、語言、畫質、LiveView Mix 等設定恢復預設，保留已加入設備。",
             "「刪除所有資料」：移除本機設備、攝影機與鑰匙圈密碼；iCloud 備份與訂閱不受影響。",
             "「刪除 iCloud 備份」：刪除雲端所有加密備份（包括 Apple TV 那份），不影響目前裝置上的設備與設定；只想刪除一份時，請在備份清單中滑動該份備份。",
-            "執行不可逆刪除前，請先確認 iCloud 已完成同步，而且備份版本可供目標裝置還原。"
+            "執行不可逆刪除前，請先確認 iCloud 已完成同步，而且備份可在目標裝置上還原。"
           ]],
           ["聯絡開發團隊", [
             "在 iPhone 與 iPad 上，「設定」最後一列「聯絡開發團隊」會開啟一封寄給開發團隊的郵件，可回報運作不正常的設備，或設備有 Cam Hub 尚未支援的功能。",
@@ -689,7 +689,7 @@ const translations = {
           ]],
           ["Restore from iCloud", [
             "Open Settings → Restore from iCloud, choose a backup under Choose a Backup, and tap Restore. iPhone, iPad, and Apple TV do not require PIN verification.",
-            "Use the same app version when possible and confirm that the Apple Account containing the backup is signed in. Backups from an older version may need to be recreated before they appear.",
+            "Confirm that the Apple Account containing the backup is signed in. If a backup cannot be read, update the app to the latest version.",
             "Restore is subject to the current plan limits. Afterwards, verify every equipment address, camera, and LiveView Mix against the current network."
           ]],
           ["Share cameras with a PIN or a password", [
@@ -721,7 +721,7 @@ const translations = {
             "Restore Default Settings resets language, quality, LiveView Mix, and other preferences while keeping added equipment.",
             "Delete All Data removes local equipment, cameras, and Keychain passwords. It does not affect iCloud backups or subscriptions.",
             "Delete iCloud Backup removes every encrypted cloud backup, the Apple TV copy included, without changing equipment and settings on the current device. To delete a single backup, swipe it in the backup list instead.",
-            "Before an irreversible deletion, confirm that iCloud has synchronized and that the backup version can be restored on the destination device."
+            "Before an irreversible deletion, confirm that iCloud has synchronized and that the backup can be restored on the destination device."
           ]],
           ["Contact the development team", [
             "On iPhone and iPad, Contact the Development Team, the last row of Settings, starts an email about equipment that doesn't work as it should, or about a feature of your equipment that Cam Hub doesn't offer yet.",

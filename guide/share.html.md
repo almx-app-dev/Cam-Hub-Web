@@ -65,8 +65,8 @@ A code can be open, locked with a six-digit PIN, or locked with a password (Comp
 | What to enter | Nothing | Six digits, on the numeric keypad | 8 characters or more, any characters, on the full keyboard, entered twice |
 | The code begins with | `CAMHUB1:` | `CAMHUB1L:` | `CAMHUB2:` |
 | When importing | Imports directly | The Enter PIN dialog appears | The Enter Password dialog appears |
-| Strength | The encryption key is built into the app, so any Cam Hub of the same version can open the code. It only keeps the contents from being read at a glance. It does not protect against anyone who has both the code and the app. | Encrypted with the PIN, using PBKDF2 (600,000 rounds) and AES-256-GCM. A PIN has only a million possibilities, so someone who obtains the code can try them all offline on their own computer. It protects against casual access, not against a determined person. | The same encryption, with the key derived from the password. Only a long password that is not used elsewhere makes guessing impractical. |
-| Older apps | Imports with an app of the same version | Imports with an app of the same version | An older app that does not know the format shows Update Cam Hub and must be updated first |
+| Strength | The encryption key is built into the app, so any Cam Hub that knows the format can open the code. It only keeps the contents from being read at a glance. It does not protect against anyone who has both the code and the app. | Encrypted with the PIN, using PBKDF2 (600,000 rounds) and AES-256-GCM. A PIN has only a million possibilities, so someone who obtains the code can try them all offline on their own computer. It protects against casual access, not against a determined person. | The same encryption, with the key derived from the password. Only a long password that is not used elsewhere makes guessing impractical. |
+| Older apps | Imports with any app that knows the format | Imports with any app that knows the format | An older app that does not know the format shows Update Cam Hub and must be updated first |
 
 ### Locking with a six-digit PIN
 
@@ -147,7 +147,7 @@ Cancel in the Enter PIN or Enter Password dialog closes it without importing. A 
 | Added 3 cameras | The import is complete. The number counts every device of the code: the devices that were added and the devices already on this device that were updated. A recorder counts as one. |
 | Wrong PIN | The PIN is not correct. Ask the sender for the six digits, then tap Import Cameras again and re-enter it. |
 | Wrong password | The password is not correct. Capitals, spaces and symbols must match exactly. |
-| Update Cam Hub | The code was made with a different version of Cam Hub, or it uses a format that this version does not know. Update the app on both devices and try again. |
+| Update Cam Hub | The code uses a format that this version of Cam Hub does not know. Update the app on both devices and try again. |
 | Couldn't read that code | The pasted content is not a code, the code is incomplete, or it has been damaged. Make sure the whole code has been pasted. |
 | The cameras could not be saved. Try again. | The code itself was readable, but writing the devices failed. Try again. |
 

@@ -3288,8 +3288,8 @@ Content-Type: application/json
       <tr><td>须输入的内容</td><td>无</td><td>六位数字，使用数字键盘</td><td>8 个字符以上，可含任何字符，使用完整键盘，须输入两次</td></tr>
       <tr><td>代码开头</td><td><code>CAMHUB1:</code></td><td><code>CAMHUB1L:</code></td><td><code>CAMHUB2:</code></td></tr>
       <tr><td>导入时</td><td>直接导入</td><td>出现<span class="ui">输入 PIN</span>对话框</td><td>出现<span class="ui">输入密码</span>对话框</td></tr>
-      <tr><td>保护强度</td><td>加密密钥内置在 App 中，版本相同的任何 Cam Hub 都能打开。只能避免内容被一眼看穿，无法防范同时拿到代码与 App 的人。</td><td>以 PIN 加密，采用 PBKDF2（600,000 次）与 AES-256-GCM。PIN 只有一百万种可能，拿到代码的人可以在自己的电脑上离线逐一尝试。只能防范随手查看，无法防范有心人。</td><td>加密方式相同，密钥由密码产生。只有够长且不重复使用的密码，才能让猜测变得不切实际。</td></tr>
-      <tr><td>较旧的 App</td><td>版本相同即可导入</td><td>版本相同即可导入</td><td>不认得此格式的旧版 App 会显示<span class="ui">更新 Cam Hub</span>，须先更新</td></tr>
+      <tr><td>保护强度</td><td>加密密钥内置在 App 中，任何认得此格式的 Cam Hub 都能打开。只能避免内容被一眼看穿，无法防范同时拿到代码与 App 的人。</td><td>以 PIN 加密，采用 PBKDF2（600,000 次）与 AES-256-GCM。PIN 只有一百万种可能，拿到代码的人可以在自己的电脑上离线逐一尝试。只能防范随手查看，无法防范有心人。</td><td>加密方式相同，密钥由密码产生。只有够长且不重复使用的密码，才能让猜测变得不切实际。</td></tr>
+      <tr><td>较旧的 App</td><td>认得此格式即可导入</td><td>认得此格式即可导入</td><td>不认得此格式的旧版 App 会显示<span class="ui">更新 Cam Hub</span>，须先更新</td></tr>
     </tbody>
   </table></div>
 
@@ -3399,7 +3399,7 @@ Content-Type: application/json
       <tr><td><span class="ui">已新增 3 个摄像头</span></td><td>导入完成。数字计入代码中的每一台设备：添加的设备，以及这台设备上已有、因而更新的设备。录像机也算一台。</td></tr>
       <tr><td><span class="ui">PIN 错误</span></td><td>PIN 不正确。向分享的人确认六位数字，回到页面再点击<span class="ui">导入摄像头</span>，重新输入。</td></tr>
       <tr><td><span class="ui">密码错误</span></td><td>密码不正确。大小写、空格与符号都须完全一致。</td></tr>
-      <tr><td><span class="ui">更新 Cam Hub</span></td><td>代码是用不同版本的 Cam Hub 制作的，或代码采用这个版本不认得的格式。在两台设备上都更新 App，再试一次。</td></tr>
+      <tr><td><span class="ui">更新 Cam Hub</span></td><td>代码采用这个版本的 Cam Hub 不认得的格式。在两台设备上都更新 App，再试一次。</td></tr>
       <tr><td><span class="ui">无法读取该代码</span></td><td>粘贴的内容不是代码、代码不完整，或已被破坏。请确认粘贴的是完整的代码。</td></tr>
       <tr><td><span class="ui">无法保存摄像头，请重试。</span></td><td>代码本身可读取，但写入设备时失败。再试一次。</td></tr>
     </tbody>
@@ -4481,7 +4481,7 @@ Content-Type: application/json
   </ul>
 
   <h3 id="appletv-bring">把设置带到 Apple TV</h3>
-  <p>前提条件：iPhone 或 iPad 与 Apple TV 以同一个 Apple 账户登录 iCloud，而且两者的 Cam Hub 版本相同。旧版本创建的备份不会出现在 Apple TV 上。</p>
+  <p>前提条件：iPhone 或 iPad 与 Apple TV 以同一个 Apple 账户登录 iCloud。只有以<span class="ui">Apple TV</span>为目的地创建的备份，才会出现在 Apple TV 上。</p>
   <ol class="steps">
     <li class="step">
       <p>在 iPhone 或 iPad 完成设置：设备、LiveView Mix 墙、套餐，以及要显示的摄像头。</p>
@@ -4952,7 +4952,7 @@ Content-Type: application/json
       <tr><td><span class="ui">PIN 错误</span></td><td>输入的六位数字与导出代码时设置的 PIN 不符。</td><td>向分享者询问数字，再点击<span class="ui">导入摄像头</span>。尝试次数没有限制。忘记的 PIN 无法找回，须请分享者重新导出。</td></tr>
       <tr><td><span class="ui">密码错误</span></td><td>密码不符。大小写、空格与符号都会区分。</td><td>向分享者确认密码，再试一次。忘记的密码无法找回，须请分享者重新导出。</td></tr>
       <tr><td><span class="ui">无法读取该代码</span></td><td>文本不完整，或在发送途中被改动，例如被消息 App 截断。</td><td>从导出画面重新复制完整的代码，再完整粘贴。代码前后多出的文本不影响导入。在需要手动输入代码的 Apple TV 上，消息为<span class="ui">请确认您输入的是 Cam Hub 导出的完整代码。</span>请重新输入完整的代码。</td></tr>
-      <tr><td><span class="ui">更新 Cam Hub</span></td><td>代码是以不同版本的 App 制作的。</td><td>在两台设备上都更新 App，再试一次。</td></tr>
+      <tr><td><span class="ui">更新 Cam Hub</span></td><td>代码采用这个版本的 App 不认得的格式。</td><td>在两台设备上都更新 App，再试一次。</td></tr>
       <tr><td><span class="ui">无法保存摄像头，请重试。</span></td><td>代码中的设备无法保存。</td><td>再试一次。消息持续出现时，重新启动 App 再试一次，见<a class="xref" href="#trouble-contact">“联系开发者”</a>。</td></tr>
       <tr><td>导入或恢复之后，摄像头显示静态画面与<span class="ui">授权数量不足，无法播放实时画面。</span>，或显示<span class="ui">已停用</span></td><td>导入与恢复都不检查录像机的数量。在免费套餐下，超出免费数量的摄像头维持打开并显示静态画面，直到套餐涵盖为止；在 <span class="ui" data-ui="system">App Store</span> 尚未报告购买的新设备上也是如此。已购买或订阅时，超出可使用数量的摄像头会被关闭。</td><td>等待套餐出现，或点击<span class="ui">恢复购买</span>。套餐涵盖之后，依<a class="xref" href="#plans-choose">“选择显示哪些摄像头”</a>重新打开这些摄像头。</td></tr>
       <tr><td><span class="ui">部分密码未能保存到此设备。请打开这些设备，使用“编辑凭据”重新输入。</span></td><td>恢复已带回设备，但其中部分设备的密码无法保存在这台设备上。</td><td>逐一打开这些设备，以<span class="ui">编辑凭据</span>输入密码，见<a class="xref" href="#devices-credentials">“变更设备的用户名与密码”</a>。</td></tr>
@@ -4963,7 +4963,7 @@ Content-Type: application/json
       <tr><td>备份列表中少了某一份备份</td><td>该备份已在登录相同 Apple 账户的另一台设备上删除，或<span class="ui">设置</span>标签页的<span class="ui">删除 iCloud 备份</span>移除了所有备份，包括 Apple TV 那一份。</td><td>在存有这些设备的设备上重新备份。见<a class="xref" href="#share-versions">“多份命名备份：重命名与删除”</a>。</td></tr>
       <tr><td><span class="ui">无法读取这个备份，请重新备份以替换它。</span></td><td>备份已损坏，或由旧版 App 创建。</td><td>在原来的设备上重新备份。</td></tr>
       <tr><td><span class="ui">恢复失败。请重试。</span>或<span class="ui">没有可恢复的备份。</span></td><td>没有可读取的备份，或恢复过程中断。</td><td>确认 iCloud 已登录并完成同步，再试一次。</td></tr>
-      <tr><td>Apple TV 显示<span class="ui">尚未在 iCloud 中找到备份</span></td><td>备份创建在<span class="ui">我的备份</span>、Apple 账户不同，或两台设备的 App 版本不同。旧版本创建的备份不会出现。</td><td>在相同的 App 版本与相同的 Apple 账户下，以<span class="ui">Apple TV</span>为目的地重新备份，见<a class="xref" href="#appletv">第 14 章“Apple TV”</a>。</td></tr>
+      <tr><td>Apple TV 显示<span class="ui">尚未在 iCloud 中找到备份</span></td><td>备份创建在<span class="ui">我的备份</span>，或 Apple 账户不同。</td><td>在相同的 Apple 账户下，以<span class="ui">Apple TV</span>为目的地重新备份，见<a class="xref" href="#appletv">第 14 章“Apple TV”</a>。</td></tr>
       <tr><td>恢复之后，没有套餐</td><td>购买项目不属于备份的内容，它们跟着 Apple 账户走。</td><td>点击<span class="ui">恢复购买</span>，见<a class="xref" href="#plans-subscribe">“购买、订阅与恢复购买”</a>。</td></tr>
     </tbody>
   </table></div>

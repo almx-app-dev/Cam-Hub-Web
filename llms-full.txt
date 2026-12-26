@@ -354,7 +354,7 @@ iCloud backups need no PIN, and you can keep several named ones. A sharing code 
 ### Restore from iCloud
 
 1. Open Settings → Restore from iCloud, choose a backup under Choose a Backup, and tap Restore. iPhone, iPad, and Apple TV do not require PIN verification.
-2. Use the same app version when possible and confirm that the Apple Account containing the backup is signed in. Backups from an older version may need to be recreated before they appear.
+2. Confirm that the Apple Account containing the backup is signed in. If a backup cannot be read, update the app to the latest version.
 3. Restore is subject to the current plan limits. Afterwards, verify every equipment address, camera, and LiveView Mix against the current network.
 
 04.04
@@ -406,7 +406,7 @@ Tune app behaviour for your network and device, and handle preferences, local da
 1. Restore Default Settings resets language, quality, LiveView Mix, and other preferences while keeping added equipment.
 2. Delete All Data removes local equipment, cameras, and Keychain passwords. It does not affect iCloud backups or subscriptions.
 3. Delete iCloud Backup removes every encrypted cloud backup, the Apple TV copy included, without changing equipment and settings on the current device. To delete a single backup, swipe it in the backup list instead.
-4. Before an irreversible deletion, confirm that iCloud has synchronized and that the backup version can be restored on the destination device.
+4. Before an irreversible deletion, confirm that iCloud has synchronized and that the backup can be restored on the destination device.
 
 05.06
 
@@ -3128,8 +3128,8 @@ A code can be open, locked with a six-digit PIN, or locked with a password (Comp
 | What to enter | Nothing | Six digits, on the numeric keypad | 8 characters or more, any characters, on the full keyboard, entered twice |
 | The code begins with | `CAMHUB1:` | `CAMHUB1L:` | `CAMHUB2:` |
 | When importing | Imports directly | The Enter PIN dialog appears | The Enter Password dialog appears |
-| Strength | The encryption key is built into the app, so any Cam Hub of the same version can open the code. It only keeps the contents from being read at a glance. It does not protect against anyone who has both the code and the app. | Encrypted with the PIN, using PBKDF2 (600,000 rounds) and AES-256-GCM. A PIN has only a million possibilities, so someone who obtains the code can try them all offline on their own computer. It protects against casual access, not against a determined person. | The same encryption, with the key derived from the password. Only a long password that is not used elsewhere makes guessing impractical. |
-| Older apps | Imports with an app of the same version | Imports with an app of the same version | An older app that does not know the format shows Update Cam Hub and must be updated first |
+| Strength | The encryption key is built into the app, so any Cam Hub that knows the format can open the code. It only keeps the contents from being read at a glance. It does not protect against anyone who has both the code and the app. | Encrypted with the PIN, using PBKDF2 (600,000 rounds) and AES-256-GCM. A PIN has only a million possibilities, so someone who obtains the code can try them all offline on their own computer. It protects against casual access, not against a determined person. | The same encryption, with the key derived from the password. Only a long password that is not used elsewhere makes guessing impractical. |
+| Older apps | Imports with any app that knows the format | Imports with any app that knows the format | An older app that does not know the format shows Update Cam Hub and must be updated first |
 
 ### Locking with a six-digit PIN
 
@@ -3196,7 +3196,7 @@ Cancel in the Enter PIN or Enter Password dialog closes it without importing. A 
 | Added 3 cameras | The import is complete. The number counts every device of the code: the devices that were added and the devices already on this device that were updated. A recorder counts as one. |
 | Wrong PIN | The PIN is not correct. Ask the sender for the six digits, then tap Import Cameras again and re-enter it. |
 | Wrong password | The password is not correct. Capitals, spaces and symbols must match exactly. |
-| Update Cam Hub | The code was made with a different version of Cam Hub, or it uses a format that this version does not know. Update the app on both devices and try again. |
+| Update Cam Hub | The code uses a format that this version of Cam Hub does not know. Update the app on both devices and try again. |
 | Couldn't read that code | The pasted content is not a code, the code is incomplete, or it has been damaged. Make sure the whole code has been pasted. |
 | The cameras could not be saved. Try again. | The code itself was readable, but writing the devices failed. Try again. |
 
@@ -4043,7 +4043,7 @@ The Apple TV is operated with a remote. Typing, drawing and choosing are laborio
 
 ## Bringing the setup to the Apple TV
 
-Prerequisites: the iPhone or iPad and the Apple TV are signed in to iCloud with the same Apple Account, and both run the same version of Cam Hub. A backup that an older version made does not appear on the Apple TV.
+Prerequisites: the iPhone or iPad and the Apple TV are signed in to iCloud with the same Apple Account. Only a backup made with Apple TV as the destination appears on the Apple TV.
 
 1. On the iPhone or iPad, finish the setup: the devices, the LiveView Mix wall, the plans and the choice of cameras that show.
    **Check:** The devices and the wall appear on the iPhone or iPad the way they are to appear on the television.
@@ -4484,7 +4484,7 @@ The Disk Health page reads the state of the disks of devices that report it; see
 | Wrong PIN | The six digits do not match the PIN that was set when the code was exported. | Ask the sender for the digits, then tap Import Cameras again. The number of attempts is not limited. A forgotten PIN cannot be recovered; the sender has to export again. |
 | Wrong password | The password does not match. Capitals, spaces and symbols all count. | Check the password with the sender, then try again. A forgotten password cannot be recovered; the sender has to export again. |
 | Couldn't read that code | The text is incomplete or was altered on the way, for example by a message app that cut it. | Copy the whole code again from the export screen, and paste it in full. Lines of text before or after the code do no harm. On Apple TV, where the code is typed, the message reads Make sure you entered the whole code from a Cam Hub export. Enter the whole code again. |
-| Update Cam Hub | The code was made with a different version of the app. | Update the app on both devices, then try again. |
+| Update Cam Hub | The code uses a format that this version of the app does not know. | Update the app on both devices, then try again. |
 | The cameras could not be saved. Try again. | The devices of the code could not be stored. | Try again. When the message persists, restart the app and try once more; see [“Reaching the developer”](https://cam-hub.almx.cc/guide/trouble.html#trouble-contact). |
 | After an import or a restore, cameras show a still picture with License limit reached. Live view unavailable. or Disabled | An import or a restore does not check the number of recorders. On the free plan, cameras beyond the free allowance stay switched on and show the still picture until a plan covers them, also on a new device where the App Store has not reported the purchase yet. With a purchase or a plan, cameras beyond what it covers are switched off. | Wait until the plan appears, or tap Restore Purchases. Switch cameras on again as described in [“Choosing which cameras show”](https://cam-hub.almx.cc/guide/plans.html#plans-choose) once the plan covers them. |
 | Some passwords could not be saved on this device. Open those devices and use Edit Credentials. | The restore brought the devices back, but the passwords of some could not be stored on this device. | Open each of those devices and enter the password with Edit Credentials; see [“Changing the user name and password of a device”](https://cam-hub.almx.cc/guide/devices.html#devices-credentials). |
@@ -4495,7 +4495,7 @@ The Disk Health page reads the state of the disks of devices that report it; see
 | A backup is missing from the list of backups | It was deleted on another device signed in to the same Apple Account, or Delete iCloud Backup in the Settings tab removed all backups, including the Apple TV copy. | Make a new backup on the device that holds the devices. See [“Several named backups: renaming and deleting”](https://cam-hub.almx.cc/guide/share.html#share-versions). |
 | This backup couldn't be read. Back up again to replace it. | The backup is damaged, or an older version of the app made it. | Make a new backup on the original device. |
 | Restore failed. Please try again. or No backup available to restore. | No readable backup, or the restore was interrupted. | Check that iCloud is signed in and synced, then try again. |
-| The Apple TV shows No backup found in iCloud yet | The backup was made to My Backup, the Apple Account differs, or the app versions on the two devices differ. A backup that an older version made does not appear. | Back up again with Apple TV as the destination, on the same app version and the same Apple Account; see [Chapter 14, “Apple TV”](https://cam-hub.almx.cc/guide/appletv.html). |
+| The Apple TV shows No backup found in iCloud yet | The backup was made to My Backup, or the Apple Account differs. | Back up again with Apple TV as the destination, with the same Apple Account; see [Chapter 14, “Apple TV”](https://cam-hub.almx.cc/guide/appletv.html). |
 | After a restore, the plan is missing | Purchases are not part of a backup. They follow the Apple Account. | Tap Restore Purchases; see [“Buying, subscribing and restoring purchases”](https://cam-hub.almx.cc/guide/plans.html#plans-subscribe). |
 
 A sharing code works for anyone who has it, as often as it is used, and it never expires. Lock a code with a PIN or a password, and send the PIN or password by another route than the code; see [“Locking a code”](https://cam-hub.almx.cc/guide/share.html#share-lock).
