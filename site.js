@@ -64,7 +64,19 @@ function supportedLanguageForPreferences(languages) {
 
 // The credit line for Apple's trademarks, one sentence per site language, shown at the foot of every page. A language
 // without a sentence shows nothing (styles.css hides the empty line). build_site.py puts the English one on the 404 page.
-const appleCredits = {};
+const appleCredits = {
+  en: "Apple, Apple TV, Apple Watch, iPad, iPhone, and Mac are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store and iCloud are service marks of Apple Inc., registered in the U.S. and other countries and regions.",
+  "zh-Hant": "Apple、Apple TV、Apple Watch、iPad、iPhone 和 Mac 是 Apple Inc. 在美國及其他國家和地區註冊的商標。App Store 和 iCloud 是 Apple Inc. 在美國及其他國家和地區註冊的服務標誌。",
+  "zh-Hans": "Apple、Apple TV、Apple Watch、iPad、iPhone 和 Mac 是 Apple Inc. 在美国及其他国家和地区注册的商标。App Store 和 iCloud 是 Apple Inc. 在美国及其他国家和地区注册的服务标记。",
+  ja: "Apple、Apple TV、Apple Watch、iPad、iPhone、およびMacは、米国その他の国や地域で登録されたApple Inc.の商標です。App StoreおよびiCloudは、米国およびその他の国や地域で登録されているApple Inc.のサービスマークです。",
+  ko: "Apple, Apple TV, Apple Watch, iPad, iPhone 및 Mac은 미국과 그 밖의 나라 및 지역에서 등록된 Apple Inc.의 상표입니다. App Store 및 iCloud는 미국과 그 밖의 나라 및 지역에서 등록된 Apple Inc.의 서비스 상표입니다.",
+  de: "Apple, Apple TV, Apple Watch, iPad, iPhone und Mac sind Marken der Apple Inc., die in den USA und weiteren Ländern und Regionen eingetragen sind. App Store und iCloud sind Dienstleistungsmarken der Apple Inc., die in den USA und weiteren Ländern und Regionen eingetragen sind.",
+  es: "Apple, Apple TV, Apple Watch, iPad, iPhone y Mac son marcas comerciales de Apple Inc., registradas en EE. UU. y en otros países y regiones. App Store y iCloud son marcas de servicio de Apple Inc., registradas en EE. UU. y en otros países y regiones.",
+  "es-MX": "Apple, Apple TV, Apple Watch, iPad, iPhone y Mac son marcas comerciales de Apple Inc., registradas en EE. UU. y en otros países y regiones. App Store y iCloud son marcas de servicio de Apple Inc., registradas en EE. UU. y en otros países y regiones.",
+  fr: "Apple, Apple TV, Apple Watch, iPad, iPhone et Mac sont des marques d’Apple Inc., déposées aux États-Unis et dans d’autres pays et régions. App Store et iCloud sont des marques de service d’Apple Inc. déposées aux États-Unis et dans d’autres pays et régions.",
+  sl: "Apple, Apple TV, Apple Watch, iPad, iPhone in Mac so blagovne znamke družbe Apple Inc., registrirane v ZDA ter drugih državah in regijah. App Store in iCloud sta storitveni znamki družbe Apple Inc., registrirani v ZDA ter drugih državah in regijah.",
+  ar: "تُعد Apple وApple TV وApple Watch وiPad وiPhone وMac علامات تجارية لشركة Apple Inc.\u200e، مسجلة في الولايات المتحدة وبلدان ومناطق أخرى. وApp Store وiCloud علامتا خدمة لشركة Apple Inc.\u200e، مسجلتان في الولايات المتحدة وبلدان ومناطق أخرى.",
+};
 
 const translations = {
   "zh-Hant": {
