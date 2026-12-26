@@ -1298,16 +1298,22 @@ function renderPlansChapter(plans, number) {
       </article>`;
 }
 
+// The wall of six cameras on the features page. Raise the version when the picture changes (the home page's copy of it,
+// live-mix.jpg, has its version in the template).
+const wallPicture = "/assets/app-apple-tv.jpg";
+const wallPictureVersion = "20261227-2";
+
 // A picture of the site with its WebP copies (made by the manual's pictures.py) and the JPEG as the fallback.
 function sitePicture(image, alt) {
   const name = image.replace(/\.jpg$/, "");
-  const source = image.endsWith("/app-apple-tv.jpg")
-    ? `srcset="${name}-1100.webp 1100w, ${name}-1600.webp 1600w" sizes="(min-width: 1200px) 1100px, 90vw"`
-    : `srcset="${name}-780.webp"`;
-  return `<picture><source type="image/webp" ${source}><img src="${image}" alt="${alt}" loading="lazy" decoding="async"></picture>`;
+  if (image === wallPicture) {
+    const copies = [1100, 1600, 2240].map((width) => `${name}-${width}.webp?v=${wallPictureVersion} ${width}w`).join(", ");
+    return `<picture><source type="image/webp" srcset="${copies}" sizes="(min-width: 1200px) 1100px, 90vw"><img src="${image}?v=${wallPictureVersion}" width="2240" height="1260" alt="${alt}" loading="lazy" decoding="async"></picture>`;
+  }
+  return `<picture><source type="image/webp" srcset="${name}-780.webp"><img src="${image}" alt="${alt}" loading="lazy" decoding="async"></picture>`;
 }
 
-function renderProduct(data) {
+function renderProduct(data, locale) {
   const productVisuals = [
     ["/assets/app-add-device.jpg", "Device Setup", "devices"],
     ["/assets/app-channels.jpg", "Camera Selection", "channels"],
@@ -1329,7 +1335,7 @@ function renderProduct(data) {
     viewing: [["/assets/app-playback.jpg", "Live & Playback"]],
     backup: [["/assets/app-backup.jpg", "Encrypted iCloud Backup"]],
     preferences: [["/assets/app-settings.jpg", "App Settings"]],
-    "tv-control": [["/assets/app-apple-tv.jpg", "Apple TV LiveView Mix"]]
+    "tv-control": [[wallPicture, "Apple TV LiveView Mix"]]
   };
 
   if (data.wiki) {
@@ -1342,7 +1348,7 @@ function renderProduct(data) {
         </header>
         <div class="wiki-media-grid wiki-media-${visuals.length}">${visuals.map(([image, label]) => `
           <figure class="wiki-media">
-            <div class="wiki-screen">${sitePicture(image, `Cam Hub: ${title}`)}</div>
+            <div class="wiki-screen">${sitePicture(image, image === wallPicture ? locale.heroImageAlt : `Cam Hub: ${title}`)}</div>
             <figcaption>${label}</figcaption>
           </figure>`).join("")}</div>
         ${warning ? `<aside class="wiki-warning"><strong>!</strong><p>${warning}</p></aside>` : ""}
@@ -1403,7 +1409,7 @@ function renderDevices(data) {
 }
 
 function renderPage(data, locale) {
-  if (page === "product") return renderProduct(data);
+  if (page === "product") return renderProduct(data, locale);
   if (page === "devices") return renderDevices(data);
   // The app's Settings screen links here as its "User Manual" entry, so the manual is offered first.
   if (page === "support") return `${renderMeta(data.meta)}<p class="manual-cta"><a class="button primary" href="guide.html">${locale.navGuide}</a></p>${renderSections(data.sections)}`;

@@ -303,7 +303,7 @@ App Settings
 
 Move the monitoring wall to the television, add HTTP control buttons that connect to endpoints you manage, and press them on Apple Watch too.
 
-![Cam Hub: Apple TV, Apple Watch, and webhook controls](https://cam-hub.almx.cc/assets/app-apple-tv.jpg)
+![Six cameras arranged on a Cam Hub monitoring wall](https://cam-hub.almx.cc/assets/app-apple-tv.jpg?v=20261227-2)
 
 Apple TV LiveView Mix
 
