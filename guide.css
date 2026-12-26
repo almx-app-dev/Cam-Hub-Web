@@ -491,6 +491,8 @@
 .guide .mm-thumbs img { display: block; width: 100%; height: auto; border-radius: 8px; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25); }
 .guide .mm-arrow { display: grid; grid-auto-flow: column; gap: 10px; justify-content: center; align-items: center; color: var(--blue); font-size: 28px; line-height: 1; }
 .guide .mm-arrow i { display: inline-block; font-style: normal; transform: rotate(90deg); }
+/* The Arabic text has the arrow that points left: it is turned the other way, so that it points down too. */
+html[dir="rtl"] .guide .mm-arrow i { transform: rotate(-90deg); }
 .guide .mm-arrow small { color: var(--muted); font-size: 14px; }
 .guide .mm-wall img { display: block; width: 100%; height: auto; margin-inline: auto; border: 1px solid var(--line-strong); border-radius: 12px; box-shadow: 0 4px 18px rgba(0, 0, 0, 0.35); }
 

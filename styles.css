@@ -394,8 +394,9 @@ picture > source { display: none; } /* else it takes a cell of a grid */
   box-shadow: 0 0 14px var(--cyan);
 }
 
-.signal-card b { font-size: 11px; letter-spacing: 0.08em; }
-.signal-card small { color: var(--muted); font-size: 9px; }
+/* The card is dark in both appearances, so its text does not follow the page's colours. */
+.signal-card b { color: #f5f8ff; font-size: 11px; letter-spacing: 0.08em; }
+.signal-card small { color: #aab7d5; font-size: 9px; }
 .signal-card-a { left: -26px; top: 16%; }
 /* 2026-12-20: hangs over the picture's right edge only as far as the page margin allows; at 1200px wide the margin is
    20px and the card ran 9px past the window (a sideways scroll). The 20px keeps clear of a scroll bar and the tilt. */
