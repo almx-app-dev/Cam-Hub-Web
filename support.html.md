@@ -10,7 +10,7 @@ Contact**[app-dev@almx.cc](mailto:app-dev@almx.cc)**
 
 App**Cam Hub**
 
-Languages**English · 繁體中文 · 简体中文 · 日本語 · 한국어 · Deutsch · Español · Español (México) · Français · Slovenščina · العربية**
+Website languages**English · 繁體中文 · 简体中文 · 日本語 · 한국어 · Deutsch · Español · Español (México) · Français · Slovenščina · العربية**
 
 [Manual](https://cam-hub.almx.cc/guide.html)
 

@@ -43,7 +43,7 @@ Cam Hub is a third-party viewer: it is not made by, affiliated with or endorsed 
 
 ### Languages
 
-The app, this website and the manual are in English, Traditional Chinese, Simplified Chinese, Japanese, Korean, German, Spanish, Mexican Spanish, French, Slovenian and Arabic. The links below lead to Markdown copies of the English pages; each copy names its web page. The other languages are in folders: /zh-Hant/, /zh-Hans/, /ja/, /ko/, /de/, /es/, /es-MX/, /fr/, /sl/, /ar/ (for example https://cam-hub.almx.cc/ja/product.html).
+This website and the manual are in English, Traditional Chinese, Simplified Chinese, Japanese, Korean, German, Spanish, Mexican Spanish, French, Slovenian and Arabic. The links below lead to Markdown copies of the English pages; each copy names its web page. The other languages are in folders: /zh-Hant/, /zh-Hans/, /ja/, /ko/, /de/, /es/, /es-MX/, /fr/, /sl/, /ar/ (for example https://cam-hub.almx.cc/ja/product.html).
 
 ## Overview
 

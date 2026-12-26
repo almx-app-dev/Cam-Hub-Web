@@ -30,7 +30,7 @@ The app always starts on the LiveView Mix tab. It does not return to the tab tha
 
 ## Appearance and language
 
-The app uses a dark appearance only; there is no light or dark setting. The language follows the system language by default and can be changed in Settings to one of eleven languages: English, Traditional Chinese, Simplified Chinese, Japanese, Korean, Arabic, German, Spanish, Spanish (Mexico), French and Slovenian. The row that chooses it is always labelled in English, and in Arabic the screens are laid out from right to left. See [“Language”](https://cam-hub.almx.cc/guide/settings.html#settings-language).
+The app uses a dark appearance only; there is no light or dark setting. The language follows the system language by default and can be changed in Settings to any language the app supports. The row that chooses it is always labelled in English, and in Arabic the screens are laid out from right to left. See [“Language”](https://cam-hub.almx.cc/guide/settings.html#settings-language).
 
 ## Turning the device
 

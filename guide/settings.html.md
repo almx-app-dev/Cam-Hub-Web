@@ -159,8 +159,8 @@ The text below the sections reads Save your cameras and credentials, encrypted, 
 The section title and the row are always written in English, whatever language is selected, so that the row can still be found after switching to a language that is not readable. The default is Follow System, which uses the language setting of the iPhone or iPad.
 
 1. Tap the row Language.
-   **Check:** A menu lists Follow System and the languages English, 繁體中文, 简体中文, 日本語, 한국어, العربية, Deutsch, Español, Español (México), Français and Slovenščina. Each language is written in its own name.
-   ![The Language menu of the Settings tab: Follow System with a check mark and the eleven languages, each written in its own name, from English to Slovenščina at the end](https://cam-hub.almx.cc/guide/img/settings-language.jpg)
+   **Check:** A menu lists Follow System and every language the app supports, for example English, 繁體中文 and 日本語. Each language is written in its own name.
+   ![The Language menu of the Settings tab: Follow System with a check mark and the languages, each written in its own name](https://cam-hub.almx.cc/guide/img/settings-language.jpg)
    The Language menu
 2. Tap the language.
    **Check:** The whole app switches to the language at once. No restart is needed, and the screen stays on the Settings tab. For Arabic, the layout is mirrored from right to left; it returns to the usual direction when another language is selected.

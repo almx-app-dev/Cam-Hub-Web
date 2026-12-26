@@ -348,7 +348,7 @@ Tapping an unused tile opens a menu titled with the tile number, for example Slo
 
 | Choice | What it does |
 | --- | --- |
-| Put a camera here | Lists the cameras that are not on this wall yet, grouped by device. The camera that is tapped goes into this tile. Cameras that are already on the wall are listed as well, with In tile 3 (the number of their tile); picking one moves it into this tile and leaves its old tile unused: Picking a camera that is already on the wall moves it here. |
+| Put a camera here | Lists the cameras, grouped by device. The camera that is tapped goes into this tile. Cameras that are already on the wall are listed as well, with In tile 3 (the number of their tile); picking one moves it into this tile and leaves its old tile unused: Picking a camera that is already on the wall moves it here. |
 | Move another tile here… | Moves a filled tile from any wall page into this tile; see [“Moving a tile into an empty tile”](https://cam-hub.almx.cc/guide/lvm.html#lvm-move). Offered when the wall has at least one filled tile. |
 | Picture, control panel, clock or label… | Opens the Slot N page, where the tile is given a picture, a control panel, a clock, a label or a color; see [“What a tile can show besides a camera”](https://cam-hub.almx.cc/guide/lvm.html#lvm-slots). |
 | Copy from the landscape page… or Copy from the portrait page… | Copies a control panel, clock, label, picture or colored tile from the other page; see [“The portrait page”](https://cam-hub.almx.cc/guide/lvm.html#lvm-pages). Offered on the portrait page, and on the landscape page while the portrait page is switched on. |
@@ -360,7 +360,7 @@ To put a camera in a chosen tile:
 2. Tap an unused tile on the canvas, for example tile 7.
    **Check:** A menu titled Slot 7 appears.
 3. Tap Put a camera here.
-   **Check:** The list of cameras that are not on the wall yet opens, titled Slot 7.
+   **Check:** A list of the cameras, grouped by device, opens, titled Slot 7.
 4. Tap a camera.
    **Check:** The list closes. The camera appears in tile 7 on the canvas and in the Order list under number 7. Tiles 1 to 6 that hold nothing stay empty.
 

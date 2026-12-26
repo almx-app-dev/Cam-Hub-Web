@@ -357,6 +357,10 @@ h1 .hero-accent {
   box-shadow: 0 0 70px rgba(18, 217, 238, 0.28), inset 0 0 30px rgba(18, 217, 238, 0.14);
 }
 
+/* <picture> only chooses the file (WebP or JPEG): the img inside is laid out as if it stood alone. */
+picture { display: contents; }
+picture > source { display: none; } /* else it takes a cell of a grid */
+
 .live-mix-image {
   display: block;
   width: 100%;

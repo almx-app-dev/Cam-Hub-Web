@@ -126,7 +126,7 @@
         eyebrow: "SUPPORT",
         title: "支持与兼容性",
         summary: "连接问题通常与协议、权限、端口、编码或网络设置有关，可按以下项目进行检查。",
-        meta: [["联系邮箱", contactLink], ["App", "Cam Hub"], ["支持语言", languages]],
+        meta: [["联系邮箱", contactLink], ["App", "Cam Hub"], ["网站语言", languages]],
         sections: [
           ["兼容性", ["Cam Hub 支持基于 ONVIF 与 RTSP 的查看，可直接连接 Hikvision、Dahua、Synology 与 Xiongmai（XMEye）设备，并能识别许多其他品牌的 RTSP 视频流路径；已针对部分 Hikvision、Dahua 与 Synology 设备或系统进行测试。实际兼容性取决于型号、固件、账号权限、码流格式和网络设置。", "部分设备需要先在管理界面中启用 ONVIF、RTSP 或相关本地服务。品牌名称仅用于说明兼容性，不表示合作、赞助或官方认可。"], "compatibility"],
           ["报告连接问题前", ["确认摄像头或录像机已在线，并且 Apple 设备可以访问。", "检查设备地址、HTTP 端口、RTSP 端口、用户名和密码。", "根据设备说明启用 ONVIF、RTSP 或所需的本地服务。", "确认设备账号拥有所选摄像头和录像的查看权限。", "如果主码流不兼容，可尝试子码流。"]],
@@ -322,7 +322,7 @@
         eyebrow: "SUPPORT",
         title: "サポートと互換性",
         summary: "接続の問題は、プロトコル、権限、ポート、映像形式、ネットワーク設定に関連することがあります。",
-        meta: [["お問い合わせ", contactLink], ["アプリ", "Cam Hub"], ["対応言語", languages]],
+        meta: [["お問い合わせ", contactLink], ["アプリ", "Cam Hub"], ["サイトの言語", languages]],
         sections: [
           ["互換性", ["Cam Hub は ONVIF と RTSP による映像表示に対応し、Hikvision、Dahua、Synology、Xiongmai (XMEye) のデバイスへ直接接続できるほか、その他多くのブランドの RTSP ストリームパスも認識します。一部の Hikvision、Dahua、Synology のデバイスまたはシステムで動作を検証しています。実際の互換性は、機種、ファームウェア、アカウント権限、ストリーム形式、ネットワーク設定により異なります。", "デバイス側で ONVIF、RTSP、または関連するローカルサービスの有効化が必要な場合があります。メーカー名の記載は提携、協賛、公式認定を意味しません。"], "compatibility"],
           ["お問い合わせの前に", ["デバイスがオンラインで Apple デバイスから到達できることを確認してください。", "アドレス、HTTP／RTSP ポート、ユーザー名、パスワードを確認してください。", "必要なローカルサービスをデバイスの管理画面で有効にしてください。", "アカウントにカメラと録画を表示する権限があることを確認してください。", "メインストリームが非対応の場合はサブストリームをお試しください。"]],
@@ -519,7 +519,7 @@
         eyebrow: "SUPPORT",
         title: "지원 및 호환성",
         summary: "연결 문제는 프로토콜, 권한, 포트, 영상 형식 또는 네트워크 설정과 관련될 수 있습니다.",
-        meta: [["문의", contactLink], ["앱", "Cam Hub"], ["지원 언어", languages]],
+        meta: [["문의", contactLink], ["앱", "Cam Hub"], ["웹사이트 언어", languages]],
         sections: [
           ["호환성", ["Cam Hub는 ONVIF와 RTSP 기반 보기를 지원하고, Hikvision, Dahua, Synology, Xiongmai (XMEye) 기기에 직접 연결하며, 다른 여러 브랜드의 RTSP 스트림 경로를 인식합니다. 일부 Hikvision, Dahua 및 Synology 기기나 시스템에서 테스트를 거쳤습니다. 호환성은 모델, 펌웨어, 계정 권한, 스트림 형식 및 네트워크 설정에 따라 다릅니다.", "일부 기기는 관리 화면에서 ONVIF, RTSP 또는 관련 로컬 서비스를 활성화해야 합니다. 제조사 이름은 호환성 설명을 위한 것이며 제휴, 후원 또는 공식 인증을 의미하지 않습니다."], "compatibility"],
           ["문의 전 확인 사항", ["기기가 온라인이며 Apple 기기에서 접근 가능한지 확인하세요.", "주소, HTTP/RTSP 포트, 사용자 이름 및 비밀번호를 확인하세요.", "필요한 로컬 서비스를 기기 설정에서 활성화하세요.", "계정에 카메라 및 녹화 보기 권한이 있는지 확인하세요.", "주 스트림이 호환되지 않으면 보조 스트림을 사용해 보세요."]],
@@ -715,7 +715,7 @@
         eyebrow: "SUPPORT",
         title: "Support und Kompatibilität",
         summary: "Verbindungsprobleme hängen häufig mit Protokollen, Berechtigungen, Ports, Videoformaten oder Netzwerkeinstellungen zusammen.",
-        meta: [["Kontakt", contactLink], ["App", "Cam Hub"], ["Sprachen", languages]],
+        meta: [["Kontakt", contactLink], ["App", "Cam Hub"], ["Sprachen der Website", languages]],
         sections: [
           ["Kompatibilität", ["Cam Hub unterstützt die Anzeige über ONVIF und RTSP, verbindet sich direkt mit Geräten von Hikvision, Dahua, Synology und Xiongmai (XMEye) und erkennt die RTSP-Streampfade vieler weiterer Marken. Die App wurde mit ausgewählten Geräten oder Systemen von Hikvision, Dahua und Synology getestet. Die Kompatibilität hängt von Modell, Firmware, Kontoberechtigungen, Streamformat und Netzwerkkonfiguration ab.", "Bei manchen Geräten müssen ONVIF, RTSP oder lokale Dienste in der Geräteverwaltung aktiviert werden. Markennamen dienen nur der Beschreibung der Kompatibilität und bedeuten keine Zugehörigkeit, Förderung oder offizielle Anerkennung."], "compatibility"],
           ["Vor einer Supportanfrage", ["Prüfe, ob das Gerät online und vom Apple-Gerät erreichbar ist.", "Prüfe Adresse, HTTP- und RTSP-Port, Benutzernamen und Passwort.", "Aktiviere erforderliche lokale Dienste am Gerät.", "Prüfe die Berechtigung für Kameras und Aufnahmen.", "Teste bei Inkompatibilität des Hauptstreams den Substream."]],
@@ -911,7 +911,7 @@
         eyebrow: "SUPPORT",
         title: "Soporte y compatibilidad",
         summary: "Los problemas de conexión suelen estar relacionados con protocolos, permisos, puertos, formatos de vídeo o la red.",
-        meta: [["Contacto", contactLink], ["App", "Cam Hub"], ["Idiomas", languages]],
+        meta: [["Contacto", contactLink], ["App", "Cam Hub"], ["Idiomas del sitio web", languages]],
         sections: [
           ["Compatibilidad", ["Cam Hub admite la visualización mediante ONVIF y RTSP, se conecta directamente a equipos de Hikvision, Dahua, Synology y Xiongmai (XMEye) y reconoce las rutas de transmisión RTSP de muchas otras marcas. Se ha probado con determinados equipos o sistemas de Hikvision, Dahua y Synology. La compatibilidad real depende del modelo, el firmware, los permisos de la cuenta, el formato de transmisión y la configuración de red.", "Algunos equipos requieren activar ONVIF, RTSP u otros servicios locales. Los nombres de marcas solo describen compatibilidad y no implican afiliación, patrocinio ni aprobación oficial."], "compatibility"],
           ["Antes de pedir ayuda", ["Confirma que el equipo esté conectado y sea accesible desde el dispositivo Apple.", "Comprueba dirección, puertos HTTP y RTSP, usuario y contraseña.", "Activa los servicios locales necesarios en el equipo.", "Comprueba los permisos para cámaras y grabaciones.", "Prueba la transmisión secundaria si la principal no es compatible."]],
@@ -1107,7 +1107,7 @@
         eyebrow: "SUPPORT",
         title: "Soporte y compatibilidad",
         summary: "Los problemas de conexión suelen estar relacionados con los protocolos, los permisos, los puertos o la configuración de la red. Aquí te decimos por dónde empezar a revisar.",
-        meta: [["Contacto", contactLink], ["App", "Cam Hub"], ["Idiomas", languages]],
+        meta: [["Contacto", contactLink], ["App", "Cam Hub"], ["Idiomas del sitio web", languages]],
         sections: [
           ["Compatibilidad", ["Cam Hub permite ver video por ONVIF y RTSP, se conecta directamente con equipos de Hikvision, Dahua, Synology y Xiongmai (XMEye), y reconoce las rutas de transmisión RTSP de muchas otras marcas. Se ha probado con determinados dispositivos o sistemas de Hikvision, Dahua y Synology. La compatibilidad varía según el modelo, el firmware, los permisos de la cuenta, el formato de la transmisión y la configuración de la red.", "Algunos equipos requieren activar ONVIF, RTSP u otro servicio local en su interfaz de administración. Las menciones de compatibilidad no implican afiliación, patrocinio ni aprobación oficial del fabricante del equipo."], "compatibility"],
           ["Antes de reportar un problema de conexión", ["Confirma que la cámara o el grabador esté en línea y que tu dispositivo Apple pueda acceder a él.", "Verifica la dirección del equipo, el puerto HTTP, el puerto RTSP, el usuario y la contraseña.", "Si corresponde, activa ONVIF o el servicio local necesario en la configuración del equipo.", "Usa una cuenta que tenga permiso para ver las cámaras y las grabaciones que elegiste.", "Prueba la transmisión secundaria de la cámara cuando el códec, la resolución o el ancho de banda de la transmisión principal no sean compatibles."]],
@@ -1300,7 +1300,7 @@
         eyebrow: "SUPPORT",
         title: "Assistance et compatibilité",
         summary: "Les problèmes de connexion sont souvent liés aux protocoles, autorisations, ports, formats vidéo ou paramètres réseau.",
-        meta: [["Contact", contactLink], ["App", "Cam Hub"], ["Langues", languages]],
+        meta: [["Contact", contactLink], ["App", "Cam Hub"], ["Langues du site", languages]],
         sections: [
           ["Compatibilité", ["Cam Hub prend en charge la visualisation via ONVIF et RTSP, se connecte directement aux appareils Hikvision, Dahua, Synology et Xiongmai (XMEye), et reconnaît les chemins de flux RTSP de nombreuses autres marques. Il a été testé avec certains appareils ou systèmes Hikvision, Dahua et Synology. La compatibilité réelle dépend du modèle, du micrologiciel, des autorisations du compte, du format du flux et de la configuration réseau.", "Certains appareils nécessitent l’activation d’ONVIF, de RTSP ou d’un service local. Les noms de marques décrivent uniquement la compatibilité et n’impliquent aucune affiliation, aucun parrainage ni aucune approbation officielle."], "compatibility"],
           ["Avant de contacter l’assistance", ["Vérifiez que l’appareil est en ligne et accessible depuis votre appareil Apple.", "Vérifiez l’adresse, les ports HTTP et RTSP, le nom d’utilisateur et le mot de passe.", "Activez les services locaux nécessaires sur l’appareil.", "Vérifiez les droits d’accès aux caméras et enregistrements.", "Essayez le flux secondaire si le flux principal n’est pas compatible."]],
@@ -1496,7 +1496,7 @@
         eyebrow: "SUPPORT",
         title: "Podpora in združljivost",
         summary: "Za težavami s povezavo so običajno protokoli, dovoljenja, vrata ali nastavitve omrežja. Tukaj je opisano, kaj preveriti najprej.",
-        meta: [["Kontakt", contactLink], ["Aplikacija", "Cam Hub"], ["Jeziki", languages]],
+        meta: [["Kontakt", contactLink], ["Aplikacija", "Cam Hub"], ["Jeziki spletnega mesta", languages]],
         sections: [
           ["Združljivost", ["Aplikacija Cam Hub podpira ogled prek protokolov ONVIF in RTSP, se neposredno poveže z opremo Hikvision, Dahua, Synology in Xiongmai (XMEye) ter prepozna poti pretokov RTSP številnih drugih znamk. Preizkušena je bila z izbranimi napravami ali sistemi Hikvision, Dahua in Synology. Združljivost se razlikuje glede na model, vdelano programsko opremo, dovoljenja računa, obliko pretoka in nastavitve omrežja.", "Pri nekaterih napravah je treba v skrbniškem vmesniku omogočiti ONVIF, RTSP ali drugo lokalno storitev. Navedbe o združljivosti ne pomenijo povezanosti s proizvajalcem opreme, njegovega sponzorstva ali priporočila."], "compatibility"],
           ["Preden prijavite težavo s povezavo", ["Preverite, ali je oprema (kamera ali snemalnik) v omrežju in dosegljiva iz vaše naprave Apple.", "Preverite naslov opreme, vrata HTTP, vrata RTSP, uporabniško ime in geslo.", "Po potrebi v nastavitvah opreme omogočite ONVIF ali zahtevano lokalno storitev.", "Uporabite račun, ki ima dovoljenje za ogled izbranih kamer in posnetkov.", "Če glavni pretok ni združljiv zaradi kodeka, ločljivosti ali pasovne širine, poskusite s pomožnim pretokom kamere."]],
@@ -1691,7 +1691,7 @@
         eyebrow: "SUPPORT",
         title: "الدعم والتوافق",
         summary: "ترتبط مشكلات الاتصال عادة بالبروتوكولات أو الصلاحيات أو المنافذ أو تنسيق الفيديو أو إعدادات الشبكة.",
-        meta: [["التواصل", contactLink], ["App", "Cam Hub"], ["اللغات", languages]],
+        meta: [["التواصل", contactLink], ["App", "Cam Hub"], ["لغات الموقع", languages]],
         sections: [
           ["التوافق", ["يدعم Cam Hub العرض عبر ONVIF وRTSP، ويتصل مباشرةً بمعدات Hikvision وDahua وSynology وXiongmai (XMEye)، ويتعرّف على مسارات بث RTSP لعلامات تجارية أخرى كثيرة. وقد تم اختباره مع أجهزة أو أنظمة محددة من Hikvision وDahua وSynology. ويختلف التوافق حسب الطراز والبرنامج الثابت وصلاحيات الحساب وتنسيق البث وإعدادات الشبكة.", "قد تتطلب بعض المعدات تفعيل ONVIF أو RTSP أو خدمة محلية من صفحة الإدارة. تُذكر أسماء العلامات لوصف التوافق فقط ولا تعني الانتساب أو الرعاية أو الاعتماد الرسمي."], "compatibility"],
           ["قبل طلب الدعم", ["تأكد من أن المعدات متصلة ويمكن لجهاز Apple الوصول إليها.", "تحقق من العنوان ومنافذ HTTP وRTSP واسم المستخدم وكلمة المرور.", "فعّل الخدمات المحلية المطلوبة على المعدات.", "تحقق من صلاحية عرض الكاميرات والتسجيلات.", "جرّب البث الفرعي إذا لم يكن البث الرئيسي متوافقًا."]],

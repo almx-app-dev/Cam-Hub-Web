@@ -386,7 +386,7 @@ const translations = {
       eyebrow: "SUPPORT",
       title: "支援與相容性",
       summary: "連線問題通常與設備協定、權限、連接埠或網路設定有關。這裡整理了開始檢查的位置。",
-      meta: [["聯絡信箱", `<a href="mailto:${shared.contactEmail}">${shared.contactEmail}</a>`], ["App", "Cam Hub"], ["支援語言", shared.supportedLanguages]],
+      meta: [["聯絡信箱", `<a href="mailto:${shared.contactEmail}">${shared.contactEmail}</a>`], ["App", "Cam Hub"], ["網站語言", shared.supportedLanguages]],
       sections: [
         ["相容性", ["Cam Hub 支援 ONVIF 與 RTSP 影像連接，可直接連接 Hikvision、Dahua、Synology、ACTi 與 Xiongmai（XMEye）設備，也認得許多其他品牌的 RTSP 串流路徑；並已針對部分 Hikvision、Dahua、Synology 與 ACTi 設備或系統進行測試。實際相容性取決於型號、韌體、帳號權限、串流格式與網路設定。", "部分設備可能需要先在管理介面中啟用 ONVIF、RTSP 或相關本機服務。品牌相容性說明不代表與品牌原廠存在合作、贊助或官方認可關係。"], "compatibility"],
         ["回報連線問題前", ["確認攝影機或錄影主機已上線，且 Apple 裝置可以連線至該設備。", "確認設備位址、HTTP 連接埠、RTSP 連接埠、使用者名稱與密碼。", "需要時，請在設備管理介面中啟用 ONVIF 或相關本機服務。", "確認設備帳號具備查看指定攝影機與錄影內容的權限。", "若主串流的編碼、解析度或流量不相容，可以嘗試使用子串流。"]],
@@ -782,7 +782,7 @@ const translations = {
       eyebrow: "SUPPORT",
       title: "Support and compatibility",
       summary: "Connection issues are usually related to protocols, permissions, ports, or network configuration. Here is where to start checking.",
-      meta: [["Contact", `<a href="mailto:${shared.contactEmail}">${shared.contactEmail}</a>`], ["App", "Cam Hub"], ["Languages", shared.supportedLanguages]],
+      meta: [["Contact", `<a href="mailto:${shared.contactEmail}">${shared.contactEmail}</a>`], ["App", "Cam Hub"], ["Website languages", shared.supportedLanguages]],
       sections: [
         ["Compatibility", ["Cam Hub supports ONVIF and RTSP-based viewing, connects directly to Hikvision, Dahua, Synology, ACTi, and Xiongmai (XMEye) equipment, and recognizes the RTSP stream paths of many other brands. It has been tested with selected Hikvision, Dahua, Synology, and ACTi devices or systems. Compatibility varies by model, firmware, account permissions, stream format, and network configuration.", "Some equipment requires ONVIF, RTSP, or another local service to be enabled in its administration interface. Compatibility statements do not imply affiliation, sponsorship, or endorsement by the equipment vendor."], "compatibility"],
         ["Before reporting a connection problem", ["Confirm that the camera or recorder is online and reachable from your Apple device.", "Verify the equipment address, HTTP port, RTSP port, username, and password.", "Enable ONVIF or the required local service in the equipment settings when applicable.", "Use an account that has permission to view the selected cameras and recordings.", "Try the camera sub-stream when the main-stream codec, resolution, or bandwidth is not compatible."]],
@@ -1282,6 +1282,15 @@ function renderPlansChapter(plans, number) {
       </article>`;
 }
 
+// A picture of the site with its WebP copies (made by the manual's pictures.py) and the JPEG as the fallback.
+function sitePicture(image, alt) {
+  const name = image.replace(/\.jpg$/, "");
+  const source = image.endsWith("/app-apple-tv.jpg")
+    ? `srcset="${name}-1100.webp 1100w, ${name}-1600.webp 1600w" sizes="(min-width: 1200px) 1100px, 90vw"`
+    : `srcset="${name}-780.webp"`;
+  return `<picture><source type="image/webp" ${source}><img src="${image}" alt="${alt}" loading="lazy" decoding="async"></picture>`;
+}
+
 function renderProduct(data) {
   const productVisuals = [
     ["/assets/app-add-device.jpg", "DEVICE SETUP", "devices"],
@@ -1317,7 +1326,7 @@ function renderProduct(data) {
         </header>
         <div class="wiki-media-grid wiki-media-${visuals.length}">${visuals.map(([image, label]) => `
           <figure class="wiki-media">
-            <div class="wiki-screen"><img src="${image}" alt="Cam Hub: ${title}" loading="lazy" decoding="async"></div>
+            <div class="wiki-screen">${sitePicture(image, `Cam Hub: ${title}`)}</div>
             <figcaption>${label}</figcaption>
           </figure>`).join("")}</div>
         ${warning ? `<aside class="wiki-warning"><strong>!</strong><p>${warning}</p></aside>` : ""}
@@ -1349,7 +1358,7 @@ function renderProduct(data) {
     return `
     <article class="guide-card guide-card-${visual}">
       <figure class="guide-visual">
-        <img src="${image}" alt="" loading="lazy" decoding="async">
+        ${sitePicture(image, "")}
         <figcaption>${label}</figcaption>
       </figure>
       <div class="guide-copy"><span class="guide-step-number">${number}</span><h2>${title}</h2><p>${text}</p></div>
@@ -1550,11 +1559,13 @@ function guideHeadingText(heading) {
 // their address in data-src; clips keep address and poster in data-*; both are filled in by guideMedia().
 function guideLocalPath(path, language) {
   // guide/img/NAME.jpg -> guide/img/<lang>/NAME.jpg (not the illustration parts in guide/img/src/), guide/vid/NAME.mp4 likewise
+  // The lists name the JPEG files; a clip's poster is the WebP copy of one (NAME-780.webp).
+  const file = path.slice(path.lastIndexOf("/") + 1).replace(/-\d+\.webp$/, ".jpg");
   const own = guideLocalFiles[language];
-  if (own && own.has(path.slice(path.lastIndexOf("/") + 1))) return path.replace(/^(\/?guide\/(?:img|vid)\/)([^/]+)$/, `$1${language}/$2`);
+  if (own && own.has(file)) return path.replace(/^(\/?guide\/(?:img|vid)\/)([^/]+)$/, `$1${language}/$2`);
   if (!guideLocalMedia.has(language)) return path;
   const gaps = guideLocalGaps[language];
-  if (gaps && gaps.has(path.slice(path.lastIndexOf("/") + 1))) return path;
+  if (gaps && gaps.has(file)) return path;
   return path.replace(/^(\/?guide\/(?:img|vid)\/)([^/]+)$/, `$1${language}/$2`);
 }
 
@@ -1562,6 +1573,25 @@ function guideLocalPath(path, language) {
 // the page reading it may be /ja/guide/lvm.html, where a relative path would point into the wrong folder.
 function guideSitePath(path) {
   return path && /^(?:guide|assets)\//.test(path) ? `/${path}` : path;
+}
+
+// 2026-12-26: a picture is <picture><source type="image/webp"><img src="NAME.jpg"></picture>. Browsers take the WebP copy;
+// the JPEG is asked for only where WebP is unknown or the copy fails to load. The <source> is held back and released
+// together with the picture (data-srcset beside data-src).
+function guideWebp(img) {
+  const holder = img.parentElement;
+  return holder && holder.tagName === "PICTURE" ? holder.querySelector("source") : null;
+}
+
+function guideShowPicture(img) {
+  const source = guideWebp(img);
+  if (source && source.dataset.srcset && source.getAttribute("srcset") !== source.dataset.srcset) source.setAttribute("srcset", source.dataset.srcset);
+  if (img.getAttribute("src") !== img.dataset.src) img.setAttribute("src", img.dataset.src);
+}
+
+function guideHidePicture(img) {
+  guideWebp(img)?.removeAttribute("srcset");
+  if (img.getAttribute("src") !== GUIDE_BLANK) img.setAttribute("src", GUIDE_BLANK);
 }
 
 function guidePrepare(section, language) {
@@ -1573,6 +1603,12 @@ function guidePrepare(section, language) {
     const local = guideLocalPath(english, language);
     img.dataset.src = local;
     if (local !== english) img.dataset.fallback = english;
+    const source = guideWebp(img);
+    if (source) { // the copies lie beside the JPEG, in the language folder too
+      const folder = local.slice(0, local.lastIndexOf("/") + 1);
+      source.dataset.srcset = source.getAttribute("srcset").replace(/(^|,\s*)[^\s,]*\//g, `$1${folder}`);
+      source.removeAttribute("srcset");
+    }
     img.removeAttribute("loading");
     img.setAttribute("src", GUIDE_BLANK);
   });
@@ -1801,6 +1837,11 @@ function guideSetToc(open) {
 // A picture or clip taken from a language folder (guide/img/<lang>/, guide/vid/<lang>/) that is missing or fails to load is
 // replaced, once, by the English file named in the fragment; the English file is then retried like any other.
 function guideUseFallback(item) {
+  const source = item && item.tagName === "IMG" ? guideWebp(item) : null;
+  if (source) { // the WebP copy failed: the JPEG of the same picture first
+    source.remove();
+    return true;
+  }
   if (!item || !item.dataset || !item.dataset.fallback) return false;
   item.dataset.src = item.dataset.fallback;
   delete item.dataset.fallback;
@@ -1816,7 +1857,10 @@ function guideUseFallback(item) {
 function guideFitPicture(event) {
   const img = event.target;
   if (img && img.tagName === "IMG" && img.dataset.src && img.getAttribute("src") === img.dataset.src && img.naturalWidth > 1 && img.naturalHeight > 1) {
-    img.style.aspectRatio = `${img.naturalWidth} / ${img.naturalHeight}`;
+    // A WebP copy is the same picture at another size: a rounding difference is no other proportion.
+    const written = Number(img.getAttribute("width")) / Number(img.getAttribute("height"));
+    const real = img.naturalWidth / img.naturalHeight;
+    if (!written || Math.abs(real / written - 1) > 0.005) img.style.aspectRatio = `${img.naturalWidth} / ${img.naturalHeight}`;
   }
 }
 
@@ -1832,14 +1876,14 @@ function guideMedia(article) {
   const onScreen = new Set();
   const show = (item) => {
     if (item.tagName === "IMG") {
-      if (item.getAttribute("src") !== item.dataset.src) item.setAttribute("src", item.dataset.src);
+      guideShowPicture(item);
     } else if (item.dataset.poster && item.getAttribute("poster") !== item.dataset.poster) {
       item.setAttribute("poster", item.dataset.poster);
     }
   };
   const hide = (item) => {
     if (item.tagName === "IMG") {
-      if (item.getAttribute("src") !== GUIDE_BLANK) item.setAttribute("src", GUIDE_BLANK);
+      guideHidePicture(item);
     } else {
       item.removeAttribute("poster");
     }
@@ -1933,7 +1977,7 @@ function guideMedia(article) {
       article.removeEventListener("error", retry, true);
       article.removeEventListener("load", guideFitPicture, true);
       clips.forEach((clip) => { detach(clip); clip.removeAttribute("poster"); });
-      pictures.forEach((img) => img.setAttribute("src", GUIDE_BLANK));
+      pictures.forEach(guideHidePicture);
     }
   };
 }
@@ -2222,7 +2266,7 @@ function guidePrintStart() {
   article.addEventListener("load", guideFitPicture, true);
   article.innerHTML = guide.data.chapters.map((chapter) => chapter.html).join("");
   guideTableLabels(article);
-  article.querySelectorAll("img[data-src]").forEach((img) => img.setAttribute("src", img.dataset.src));
+  article.querySelectorAll("img[data-src]").forEach(guideShowPicture);
   article.querySelectorAll("video[data-poster]").forEach((clip) => clip.setAttribute("poster", clip.dataset.poster));
   article.querySelectorAll("details:not([open])").forEach((details) => { details.open = true; });
 }

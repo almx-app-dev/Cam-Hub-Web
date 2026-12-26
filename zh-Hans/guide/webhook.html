@@ -3,7 +3,7 @@
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="apple-itunes-app" content="app-id=6792057195"><meta name="color-scheme" content="dark light">
   <meta name="description" content="控制面板是 LiveView Mix 墙上的一个格子，格内有一排按钮。每个按钮按下后，会向指定的网址发送一个 HTTP 请求，可用于 Home Assistant 的 Webhook…">
   <meta property="og:type" content="website"><meta property="og:site_name" content="Cam Hub"><meta property="og:image" content="https://cam-hub.almx.cc/assets/og.png?v=20261220-1"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
-  <title>控制面板与 Webhook — Cam Hub 操作手册</title><link rel="icon" href="/assets/icon-48.png" sizes="48x48"><link rel="icon" href="/assets/icon-192.png" sizes="192x192"><link rel="apple-touch-icon" href="/assets/icon-180.png"><link rel="stylesheet" href="/styles.css?v=20261220-3"><link rel="stylesheet" href="/guide.css?v=20261223-1">
+  <title>控制面板与 Webhook — Cam Hub 操作手册</title><link rel="icon" href="/assets/icon-48.png" sizes="48x48"><link rel="icon" href="/assets/icon-192.png" sizes="192x192"><link rel="apple-touch-icon" href="/assets/icon-180.png"><link rel="stylesheet" href="/styles.css?v=20261226-1"><link rel="stylesheet" href="/guide.css?v=20261223-1">
 <meta property="og:description" content="控制面板是 LiveView Mix 墙上的一个格子，格内有一排按钮。每个按钮按下后，会向指定的网址发送一个 HTTP 请求，可用于 Home Assistant 的 Webhook…"><link rel="canonical" href="https://cam-hub.almx.cc/zh-Hans/guide/webhook.html"><link rel="alternate" hreflang="x-default" href="https://cam-hub.almx.cc/guide/webhook.html"><link rel="alternate" hreflang="en" href="https://cam-hub.almx.cc/guide/webhook.html"><link rel="alternate" hreflang="zh-Hant" href="https://cam-hub.almx.cc/zh-Hant/guide/webhook.html"><link rel="alternate" hreflang="zh-Hans" href="https://cam-hub.almx.cc/zh-Hans/guide/webhook.html"><link rel="alternate" hreflang="ja" href="https://cam-hub.almx.cc/ja/guide/webhook.html"><link rel="alternate" hreflang="ko" href="https://cam-hub.almx.cc/ko/guide/webhook.html"><link rel="alternate" hreflang="de" href="https://cam-hub.almx.cc/de/guide/webhook.html"><link rel="alternate" hreflang="es" href="https://cam-hub.almx.cc/es/guide/webhook.html"><link rel="alternate" hreflang="es-MX" href="https://cam-hub.almx.cc/es-MX/guide/webhook.html"><link rel="alternate" hreflang="fr" href="https://cam-hub.almx.cc/fr/guide/webhook.html"><link rel="alternate" hreflang="sl" href="https://cam-hub.almx.cc/sl/guide/webhook.html"><link rel="alternate" hreflang="ar" href="https://cam-hub.almx.cc/ar/guide/webhook.html"><meta property="og:url" content="https://cam-hub.almx.cc/zh-Hans/guide/webhook.html"><meta property="og:title" content="控制面板与 Webhook — Cam Hub 操作手册"><link rel="describedby" type="text/plain" href="https://cam-hub.almx.cc/llms.txt"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://cam-hub.almx.cc/zh-Hans/#website","url":"https://cam-hub.almx.cc/zh-Hans/","name":"Cam Hub","inLanguage":"zh-Hans","publisher":{"@id":"https://cam-hub.almx.cc/#publisher"}},{"@type":"Organization","@id":"https://cam-hub.almx.cc/#publisher","name":"ALMX","url":"https://cam-hub.almx.cc/","logo":"https://cam-hub.almx.cc/assets/icon-192.png","email":"app-dev@almx.cc"},{"@type":"SoftwareApplication","@id":"https://cam-hub.almx.cc/#app","name":"Cam Hub","url":"https://cam-hub.almx.cc/","applicationCategory":"UtilitiesApplication","operatingSystem":"iOS, iPadOS, tvOS, watchOS, macOS","downloadUrl":"https://apps.apple.com/app/id6792057195","publisher":{"@id":"https://cam-hub.almx.cc/#publisher"}},{"@type":"TechArticle","@id":"https://cam-hub.almx.cc/zh-Hans/guide/webhook.html#article","headline":"控制面板与 Webhook","description":"控制面板是 LiveView Mix 墙上的一个格子，格内有一排按钮。每个按钮按下后，会向指定的网址发送一个 HTTP 请求，可用于 Home Assistant 的 Webhook…","url":"https://cam-hub.almx.cc/zh-Hans/guide/webhook.html","mainEntityOfPage":"https://cam-hub.almx.cc/zh-Hans/guide/webhook.html","inLanguage":"zh-Hans","dateModified":"2026-12-23","image":"https://cam-hub.almx.cc/assets/og.png","author":{"@id":"https://cam-hub.almx.cc/#publisher"},"publisher":{"@id":"https://cam-hub.almx.cc/#publisher"},"about":{"@id":"https://cam-hub.almx.cc/#app"},"isPartOf":{"@type":"CreativeWork","@id":"https://cam-hub.almx.cc/zh-Hans/guide.html#manual","name":"Cam Hub: 操作手册","url":"https://cam-hub.almx.cc/zh-Hans/guide.html"}},{"@type":"BreadcrumbList","@id":"https://cam-hub.almx.cc/zh-Hans/guide/webhook.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://cam-hub.almx.cc/zh-Hans/"},{"@type":"ListItem","position":2,"name":"操作手册","item":"https://cam-hub.almx.cc/zh-Hans/guide.html"},{"@type":"ListItem","position":3,"name":"控制面板与 Webhook","item":"https://cam-hub.almx.cc/zh-Hans/guide/webhook.html"}]}]}</script></head>
 <body data-page="guide">
   <header class="topbar" aria-label="Site header">
@@ -50,7 +50,7 @@
     <li class="step">
       <p>点击<span class="ui">排列墙面</span>。</p>
       <p class="check"><b class="check-label">确认：</b>画面打开<span class="ui">排列</span>页面：上方是墙的画布，下方的<span class="ui">顺序</span>列表依编号列出每个有内容的格子。</p>
-      <figure class="phone"><img src="/guide/img/lvm-arrange-full.jpg" alt="排列页面：上方是布局列，其下是墙画布，其中第 9 格为控制面板，第 10 格为时钟，下方是有内容的格子列表" decoding="async" width="900" height="1956" data-src="/guide/img/lvm-arrange-full.jpg" style="aspect-ratio: 900 / 1956;" loading="lazy"><figcaption>排列页面</figcaption></figure>
+      <figure class="phone"><picture><source type="image/webp" srcset="/guide/img/lvm-arrange-full-780.webp"><img src="/guide/img/lvm-arrange-full.jpg" alt="排列页面：上方是布局列，其下是墙画布，其中第 9 格为控制面板，第 10 格为时钟，下方是有内容的格子列表" decoding="async" width="900" height="1956" data-src="/guide/img/lvm-arrange-full.jpg" style="aspect-ratio: 900 / 1956;" loading="lazy"></picture><figcaption>排列页面</figcaption></figure>
     </li>
     <li class="step">
       <p>点击画布上一个以虚线与 + 标明的尚未使用的格子。尚未使用的格子位于其他墙页时，先以画布下方的箭头或左右滑动翻页。</p>
@@ -98,8 +98,8 @@
     </li>
   </ol>
   <div class="shots pair">
-    <figure class="phone"><img src="/guide/img/lvm-slot-kinds.jpg" alt="格子编辑页面的显示内容菜单：空白、图片、控制、时钟、标签" decoding="async" width="900" height="1956" data-src="/guide/img/lvm-slot-kinds.jpg" style="aspect-ratio: 900 / 1956;" loading="lazy"><figcaption>显示内容菜单</figcaption></figure>
-    <figure class="phone"><img src="/guide/img/lvm-control-panel.jpg" alt="控制面板的设置：模板、面板与按钮列表，每个按钮下方显示尚未设置端点" decoding="async" width="900" height="1956" data-src="/guide/img/lvm-control-panel.jpg" style="aspect-ratio: 900 / 1956;" loading="lazy"><figcaption>控制面板的设置</figcaption></figure>
+    <figure class="phone"><picture><source type="image/webp" srcset="/guide/img/lvm-slot-kinds-780.webp"><img src="/guide/img/lvm-slot-kinds.jpg" alt="格子编辑页面的显示内容菜单：空白、图片、控制、时钟、标签" decoding="async" width="900" height="1956" data-src="/guide/img/lvm-slot-kinds.jpg" style="aspect-ratio: 900 / 1956;" loading="lazy"></picture><figcaption>显示内容菜单</figcaption></figure>
+    <figure class="phone"><picture><source type="image/webp" srcset="/guide/img/lvm-control-panel-780.webp"><img src="/guide/img/lvm-control-panel.jpg" alt="控制面板的设置：模板、面板与按钮列表，每个按钮下方显示尚未设置端点" decoding="async" width="900" height="1956" data-src="/guide/img/lvm-control-panel.jpg" style="aspect-ratio: 900 / 1956;" loading="lazy"></picture><figcaption>控制面板的设置</figcaption></figure>
   </div>
   <ul>
     <li>布局的每一格都已填满时，画布上没有尚未使用的格子。先在<span class="ui">排列</span>页面顶端的布局列选择格子较多的布局，或清空一格，见<a class="xref" href="/zh-Hans/guide/lvm.html#lvm-arrange">“排列墙与格子”</a>。</li>
@@ -133,7 +133,7 @@
     <li>更换模板会以新模板的按钮取代现有的全部按钮，已填入的网址、标头与内容随之清除。标题只在仍是空白或仍是默认标题时才会更换；已自行输入的标题保持不变。请先选择模板，再修改细节。</li>
     <li>新添加控制面板时的初始模板为<span class="ui">大门/卷帘门</span>。</li>
   </ul>
-  <figure class="phone"><img src="/guide/img/lvm-control-templates.jpg" alt="模板菜单展开，列出大门／铁卷门、车库门、灯光、门锁、窗帘／卷帘、情境／自动化、警报器、电风扇、智能插座、冷气与自定义" decoding="async" width="900" height="1956" data-src="/guide/img/lvm-control-templates.jpg" style="aspect-ratio: 900 / 1956;" loading="lazy"><figcaption>模板菜单</figcaption></figure>
+  <figure class="phone"><picture><source type="image/webp" srcset="/guide/img/lvm-control-templates-780.webp"><img src="/guide/img/lvm-control-templates.jpg" alt="模板菜单展开，列出大门／铁卷门、车库门、灯光、门锁、窗帘／卷帘、情境／自动化、警报器、电风扇、智能插座、冷气与自定义" decoding="async" width="900" height="1956" data-src="/guide/img/lvm-control-templates.jpg" style="aspect-ratio: 900 / 1956;" loading="lazy"></picture><figcaption>模板菜单</figcaption></figure>
 
   <h3 id="webhook-fields">面板设置的项目</h3>
   <div class="table-wrap" tabindex="0"><table>
@@ -193,8 +193,8 @@
     </li>
   </ol>
   <div class="shots pair">
-    <figure class="phone"><img src="/guide/img/lvm-button-editor.jpg" alt="按钮编辑页面：图标、标签、运行前先确认、请求区域的方法与网址，以及 Apple Watch 区域的发送方式" decoding="async" width="900" height="1956" data-src="/guide/img/lvm-button-editor.jpg" style="aspect-ratio: 900 / 1956;" loading="lazy"><figcaption>按钮编辑页面（上半）</figcaption></figure>
-    <figure class="phone"><img src="/guide/img/lvm-button-headers.jpg" alt="按钮编辑页面下半：Apple Watch 区域、标头区域有一行授权标头，内容区域有内容类型与 JSON 内容" decoding="async" width="900" height="1956" data-src="/guide/img/lvm-button-headers.jpg" style="aspect-ratio: 900 / 1956;" loading="lazy"><figcaption>按钮编辑页面（下半）</figcaption></figure>
+    <figure class="phone"><picture><source type="image/webp" srcset="/guide/img/lvm-button-editor-780.webp"><img src="/guide/img/lvm-button-editor.jpg" alt="按钮编辑页面：图标、标签、运行前先确认、请求区域的方法与网址，以及 Apple Watch 区域的发送方式" decoding="async" width="900" height="1956" data-src="/guide/img/lvm-button-editor.jpg" style="aspect-ratio: 900 / 1956;" loading="lazy"></picture><figcaption>按钮编辑页面（上半）</figcaption></figure>
+    <figure class="phone"><picture><source type="image/webp" srcset="/guide/img/lvm-button-headers-780.webp"><img src="/guide/img/lvm-button-headers.jpg" alt="按钮编辑页面下半：Apple Watch 区域、标头区域有一行授权标头，内容区域有内容类型与 JSON 内容" decoding="async" width="900" height="1956" data-src="/guide/img/lvm-button-headers.jpg" style="aspect-ratio: 900 / 1956;" loading="lazy"></picture><figcaption>按钮编辑页面（下半）</figcaption></figure>
   </div>
   <div class="table-wrap" tabindex="0"><table>
     <thead><tr><th>字段</th><th>说明</th></tr></thead>
@@ -212,7 +212,7 @@
 
   <h3 id="webhook-use">按下按钮与确认结果</h3>
   <p>按钮在 LiveView Mix 标签页的预览墙与全屏墙上都可按。在 Apple TV 上，只能在全屏墙上按。新设置的按钮没有独立的测试功能，以实际按下一次作为测试，并在接收端确认请求已到达。</p>
-  <figure class="clip land"><video class="clip" aria-label="在墙上按控制面板的按钮：发送请求时显示转圈图标，响应成功显示绿色对勾，未成功则显示橙色警告三角形。" muted="" loop="" playsinline="" preload="none" data-src="/guide/vid/rec-webhook-button.mp4" data-poster="/guide/img/rec-webhook-button.jpg" poster="/guide/img/rec-webhook-button.jpg"></video><figcaption>在墙上按控制面板的按钮：发送请求时显示转圈图标，响应成功显示绿色对勾，未成功则显示橙色警告三角形。</figcaption></figure>
+  <figure class="clip land"><video class="clip" aria-label="在墙上按控制面板的按钮：发送请求时显示转圈图标，响应成功显示绿色对勾，未成功则显示橙色警告三角形。" muted="" loop="" playsinline="" preload="none" data-src="/guide/vid/rec-webhook-button.mp4" data-poster="/guide/img/rec-webhook-button-1100.webp" poster="/guide/img/rec-webhook-button-1100.webp"></video><figcaption>在墙上按控制面板的按钮：发送请求时显示转圈图标，响应成功显示绿色对勾，未成功则显示橙色警告三角形。</figcaption></figure>
   <ol class="steps">
     <li class="step">
       <p>在预览墙或全屏墙上点击面板中的按钮。</p>
@@ -221,12 +221,12 @@
     <li class="step">
       <p>出现确认框时，点击框中的红色按钮，文本为该按钮的标签。要取消，点击确认框以外的位置。</p>
       <p class="check"><b class="check-label">确认：</b>确认框关闭，图标变成转圈。取消时不会发送请求。</p>
-      <figure class="phone"><img src="/guide/img/lvm-webhook-confirm.jpg" alt="LiveView Mix 标签页：按下大门面板的打开按钮后，面板旁出现确认框" decoding="async" width="900" height="1956" data-src="/guide/img/lvm-webhook-confirm.jpg" style="aspect-ratio: 900 / 1956;" loading="lazy"><figcaption>确认框</figcaption></figure>
+      <figure class="phone"><picture><source type="image/webp" srcset="/guide/img/lvm-webhook-confirm-780.webp"><img src="/guide/img/lvm-webhook-confirm.jpg" alt="LiveView Mix 标签页：按下大门面板的打开按钮后，面板旁出现确认框" decoding="async" width="900" height="1956" data-src="/guide/img/lvm-webhook-confirm.jpg" style="aspect-ratio: 900 / 1956;" loading="lazy"></picture><figcaption>确认框</figcaption></figure>
     </li>
     <li class="step">
       <p>观察按钮的图标。</p>
       <p class="check"><b class="check-label">确认：</b>图标依结果变成绿色对勾或橙色警告三角形，约 1.6 秒后恢复为原来的图标。</p>
-      <figure class="land"><img src="/guide/img/lvm-webhook-states.jpg" alt="LiveView Mix 墙上控制面板的三颗按钮，各呈现一种状态：发送中的转圈图标、成功后的绿色对勾，以及失败后的橙色警告三角形" decoding="async" width="1600" height="736" data-src="/guide/img/lvm-webhook-states.jpg" style="aspect-ratio: 1600 / 736;" loading="lazy"><figcaption>按钮的三种状态，每个按钮各一种</figcaption></figure>
+      <figure class="land"><picture><source type="image/webp" sizes="(min-width: 800px) 760px, 94vw" srcset="/guide/img/lvm-webhook-states-1100.webp 1100w, /guide/img/lvm-webhook-states-1600.webp 1600w"><img src="/guide/img/lvm-webhook-states.jpg" alt="LiveView Mix 墙上控制面板的三颗按钮，各呈现一种状态：发送中的转圈图标、成功后的绿色对勾，以及失败后的橙色警告三角形" decoding="async" width="1600" height="736" data-src="/guide/img/lvm-webhook-states.jpg" style="aspect-ratio: 1600 / 736;" loading="lazy"></picture><figcaption>按钮的三种状态，每个按钮各一种</figcaption></figure>
     </li>
   </ol>
   <div class="table-wrap" tabindex="0"><table>
@@ -255,8 +255,8 @@
     <li><b>备份与分享</b>：面板的设置，包括标头中的值，属于 App 设置，会进入每一份 iCloud 备份；导出摄像头时打开<span class="ui">包含 App 设置</span>，也会进入共享代码，见<a class="xref" href="/zh-Hans/guide/share.html">第 10 章“分享与备份”</a>。</li>
   </ul>
   <div class="shots land-pair">
-    <figure class="land"><img src="/guide/img/lvm-wall.jpg" alt="全屏墙：下排有一个控制面板，面板有打开、停止与关闭三颗按钮，其右侧是时钟，其余格子为摄像头画面" decoding="async" width="1600" height="736" data-src="/guide/img/lvm-wall.jpg" style="aspect-ratio: 1600 / 736;" loading="lazy"><figcaption>墙上的控制面板与时钟</figcaption></figure>
-    <figure class="land"><img src="/guide/img/lvm-panel-locked.jpg" alt="全屏墙：套餐未涵盖的控制面板显示皇冠、标题与套餐未包含" decoding="async" width="1600" height="736" data-src="/guide/img/lvm-panel-locked.jpg" style="aspect-ratio: 1600 / 736;" loading="lazy"><figcaption>套餐未涵盖的控制面板</figcaption></figure>
+    <figure class="land"><picture><source type="image/webp" sizes="(min-width: 721px) 390px, 94vw" srcset="/guide/img/lvm-wall-1100.webp 1100w, /guide/img/lvm-wall-1600.webp 1600w"><img src="/guide/img/lvm-wall.jpg" alt="全屏墙：下排有一个控制面板，面板有打开、停止与关闭三颗按钮，其右侧是时钟，其余格子为摄像头画面" decoding="async" width="1600" height="736" data-src="/guide/img/lvm-wall.jpg" style="aspect-ratio: 1600 / 736;" loading="lazy"></picture><figcaption>墙上的控制面板与时钟</figcaption></figure>
+    <figure class="land"><picture><source type="image/webp" sizes="(min-width: 721px) 390px, 94vw" srcset="/guide/img/lvm-panel-locked-1100.webp 1100w, /guide/img/lvm-panel-locked-1600.webp 1600w"><img src="/guide/img/lvm-panel-locked.jpg" alt="全屏墙：套餐未涵盖的控制面板显示皇冠、标题与套餐未包含" decoding="async" width="1600" height="736" data-src="/guide/img/lvm-panel-locked.jpg" style="aspect-ratio: 1600 / 736;" loading="lazy"></picture><figcaption>套餐未涵盖的控制面板</figcaption></figure>
   </div>
 
   <h3 id="webhook-watch">Apple Watch 上的按钮</h3>
@@ -269,7 +269,7 @@
     <li><b>语言</b>：手表上的文本与面板的默认文本，依 iPhone 上 App 的语言显示，而不是手表的语言。</li>
     <li><b>没有按钮时</b>：iPhone 传来的列表中没有任何按钮时，手表一律显示<span class="ui" data-ui="value">还没有按钮</span>与<span class="ui" data-ui="value">在 iPhone 上的 LiveView Mix 添加控制面板，面板上的按钮就会显示在这里。</span>这些情况包括：尚未收到第一份列表、所有控制面板的按钮都没有有效的网址、面板只放在已关闭的页面或画布上，以及套餐未涵盖任何面板。</li>
   </ul>
-  <figure class="phone"><img src="/guide/img/watch-buttons.jpg" alt="Apple Watch 的控制栏表：花园灯面板的开灯按钮在端点响应后显示绿色对勾，下方是关灯按钮" decoding="async" width="416" height="496" data-src="/guide/img/watch-buttons.jpg" style="aspect-ratio: 416 / 496;" loading="lazy"><figcaption>Apple Watch 上的控制面板按钮</figcaption></figure>
+  <figure class="phone"><picture><source type="image/webp" srcset="/guide/img/watch-buttons-416.webp"><img src="/guide/img/watch-buttons.jpg" alt="Apple Watch 的控制栏表：花园灯面板的开灯按钮在端点响应后显示绿色对勾，下方是关灯按钮" decoding="async" width="416" height="496" data-src="/guide/img/watch-buttons.jpg" style="aspect-ratio: 416 / 496;" loading="lazy"></picture><figcaption>Apple Watch 上的控制面板按钮</figcaption></figure>
   <h4>按下按钮后如何发送</h4>
   <p>每个按钮在 iPhone 的按钮编辑页面中，各自有<span class="ui">发送方式</span>的选择（见<a class="xref" href="/zh-Hans/guide/webhook.html#webhook-button">“设置按钮”</a>）：</p>
   <div class="table-wrap" tabindex="0"><table>
@@ -416,8 +416,8 @@ Content-Type: application/json
     <button class="guide-top" id="guide-top" type="button" aria-label="回到顶部"></button>
   </main>
   <footer class="footer"><span data-i18n="footer">Copyright © 2026 ALMX. All rights reserved.</span><nav><a href="/zh-Hans/guide.html" data-i18n="navGuide">操作手册</a><a href="/zh-Hans/devices.html" data-i18n="navDevices">机型差异</a><a href="/zh-Hans/privacy.html" data-i18n="navPrivacy">隐私政策</a><a href="/zh-Hans/terms.html" data-i18n="navTerms">使用条款</a><a class="store-link" href="https://apps.apple.com/app/apple-store/id6792057195?pt=129040647&amp;ct=web-guide&amp;mt=8" data-i18n="storeCTA">在 App Store 下载</a></nav><nav class="language-links" id="language-links" aria-label="语言" data-i18n-aria="languageLabel"><a href="/guide/webhook.html" hreflang="en" lang="en" data-language-link="en">English</a><a href="/zh-Hant/guide/webhook.html" hreflang="zh-Hant" lang="zh-Hant" data-language-link="zh-Hant">繁體中文</a><a href="/zh-Hans/guide/webhook.html" hreflang="zh-Hans" lang="zh-Hans" data-language-link="zh-Hans" aria-current="true">简体中文</a><a href="/ja/guide/webhook.html" hreflang="ja" lang="ja" data-language-link="ja">日本語</a><a href="/ko/guide/webhook.html" hreflang="ko" lang="ko" data-language-link="ko">한국어</a><a href="/de/guide/webhook.html" hreflang="de" lang="de" data-language-link="de">Deutsch</a><a href="/es/guide/webhook.html" hreflang="es" lang="es" data-language-link="es">Español</a><a href="/es-MX/guide/webhook.html" hreflang="es-MX" lang="es-MX" data-language-link="es-MX">Español (México)</a><a href="/fr/guide/webhook.html" hreflang="fr" lang="fr" data-language-link="fr">Français</a><a href="/sl/guide/webhook.html" hreflang="sl" lang="sl" data-language-link="sl">Slovenščina</a><a href="/ar/guide/webhook.html" hreflang="ar" lang="ar" data-language-link="ar">العربية</a></nav></footer>
-  <script src="/additional-locales.js?v=20261223-4"></script>
-  <script src="/site.js?v=20261223-4"></script>
+  <script src="/additional-locales.js?v=20261226-1"></script>
+  <script src="/site.js?v=20261226-1"></script>
 
 
 </body></html>
