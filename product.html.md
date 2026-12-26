@@ -14,11 +14,11 @@ Connect the equipment first, then decide which cameras belong on your monitoring
 
 ![Cam Hub: Devices and cameras](https://cam-hub.almx.cc/assets/app-add-device.jpg)
 
-ADD DEVICE
+Add Device
 
 ![Cam Hub: Devices and cameras](https://cam-hub.almx.cc/assets/app-channels.jpg)
 
-CAMERA MANAGEMENT
+Camera Management
 
 01.01
 
@@ -78,11 +78,11 @@ Place cameras of different brands and recorders on one screen, then tune the den
 
 ![Cam Hub: LiveView Mix monitoring wall](https://cam-hub.almx.cc/assets/app-liveview.jpg)
 
-LIVEVIEW MIX
+LiveView Mix
 
 ![Cam Hub: LiveView Mix monitoring wall](https://cam-hub.almx.cc/assets/app-layouts.jpg)
 
-17 FULL-SCREEN LAYOUTS
+17 Full-Screen Layouts
 
 02.01
 
@@ -149,7 +149,7 @@ Single-camera viewing can prioritize clarity and interaction; multi-camera walls
 
 ![Cam Hub: Live viewing and recording playback](https://cam-hub.almx.cc/assets/app-playback.jpg)
 
-LIVE & PLAYBACK
+Live & Playback
 
 **!**
 
@@ -211,7 +211,7 @@ iCloud backups need no PIN, and you can keep several named ones. A sharing code 
 
 ![Cam Hub: Encrypted backup and camera sharing](https://cam-hub.almx.cc/assets/app-backup.jpg)
 
-ENCRYPTED ICLOUD BACKUP
+Encrypted iCloud Backup
 
 04.01
 
@@ -251,7 +251,7 @@ Tune app behaviour for your network and device, and handle preferences, local da
 
 ![Cam Hub: Display, streaming, and data controls](https://cam-hub.almx.cc/assets/app-settings.jpg)
 
-APP SETTINGS
+App Settings
 
 05.01
 
@@ -305,7 +305,7 @@ Move the monitoring wall to the television, add HTTP control buttons that connec
 
 ![Cam Hub: Apple TV, Apple Watch, and webhook controls](https://cam-hub.almx.cc/assets/app-apple-tv.jpg)
 
-APPLE TV LIVEVIEW MIX
+Apple TV LiveView Mix
 
 **!**
 

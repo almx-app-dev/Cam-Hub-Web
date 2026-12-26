@@ -62,6 +62,10 @@ function supportedLanguageForPreferences(languages) {
   return "en";
 }
 
+// The credit line for Apple's trademarks, one sentence per site language, shown at the foot of every page. A language
+// without a sentence shows nothing (styles.css hides the empty line). build_site.py puts the English one on the 404 page.
+const appleCredits = {};
+
 const translations = {
   "zh-Hant": {
     htmlLang: "zh-Hant",
@@ -1293,27 +1297,27 @@ function sitePicture(image, alt) {
 
 function renderProduct(data) {
   const productVisuals = [
-    ["/assets/app-add-device.jpg", "DEVICE SETUP", "devices"],
-    ["/assets/app-channels.jpg", "CAMERA SELECTION", "channels"],
-    ["/assets/app-liveview.jpg", "LIVEVIEW MIX", "mix"],
-    ["/assets/app-playback.jpg", "PLAYBACK", "playback"],
-    ["/assets/app-backup.jpg", "ENCRYPTED BACKUP", "backup"],
-    ["/assets/app-layouts.jpg", "LIVEVIEW LAYOUTS", "compatibility"]
+    ["/assets/app-add-device.jpg", "Device Setup", "devices"],
+    ["/assets/app-channels.jpg", "Camera Selection", "channels"],
+    ["/assets/app-liveview.jpg", "LiveView Mix", "mix"],
+    ["/assets/app-playback.jpg", "Playback", "playback"],
+    ["/assets/app-backup.jpg", "Encrypted Backup", "backup"],
+    ["/assets/app-layouts.jpg", "LiveView Layouts", "compatibility"]
   ];
 
   const wikiVisuals = {
     devices: [
-      ["/assets/app-add-device.jpg", "ADD DEVICE"],
-      ["/assets/app-channels.jpg", "CAMERA MANAGEMENT"]
+      ["/assets/app-add-device.jpg", "Add Device"],
+      ["/assets/app-channels.jpg", "Camera Management"]
     ],
     mix: [
-      ["/assets/app-liveview.jpg", "LIVEVIEW MIX"],
-      ["/assets/app-layouts.jpg", "17 FULL-SCREEN LAYOUTS"]
+      ["/assets/app-liveview.jpg", "LiveView Mix"],
+      ["/assets/app-layouts.jpg", "17 Full-Screen Layouts"]
     ],
-    viewing: [["/assets/app-playback.jpg", "LIVE & PLAYBACK"]],
-    backup: [["/assets/app-backup.jpg", "ENCRYPTED ICLOUD BACKUP"]],
-    preferences: [["/assets/app-settings.jpg", "APP SETTINGS"]],
-    "tv-control": [["/assets/app-apple-tv.jpg", "APPLE TV LIVEVIEW MIX"]]
+    viewing: [["/assets/app-playback.jpg", "Live & Playback"]],
+    backup: [["/assets/app-backup.jpg", "Encrypted iCloud Backup"]],
+    preferences: [["/assets/app-settings.jpg", "App Settings"]],
+    "tv-control": [["/assets/app-apple-tv.jpg", "Apple TV LiveView Mix"]]
   };
 
   if (data.wiki) {
@@ -2405,6 +2409,7 @@ function applyLanguage(language) {
     : localizedPageData;
   document.body.classList.add("is-switching");
   window.setTimeout(() => {
+    document.querySelectorAll("[data-apple-credit]").forEach((node) => { node.textContent = appleCredits[language] || ""; });
     document.documentElement.lang = locale.htmlLang;
     document.documentElement.dir = locale.dir || "ltr";
     document.title = pageData.documentTitle;

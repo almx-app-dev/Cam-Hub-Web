@@ -69,8 +69,8 @@
 
 /* chapters and headings */
 .guide section.chapter + section.chapter { margin-block-start: var(--s-8); padding-block-start: var(--s-7); border-block-start: 1px solid var(--line); }
-.guide section.chapter > h2 { display: flex; align-items: baseline; gap: 0.5em; font-size: var(--t-xl); line-height: 1.35; }
-.guide section.chapter > h2 .num { flex: none; color: var(--muted); font-weight: 400; font-variant-numeric: tabular-nums; }
+.guide section.chapter > h2 { font-size: var(--t-xl); line-height: 1.35; }
+.guide section.chapter > h2 .num { margin-inline-end: 0.5em; color: var(--muted); font-weight: 400; font-variant-numeric: tabular-nums; }
 .guide h3 { margin: var(--s-7) 0 var(--s-2); font-size: var(--t-lg); line-height: 1.4; }
 .guide h4 { margin: var(--s-5) 0 var(--s-1); font-size: var(--t-md); line-height: 1.45; }
 .guide h2 + h3, .guide .lead + h3 { margin-block-start: var(--s-6); }
@@ -227,7 +227,7 @@ html[dir="rtl"] .guide .mm-arrow i { transform: rotate(-90deg); }
 
 /* troubleshooting */
 .guide details.faq { border-block-end: 1px solid var(--line); }
-.guide details.faq > summary { position: relative; display: flex; align-items: center; min-height: 52px; padding-block: var(--s-3); padding-inline-end: 32px; font-weight: 600; line-height: 1.5; cursor: pointer; list-style: none; }
+.guide details.faq > summary { position: relative; display: block; min-height: 52px; padding-block: 13px; padding-inline-end: 32px; font-weight: 600; line-height: 1.5; cursor: pointer; list-style: none; }
 .guide details.faq > summary::-webkit-details-marker { display: none; }
 .guide details.faq > summary::after { content: ""; position: absolute; inset-inline-end: 8px; inset-block-start: 50%; width: 8px; height: 8px; border-inline-end: 2px solid var(--muted); border-block-end: 2px solid var(--muted); transform: translateY(-70%) rotate(45deg); transition: transform 0.15s; }
 .guide details.faq[open] > summary::after { transform: translateY(-30%) rotate(-135deg); }
@@ -292,7 +292,7 @@ html[dir="rtl"] .guide .mm-arrow i { transform: rotate(-90deg); }
   .guide tbody th, .guide td span.ui.ui, .guide td span.ui:not(.ui-long) { white-space: normal; }
   .guide td[data-label]::before { content: attr(data-label); display: block; color: var(--muted); font-size: var(--t-xs); }
   .guide td:first-child[data-label]::before { content: none; }
-  .guide td code { overflow-wrap: anywhere; }
+  .guide td code { white-space: normal; overflow-wrap: anywhere; }
   .guide pre { white-space: pre-wrap; overflow-wrap: anywhere; }
   .guide pre code { overflow-wrap: anywhere; }
   /* A long unbroken heading (a Japanese compound in katakana, a German word) wraps instead of pushing the page wider. */

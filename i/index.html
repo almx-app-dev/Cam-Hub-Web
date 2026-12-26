@@ -35,6 +35,8 @@
   .hint { margin-top:24px; font-size:0.9375rem; }
   .hint a { display:inline-block; padding:10px 0; color:var(--accent); font-weight:600; }
   .muted { font-size:0.8125rem; }
+  .credit { margin-top:32px; }
+  .credit:empty { display:none; } /* the credit line for Apple's trademarks goes here (site.js: appleCredits.en) */
   :focus-visible { outline:3px solid var(--accent); outline-offset:3px; }
 </style>
 </head>
@@ -56,6 +58,7 @@
 
     <p class="hint" id="haveApp" hidden>Already have Cam Hub? <a id="openApp" href="#">Open it in the app</a>.<br>
       <span class="muted">If nothing happens, copy the code above and paste it in Cam Hub under Settings › Import Cameras.</span></p>
+    <p class="muted credit"></p>
   </div>
 
 <script>
