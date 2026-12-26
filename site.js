@@ -1372,13 +1372,13 @@ function renderWebsiteNotice(locale) {
   return `<section id="website-statistics"><h2>${locale.siteNoticeTitle}</h2><p>${locale.siteNoticeBody}</p></section>`;
 }
 
-// The device-differences page: the feature table (it scrolls sideways on a phone, the feature column stays in view),
-// its notes, the iPhone Duo table and links into the manual.
+// The device-differences page: the feature table (on a phone each feature is a block with one line per device, named by
+// data-label; the roles keep it a table for screen readers), its notes, the iPhone Duo table and links into the manual.
 function renderDevices(data) {
-  const table = (columns, rows, caption, kind) => `<div class="plans-table-wrap devices-table-wrap"><table class="devices-table devices-${kind}">
+  const table = (columns, rows, caption, kind) => `<div class="plans-table-wrap devices-table-wrap"><table class="devices-table devices-${kind}" role="table">
       ${caption ? `<caption class="sr-only">${caption}</caption>` : ""}
-      <thead><tr>${columns.map((column) => `<th scope="col">${column}</th>`).join("")}</tr></thead>
-      <tbody>${rows.map(([head, ...cells]) => `<tr><th scope="row">${head}</th>${cells.map((cell) => `<td${cell === "—" ? ' class="devices-none"' : ""}>${cell}</td>`).join("")}</tr>`).join("")}</tbody>
+      <thead role="rowgroup"><tr role="row">${columns.map((column) => `<th scope="col" role="columnheader">${column}</th>`).join("")}</tr></thead>
+      <tbody role="rowgroup">${rows.map(([head, ...cells]) => `<tr role="row"><th scope="row" role="rowheader">${head}</th>${cells.map((cell, i) => `<td role="cell" data-label="${plainText(columns[i + 1])}"${cell === "—" ? ' class="devices-none"' : ""}>${cell}</td>`).join("")}</tr>`).join("")}</tbody>
     </table></div>`;
   return `<section id="devices-features"><h2>${data.tableTitle}</h2>${table(data.columns, data.rows, data.caption, "features")}
       <p class="devices-legend">${data.legend}</p><ul>${data.notes.map((note) => `<li>${note}</li>`).join("")}</ul></section>
@@ -2038,7 +2038,7 @@ function guideTableLabels(root) {
 // strings.js its texts in every language, calc.js the form, calc.css its look). Loaded only when that chapter is
 // shown, never while pre-rendering (the saved files keep the manual's own text); it goes right before #plans-count.
 // When it lands above the part being read, the page scrolls by its height so the text on screen stays put.
-const guideCalcVersion = "20261223-2";
+const guideCalcVersion = "20261227-1";
 let guideCalcLoad = null;
 function guideCalcScripts() {
   if (!guideCalcLoad) {
