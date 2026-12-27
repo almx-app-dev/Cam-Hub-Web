@@ -1310,7 +1310,9 @@ function sitePicture(image, alt) {
     const copies = [1100, 1600, 2240].map((width) => `${name}-${width}.webp?v=${wallPictureVersion} ${width}w`).join(", ");
     return `<picture><source type="image/webp" srcset="${copies}" sizes="(min-width: 1200px) 1100px, 90vw"><img src="${image}?v=${wallPictureVersion}" width="2240" height="1260" alt="${alt}" loading="lazy" decoding="async"></picture>`;
   }
-  return `<picture><source type="image/webp" srcset="${name}-780.webp"><img src="${image}" alt="${alt}" loading="lazy" decoding="async"></picture>`;
+  // The size keeps the picture's place before it loads: without it the chapter links on the features page stop too early.
+  const height = /app-(?:add-device|settings)$/.test(name) ? 1947 : 1956;
+  return `<picture><source type="image/webp" srcset="${name}-780.webp"><img src="${image}" width="900" height="${height}" alt="${alt}" loading="lazy" decoding="async"></picture>`;
 }
 
 function renderProduct(data, locale) {
@@ -2484,16 +2486,25 @@ document.getElementById("language-links")?.addEventListener("click", (event) => 
 });
 themeSelect.addEventListener("change", (event) => applyTheme(event.target.value));
 
-menuButton?.addEventListener("click", () => {
-  const open = !siteControls.classList.contains("is-open");
-  siteControls.classList.toggle("is-open", open);
-  menuButton.setAttribute("aria-expanded", String(open));
+const setMenuOpen = (open) => {
+  siteControls?.classList.toggle("is-open", open);
+  menuButton?.setAttribute("aria-expanded", String(open));
+};
+const menuIsOpen = () => Boolean(siteControls?.classList.contains("is-open"));
+menuButton?.addEventListener("click", () => setMenuOpen(!menuIsOpen()));
+document.querySelectorAll(".navlinks a").forEach((link) => link.addEventListener("click", () => setMenuOpen(false)));
+// The open menu lies over the page, so it closes with Escape, with a tap beside it, and when the keyboard moves on.
+document.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !menuIsOpen()) return;
+  setMenuOpen(false);
+  menuButton?.focus();
 });
-
-document.querySelectorAll(".navlinks a").forEach((link) => link.addEventListener("click", () => {
-  siteControls?.classList.remove("is-open");
-  menuButton?.setAttribute("aria-expanded", "false");
-}));
+document.addEventListener("click", (event) => {
+  if (menuIsOpen() && !event.target.closest?.(".topbar")) setMenuOpen(false);
+});
+document.addEventListener("focusin", (event) => {
+  if (menuIsOpen() && !event.target.closest?.(".topbar")) setMenuOpen(false);
+});
 
 // 2026-11-12: an older or language-less address is sent on before anything is drawn (`addressRedirect`); an address
 // that only loses its old `?lang=` / `?chapter=` parameters is tidied in place.

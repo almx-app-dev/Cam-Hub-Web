@@ -539,8 +539,10 @@ body[data-page="devices"] .article-card > section > :is(p, ul) { max-width: var(
   .devices-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
   .devices-table tbody tr { display: grid; padding: var(--s-4) 0; }
   .devices-table tbody th { display: block; width: auto; padding: 0; margin-block-end: var(--s-2); font-size: var(--t-md); }
-  .devices-table tbody td { position: relative; display: block; min-height: 2rem; padding: var(--s-1) 0; padding-inline-start: min(8rem, 45%); }
-  .devices-table td::before { position: absolute; inset-inline-start: 0; width: min(7.5rem, 42%); content: attr(data-label); color: var(--text); }
+  /* The label floats into the space beside the text, so a label of two or three lines makes its row taller. */
+  .devices-table { --label: min(8rem, 45vw - var(--gutter)); }
+  .devices-table tbody td { display: flow-root; min-height: 2rem; padding: var(--s-1) 0; padding-inline-start: var(--label); }
+  .devices-table td::before { float: inline-start; width: calc(var(--label) - var(--s-2)); margin-inline-start: calc(-1 * var(--label)); content: attr(data-label); color: var(--text); }
 }
 
 @media (max-width: 45em) {
