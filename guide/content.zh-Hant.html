@@ -361,7 +361,7 @@
           <li>加入家中網路上的設備時，關閉手機上的 VPN。</li>
           <li>確認設備已通電，網路線或 Wi-Fi 已連上。</li>
           <li>檢查 HTTP 與 RTSP 連接埠。常見的是 <code>80</code> 和 <code>554</code>；部分設備使用 <code>8000</code>、<code>8080</code>、<code>8899</code> 或 <code>37777</code>。</li>
-          <li>在設備設定中開啟 ONVIF 與 RTSP。設備有獨立的 ONVIF 使用者清單時，在其中新增使用者。</li>
+          <li>在設備設定中開啟 ONVIF 與 RTSP。設備有獨立的 ONVIF 使用者清單時，在其中新增使用者。部分品牌須先在原廠 App 中開啟一項設定，並建立專用帳號，見<a class="xref" href="#brands-profiles">「清單中的品牌」</a>。</li>
         </ol></td>
       </tr>
       <tr>
@@ -371,7 +371,7 @@
           <li>全新的設備須先開通，通常是先設定管理員密碼，任何 App 才能登入，見<a class="xref" href="#brands-activate">「開通新設備」</a>。</li>
           <li>輸入錯誤次數過多，帳號可能被鎖定一段時間，通常約 30 分鐘。等待後，以正確的密碼只嘗試一次。</li>
           <li>將設備的時鐘校準到正確時間，例如使用網路校時。時鐘相差數分鐘會使 ONVIF 登入失敗。</li>
-          <li>在設備設定中開啟 ONVIF 與 RTSP。設備有獨立的 ONVIF 使用者清單時，在其中新增使用者。</li>
+          <li>在設備設定中開啟 ONVIF 與 RTSP。設備有獨立的 ONVIF 使用者清單時，在其中新增使用者。部分品牌須先在原廠 App 中開啟一項設定，並建立專用帳號，見<a class="xref" href="#brands-profiles">「清單中的品牌」</a>。</li>
           <li>改用<span class="ui">進階</span>中<span class="ui">連線方式</span>的其他選項：ONVIF，或從清單中選擇攝影機的品牌。</li>
         </ol></td>
       </tr>
@@ -379,7 +379,7 @@
         <td><span class="ui">不支援的設備。</span></td>
         <td><ol>
           <li>改用<span class="ui">進階</span>中<span class="ui">連線方式</span>的其他選項：ONVIF，或從清單中選擇攝影機的品牌。</li>
-          <li>在設備設定中開啟 ONVIF 與 RTSP。設備有獨立的 ONVIF 使用者清單時，在其中新增使用者。</li>
+          <li>在設備設定中開啟 ONVIF 與 RTSP。設備有獨立的 ONVIF 使用者清單時，在其中新增使用者。部分品牌須先在原廠 App 中開啟一項設定，並建立專用帳號，見<a class="xref" href="#brands-profiles">「清單中的品牌」</a>。</li>
           <li>檢查 HTTP 與 RTSP 連接埠。</li>
           <li>部分設備只能透過原廠的雲端 App 使用，不提供本機連線。Cam Hub 無法連接這類設備。</li>
         </ol></td>
@@ -5450,7 +5450,7 @@ Content-Type: application/json
       <tr><td><span class="ui" data-ui="value">Bosch Security</span></td><td>同一產品線的攝影機與編碼器</td><td>無</td><td>不涵蓋該品牌的錄影主機。部分路徑會因型號或韌體而異，第一次嘗試不一定符合。</td></tr>
       <tr><td><span class="ui" data-ui="value">Avigilon</span></td><td>攝影機</td><td>無</td><td>第二串流的路徑是推測的。部分路徑會因型號或韌體而異。RTSP 連接埠可在設備上變更。</td></tr>
       <tr><td><span class="ui" data-ui="value">Pelco</span></td><td>攝影機與編碼器</td><td>有（編碼器）</td><td>兩個韌體系列使用不同的路徑，兩者都會嘗試。部分路徑會因型號或韌體而異。</td></tr>
-      <tr><td><span class="ui" data-ui="value">TP-Link (Tapo / VIGI)</span></td><td>Tapo 攝影機、VIGI 攝影機、VIGI 錄影主機</td><td>有</td><td>須先在 Tapo App 建立專用的攝影機帳號，RTSP 才能連線。只用管理員帳號登入可能會被拒絕。ONVIF 使用連接埠 <code>2020</code>，自動偵測也會在此找到。</td></tr>
+      <tr><td><span class="ui" data-ui="value">TP-Link (Tapo / VIGI)</span></td><td>Tapo 攝影機、VIGI 攝影機、VIGI 錄影主機</td><td>有</td><td>Tapo 須先在 Tapo App 依序完成兩件事。（1）開啟<span class="path"><span class="ui" data-ui="value">我</span> › <span class="ui" data-ui="value">第三方服務</span> › <span class="ui" data-ui="value">第三方相容性</span></span>；在較舊版本的 App 中，此開關位於<span class="ui" data-ui="value">Tapo Lab</span>，而不在<span class="ui" data-ui="value">第三方服務</span>。（2）到該攝影機的設定，在<span class="path"><span class="ui" data-ui="value">進階設定</span> › <span class="ui" data-ui="value">攝影機帳戶</span></span>中設定使用者名稱與密碼。在 Cam Hub 輸入的是這組攝影機帳號，不是 TP-Link 帳號。Tapo 的 ONVIF 使用連接埠 <code>2020</code>，自動偵測也會在此找到。</td></tr>
       <tr><td><span class="ui" data-ui="value">Reolink</span></td><td>攝影機與錄影主機</td><td>有</td><td>錄影主機上的攝影機在路徑中以兩位數表示。較新與較舊的韌體使用不同的路徑，兩者都會嘗試。</td></tr>
       <tr><td><span class="ui" data-ui="value">Foscam</span></td><td>攝影機</td><td>無</td><td>RTSP 由網頁連接埠 <code>88</code> 提供。</td></tr>
     </tbody>

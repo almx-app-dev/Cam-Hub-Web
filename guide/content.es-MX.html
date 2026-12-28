@@ -360,7 +360,7 @@
           <li>Desactiva cualquier VPN del celular mientras agregas un dispositivo de la red doméstica.</li>
           <li>Verifica que el dispositivo esté encendido y que su cable de red o su conexión Wi-Fi estén conectados.</li>
           <li>Revisa los puertos HTTP y RTSP. Los habituales son <code>80</code> y <code>554</code>; algunos dispositivos usan <code>8000</code>, <code>8080</code>, <code>8899</code> o <code>37777</code>.</li>
-          <li>En la configuración del dispositivo, activa ONVIF y RTSP. Si el dispositivo tiene una lista de usuarios ONVIF aparte, crea ahí un usuario.</li>
+          <li>En la configuración del dispositivo, activa ONVIF y RTSP. Si el dispositivo tiene una lista de usuarios ONVIF aparte, crea ahí un usuario. Con algunas marcas, primero hay que activar una opción y crear una cuenta propia en la app del fabricante; consulta <a class="xref" href="#brands-profiles">“Las marcas de la lista”</a>.</li>
         </ol></td>
       </tr>
       <tr>
@@ -370,7 +370,7 @@
           <li>Un dispositivo nuevo debe activarse primero, normalmente creando una contraseña de administrador, antes de que cualquier app pueda iniciar sesión; consulta <a class="xref" href="#brands-activate">“Activar un dispositivo nuevo”</a>.</li>
           <li>Demasiados intentos fallidos pueden bloquear la cuenta durante un rato, a menudo unos 30 minutos. Espera y luego intenta una sola vez con la contraseña correcta.</li>
           <li>Pon el reloj del dispositivo en la hora correcta, por ejemplo con la hora de red. Un reloj desfasado por varios minutos hace que falle el inicio de sesión con ONVIF.</li>
-          <li>En la configuración del dispositivo, activa ONVIF y RTSP. Si el dispositivo tiene una lista de usuarios ONVIF aparte, crea ahí un usuario.</li>
+          <li>En la configuración del dispositivo, activa ONVIF y RTSP. Si el dispositivo tiene una lista de usuarios ONVIF aparte, crea ahí un usuario. Con algunas marcas, primero hay que activar una opción y crear una cuenta propia en la app del fabricante; consulta <a class="xref" href="#brands-profiles">“Las marcas de la lista”</a>.</li>
           <li>Prueba otra opción de <span class="ui">Conectar mediante</span> en <span class="ui">Avanzado</span>: ONVIF o la marca de la cámara que aparece en la lista.</li>
         </ol></td>
       </tr>
@@ -378,7 +378,7 @@
         <td><span class="ui">Este dispositivo no es compatible.</span></td>
         <td><ol>
           <li>Prueba otra opción de <span class="ui">Conectar mediante</span> en <span class="ui">Avanzado</span>: ONVIF o la marca de la cámara que aparece en la lista.</li>
-          <li>En la configuración del dispositivo, activa ONVIF y RTSP. Si el dispositivo tiene una lista de usuarios ONVIF aparte, crea ahí un usuario.</li>
+          <li>En la configuración del dispositivo, activa ONVIF y RTSP. Si el dispositivo tiene una lista de usuarios ONVIF aparte, crea ahí un usuario. Con algunas marcas, primero hay que activar una opción y crear una cuenta propia en la app del fabricante; consulta <a class="xref" href="#brands-profiles">“Las marcas de la lista”</a>.</li>
           <li>Revisa los puertos HTTP y RTSP.</li>
           <li>Algunos dispositivos solo funcionan a través de la app en la nube del fabricante y no ofrecen una conexión local. Cam Hub no puede conectarse a esos dispositivos.</li>
         </ol></td>
@@ -5449,7 +5449,7 @@ Content-Type: application/json
       <tr><td><span class="ui" data-ui="value">Bosch Security</span></td><td>Cámaras y codificadores de una línea de productos</td><td>No</td><td>Los grabadores de esta marca no están incluidos. Algunas rutas varían según el modelo o el firmware, así que el primer intento puede no coincidir.</td></tr>
       <tr><td><span class="ui" data-ui="value">Avigilon</span></td><td>Cámaras</td><td>No</td><td>La ruta de la segunda transmisión es una estimación. Algunas rutas varían según el modelo o el firmware. El puerto RTSP se puede cambiar en el dispositivo.</td></tr>
       <tr><td><span class="ui" data-ui="value">Pelco</span></td><td>Cámaras y codificadores</td><td>Sí (codificadores)</td><td>Dos familias de firmware usan rutas distintas. Se prueban ambas. Algunas rutas varían según el modelo o el firmware.</td></tr>
-      <tr><td><span class="ui" data-ui="value">TP-Link (Tapo / VIGI)</span></td><td>Cámaras Tapo, cámaras VIGI, grabadores VIGI</td><td>Sí</td><td>Necesita su propia cuenta de cámara, creada en la app Tapo, para que RTSP funcione. El inicio de sesión del administrador por sí solo puede ser rechazado. ONVIF escucha en el puerto <code>2020</code>, donde también lo encuentra la detección automática.</td></tr>
+      <tr><td><span class="ui" data-ui="value">TP-Link (Tapo / VIGI)</span></td><td>Cámaras Tapo, cámaras VIGI, grabadores VIGI</td><td>Sí</td><td>Con Tapo, primero hay que seguir dos pasos en la app Tapo, en este orden: (1) Activa <span class="path"><span class="ui" data-ui="value">Yo</span> › <span class="ui" data-ui="value">Servicios de terceros</span> › <span class="ui" data-ui="value">Compatibilidad con terceros</span></span>; en versiones anteriores de la app, el interruptor está en <span class="ui" data-ui="value">Tapo Lab</span> en lugar de <span class="ui" data-ui="value">Servicios de terceros</span>. (2) En la configuración de la cámara, crea un nombre de usuario y una contraseña en <span class="path"><span class="ui" data-ui="value">Configuración avanzada</span> › <span class="ui" data-ui="value">Cuenta de cámara</span></span>. En Cam Hub, inicia sesión con esta cuenta de cámara, no con tu cuenta de TP-Link. En Tapo, ONVIF escucha en el puerto <code>2020</code>, donde también lo encuentra la detección automática.</td></tr>
       <tr><td><span class="ui" data-ui="value">Reolink</span></td><td>Cámaras y grabadores</td><td>Sí</td><td>Las cámaras de un grabador se numeran con dos dígitos en la ruta. El firmware más reciente y el anterior usan rutas distintas; se prueban ambas.</td></tr>
       <tr><td><span class="ui" data-ui="value">Foscam</span></td><td>Cámaras</td><td>No</td><td>RTSP se ofrece en el puerto web <code>88</code>.</td></tr>
     </tbody>

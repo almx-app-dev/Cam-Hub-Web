@@ -361,7 +361,7 @@
           <li>Schalte ein VPN auf dem Telefon aus, solange ein Gerät im Heimnetz hinzugefügt wird.</li>
           <li>Stelle sicher, dass das Gerät eingeschaltet und per Netzwerkkabel oder WLAN verbunden ist.</li>
           <li>Prüfe den HTTP- und den RTSP-Port. Üblich sind <code>80</code> und <code>554</code>; manche Geräte verwenden <code>8000</code>, <code>8080</code>, <code>8899</code> oder <code>37777</code>.</li>
-          <li>Schalte in den Geräteeinstellungen ONVIF und RTSP ein. Hat das Gerät eine eigene ONVIF-Benutzerliste, lege dort einen Benutzer an.</li>
+          <li>Schalte in den Geräteeinstellungen ONVIF und RTSP ein. Hat das Gerät eine eigene ONVIF-Benutzerliste, lege dort einen Benutzer an. Bei manchen Marken musst du zuerst in der App des Herstellers eine Einstellung einschalten und ein eigenes Konto anlegen; siehe <a class="xref" href="#brands-profiles">„Die Marken in der Liste“</a>.</li>
         </ol></td>
       </tr>
       <tr>
@@ -371,7 +371,7 @@
           <li>Ein neues Gerät muss zuerst aktiviert werden, in der Regel durch Festlegen eines Administratorpassworts, bevor sich irgendeine App anmelden kann; siehe <a class="xref" href="#brands-activate">„Ein neues Gerät aktivieren“</a>.</li>
           <li>Zu viele falsche Versuche können das Konto eine Weile sperren, oft etwa 30&nbsp;Minuten. Warte und versuche es dann einmal mit dem richtigen Passwort.</li>
           <li>Stelle die Uhr des Geräts auf die richtige Zeit, zum Beispiel per Netzwerkzeit. Eine um Minuten falsche Uhr lässt die ONVIF-Anmeldung scheitern.</li>
-          <li>Schalte in den Geräteeinstellungen ONVIF und RTSP ein. Hat das Gerät eine eigene ONVIF-Benutzerliste, lege dort einen Benutzer an.</li>
+          <li>Schalte in den Geräteeinstellungen ONVIF und RTSP ein. Hat das Gerät eine eigene ONVIF-Benutzerliste, lege dort einen Benutzer an. Bei manchen Marken musst du zuerst in der App des Herstellers eine Einstellung einschalten und ein eigenes Konto anlegen; siehe <a class="xref" href="#brands-profiles">„Die Marken in der Liste“</a>.</li>
           <li>Probiere unter <span class="ui">Erweitert</span> eine andere Option von <span class="ui">Verbinden über</span>: ONVIF oder die Marke der Kamera aus der Liste.</li>
         </ol></td>
       </tr>
@@ -379,7 +379,7 @@
         <td><span class="ui">Kein unterstütztes Gerät.</span></td>
         <td><ol>
           <li>Probiere unter <span class="ui">Erweitert</span> eine andere Option von <span class="ui">Verbinden über</span>: ONVIF oder die Marke der Kamera aus der Liste.</li>
-          <li>Schalte in den Geräteeinstellungen ONVIF und RTSP ein. Hat das Gerät eine eigene ONVIF-Benutzerliste, lege dort einen Benutzer an.</li>
+          <li>Schalte in den Geräteeinstellungen ONVIF und RTSP ein. Hat das Gerät eine eigene ONVIF-Benutzerliste, lege dort einen Benutzer an. Bei manchen Marken musst du zuerst in der App des Herstellers eine Einstellung einschalten und ein eigenes Konto anlegen; siehe <a class="xref" href="#brands-profiles">„Die Marken in der Liste“</a>.</li>
           <li>Prüfe den HTTP- und den RTSP-Port.</li>
           <li>Manche Geräte funktionieren nur über die Cloud-App des Herstellers und bieten keine lokale Verbindung. Mit diesen Geräten kann sich Cam Hub nicht verbinden.</li>
         </ol></td>
@@ -5450,7 +5450,7 @@ Content-Type: application/json
       <tr><td><span class="ui" data-ui="value">Bosch Security</span></td><td>Kameras und Encoder einer Produktlinie</td><td>Nein</td><td>Recorder dieser Marke sind nicht abgedeckt. Manche Pfade unterscheiden sich je nach Modell oder Firmware, sodass der erste Versuch nicht passen muss.</td></tr>
       <tr><td><span class="ui" data-ui="value">Avigilon</span></td><td>Kameras</td><td>Nein</td><td>Der Pfad des zweiten Streams ist eine Schätzung. Manche Pfade unterscheiden sich je nach Modell oder Firmware. Der RTSP-Port lässt sich am Gerät ändern.</td></tr>
       <tr><td><span class="ui" data-ui="value">Pelco</span></td><td>Kameras und Encoder</td><td>Ja (Encoder)</td><td>Zwei Firmware-Familien verwenden unterschiedliche Pfade. Beide werden probiert. Manche Pfade unterscheiden sich je nach Modell oder Firmware.</td></tr>
-      <tr><td><span class="ui" data-ui="value">TP-Link (Tapo / VIGI)</span></td><td>Tapo-Kameras, VIGI-Kameras, VIGI-Recorder</td><td>Ja</td><td>Braucht ein eigenes Kamerakonto, das in der Tapo-App angelegt wird, bevor RTSP funktioniert. Die Administratoranmeldung allein wird möglicherweise abgelehnt. ONVIF ist an Port <code>2020</code> erreichbar, wo es auch die automatische Erkennung findet.</td></tr>
+      <tr><td><span class="ui" data-ui="value">TP-Link (Tapo / VIGI)</span></td><td>Tapo-Kameras, VIGI-Kameras, VIGI-Recorder</td><td>Ja</td><td>Bei Tapo sind zuerst zwei Schritte in der Tapo-App nötig, in dieser Reihenfolge: (1) Schalte <span class="path"><span class="ui" data-ui="value">Ich</span> › <span class="ui" data-ui="value">Drittanbieterdienste</span> › <span class="ui" data-ui="value">Third-Party Compatibility</span></span> (Kompatibilität mit Drittanbietern) ein; in älteren Versionen der App liegt der Schalter unter <span class="ui" data-ui="value">Tapo Lab</span> statt unter <span class="ui" data-ui="value">Drittanbieterdienste</span>. (2) Lege in den Einstellungen der Kamera unter <span class="path"><span class="ui" data-ui="value">Erweiterte Einstellungen</span> › <span class="ui" data-ui="value">Kamerakonto</span></span> Benutzername und Passwort fest. Melde dich in Cam Hub mit diesem Kamerakonto an, nicht mit deinem TP-Link-Konto. ONVIF ist bei Tapo an Port <code>2020</code> erreichbar, wo es auch die automatische Erkennung findet.</td></tr>
       <tr><td><span class="ui" data-ui="value">Reolink</span></td><td>Kameras und Recorder</td><td>Ja</td><td>Recorder-Kameras sind im Pfad zweistellig nummeriert. Neuere und ältere Firmware verwenden unterschiedliche Pfade; beide werden probiert.</td></tr>
       <tr><td><span class="ui" data-ui="value">Foscam</span></td><td>Kameras</td><td>Nein</td><td>RTSP wird am Webport <code>88</code> bereitgestellt.</td></tr>
     </tbody>

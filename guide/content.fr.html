@@ -361,7 +361,7 @@
           <li>Désactivez tout VPN sur le téléphone pendant l’ajout d’un appareil du réseau domestique.</li>
           <li>Vérifiez que l’appareil est sous tension et relié au réseau par câble ou en Wi-Fi.</li>
           <li>Vérifiez les ports HTTP et RTSP. Les ports usuels sont <code>80</code> et <code>554</code> ; certains appareils utilisent <code>8000</code>, <code>8080</code>, <code>8899</code> ou <code>37777</code>.</li>
-          <li>Dans les réglages de l’appareil, activez ONVIF et RTSP. Si l’appareil possède une liste d’utilisateurs ONVIF distincte, créez-y un utilisateur.</li>
+          <li>Dans les réglages de l’appareil, activez ONVIF et RTSP. Si l’appareil possède une liste d’utilisateurs ONVIF distincte, créez-y un utilisateur. Pour certaines marques, il faut d’abord activer un réglage et créer un compte dédié dans l’app du fabricant ; voir <a class="xref" href="#brands-profiles">« Les marques de la liste »</a>.</li>
         </ol></td>
       </tr>
       <tr>
@@ -371,7 +371,7 @@
           <li>Un appareil neuf doit d’abord être activé, généralement en définissant un mot de passe administrateur, avant qu’une app puisse s’y connecter ; voir <a class="xref" href="#brands-activate">« Activer un appareil neuf »</a>.</li>
           <li>Trop d’essais erronés peuvent verrouiller le compte un certain temps, souvent environ 30 minutes. Attendez, puis réessayez une seule fois avec le bon mot de passe.</li>
           <li>Réglez l’horloge de l’appareil à l’heure exacte, par exemple avec l’heure réseau. Une horloge décalée de quelques minutes fait échouer la connexion ONVIF.</li>
-          <li>Dans les réglages de l’appareil, activez ONVIF et RTSP. Si l’appareil possède une liste d’utilisateurs ONVIF distincte, créez-y un utilisateur.</li>
+          <li>Dans les réglages de l’appareil, activez ONVIF et RTSP. Si l’appareil possède une liste d’utilisateurs ONVIF distincte, créez-y un utilisateur. Pour certaines marques, il faut d’abord activer un réglage et créer un compte dédié dans l’app du fabricant ; voir <a class="xref" href="#brands-profiles">« Les marques de la liste »</a>.</li>
           <li>Essayez une autre option de <span class="ui">Se connecter via</span> sous <span class="ui">Avancé</span> : ONVIF, ou la marque de la caméra dans la liste.</li>
         </ol></td>
       </tr>
@@ -379,7 +379,7 @@
         <td><span class="ui">Appareil non pris en charge.</span></td>
         <td><ol>
           <li>Essayez une autre option de <span class="ui">Se connecter via</span> sous <span class="ui">Avancé</span> : ONVIF, ou la marque de la caméra dans la liste.</li>
-          <li>Dans les réglages de l’appareil, activez ONVIF et RTSP. Si l’appareil possède une liste d’utilisateurs ONVIF distincte, créez-y un utilisateur.</li>
+          <li>Dans les réglages de l’appareil, activez ONVIF et RTSP. Si l’appareil possède une liste d’utilisateurs ONVIF distincte, créez-y un utilisateur. Pour certaines marques, il faut d’abord activer un réglage et créer un compte dédié dans l’app du fabricant ; voir <a class="xref" href="#brands-profiles">« Les marques de la liste »</a>.</li>
           <li>Vérifiez les ports HTTP et RTSP.</li>
           <li>Certains appareils ne fonctionnent que via l’app cloud du fabricant et n’offrent aucune connexion locale. Cam Hub ne peut pas se connecter à ces appareils.</li>
         </ol></td>
@@ -5450,7 +5450,7 @@ Content-Type: application/json
       <tr><td><span class="ui" data-ui="value">Bosch Security</span></td><td>Caméras et encodeurs d’une même gamme de produits</td><td>Non</td><td>Les enregistreurs de cette marque ne sont pas couverts. Certains chemins varient selon le modèle ou le micrologiciel : le premier essai peut donc ne pas correspondre.</td></tr>
       <tr><td><span class="ui" data-ui="value">Avigilon</span></td><td>Caméras</td><td>Non</td><td>Le chemin du deuxième flux est une estimation. Certains chemins varient selon le modèle ou le micrologiciel. Le port RTSP peut être modifié sur l’appareil.</td></tr>
       <tr><td><span class="ui" data-ui="value">Pelco</span></td><td>Caméras et encodeurs</td><td>Oui (encodeurs)</td><td>Deux familles de micrologiciels utilisent des chemins différents. Les deux sont essayées. Certains chemins varient selon le modèle ou le micrologiciel.</td></tr>
-      <tr><td><span class="ui" data-ui="value">TP-Link (Tapo / VIGI)</span></td><td>Caméras Tapo, caméras VIGI, enregistreurs VIGI</td><td>Oui</td><td>Exige son propre compte caméra, créé dans l’app Tapo, pour que RTSP fonctionne. Le compte administrateur seul peut être refusé. ONVIF écoute sur le port <code>2020</code>, où la détection automatique le trouve aussi.</td></tr>
+      <tr><td><span class="ui" data-ui="value">TP-Link (Tapo / VIGI)</span></td><td>Caméras Tapo, caméras VIGI, enregistreurs VIGI</td><td>Oui</td><td>Pour Tapo, deux étapes sont d’abord nécessaires dans l’app Tapo, dans cet ordre : (1) Activez <span class="path"><span class="ui" data-ui="value">Moi</span> › <span class="ui" data-ui="value">Services tiers</span> › <span class="ui" data-ui="value">Compatibilité tierce</span></span> ; dans les versions plus anciennes de l’app, l’interrupteur se trouve sous <span class="ui" data-ui="value">Tapo Lab</span> au lieu de <span class="ui" data-ui="value">Services tiers</span>. (2) Dans les réglages de la caméra, définissez un nom d’utilisateur et un mot de passe sous <span class="path"><span class="ui" data-ui="value">Paramètres avancés</span> › <span class="ui" data-ui="value">Compte de la caméra</span></span>. Dans Cam Hub, connectez-vous avec ce compte caméra, et non avec votre compte TP-Link. Chez Tapo, ONVIF écoute sur le port <code>2020</code>, où la détection automatique le trouve aussi.</td></tr>
       <tr><td><span class="ui" data-ui="value">Reolink</span></td><td>Caméras et enregistreurs</td><td>Oui</td><td>Les caméras d’un enregistreur sont numérotées sur deux chiffres dans le chemin. Les micrologiciels récents et anciens utilisent des chemins différents ; les deux sont essayés.</td></tr>
       <tr><td><span class="ui" data-ui="value">Foscam</span></td><td>Caméras</td><td>Non</td><td>RTSP est servi sur le port web <code>88</code>.</td></tr>
     </tbody>

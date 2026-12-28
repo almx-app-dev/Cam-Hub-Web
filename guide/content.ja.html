@@ -361,7 +361,7 @@
           <li>ホームネットワーク上のデバイスを追加している間は、端末の VPN をオフにします。</li>
           <li>デバイスの電源が入っていて、ネットワークケーブルまたは Wi-Fi が接続されていることを確認します。</li>
           <li>HTTP ポートと RTSP ポートを確認します。一般的なポートは <code>80</code> と <code>554</code> です。<code>8000</code>、<code>8080</code>、<code>8899</code>、<code>37777</code> を使用するデバイスもあります。</li>
-          <li>デバイスの設定で、ONVIF と RTSP をオンにします。デバイスに ONVIF 専用のユーザー一覧がある場合は、そこにユーザーを作成します。</li>
+          <li>デバイスの設定で、ONVIF と RTSP をオンにします。デバイスに ONVIF 専用のユーザー一覧がある場合は、そこにユーザーを作成します。ブランドによっては、先にメーカーのアプリで設定をオンにし、専用のアカウントを作成する必要があります。<a class="xref" href="#brands-profiles">「一覧のブランド」</a>を参照してください。</li>
         </ol></td>
       </tr>
       <tr>
@@ -371,7 +371,7 @@
           <li>新品のデバイスは、どのアプリでもサインインする前にアクティベートが必要です。通常は、管理者パスワードを設定します。<a class="xref" href="#brands-activate">「新しいデバイスのアクティベート」</a>を参照してください。</li>
           <li>間違った試行が続くと、アカウントが一定時間ロックされることがあります。多くの場合、約 30 分間です。待ってから、正しいパスワードで 1 回だけ試します。</li>
           <li>デバイスの時計を、ネットワークタイムなどで正しい時刻に合わせます。数分ずれているだけで、ONVIF のサインインに失敗します。</li>
-          <li>デバイスの設定で、ONVIF と RTSP をオンにします。デバイスに ONVIF 専用のユーザー一覧がある場合は、そこにユーザーを作成します。</li>
+          <li>デバイスの設定で、ONVIF と RTSP をオンにします。デバイスに ONVIF 専用のユーザー一覧がある場合は、そこにユーザーを作成します。ブランドによっては、先にメーカーのアプリで設定をオンにし、専用のアカウントを作成する必要があります。<a class="xref" href="#brands-profiles">「一覧のブランド」</a>を参照してください。</li>
           <li><span class="ui">詳細</span>の<span class="ui">接続方法</span>で、別の選択肢（ONVIF、または一覧にあるカメラのブランド）を試します。</li>
         </ol></td>
       </tr>
@@ -379,7 +379,7 @@
         <td><span class="ui">対応していないデバイスです。</span></td>
         <td><ol>
           <li><span class="ui">詳細</span>の<span class="ui">接続方法</span>で、別の選択肢（ONVIF、または一覧にあるカメラのブランド）を試します。</li>
-          <li>デバイスの設定で、ONVIF と RTSP をオンにします。デバイスに ONVIF 専用のユーザー一覧がある場合は、そこにユーザーを作成します。</li>
+          <li>デバイスの設定で、ONVIF と RTSP をオンにします。デバイスに ONVIF 専用のユーザー一覧がある場合は、そこにユーザーを作成します。ブランドによっては、先にメーカーのアプリで設定をオンにし、専用のアカウントを作成する必要があります。<a class="xref" href="#brands-profiles">「一覧のブランド」</a>を参照してください。</li>
           <li>HTTP ポートと RTSP ポートを確認します。</li>
           <li>デバイスによっては、メーカーのクラウドアプリ経由でしか動作せず、ローカル接続を提供しません。Cam Hub は、そのようなデバイスには接続できません。</li>
         </ol></td>
@@ -5450,7 +5450,7 @@ Content-Type: application/json
       <tr><td><span class="ui" data-ui="value">Bosch Security</span></td><td>1 つの製品ラインのカメラとエンコーダー</td><td>いいえ</td><td>このブランドのレコーダーは対象外です。パスがモデルやファームウェアによって異なるものがあるため、最初の試行が一致しないことがあります。</td></tr>
       <tr><td><span class="ui" data-ui="value">Avigilon</span></td><td>カメラ</td><td>いいえ</td><td>2 番目のストリームのパスは推定です。モデルやファームウェアによって異なるパスがあります。RTSP ポートは、デバイスで変更できます。</td></tr>
       <tr><td><span class="ui" data-ui="value">Pelco</span></td><td>カメラとエンコーダー</td><td>はい（エンコーダー）</td><td>2 つのファームウェアファミリーが異なるパスを使います。両方が試されます。モデルやファームウェアによって異なるパスがあります。</td></tr>
-      <tr><td><span class="ui" data-ui="value">TP-Link (Tapo / VIGI)</span></td><td>Tapo カメラ、VIGI カメラ、VIGI レコーダー</td><td>はい</td><td>RTSP を使えるようにするには、Tapo アプリで作成した専用のカメラアカウントが必要です。管理者アカウントでのサインインだけでは拒否される場合があります。ONVIF はポート <code>2020</code> で待ち受けており、自動判別もそこで見つけます。</td></tr>
+      <tr><td><span class="ui" data-ui="value">TP-Link (Tapo / VIGI)</span></td><td>Tapo カメラ、VIGI カメラ、VIGI レコーダー</td><td>はい</td><td>Tapo では、先に Tapo アプリで次の 2 つをこの順に行います。（1）<span class="path"><span class="ui" data-ui="value">マイページ</span> › <span class="ui" data-ui="value">音声アシスタント</span> › <span class="ui" data-ui="value">サードパーティー連携</span></span>をオンにします。以前のバージョンのアプリでは、このスイッチは<span class="ui" data-ui="value">音声アシスタント</span>ではなく<span class="ui" data-ui="value">Tapoラボ</span>の中にあります。（2）カメラの設定の<span class="path"><span class="ui" data-ui="value">高度な設定</span> › <span class="ui" data-ui="value">カメラのアカウント</span></span>で、ユーザー名とパスワードを設定します。Cam Hub に入力するのは、このカメラのアカウントです。TP-Link のアカウントではありません。Tapo の ONVIF はポート <code>2020</code> で待ち受けており、自動判別もそこで見つけます。</td></tr>
       <tr><td><span class="ui" data-ui="value">Reolink</span></td><td>カメラとレコーダー</td><td>はい</td><td>レコーダーのカメラは、パスの中で 2 桁の番号で表されます。新しいファームウェアと古いファームウェアでは異なるパスを使います。両方が試されます。</td></tr>
       <tr><td><span class="ui" data-ui="value">Foscam</span></td><td>カメラ</td><td>いいえ</td><td>RTSP は Web ポート <code>88</code> で提供されます。</td></tr>
     </tbody>

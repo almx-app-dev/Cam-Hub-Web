@@ -94,7 +94,7 @@ Notes on selected brands:
 | Bosch Security | Cameras and encoders of one product line | No | Recorders of this brand are not covered. Some paths vary by model or firmware, so the first attempt may not match. |
 | Avigilon | Cameras | No | The path of the second stream is an estimate. Some paths vary by model or firmware. The RTSP port can be changed on the device. |
 | Pelco | Cameras and encoders | Yes (encoders) | Two firmware families use different paths. Both are tried. Some paths vary by model or firmware. |
-| TP-Link (Tapo / VIGI) | Tapo cameras, VIGI cameras, VIGI recorders | Yes | Needs its own camera account, created in the Tapo app, before RTSP works. The administrator login alone may be refused. ONVIF listens on port `2020`, where Auto-detect also finds it. |
+| TP-Link (Tapo / VIGI) | Tapo cameras, VIGI cameras, VIGI recorders | Yes | For Tapo, two steps in the Tapo app come first, in this order. (1) Turn on Me › Third-Party Services › Third-Party Compatibility; in older versions of the app, the switch is under Tapo Lab instead of Third-Party Services. (2) In the settings of the camera, set a username and password under Advanced Settings › Camera Account. The login to enter in Cam Hub is this camera account, not the TP-Link account. On Tapo cameras, ONVIF listens on port `2020`, where Auto-detect also finds it. |
 | Reolink | Cameras and recorders | Yes | Recorder cameras are numbered with two digits in the path. Newer and older firmware use different paths; both are tried. |
 | Foscam | Cameras | No | RTSP is served on the web port `88`. |
 

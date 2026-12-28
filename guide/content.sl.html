@@ -361,7 +361,7 @@
           <li>Med dodajanjem naprave v domačem omrežju v telefonu izklopite VPN.</li>
           <li>Preverite, ali je naprava vklopljena in povezana z omrežnim kablom ali prek Wi-Fi.</li>
           <li>Preverite vrata HTTP in RTSP. Običajna so <code>80</code> in <code>554</code>; nekatere naprave uporabljajo <code>8000</code>, <code>8080</code>, <code>8899</code> ali <code>37777</code>.</li>
-          <li>V nastavitvah naprave vklopite ONVIF in RTSP. Če ima naprava ločen seznam uporabnikov ONVIF, tam ustvarite uporabnika.</li>
+          <li>V nastavitvah naprave vklopite ONVIF in RTSP. Če ima naprava ločen seznam uporabnikov ONVIF, tam ustvarite uporabnika. Pri nekaterih znamkah je treba najprej v aplikaciji proizvajalca vklopiti nastavitev in ustvariti ločen račun; glejte <a class="xref" href="#brands-profiles">„Znamke na seznamu“</a>.</li>
         </ol></td>
       </tr>
       <tr>
@@ -371,7 +371,7 @@
           <li>Popolnoma novo napravo je treba najprej aktivirati, običajno z nastavitvijo skrbniškega gesla, preden se lahko vanjo prijavi katera koli aplikacija; glejte <a class="xref" href="#brands-activate">„Aktiviranje nove naprave“</a>.</li>
           <li>Preveč napačnih poskusov lahko račun za nekaj časa zaklene, pogosto za približno 30 minut. Počakajte in nato poskusite enkrat s pravilnim geslom.</li>
           <li>Uro naprave nastavite na pravilen čas, na primer z omrežnim časom. Če ura odstopa za nekaj minut, prijava ONVIF ne uspe.</li>
-          <li>V nastavitvah naprave vklopite ONVIF in RTSP. Če ima naprava ločen seznam uporabnikov ONVIF, tam ustvarite uporabnika.</li>
+          <li>V nastavitvah naprave vklopite ONVIF in RTSP. Če ima naprava ločen seznam uporabnikov ONVIF, tam ustvarite uporabnika. Pri nekaterih znamkah je treba najprej v aplikaciji proizvajalca vklopiti nastavitev in ustvariti ločen račun; glejte <a class="xref" href="#brands-profiles">„Znamke na seznamu“</a>.</li>
           <li>Preizkusite drugo možnost <span class="ui">Poveži prek</span> v razdelku <span class="ui">Napredno</span>: ONVIF ali znamko kamere s seznama.</li>
         </ol></td>
       </tr>
@@ -379,7 +379,7 @@
         <td><span class="ui">Naprava ni podprta.</span></td>
         <td><ol>
           <li>Preizkusite drugo možnost <span class="ui">Poveži prek</span> v razdelku <span class="ui">Napredno</span>: ONVIF ali znamko kamere s seznama.</li>
-          <li>V nastavitvah naprave vklopite ONVIF in RTSP. Če ima naprava ločen seznam uporabnikov ONVIF, tam ustvarite uporabnika.</li>
+          <li>V nastavitvah naprave vklopite ONVIF in RTSP. Če ima naprava ločen seznam uporabnikov ONVIF, tam ustvarite uporabnika. Pri nekaterih znamkah je treba najprej v aplikaciji proizvajalca vklopiti nastavitev in ustvariti ločen račun; glejte <a class="xref" href="#brands-profiles">„Znamke na seznamu“</a>.</li>
           <li>Preverite vrata HTTP in RTSP.</li>
           <li>Nekatere naprave delujejo samo prek aplikacije proizvajalca v oblaku in ne ponujajo lokalne povezave. Aplikacija Cam Hub se s takimi napravami ne more povezati.</li>
         </ol></td>
@@ -5450,7 +5450,7 @@ Content-Type: application/json
       <tr><td><span class="ui" data-ui="value">Bosch Security</span></td><td>Kamere in kodirniki ene linije izdelkov</td><td>Ne</td><td>Snemalniki te znamke niso zajeti. Nekatere poti se razlikujejo glede na model ali vdelano programsko opremo, zato se prvi poskus morda ne ujema.</td></tr>
       <tr><td><span class="ui" data-ui="value">Avigilon</span></td><td>Kamere</td><td>Ne</td><td>Pot drugega pretoka je ocena. Nekatere poti se razlikujejo glede na model ali vdelano programsko opremo. Vrata RTSP je mogoče spremeniti v napravi.</td></tr>
       <tr><td><span class="ui" data-ui="value">Pelco</span></td><td>Kamere in kodirniki</td><td>Da (kodirniki)</td><td>Dve družini vdelane programske opreme uporabljata različne poti. Preizkusijo se obe. Nekatere poti se razlikujejo glede na model ali vdelano programsko opremo.</td></tr>
-      <tr><td><span class="ui" data-ui="value">TP-Link (Tapo / VIGI)</span></td><td>Kamere Tapo, kamere VIGI, snemalniki VIGI</td><td>Da</td><td>Preden RTSP deluje, potrebuje lasten račun za kamero, ustvarjen v aplikaciji Tapo. Sama skrbniška prijava je lahko zavrnjena. ONVIF posluša na vratih <code>2020</code>, kjer ga najde tudi samodejno zaznavanje.</td></tr>
+      <tr><td><span class="ui" data-ui="value">TP-Link (Tapo / VIGI)</span></td><td>Kamere Tapo, kamere VIGI, snemalniki VIGI</td><td>Da</td><td>Pri kamerah Tapo sta najprej potrebna dva koraka v aplikaciji Tapo, v tem vrstnem redu: (1) Vklopite <span class="path"><span class="ui" data-ui="value">Me</span> › <span class="ui" data-ui="value">Third-Party Services</span> › <span class="ui" data-ui="value">Third-Party Compatibility</span></span>; v starejših različicah aplikacije je stikalo v razdelku <span class="ui" data-ui="value">Tapo Lab</span> namesto v razdelku <span class="ui" data-ui="value">Third-Party Services</span>. (2) V nastavitvah kamere pod <span class="path"><span class="ui" data-ui="value">Advanced Settings</span> › <span class="ui" data-ui="value">Camera Account</span></span> nastavite uporabniško ime in geslo. V aplikaciji Cam Hub se prijavite s tem računom za kamero, ne z računom TP-Link. ONVIF pri kamerah Tapo posluša na vratih <code>2020</code>, kjer ga najde tudi samodejno zaznavanje.</td></tr>
       <tr><td><span class="ui" data-ui="value">Reolink</span></td><td>Kamere in snemalniki</td><td>Da</td><td>Kamere snemalnika so v poti oštevilčene z dvema števkama. Novejša in starejša vdelana programska oprema uporabljata različne poti; preizkusijo se obe.</td></tr>
       <tr><td><span class="ui" data-ui="value">Foscam</span></td><td>Kamere</td><td>Ne</td><td>RTSP je na voljo na spletnih vratih <code>88</code>.</td></tr>
     </tbody>
