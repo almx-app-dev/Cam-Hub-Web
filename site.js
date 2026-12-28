@@ -1509,7 +1509,7 @@ const guideEls = page === "guide" ? {
 } : null;
 // data: the parsed manual of the displayed language ({ chapters, byId }); chapter: the one in the document (or null);
 // targets: the reading-position targets of that chapter (heading + sub-sections), the only ones with an element.
-const guide = { token: 0, requested: "", lang: "", cache: new Map(), data: null, chapter: null, targets: [], active: null, observer: null, media: null, printing: null, hash: "", locale: null, labels: null, firstLoad: true };
+const guide = { token: 0, requested: "", lang: "", cache: new Map(), data: null, chapter: null, targets: [], active: null, pin: null, arriving: false, listSpace: {}, listFitted: false, observer: null, media: null, printing: null, hash: "", locale: null, labels: null, firstLoad: true };
 
 // Pictures within GUIDE_NEAR px of the screen are loaded; they are released again once GUIDE_FAR px away.
 const GUIDE_NEAR = 800;
@@ -1798,6 +1798,10 @@ function guideMetrics() {
 // The reading line sits just under the sticky header; the section whose top has passed it is "current".
 function guideUpdateActive() {
   if (!guide.targets.length) return;
+  if (guidePinHolds()) {
+    guideSetActive(guide.pin.target);
+    return;
+  }
   const line = guideOffset() + 8;
   let current = guide.targets[0];
   for (const target of guide.targets) {
@@ -1806,6 +1810,52 @@ function guideUpdateActive() {
   }
   if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) current = guide.targets[guide.targets.length - 1];
   guideSetActive(current);
+  if (guide.listFitted) {
+    const scrolled = guideEls.toc.scrollTop;
+    guideFitList();
+    guideEls.toc.scrollTop = scrolled;
+  }
+}
+
+// 2026-12-28: the place the reader has picked (a line of the contents list, a link, the address). Its line is marked at
+// once and stays marked until the reader scrolls: near the end of a chapter the page cannot bring a heading up to the
+// reading line, and pictures that load later move the text.
+function guidePin(element) {
+  let target = guide.targets[0];
+  for (const candidate of guide.targets) { // the section that holds the element
+    if (candidate.el !== element && !(candidate.el.compareDocumentPosition(element) & (Node.DOCUMENT_POSITION_FOLLOWING | Node.DOCUMENT_POSITION_CONTAINED_BY))) break;
+    target = candidate;
+  }
+  guide.pin = target ? { element, target, y: window.scrollY } : null;
+}
+
+function guidePinHolds() {
+  if (guide.pin && Math.abs(window.scrollY - guide.pin.y) > 2) {
+    if (guide.arriving) guideBringPinUp(); // Chrome still glides to the address's #place by itself
+    else guide.pin = null; // the reader has scrolled
+  }
+  return Boolean(guide.pin);
+}
+
+function guideBringPinUp() {
+  guideInstantly(() => guide.pin.element.scrollIntoView({ block: "start" }));
+  guide.pin.y = window.scrollY;
+}
+
+// For a moment after a page load, only a reader's own action counts as scrolling.
+function guideArrive() {
+  guide.arriving = true;
+  const stop = () => { guide.arriving = false; };
+  ["wheel", "touchstart", "keydown", "pointerdown"].forEach((name) => window.addEventListener(name, stop, { once: true, passive: true, capture: true }));
+  window.setTimeout(stop, 1500);
+}
+
+// The layout has changed (a picture of another proportion, the calculator, the window): the picked place stays put.
+function guideKeepPin() {
+  if (!guide.pin) return;
+  // A page that got shorter is moved by the browser, not by the reader.
+  const shortened = window.scrollY < guide.pin.y && window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
+  if (shortened || guidePinHolds()) guideBringPinUp();
 }
 
 // Every target is watched against a 2px strip at the reading line: it enters or leaves the strip exactly
@@ -1832,24 +1882,69 @@ function guideInstantly(fn) {
   root.style.scrollBehavior = previous;
 }
 
-function guideScrollTo(id, smooth) {
+// 2026-12-28: at once, without smooth scrolling. A chapter is up to 60,000 px long, and on the way the marking ran
+// through every line in between.
+function guideScrollTo(id) {
   const target = id ? document.getElementById(id) : null;
   if (!target || !guideEls.article.contains(target)) return false;
   const details = target.closest("details");
   if (details && !details.open) details.open = true;
-  if (smooth && !guideReducedMotion()) target.scrollIntoView({ behavior: "smooth", block: "start" });
-  else guideInstantly(() => target.scrollIntoView({ block: "start" }));
+  guidePin(target);
+  guideBringPinUp();
   if (!target.hasAttribute("tabindex")) target.setAttribute("tabindex", "-1");
   target.focus({ preventScroll: true });
   return true;
 }
 
-// After the first jump, repeat it once if late layout changes moved the target and the reader has not scrolled.
-function guideSettle(id) {
-  let moved = false;
-  const stop = () => { moved = true; };
-  ["wheel", "touchstart", "keydown", "mousedown"].forEach((name) => window.addEventListener(name, stop, { once: true, passive: true }));
-  window.setTimeout(() => { if (!moved) guideScrollTo(id, false); }, 600);
+// A click must not move the list under the mouse: the page scrolls, another chapter's sections fold up, and the next click
+// would hit another line. The clicked line stays at `y` (its place before the click), by scrolling the list or, where that
+// is not enough, by an empty space above or below it, which goes when the mouse leaves the list.
+function guideHoldList(link, y) {
+  const toc = guideEls.toc;
+  const height = guideFitList();
+  const top = toc.getBoundingClientRect().top;
+  y = Math.max(top, Math.min(y, top + height - 8 - link.getBoundingClientRect().height)); // never out of sight
+  const off = () => link.getBoundingClientRect().top - y;
+  const space = (side, by) => {
+    const size = Math.max(0, (guide.listSpace[side] || 0) + by);
+    guide.listSpace[side] = size;
+    toc.style.setProperty(side, `${size}px`);
+  };
+  toc.scrollTop += off();
+  if (off() < -0.5) space("padding-top", -off());
+  else if (off() > 0.5) {
+    space("padding-top", -off());
+    toc.scrollTop += off();
+    if (off() > 0.5) {
+      space("padding-bottom", off());
+      toc.scrollTop += off();
+    }
+  }
+}
+
+// At the end of a chapter the page end would push a long list up, its first lines out of sight: the list gets shorter
+// instead, until there is room again (guideUpdateActive). Returns the height the list may have.
+function guideFitList() {
+  const { toc, side, layout } = guideEls;
+  const room = layout.getBoundingClientRect().bottom - (parseFloat(getComputedStyle(side).top) || 0);
+  toc.style.removeProperty("max-height");
+  const height = parseFloat(getComputedStyle(toc).maxHeight) || toc.getBoundingClientRect().height;
+  guide.listFitted = room < height && room > 160;
+  if (!guide.listFitted) return height;
+  toc.style.maxHeight = `${Math.floor(room)}px`;
+  return Math.floor(room);
+}
+
+function guideReleaseList() {
+  if (!Object.keys(guide.listSpace).length) return;
+  const toc = guideEls.toc;
+  const above = guide.listSpace["padding-top"] || 0;
+  const scrolled = toc.scrollTop;
+  guide.listSpace = {};
+  toc.style.removeProperty("padding-top");
+  toc.style.removeProperty("padding-bottom");
+  toc.scrollTop = Math.max(0, scrolled - above);
+  if (guide.active) guideRevealInToc(guide.active.link);
 }
 
 function guideSetToc(open) {
@@ -2015,6 +2110,7 @@ function guideRelease() {
   guideEls.article.replaceChildren();
   guide.chapter = null;
   guide.targets = [];
+  guide.pin = null;
 }
 
 function guidePagerLink(chapter, kind, label) {
@@ -2094,12 +2190,12 @@ function guideCalcMount(chapter) {
     const calculator = guide.wantCalc && article.querySelector("#plans-calculator");
     guide.wantCalc = false;
     if (calculator) {
-      const go = () => guideInstantly(() => calculator.scrollIntoView({ block: "start" }));
-      go();
-      // Pictures above it may still change size while they load: settle once more unless the reader has moved.
-      let moved = false;
-      ["wheel", "touchstart", "keydown", "mousedown"].forEach((name) => window.addEventListener(name, () => { moved = true; }, { once: true, passive: true }));
-      window.setTimeout(() => { if (!moved) go(); }, 600);
+      guidePin(calculator); // and it stays there while the pictures above it load
+      guideBringPinUp();
+      return;
+    }
+    if (guide.pin) {
+      guideKeepPin();
       return;
     }
     const shift = anchor.getBoundingClientRect().top - before;
@@ -2160,16 +2256,20 @@ function guideShow(chapter) {
 
 // Opens the chapter that holds `id` (a chapter, a sub-section or any element inside one; "" = the first chapter)
 // and, with scroll, brings that element to the top; an empty id scrolls to the top of the page. `y` restores an
-// exact scroll position instead. Returns false when the id is unknown.
-function guideOpen(id, { scroll = true, smooth = false, y = null } = {}) {
+// exact scroll position instead, and `mark` the line that was marked there. Returns false when the id is unknown.
+function guideOpen(id, { scroll = true, y = null, mark = "" } = {}) {
   const { data } = guide;
   if (!data) return false;
   const chapter = id ? data.byId.get(id) : data.chapters[0];
   if (!chapter) return false;
   const changed = guide.chapter !== chapter;
   if (changed) guideShow(chapter);
-  if (typeof y === "number") guideInstantly(() => window.scrollTo(0, y));
-  else if (scroll && id) guideScrollTo(id, smooth && !changed);
+  guide.pin = null;
+  if (typeof y === "number") {
+    guideInstantly(() => window.scrollTo(0, y));
+    const marked = mark && document.getElementById(mark);
+    if (marked && guideEls.article.contains(marked)) guidePin(marked);
+  } else if (scroll && id) guideScrollTo(id);
   else if (scroll) guideInstantly(() => window.scrollTo(0, 0));
   guideUpdateActive();
   return true;
@@ -2252,11 +2352,9 @@ async function guideLoad(manualLanguage) {
   } else if (keepChapter && data.byId.has(keepChapter)) {
     id = keepChapter;
   }
+  if (first) guideArrive();
   guideOpen(id, { scroll });
-  if (first) {
-    if (guideRestoreScroll()) guideUpdateActive();
-    else if (scroll) guideSettle(id);
-  }
+  if (first && guideRestoreScroll()) guideUpdateActive();
 }
 
 // A reload (or back/forward) cannot restore the scroll position natively because the text arrives later.
@@ -2265,7 +2363,10 @@ function guideRestoreScroll() {
     const navigation = performance.getEntriesByType("navigation")[0];
     const saved = JSON.parse(sessionStorage.getItem("camHubGuideScroll") || "null");
     if (navigation && ["reload", "back_forward"].includes(navigation.type) && saved && saved.href === location.href && saved.y > 0) {
+      guide.pin = null;
       guideInstantly(() => window.scrollTo(0, saved.y));
+      const marked = saved.mark && document.getElementById(saved.mark);
+      if (marked && guideEls.article.contains(marked)) guidePin(marked);
       return true;
     }
   } catch {
@@ -2337,7 +2438,8 @@ function initGuide() {
   const rememberPosition = () => {
     try {
       const y = Math.round(window.scrollY);
-      if (!history.state || history.state.guideY !== y) history.replaceState({ guideY: y }, "");
+      const mark = guidePinHolds() ? guide.pin.element.id : "";
+      if (!history.state || history.state.guideY !== y || history.state.guideMark !== mark) history.replaceState({ guideY: y, guideMark: mark }, "");
     } catch {
       // Not essential.
     }
@@ -2366,8 +2468,13 @@ function initGuide() {
       history.pushState(null, "", `${url.pathname}${url.search}${url.hash}`); // 2026-11-12: the chapter's own file
     }
     guide.hash = location.hash;
-    guideOpen(id, { smooth: true });
+    // With the mouse (not the keyboard) in the open list beside the text, the clicked line stays where it is.
+    const held = event.detail > 0 && toc.contains(link) && getComputedStyle(toggle).display === "none";
+    const lineTop = link.getBoundingClientRect().top;
+    guideOpen(id);
+    if (held) guideHoldList(link, lineTop);
   });
+  side.addEventListener("pointerleave", guideReleaseList);
   // Back / forward (and a hash typed into the address bar): open what the address now names.
   // Back/forward fires popstate and then hashchange; the second one must not undo the position restored by the first.
   const followAddress = (event) => {
@@ -2376,7 +2483,7 @@ function initGuide() {
     const id = guideHashId() || pathChapter(); // a chapter address without a #place (2026-11-12: the path names it)
     if (id && !guide.data?.byId.has(id)) return;
     const y = event.type === "popstate" && event.state && typeof event.state.guideY === "number" ? event.state.guideY : null;
-    guideOpen(id, { y });
+    guideOpen(id, { y, mark: y === null ? "" : event.state.guideMark });
   };
   window.addEventListener("popstate", followAddress);
   window.addEventListener("hashchange", followAddress);
@@ -2384,8 +2491,9 @@ function initGuide() {
   let resizeTimer = 0;
   window.addEventListener("resize", () => {
     window.clearTimeout(resizeTimer);
-    resizeTimer = window.setTimeout(() => { guideMetrics(); guideObserve(); }, 120);
+    resizeTimer = window.setTimeout(() => { guideReleaseList(); guideMetrics(); guideKeepPin(); guideObserve(); }, 120);
   });
+  if ("ResizeObserver" in window) new ResizeObserver(guideKeepPin).observe(article);
   let scrollTimer = 0;
   window.addEventListener("scroll", () => {
     window.clearTimeout(scrollTimer);
@@ -2411,7 +2519,7 @@ function initGuide() {
 
   window.addEventListener("pagehide", () => {
     try {
-      sessionStorage.setItem("camHubGuideScroll", JSON.stringify({ href: location.href, y: Math.round(window.scrollY) }));
+      sessionStorage.setItem("camHubGuideScroll", JSON.stringify({ href: location.href, y: Math.round(window.scrollY), mark: guidePinHolds() ? guide.pin.element.id : "" }));
     } catch {
       // Not essential.
     }

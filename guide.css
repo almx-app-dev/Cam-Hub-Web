@@ -32,7 +32,7 @@
 .guide-layout:not(.has-toc) { grid-template-columns: minmax(0, 1fr); }
 .guide-layout:not(.has-toc) .guide-side { display: none; }
 .guide-side { position: sticky; inset-block-start: calc(var(--g-topbar) + 16px); min-width: 0; }
-.guide-toc-toggle { display: none; }
+.guide-toc-toggle { display: none; scroll-margin-top: calc(-1 * var(--s-5)); } /* focus must not scroll the page: the sticky bar sits inside scroll-padding */
 
 .guide-toc { max-height: calc(100vh - var(--g-topbar) - 32px); padding-inline-end: var(--s-2); overflow: auto; overscroll-behavior: contain; scrollbar-width: thin; font-size: var(--t-sm); line-height: 1.4; }
 .guide-toc:empty { display: none; }
@@ -52,7 +52,9 @@
 
 /* ───── article ───── */
 .guide-article { min-width: 0; font-size: var(--t-md); line-height: 1.7; overflow-anchor: none; } /* a chapter swap must not be "corrected" by the browser */
-.guide-article [id] { scroll-margin-top: var(--g-offset); }
+/* A picked heading stops just under the bar, above the line that decides the marking (guideUpdateActive in site.js). styles.css
+   already keeps the bar's height free (scroll-padding), and the two add up. */
+.guide-article [id] { scroll-margin-top: calc(var(--g-offset) - var(--bar-h) - var(--s-5)); }
 .guide-article [tabindex="-1"]:focus { outline: none; }
 .guide-article > :first-child { margin-block-start: 0; }
 .guide-article p { margin: var(--s-3) 0; }
