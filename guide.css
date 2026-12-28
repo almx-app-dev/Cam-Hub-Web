@@ -136,12 +136,13 @@
 .guide .check .check-label { margin-inline-end: 0.15em; color: var(--green); font-weight: 600; }
 
 /* a step that carries a picture: text on one side, a single screenshot on the other */
+/* .has-media and .has-blocks are set by guidePrepare in site.js. Not :has(): WebKit sometimes crashed on it during loading. */
 @media (min-width: 45.01em) {
-  .guide li.step:has(> figure, > .shots) { display: grid; grid-template-columns: minmax(0, 1fr) minmax(170px, 240px); column-gap: var(--s-6); align-items: start; }
-  .guide li.step:has(> figure, > .shots) > * { grid-column: 1; }
-  .guide li.step:has(> figure, > .shots) > figure.phone,
-  .guide li.step:has(> figure, > .shots) > .shots:not(.pair):not(.triple):not(.quad):not(.land-pair) { grid-column: 2; grid-row: 1 / span 12; margin-block: 0; }
-  .guide li.step:has(> figure, > .shots) > :is(figure.land, figure.device, .shots.pair, .shots.triple, .shots.quad, .shots.land-pair) { grid-column: 1 / -1; }
+  .guide li.step.has-media { display: grid; grid-template-columns: minmax(0, 1fr) minmax(170px, 240px); column-gap: var(--s-6); align-items: start; }
+  .guide li.step.has-media > * { grid-column: 1; }
+  .guide li.step.has-media > figure.phone,
+  .guide li.step.has-media > .shots:not(.pair):not(.triple):not(.quad):not(.land-pair) { grid-column: 2; grid-row: 1 / span 12; margin-block: 0; }
+  .guide li.step.has-media > :is(figure.land, figure.device, .shots.pair, .shots.triple, .shots.quad, .shots.land-pair) { grid-column: 1 / -1; }
 }
 
 /* call-outs */
@@ -166,7 +167,7 @@
 .guide thead th { color: var(--muted); font-size: var(--t-xs); border-block-end-color: var(--control); }
 /* A column header wraps between words, never inside a Chinese, Japanese or Korean one; the long text column gives way. */
 :root .guide-layout thead th { word-break: keep-all; }
-.guide td:not(:has(p, ul, ol, figure, div)):is(:first-child, :last-child:not(:first-child)) { min-width: 7em; }
+.guide td:not(.has-blocks):is(:first-child, :last-child:not(:first-child)) { min-width: 7em; }
 .guide td span.ui:not(.ui-long) { white-space: nowrap; }
 .guide td code { white-space: nowrap; }
 .guide td code:where(:not(:only-child)) { white-space: normal; overflow-wrap: break-word; }
@@ -288,7 +289,7 @@ html[dir="rtl"] .guide .mm-arrow i { transform: rotate(-90deg); }
   .guide tbody { display: block; border-block-start: 1px solid var(--line); }
   .guide tbody tr { display: block; padding: var(--s-3) 0; border-block-end: 1px solid var(--line); }
   .guide td, .guide tbody th { display: block; min-width: 0; padding: 5px 0; border: 0; }
-  .guide td:not(:has(p, ul, ol, figure, div)):is(:first-child, :last-child:not(:first-child)) { min-width: 0; }
+  .guide td:not(.has-blocks):is(:first-child, :last-child:not(:first-child)) { min-width: 0; }
   .guide td:first-child { font-weight: 600; }
   /* A row header (the brands comparison) is the block's title like a first cell; on one line it pushed the page sideways. */
   .guide tbody th, .guide td span.ui.ui, .guide td span.ui:not(.ui-long) { white-space: normal; }
@@ -328,7 +329,7 @@ html[dir="rtl"] .guide details.faq[open] > summary::after { transform: translate
   .guide .page-hero { max-width: none; padding: 0 0 12pt; text-align: start; }
   .guide .page-hero h1 { font-size: 24pt; }
   .guide-layout { display: block; }
-  .guide-article { font-size: 10.5pt; line-height: 1.55; }
+  .guide-article { font-size: 10.5pt; line-height: 1.55; padding-block-end: 0 !important; }
   .guide section.chapter + section.chapter { break-before: page; margin-block-start: 0; padding-block-start: 0; border: 0; }
   .guide section.chapter > h2, .guide h3, .guide h4 { break-after: avoid; }
   .guide figure, .guide li.step, .guide .callout, .guide .sop > header, .guide .sop ol > li, .guide .table-wrap, .guide details.faq, .guide .mixmap { break-inside: avoid; }

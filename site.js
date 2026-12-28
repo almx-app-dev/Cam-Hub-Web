@@ -1509,7 +1509,7 @@ const guideEls = page === "guide" ? {
 } : null;
 // data: the parsed manual of the displayed language ({ chapters, byId }); chapter: the one in the document (or null);
 // targets: the reading-position targets of that chapter (heading + sub-sections), the only ones with an element.
-const guide = { token: 0, requested: "", lang: "", cache: new Map(), data: null, chapter: null, targets: [], active: null, pin: null, arriving: false, listSpace: {}, listFitted: false, observer: null, media: null, printing: null, hash: "", locale: null, labels: null, firstLoad: true };
+const guide = { token: 0, requested: "", lang: "", cache: new Map(), data: null, chapter: null, targets: [], active: null, pin: null, arriving: false, listSpace: {}, listFitted: false, tail: 0, observer: null, media: null, printing: null, hash: "", locale: null, labels: null, firstLoad: true };
 
 // Pictures within GUIDE_NEAR px of the screen are loaded; they are released again once GUIDE_FAR px away.
 const GUIDE_NEAR = 800;
@@ -1657,6 +1657,9 @@ function guidePrepare(section, language) {
     if (width > 15) label.classList.add("ui-long");
   });
   section.querySelectorAll(".table-wrap").forEach((wrap) => wrap.setAttribute("tabindex", "0"));
+  // 2026-12-28: marks for guide.css instead of :has(): with it WebKit's page process sometimes crashed during loading.
+  section.querySelectorAll("li.step > figure, li.step > .shots").forEach((media) => media.parentElement.classList.add("has-media"));
+  section.querySelectorAll("td :is(p, ul, ol, figure, div)").forEach((block) => block.closest("td").classList.add("has-blocks"));
 }
 
 // Splits the manual into chapters (section.chapter > h2) with their sub-sections: h3 headings that carry an id
@@ -1750,8 +1753,26 @@ function guideBuildToc(chapters) {
     }
     list.append(item);
   });
-  guideEls.toc.replaceChildren(list);
+  if (!guideKeepToc(list, chapters)) guideEls.toc.replaceChildren(list);
   guideEls.layout.classList.toggle("has-toc", chapters.length > 0);
+}
+
+// 2026-12-28: the saved page already shows the same list. It stays in place then: a click that is under way while the
+// manual's text arrives (pressed on the old line, released on a new one) would be lost.
+function guideKeepToc(list, chapters) {
+  const shown = [...guideEls.toc.querySelectorAll("a")];
+  const built = [...list.querySelectorAll("a")];
+  const same = built.length > 0 && shown.length === built.length
+    && built.every((link, i) => link.getAttribute("href") === shown[i].getAttribute("href") && link.textContent === shown[i].textContent);
+  if (!same) return false;
+  const place = new Map(built.map((link, i) => [link, shown[i]]));
+  chapters.forEach((chapter) => {
+    const item = place.get(chapter.targets[0].link).parentElement;
+    chapter.targets.forEach((target) => { target.link = place.get(target.link); target.item = item; });
+    // The marked line stays marked and its chapter unfolded: folded for a moment, the list would lose its scroll position.
+    guide.active = chapter.targets.find((target) => target.link.classList.contains("is-active")) || guide.active;
+  });
+  return true;
 }
 
 function guideSetActive(target) {
@@ -1798,6 +1819,7 @@ function guideMetrics() {
 // The reading line sits just under the sticky header; the section whose top has passed it is "current".
 function guideUpdateActive() {
   if (!guide.targets.length) return;
+  guideDropTail(true);
   if (guidePinHolds()) {
     guideSetActive(guide.pin.target);
     return;
@@ -1814,6 +1836,7 @@ function guideUpdateActive() {
     const scrolled = guideEls.toc.scrollTop;
     guideFitList();
     guideEls.toc.scrollTop = scrolled;
+    guideRevealInToc(guide.active.link);
   }
 }
 
@@ -1901,9 +1924,11 @@ function guideScrollTo(id) {
 // is not enough, by an empty space above or below it, which goes when the mouse leaves the list.
 function guideHoldList(link, y) {
   const toc = guideEls.toc;
+  const line = link.getBoundingClientRect().height + 8;
+  guideAddTail(Math.min(y, window.innerHeight - 16 - line) + line);
   const height = guideFitList();
   const top = toc.getBoundingClientRect().top;
-  y = Math.max(top, Math.min(y, top + height - 8 - link.getBoundingClientRect().height)); // never out of sight
+  y = Math.max(top, Math.min(y, top + height - line)); // never out of sight
   const off = () => link.getBoundingClientRect().top - y;
   const space = (side, by) => {
     const size = Math.max(0, (guide.listSpace[side] || 0) + by);
@@ -1920,6 +1945,26 @@ function guideHoldList(link, y) {
       toc.scrollTop += off();
     }
   }
+}
+
+// The last sections of a chapter end above the clicked line, and the list cannot reach below the chapter. Empty space after
+// the chapter makes room down to `bottom`, and lets the heading come up to the bar as everywhere else.
+function guideAddTail(bottom) {
+  const { article, layout } = guideEls;
+  const short = bottom - layout.getBoundingClientRect().bottom;
+  if (short <= 0 || !guide.pin) return;
+  const below = guide.pin.element.getBoundingClientRect().top - guideOffset();
+  guide.tail = Math.ceil(short + Math.max(0, below));
+  article.style.paddingBlockEnd = `${guide.tail}px`;
+  guideBringPinUp();
+}
+
+// The space goes when another place is opened, or unseen once the reader has scrolled up past it.
+function guideDropTail(unseenOnly = false) {
+  if (!guide.tail) return;
+  if (unseenOnly && guideEls.layout.getBoundingClientRect().bottom - guide.tail < window.innerHeight) return;
+  guide.tail = 0;
+  guideEls.article.style.removeProperty("padding-block-end");
 }
 
 // At the end of a chapter the page end would push a long list up, its first lines out of sight: the list gets shorter
@@ -2265,6 +2310,7 @@ function guideOpen(id, { scroll = true, y = null, mark = "" } = {}) {
   const changed = guide.chapter !== chapter;
   if (changed) guideShow(chapter);
   guide.pin = null;
+  guideDropTail();
   if (typeof y === "number") {
     guideInstantly(() => window.scrollTo(0, y));
     const marked = mark && document.getElementById(mark);
@@ -2491,7 +2537,7 @@ function initGuide() {
   let resizeTimer = 0;
   window.addEventListener("resize", () => {
     window.clearTimeout(resizeTimer);
-    resizeTimer = window.setTimeout(() => { guideReleaseList(); guideMetrics(); guideKeepPin(); guideObserve(); }, 120);
+    resizeTimer = window.setTimeout(() => { guideReleaseList(); guideDropTail(); guideMetrics(); guideKeepPin(); guideObserve(); }, 120);
   });
   if ("ResizeObserver" in window) new ResizeObserver(guideKeepPin).observe(article);
   let scrollTimer = 0;
