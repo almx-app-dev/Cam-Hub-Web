@@ -2499,8 +2499,16 @@ document.addEventListener("keydown", (event) => {
   setMenuOpen(false);
   menuButton?.focus();
 });
-document.addEventListener("click", (event) => {
-  if (menuIsOpen() && !event.target.closest?.(".topbar")) setMenuOpen(false);
+// Pointer events for the tap: Safari on touch devices sends no click for a tap on something that is not clickable. A tap
+// starts and ends beside the menu; scrolling there ends in pointercancel and leaves the menu open.
+let pressedBesideMenu = false;
+document.addEventListener("pointerdown", (event) => {
+  pressedBesideMenu = menuIsOpen() && !event.target.closest?.(".topbar");
+});
+document.addEventListener("pointercancel", () => { pressedBesideMenu = false; });
+document.addEventListener("pointerup", (event) => {
+  if (pressedBesideMenu && !event.target.closest?.(".topbar")) setMenuOpen(false);
+  pressedBesideMenu = false;
 });
 document.addEventListener("focusin", (event) => {
   if (menuIsOpen() && !event.target.closest?.(".topbar")) setMenuOpen(false);
