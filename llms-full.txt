@@ -34,6 +34,8 @@ iPhone, iPad, Apple TV and Macs with Apple silicon. Apple Watch shows your contr
 
 You can use up to 2 cameras and 1 recorder for free. A one-time purchase lets you use up to 2 recorders and 6 cameras in total, including cameras connected to recorders. Annual camera plans and monthly NVR plans are also available. See the app for prices in your region.
 
+[Plans and limits](https://cam-hub.almx.cc/guide/plans.html)
+
 ### What it cannot do
 
 Cameras that work only through their maker's cloud app cannot be added. Cam Hub sends no motion notifications, and playback shows what your recorder, NAS or camera has recorded.

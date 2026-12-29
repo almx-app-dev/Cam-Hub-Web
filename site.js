@@ -93,6 +93,7 @@ const translations = {
     navSupport: "支援",
     navPrivacy: "隱私權",
     navTerms: "使用條款",
+    navPlans: "方案與限制", // the title of the manual's chapter it opens
     navGuide: "操作手冊",
     navDevices: "機型差異",
     manualLink: "閱讀操作手冊",
@@ -489,6 +490,7 @@ const translations = {
     navSupport: "Support",
     navPrivacy: "Privacy",
     navTerms: "Terms",
+    navPlans: "Plans and limits",
     navGuide: "Manual",
     navDevices: "Device differences",
     manualLink: "Read the operation manual",
@@ -1209,6 +1211,12 @@ function localizeSiteLinks(root, language) {
     const beforeHash = hashAt >= 0 ? href.slice(0, hashAt) : href;
     const queryAt = beforeHash.indexOf("?");
     const path = queryAt >= 0 ? beforeHash.slice(0, queryAt) : beforeHash;
+    // 2026-12-29: a manual chapter's own file ("guide/plans.html", the menu's link to the plans).
+    const chapter = guideChapterIds.find((id) => path === `guide/${id}.html`);
+    if (chapter) {
+      link.setAttribute("href", `${pagePath("guide", language, chapter)}${hash}`);
+      return;
+    }
     // Hash-only links and anything that is not one of the site's own pages stay as they are.
     if ((!path && queryAt < 0) || !sitePageLink.test(path)) return;
     const file = path.replace(/^\.?\//, "") || "index.html";

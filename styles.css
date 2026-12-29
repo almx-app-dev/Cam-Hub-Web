@@ -209,7 +209,13 @@ html:lang(ko) :is(h1, h2, h3, p, li, a) { word-break: keep-all; }
 
 /* The menu of these languages leaves no room for the line under the name (it broke into three lines). */
 html:is(:lang(de), :lang(es), :lang(fr), :lang(sl)) .brand small { display: none; }
-@media (min-width: 74.01em) { html:lang(de) .navlinks a { padding-inline: 6px; } }
+/* On wide screens the entries of these languages stand closer, and where the plans still do not fit, their link is on the
+   home page and in the phone menu only. */
+@media (min-width: 74.01em) {
+  html:is(:lang(de), :lang(en), :lang(ja), :lang(ar)) .navlinks a { padding-inline: 6px; }
+  .navlinks a { min-width: 44px; text-align: center; }
+  html:is(:lang(de), :lang(es), :lang(fr), :lang(sl)) .nav-plans { display: none; }
+}
 
 .topbar-controls, .navlinks, .pickers { display: flex; align-items: center; }
 .topbar-controls { gap: var(--s-4); }
@@ -252,6 +258,7 @@ html[dir="rtl"] .pickers select { background-position: left 11px center, left 16
 .pickers select:hover { background-color: var(--surface); }
 .pickers option { color: var(--text); background: var(--popover); }
 
+.store-pill.bar-pill { display: none; }
 .menu-button {
   display: none;
   width: 44px;
@@ -386,6 +393,7 @@ main { width: min(var(--max), calc(100% - (var(--gutter) * 2))); margin: 0 auto;
 .faq-item { padding-block-start: var(--s-4); border-block-start: 1px solid var(--line); }
 .faq-item h3 { margin: 0 0 var(--s-2); }
 .faq-item p { margin: 0; color: var(--muted); font-size: var(--t-sm); line-height: 1.7; }
+.faq-item .manual-link { font-size: var(--t-md); }
 .faq-band .manual-link { margin-block-start: var(--s-6); }
 
 .closing-cta { display: grid; grid-template-columns: minmax(0, 1fr); justify-items: center; gap: var(--s-5); padding: var(--s-8) 0; border-block-start: 1px solid var(--line); text-align: center; }
@@ -529,7 +537,22 @@ body[data-page="devices"] .article-card > section > :is(p, ul) { max-width: var(
   .navlinks a[aria-current="page"] { color: var(--accent); }
   .pickers { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-3); }
   .pickers select { width: 100%; max-width: none; min-height: 50px; font-size: var(--t-md); background-color: var(--surface-2); border-radius: 12px; }
-  .store-pill { min-height: 50px; padding-block: 14px; font-size: var(--t-md); }
+  .topbar-controls .store-pill { min-height: 50px; padding-block: 14px; font-size: var(--t-md); }
+  /* The App Store button stands in the bar on every page but the home page, whose first screen shows it. */
+  .topbar { gap: var(--s-2); }
+  .menu-button { flex: none; }
+  .store-pill.bar-pill { display: block; flex: none; margin-inline-start: auto; }
+  .bar-pill ~ .topbar-controls .store-pill { display: none; }
+  /* Where the button's words need the room, the name wraps below the icon, out of sight: the icon stays the way home. */
+  .brand { flex-wrap: wrap; align-content: flex-start; min-width: 44px; height: 44px; overflow: hidden; }
+  .brand img { margin-block: 4px; }
+  .brand span { align-content: center; min-height: 44px; }
+}
+@media (max-width: 24em) { .bar-pill { padding-inline: 12px; } }
+/* Very large text: the button goes back into the menu, so the bar never pushes the page sideways. */
+@media (max-width: 19em) {
+  .store-pill.bar-pill { display: none; }
+  .bar-pill ~ .topbar-controls .store-pill { display: block; }
 }
 
 @media (max-width: 60em) {
