@@ -594,6 +594,10 @@ body[data-page="devices"] .article-card > section > :is(p, ul) { max-width: var(
   .plans-table :is(tbody th, td) { display: block; padding: 0; }
   .keep-phrase { white-space: normal; }
   h1, h2, h3, p, li, .devices-table, .plans-table { overflow-wrap: anywhere; } /* with enlarged text, a long word may be wider than the phone */
+  h1, h2, h3 { hanging-punctuation: first; } /* Safari: a mark hanging past the line end is wider than the page margin at this size and widened the page */
+  /* Two Japanese lines of 11 full-width characters: just small enough to stay whole now that their mark no longer hangs. */
+  html:lang(ja) .page-title-line { font-size: clamp(1.5rem, (100vw - 40px) / 11.05, 1em); }
+  html:lang(ja) #compatibility-title { font-size: clamp(1.25rem, (100vw - 40px) / 11.05, var(--t-2xl)); }
   .footer { display: block; }
   .footer nav { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 9rem), 1fr)); }
   .footer .language-links { margin-block-start: var(--s-3); }

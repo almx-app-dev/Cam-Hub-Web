@@ -195,9 +195,9 @@
             "Apple Watch 上的 Cam Hub 会按面板标题分组，列出配对的 iPhone 上所设置的控制面板按钮，点击一下即可执行。手表上不显示视频。",
             "iPhone 会持续更新这份列表，手表也会保存自己的副本，因此即使 iPhone 上的 App 未运行，也能打开列表。不在您套餐内的控制面板不会显示。"
           ]]
-        ], "安全提示：Webhook 按钮会调用您指定的网络端点。Cam Hub 不会验证端点、存取控制、门锁、警报或其他实体设备的安全性。请限制端点权限、保护登录信息，并为难以撤销的操作要求确认。"]
+        ], "安全提示：Webhook 按钮会调用您指定的网络端点。Cam Hub 不会验证端点、门禁、门锁、警报或其他实体设备的安全性。请限制端点权限、保护登录信息，并为难以撤销的操作要求确认。"]
       ],
-      note: "Cam Hub 不会绕过设备存取控制。实际功能会因型号、固件、协议实现、账号权限、编解码器及网络状况而异。"
+      note: "Cam Hub 会遵循设备自身的访问控制。实际功能会因型号、固件、协议实现、账号权限、编解码器及网络状况而异。"
     },
     ko: {
       documentTitle: "Cam Hub — 기능 소개",
@@ -1617,7 +1617,7 @@
       calc: "用授权计算器算出您的摄像头需要哪个套餐"
     },
     ja: {
-      title: "プランと制限",
+      title: "プランと上限",
       summary: "Cam Hub には無料の利用枠があります。買い切りでその枠を永続的に広げられ、カメラプランと NVR プランはそれぞれ一方の台数を決めます。",
       caption: "プランごとに使えるもの",
       columns: ["プラン", "支払い方法", "使えるもの"],
@@ -1655,7 +1655,7 @@
       calc: "라이선스 계산기로 내 카메라에 맞는 요금제 찾기"
     },
     de: {
-      title: "Abos und Limits",
+      title: "Tarife und Limits",
       summary: "Cam Hub enthält ein kostenloses Kontingent. Ein Einmalkauf erweitert es dauerhaft; Kamera-Abos und NVR-Abos legen jeweils ein Limit fest.",
       caption: "Abos und was jedes erlaubt",
       columns: ["Abo", "Zahlungsweise", "Was verwendet werden kann"],

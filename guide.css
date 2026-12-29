@@ -168,6 +168,7 @@
 /* A column header wraps between words, never inside a Chinese, Japanese or Korean one; the long text column gives way. */
 :root .guide-layout thead th { word-break: keep-all; }
 .guide td:not(.has-blocks):is(:first-child, :last-child:not(:first-child)) { min-width: 7em; }
+html:lang(ar) .guide td { text-wrap: pretty; } /* like p and li: without it Safari lets a line that ends in Latin letters run past the edge */
 .guide td span.ui:not(.ui-long) { white-space: nowrap; }
 .guide td code { white-space: nowrap; }
 .guide td code:where(:not(:only-child)) { white-space: normal; overflow-wrap: break-word; }
