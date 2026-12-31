@@ -10,7 +10,7 @@ The Devices tab lists every recorder and camera that has been added, together wi
 
 Path: Devices tab at the bottom of the screen.
 
-Each row shows the name of the device, its model and its address. The icon on the left marks a recorder or a camera. On the right, a connection indicator sits above a label that names the type: Recorder or Camera. The indicator reports whether the device accepts a connection on its HTTP port, or on its HTTPS port while HTTPS is on for the device (see [“HTTPS for a saved device”](https://cam-hub.almx.cc/guide/devices.html#devices-https)). The check starts every time the row appears on the screen and waits for an answer for about 4 seconds.
+Each row shows the name of the device, its model and its address. The icon on the left marks a recorder or a camera. On the right, a connection indicator sits above a label that names the type: Recorder or Camera. The indicator reports whether the device accepts a connection on its HTTP port, or on its HTTPS port while HTTPS is on for the device (see [“HTTPS for a saved device”](https://cam-hub.almx.cc/guide/devices.html#devices-https)), or on its RTSP port. The check starts every time the row appears on the screen and waits for an answer for about 4 seconds.
 
 | Indicator | Meaning |
 | --- | --- |
@@ -19,13 +19,13 @@ Each row shows the name of the device, its model and its address. The icon on th
 | Red, crossed-out Wi-Fi symbol | The device did not answer (Can't reach this device — check the network or firewall). The device may be switched off, on a different network, or blocked by a firewall. |
 | Red play symbol or purple TV symbol | A YouTube stream or a Twitch channel. These have no device to test; see [“YouTube and Twitch streams”](https://cam-hub.almx.cc/guide/devices.html#devices-streams). |
 
-**The indicator tests one port only**
+**What the green symbol means**
 
-A device that does not accept connections on the tested port can show the red symbol while its video works, for example a camera that was added through a brand from the list. The sample cameras use the address `demo`, which is not a device on the network, and always show the red symbol.
+One port that accepts a connection is enough for the green symbol. It says nothing about the username, the password or the video. The sample cameras are not devices on the network; their rows show a green check mark instead of the indicator.
 
 The plus button at the top right opens a menu. Add Device adds a recorder or a camera; see [Chapter 3, “Adding a device”](https://cam-hub.almx.cc/guide/add.html). Where the services are offered, the menu also holds YouTube Live Stream and Twitch Channels, which add a live stream as a camera; see [“Adding YouTube live streams and Twitch channels”](https://cam-hub.almx.cc/guide/add.html#add-streams).
 
-![The device list with three recorders and two cameras; each row has a connection indicator and a type label on the right, and Edit and the plus button are at the top](https://cam-hub.almx.cc/guide/img/devices-list.jpg)
+![The device list with three recorders and two cameras; each row has a green check mark and a type label on the right, and Edit and the plus button are at the top](https://cam-hub.almx.cc/guide/img/devices-list.jpg)
 
 The device list
 
@@ -74,7 +74,7 @@ The device page shows an information card at the top, the Disk Health row for de
 
 The device page
 
-- **Information card**: shows the name and the type of the device and the rows Model, IP address, Port (the HTTP port), HTTPS (the HTTPS port, only while HTTPS is on), Serial number, Firmware and Cameras (the number of cameras). The serial number and the firmware appear only when the device reports them. For a YouTube or Twitch stream, the row Link replaces IP address and Port.
+- **Information card**: shows the name and the type of the device and the rows Model, IP address, Port (the HTTP port), HTTPS (the HTTPS port, only while HTTPS is on), Username (only if a username is saved), Serial number, Firmware and Cameras (the number of cameras). The serial number and the firmware appear only when the device reports them. For a camera added over plain RTSP and for a device in camera mode, the row RTSP Port replaces Port. For a YouTube or Twitch stream, the row Link replaces IP address and Port.
 - **Disk Health**: opens the disk report of the device; see [“Disk Health”](https://cam-hub.almx.cc/guide/devices.html#devices-health). An orange triangle or a red symbol on the right of the row repeats the worst disk verdict of the last reading.
 - **Thumbnails**: a recorder shows one thumbnail per camera; a standalone camera shows one thumbnail. The lower-left corner of every thumbnail shows the number and the name of the camera. The thumbnails use SD or HD according to Settings › Default quality › Multiple cameras (SD unless changed). A change in Settings applies to this page at once; the page has no SD/HD button of its own.
 - **Refresh**: Cam Hub reads the camera list from the device when the page opens, at most once a minute for the same device, and every time the page is pulled down. Names and online states are updated, cameras that the device has added appear, and cameras that the device has removed disappear. A new camera is enabled only while the plan has a free place, and cameras with a signal get the free places first (see [“Plan limits and enabling cameras”](https://cam-hub.almx.cc/guide/devices.html#devices-plan)); a new camera without a place is shown as Disabled. Cameras that were already listed stay enabled or disabled as they were, and names that were set in Cam Hub are kept. When the device does not answer, or returns a list that looks incomplete (no camera at all, or a single camera in place of several), the list stays as it was and no message is shown.
@@ -185,7 +185,7 @@ The pencil menu offers HTTPS for a device that answered over HTTPS, and for a de
 - When the device does not answer over HTTPS, the screen shows This device did not answer over HTTPS just now. in orange, and the switch cannot be turned on.
 - The note below the section reads Off unless you turn it on. With HTTPS, Cam Hub talks to this device encrypted and accepts only the certificate shown here, or a certificate that a public certificate authority issued for this address, so automatic renewals keep working; if you can, compare it with the one on the device's own web page. Video sent over RTSP is not encrypted by this setting.
 - **Turning HTTPS off**: turn off Use HTTPS and tap Save. Cam Hub first checks that the device answers over plain HTTP with the saved credentials. When it does not, nothing is changed and the screen shows This device did not answer over plain HTTP, so HTTPS stays on. Turning HTTPS off forgets the trusted certificate, so turning it on again checks the certificate afresh.
-- **Changed certificate**: when the device presents a certificate other than the trusted one, and no public certificate authority issued it for the address, Cam Hub does not connect, and the thumbnails show This device's security certificate has changed. Check it under HTTPS in the device's edit menu. The HTTPS screen then shows the new fingerprint with The device now presents a different certificate from the one trusted when HTTPS was turned on. Save to trust it only if you know why it changed, for example after a reset. Save trusts the new certificate after the same check as when HTTPS is turned on.
+- **Changed certificate**: when the device presents a certificate other than the trusted one, and no public certificate authority issued it for the address, Cam Hub does not connect, and the thumbnails show This device's security certificate has changed. Check it under HTTPS on the device's page. The HTTPS screen then shows the new fingerprint with The device now presents a different certificate from the one trusted when HTTPS was turned on. Save to trust it only if you know why it changed, for example after a reset. Save trusts the new certificate after the same check as when HTTPS is turned on.
 - When the device answers on another HTTPS port with the same certificate, the screen shows the new port, and Save stores it without a warning.
 - The HTTPS setting, with its port and trusted certificate, travels with iCloud backups and sharing codes, but a restore or an import never turns HTTPS off; see [“What backups and codes contain”](https://cam-hub.almx.cc/guide/share.html#share-contents).
 

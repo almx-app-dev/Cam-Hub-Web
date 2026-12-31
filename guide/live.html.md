@@ -82,7 +82,7 @@ The Live tab held sideways
 ### When the tab is empty
 
 - No device has been added: the screen shows No Devices and Add a device in the Devices tab first. See [Chapter 3, “Adding a device”](https://cam-hub.almx.cc/guide/add.html).
-- The device has no enabled camera, or every camera is hidden by Hide offline cameras: the screen shows No Enabled Cameras and Enable cameras on the device page. See [“Choosing which cameras show”](https://cam-hub.almx.cc/guide/devices.html#devices-choose).
+- The device has no enabled camera: the screen shows No Enabled Cameras and Enable cameras on the device page. See [“Choosing which cameras show”](https://cam-hub.almx.cc/guide/devices.html#devices-choose). When Hide offline cameras hides every camera, the screen shows All cameras are hidden.
 
 ![The Live tab before any device is added, with the message No Devices](https://cam-hub.almx.cc/guide/img/live-empty.jpg)
 
@@ -169,8 +169,8 @@ The setting Hide offline cameras removes cameras without a signal from the Live 
 2. Turn on Hide offline cameras.
    **Check:** The switch is on. All cameras are checked again.
 3. Tap the Live tab.
-   **Check:** Cameras without a signal no longer appear on the wall. When no camera of the device remains, the screen shows No Enabled Cameras.
+   **Check:** Cameras without a signal no longer appear on the wall. If all cameras on the device are hidden, the screen shows All cameras are hidden.
 
 - **Which cameras are hidden**: cameras that the device reports as having no signal, and cameras whose stream could not be opened twice in a row. Cam Hub tries once more before a camera is hidden.
-- **When a hidden camera returns**: a hidden camera is not tried again until the app returns to the foreground, until the switch is turned off and on again, or until new credentials or a changed HTTPS setting are saved for its device (see [“Changing the user name and password of a device”](https://cam-hub.almx.cc/guide/devices.html#devices-credentials) and [“HTTPS for a saved device”](https://cam-hub.almx.cc/guide/devices.html#devices-https)). The camera is then tried once more: it stays on the wall when it shows a picture, and it is hidden again when it fails again. A camera that the device reports as having no signal returns when the device reports a signal again; the report is updated when the device page reads the camera list.
+- **When a hidden camera returns**: a hidden camera is not tried again until the app returns to the foreground, until the switch is turned off and on again, or until new credentials or a changed HTTPS setting are saved for its device (see [“Changing the user name and password of a device”](https://cam-hub.almx.cc/guide/devices.html#devices-credentials) and [“HTTPS for a saved device”](https://cam-hub.almx.cc/guide/devices.html#devices-https)). The camera is then tried once more: it stays on the wall when it shows a picture, and it is hidden again when it fails again. A camera that the device reports as having no signal returns when the device reports a signal again; the report is updated when the device page reads the camera list, and about every 5 minutes while Cam Hub is open.
 - **Where it applies**: to the Live tab and to the Full Screen Wall, including the Full Screen Wall of the device page. The setting is part of the backup of the app settings and is reset by Restore Default Settings; see [“Reset: defaults, delete all data, delete iCloud backup”](https://cam-hub.almx.cc/guide/settings.html#settings-reset).

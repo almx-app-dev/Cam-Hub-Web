@@ -72,6 +72,7 @@
     <tbody>
       <tr><td><span class="ui">LiveView Mix</span></td><td>将不同设备的摄像头放在同一面墙上，并可添加时钟、图片与控制按钮。</td><td><a class="xref" href="#lvm">第 8 章“LiveView Mix 多机墙”</a></td></tr>
       <tr><td><span class="ui">实时</span></td><td>显示单一设备所有已启用摄像头的实时墙。</td><td><a class="xref" href="#live">第 5 章“实时标签页与全屏墙”</a></td></tr>
+      <tr><td><span class="ui">设备</span></td><td>添加与管理设备。打开设备可查看各摄像头。</td><td><a class="xref" href="#add">第 3 章“添加设备”</a>、<a class="xref" href="#devices">第 4 章“设备页与摄像头”</a></td></tr>
       <tr><td><span class="ui">工具</span></td><td>工具菜单：找出摄像头与录像机的网络扫描、将 iPhone 或 iPad 用作摄像头的模式、主屏幕小组件，以及视地区与语言设置而定的附罗盘时速表。</td><td><a class="xref" href="#tools">第 12 章“工具标签页”</a>、<a class="xref" href="#add-scan">“以网段扫描寻找设备”</a></td></tr>
       <tr><td><span class="ui">设置</span></td><td>套餐、默认画质、画面、LiveView Mix、备份与恢复、共享摄像头、语言、重置、法律条款、版本、本手册的链接，以及寄电子邮件给开发团队的一行。</td><td><a class="xref" href="#settings">第 13 章“设置”</a></td></tr>
     </tbody>
@@ -118,6 +119,7 @@
     <thead><tr><th>字段</th><th>说明</th><th>默认值</th></tr></thead>
     <tbody>
       <tr><td><span class="ui">名称（可选）</span></td><td>设备在 Cam Hub 中显示的名称。留空时，使用设备报告的型号。自动检测以纯 RTSP 连接、且未识别出品牌的摄像头，以其地址命名。在<span class="ui">高级</span>中选择 RTSP 添加的设备，命名为<span class="ui" data-ui="value">RTSP</span>；通过列表中的品牌添加的设备，以该品牌命名。</td><td>空白</td></tr>
+      <tr><td><span class="ui">IP 地址或主机名</span></td><td>必填。设备的网络地址。</td><td>空白</td></tr>
       <tr><td><span class="ui">用户名</span></td><td>必填。设备的登录账号。字段空白时，<span class="ui">添加</span>无法点击。</td><td><code>admin</code></td></tr>
       <tr><td><span class="ui">密码</span></td><td>设备的登录密码。密码保存在 iPhone 或 iPad 的钥匙串中。</td><td>空白</td></tr>
       <tr><td><span class="path"><span class="ui">高级</span> › <span class="ui">连接方式</span></span></td><td><span class="ui">自动检测</span>、<span class="ui">ONVIF</span>、RTSP、某一设备系列的专用协议，或列表中的品牌。选择方式见<a class="xref" href="#add-methods">“连接方式的选择”</a>。</td><td><span class="ui">自动检测</span></td></tr>
@@ -165,7 +167,7 @@
   <p>只有套餐额度内的摄像头会启用。报告有信号的摄像头优先取得额度，其次是没有信号的摄像头，两者各依设备的顺序；其余摄像头显示为<span class="ui">已停用</span>。见<a class="xref" href="#devices-plan">“套餐限额与启用摄像头”</a>。已达套餐允许的录像机数量时，画面打开套餐页。示例设备占用免费套餐的录像机名额时，套餐页会说明此情况；删除示例设备即可释放名额。额度说明见<a class="xref" href="#plans">第 11 章“套餐与限制”</a>。</p>
   <div class="callout note">
     <strong class="t">已添加设备的地址无法编辑</strong>
-    <p>已添加的设备可以重命名，用户名与密码可通过<span class="ui">编辑凭据</span>变更，见<a class="xref" href="#devices-credentials">“变更设备的用户名与密码”</a>。地址则无法变更。IP 地址变更时，新地址会被视为另一台设备，录像机也会占用录像机额度。此时请先删除旧设备（见<a class="xref" href="#devices">第 4 章“设备页与摄像头”</a>），再以新地址添加。以相同的地址、端口与用户名再次添加时，会就地更新已保存的设备，而不是创建第二台。既有的摄像头保留各自的开关状态。在<span class="ui">名称（可选）</span>输入的名称会取代已保存的名称；字段留空时，保留已保存的名称。输入的密码会取代已保存的密码。打开<span class="ui">使用 HTTPS</span>时，已保存的设备改为打开 HTTPS；未打开时，设备的 HTTPS 设置维持不变。</p>
+    <p>已添加的设备可以重命名，用户名与密码可通过<span class="ui">编辑凭据</span>变更，见<a class="xref" href="#devices-credentials">“变更设备的用户名与密码”</a>。地址则无法变更。IP 地址变更时，新地址会被视为另一台设备，录像机也会占用录像机额度。此时请先删除旧设备（见<a class="xref" href="#devices">第 4 章“设备页与摄像头”</a>），再以新地址添加。以相同的地址、端口与用户名再次添加时，会就地更新已保存的设备，而不是创建第二台。既有的摄像头保留各自的开关状态。以 RTSP 添加的摄像头，还须 RTSP 端口与视频流路径都相同，才视为同一台设备。在<span class="ui">名称（可选）</span>输入的名称会取代已保存的名称；字段留空时，保留已保存的名称。输入的密码会取代已保存的密码。打开<span class="ui">使用 HTTPS</span>时，已保存的设备改为打开 HTTPS；未打开时，设备的 HTTPS 设置维持不变。</p>
   </div>
 
   <h3 id="add-auto">不选品牌直接添加</h3>
@@ -289,7 +291,8 @@
           <li>添加本地网络上的设备时，请确认手机能够访问设备所在的网段。</li>
           <li>确认设备已通电，网络线或 Wi-Fi 已连上。</li>
           <li>检查 HTTP 与 RTSP 端口。常见的是 <code>80</code> 和 <code>554</code>；部分设备使用 <code>8000</code>、<code>8080</code>、<code>8899</code> 或 <code>37777</code>。</li>
-          <li>在设备设置中打开 ONVIF 与 RTSP。设备有独立的 ONVIF 用户列表时，在其中添加用户。部分品牌须先在原厂 App 中打开一项设置，并创建专用账号，见<a class="xref" href="#brands-profiles">“列表中的品牌”</a>。</li>
+          <li>部分品牌须先在原厂 App 中打开一项设置，并创建专用账号，见<a class="xref" href="#brands-profiles">“列表中的品牌”</a>。</li>
+          <li>在设备设置中打开 ONVIF 与 RTSP。设备有独立的 ONVIF 用户列表时，在其中添加用户。</li>
         </ol></td>
       </tr>
       <tr>
@@ -299,7 +302,8 @@
           <li>全新的设备须先激活，通常是先设置管理员密码，任何 App 才能登录，见<a class="xref" href="#brands-activate">“激活新设备”</a>。</li>
           <li>输入错误次数过多，账号可能被锁定一段时间，通常约 30 分钟。等待后，以正确的密码只尝试一次。</li>
           <li>将设备的时钟校准到正确时间，例如使用网络时间同步。时钟相差数分钟会使 ONVIF 登录失败。</li>
-          <li>在设备设置中打开 ONVIF 与 RTSP。设备有独立的 ONVIF 用户列表时，在其中添加用户。部分品牌须先在原厂 App 中打开一项设置，并创建专用账号，见<a class="xref" href="#brands-profiles">“列表中的品牌”</a>。</li>
+          <li>部分品牌须先在原厂 App 中打开一项设置，并创建专用账号，见<a class="xref" href="#brands-profiles">“列表中的品牌”</a>。</li>
+          <li>在设备设置中打开 ONVIF 与 RTSP。设备有独立的 ONVIF 用户列表时，在其中添加用户。</li>
           <li>改用<span class="ui">高级</span>中<span class="ui">连接方式</span>的其他选项：ONVIF，或从列表中选择摄像头的品牌。</li>
         </ol></td>
       </tr>
@@ -307,7 +311,8 @@
         <td><span class="ui">不支持的设备。</span></td>
         <td><ol>
           <li>改用<span class="ui">高级</span>中<span class="ui">连接方式</span>的其他选项：ONVIF，或从列表中选择摄像头的品牌。</li>
-          <li>在设备设置中打开 ONVIF 与 RTSP。设备有独立的 ONVIF 用户列表时，在其中添加用户。部分品牌须先在原厂 App 中打开一项设置，并创建专用账号，见<a class="xref" href="#brands-profiles">“列表中的品牌”</a>。</li>
+          <li>部分品牌须先在原厂 App 中打开一项设置，并创建专用账号，见<a class="xref" href="#brands-profiles">“列表中的品牌”</a>。</li>
+          <li>在设备设置中打开 ONVIF 与 RTSP。设备有独立的 ONVIF 用户列表时，在其中添加用户。</li>
           <li>检查 HTTP 与 RTSP 端口。</li>
           <li>部分设备只能通过原厂的云端 App 使用，不提供本机连接。Cam Hub 无法连接这类设备。</li>
         </ol></td>
@@ -492,11 +497,11 @@
 
 <section class="chapter" id="devices">
   <h2><span class="num">4</span>设备页与摄像头</h2>
-  <p class="lead"><span class="ui">设备</span>标签栏出已添加的每一台录像机与摄像头。打开设备后，可看到各摄像头的实时缩略图，并重命名、停用、暂停摄像头，或以全屏墙查看；也可变更设备的用户名与密码，并查看支持设备的硬盘状态。套餐的限额决定哪些摄像头可以显示画面。</p>
+  <p class="lead"><span class="ui">设备</span>标签页列出已添加的每一台录像机与摄像头。打开设备后，可看到各摄像头的实时缩略图，并重命名、停用、暂停摄像头，或以全屏墙查看；也可变更设备的用户名与密码，并查看支持设备的硬盘状态。套餐的限额决定哪些摄像头可以显示画面。</p>
 
   <h3 id="devices-list">设备列表</h3>
   <p>路径：底部的<span class="ui">设备</span>标签页。</p>
-  <p>每一行显示设备名称、型号与地址。左侧的图标标明录像机或摄像头；右侧的连接指示符号下方有标签，标明类型：<span class="ui">录像机</span>或<span class="ui">摄像头</span>。指示符号显示设备是否在 HTTP 端口接受连接；设备已打开 HTTPS 时，改为检查 HTTPS 端口（见<a class="xref" href="#devices-https">“已保存设备的 HTTPS”</a>）。每次该行出现在画面上时都会重新检查，最多等待约 4 秒。</p>
+  <p>每一行显示设备名称、型号与地址。左侧的图标标明录像机或摄像头；右侧的连接指示符号下方有标签，标明类型：<span class="ui">录像机</span>或<span class="ui">摄像头</span>。指示符号显示设备是否在 HTTP 端口（设备已打开 HTTPS 时为 HTTPS 端口，见<a class="xref" href="#devices-https">“已保存设备的 HTTPS”</a>）或 RTSP 端口接受连接。每次该行出现在画面上时都会重新检查，最多等待约 4 秒。</p>
   <div class="table-wrap"><table>
     <thead><tr><th>指示符号</th><th>意义</th></tr></thead>
     <tbody>
@@ -506,11 +511,11 @@
     </tbody>
   </table></div>
   <div class="callout note">
-    <strong class="t">指示符号只测试一个端口</strong>
-    <p>设备不接受所测试端口的连接时，即使画面正常，也可能显示红色符号，例如以列表中的品牌添加的摄像头。示例摄像头的地址为 <code>demo</code>，并非网络上的设备，一律显示红色符号。</p>
+    <strong class="t">绿色符号的意思</strong>
+    <p>有任何一个端口接受连接时，即显示绿色符号。它不代表用户名、密码或画面没有问题。示例摄像头并非网络上的设备，该行以绿色勾选标记取代指示符号。</p>
   </div>
   <p>右上角的加号按钮会打开菜单。<span class="ui">添加设备</span>用于添加录像机或摄像头，见<a class="xref" href="#add">第 3 章“添加设备”</a>。</p>
-  <figure class="phone"><picture><source type="image/webp" srcset="guide/img/devices-list-780.webp"><img src="guide/img/devices-list.jpg" alt="设备列表，列出三台录像机与两个摄像头；每行右侧有连接指示符号与类型标签，上方有编辑与加号按钮" loading="lazy" decoding="async" width="900" height="1956"></picture><figcaption>设备列表</figcaption></figure>
+  <figure class="phone"><picture><source type="image/webp" srcset="guide/img/devices-list-780.webp"><img src="guide/img/devices-list.jpg" alt="设备列表，列出三台录像机与两个摄像头；每行右侧有绿色勾选标记与类型标签，上方有编辑与加号按钮" loading="lazy" decoding="async" width="900" height="1956"></picture><figcaption>设备列表</figcaption></figure>
 
   <h4>打开设备</h4>
   <ol class="steps">
@@ -553,7 +558,7 @@
     <li class="step">
       <p>点击<span class="ui">删除</span>。</p>
       <p class="check"><b class="check-label">确认：</b>出现对话框<span class="ui">要删除这台设备吗？</span>，内容列出设备名称与摄像头数量，并说明此动作无法复原。该设备有保存密码时，也会说明密码会一并删除。</p>
-      <figure class="phone"><picture><source type="image/webp" srcset="guide/img/devices-delete-confirm-780.webp"><img src="guide/img/devices-delete-confirm.jpg" alt="设备列表上方的确认对话框“要删除这台设备吗？”，附有删除按钮" loading="lazy" decoding="async" width="900" height="1947"></picture><figcaption>删除设备前的确认</figcaption></figure>
+      <figure class="phone"><picture><source type="image/webp" srcset="guide/img/devices-delete-confirm-780.webp"><img src="guide/img/devices-delete-confirm.jpg" alt="设备列表上方的确认对话框“要删除这台设备吗？”，附有删除按钮" loading="lazy" decoding="async" width="900" height="1956"></picture><figcaption>删除设备前的确认</figcaption></figure>
     </li>
     <li class="step">
       <p>点击对话框中的<span class="ui">删除</span>。要保留设备时，改点对话框以外的任何地方。</p>
@@ -566,7 +571,7 @@
   <p>设备页上方是信息卡片；支持的设备在其下方显示<span class="ui">磁盘健康</span>列；再往下，在<span class="ui">摄像头</span>标题下以缩略图显示该设备的各台摄像头。标题为设备名称。缩略图的栏数依画面宽度自动调整。</p>
   <figure class="phone"><picture><source type="image/webp" srcset="guide/img/device-detail-780.webp"><img src="guide/img/device-detail.jpg" alt="录像机的设备页：上方为信息卡片，其下为摄像头标题与三个摄像头的实时缩略图，右上角有三个按钮" loading="lazy" decoding="async" width="900" height="1956"></picture><figcaption>设备页</figcaption></figure>
   <ul>
-    <li><b>信息卡片</b>：显示设备名称与类型，以及<span class="ui">型号</span>、<span class="ui">IP 地址</span>、<span class="ui">端口</span>（设备的 HTTP 端口）、<span class="ui">HTTPS</span>（HTTPS 端口，只在打开 HTTPS 时显示）、<span class="ui">序列号</span>、<span class="ui">固件</span>与<span class="ui">摄像头</span>（摄像头数量）。序号与固件只在设备有报告时显示。</li>
+    <li><b>信息卡片</b>：显示设备名称与类型，以及<span class="ui">型号</span>、<span class="ui">IP 地址</span>、<span class="ui">端口</span>（设备的 HTTP 端口）、<span class="ui">HTTPS</span>（HTTPS 端口，只在打开 HTTPS 时显示）、<span class="ui">用户名</span>（仅在已保存用户名时显示）、<span class="ui">序列号</span>、<span class="ui">固件</span>与<span class="ui">摄像头</span>（摄像头数量）。序号与固件只在设备有报告时显示。对于通过纯 RTSP 添加的摄像头或处于摄像头模式的设备，页面会显示<span class="ui">RTSP 端口</span>，取代原来的<span class="ui">端口</span>。</li>
     <li><b><span class="ui">磁盘健康</span></b>：打开设备的硬盘报告，见<a class="xref" href="#devices-health">“硬盘健康”</a>。该行右侧的橙色三角形或红色符号，表示上一次读取时最严重的硬盘判定结果。</li>
     <li><b>缩略图</b>：录像机的每台摄像头各显示一个缩略图；独立摄像头显示一个缩略图。每个缩略图的左下角显示摄像头编号与名称。缩略图依<span class="path"><span class="ui">设置</span> › <span class="ui">默认画质</span> › <span class="ui">多个摄像头</span></span>使用 SD 或 HD，未变更时为 SD。设置变更后，此页立即套用；此页本身没有 SD 与 HD 的切换按钮。</li>
     <li><b>刷新</b>：打开设备页时（同一台设备每分钟最多一次），以及每次在页面上向下拉时，Cam Hub 会向设备重新读取摄像头列表。名称与连接状态会更新，设备添加的摄像头会出现，设备已移除的摄像头会消失。新出现的摄像头只有在套餐还有空的名额时才会启用，并由有信号的摄像头优先取得名额（见<a class="xref" href="#devices-plan">“套餐限额与启用摄像头”</a>）；没有取得名额的新摄像头显示为<span class="ui">已停用</span>。原有的摄像头维持原本的启用或停用状态，在 Cam Hub 中设置的名称也会保留。设备没有响应，或返回的列表看起来不完整（完全没有摄像头，或以单一摄像头取代多个摄像头）时，列表维持原状，也不显示消息。</li>
@@ -662,7 +667,7 @@
   <p>点击<span class="ui">取消</span>可关闭画面而不保存；进行中的验证会停止，不会变更任何设置。已保存的另一台设备若使用相同的地址与端口，新的用户名不可与它相同；此时画面显示<span class="ui">此地址上的另一台设备已在使用该用户名。</span></p>
   <div class="callout note">
     <strong class="t">每台设备只登录一次</strong>
-    <p>许多录像机与 NAS 在登录失败数次后，会锁定账号或 iPhone、iPad 的地址，其他 App 也会一并受影响。因此 Cam Hub 验证新的账号密码时，只通过添加设备时使用的连接方式登录一次，不会逐一尝试多种连接方式。对大多数设备而言，墙上的缩略图也是整台设备只登录一次：设备拒绝登录时，该设备的所有缩略图会同时显示失败，Cam Hub 要等约一分钟，或 Cam Hub 回到前景时，才会以相同的账号密码再试一次。保存新的账号密码后则立即重新开始。</p>
+    <p>许多录像机与 NAS 在登录失败数次后，会锁定账号或 iPhone、iPad 的地址，其他 App 也会一并受影响。因此 Cam Hub 验证新的账号密码时，只通过添加设备时使用的连接方式登录一次，不会逐一尝试多种连接方式。对大多数设备而言，墙上的缩略图也是整台设备只登录一次：设备拒绝登录时，该设备的所有缩略图会同时显示失败，Cam Hub 要等约一分钟，或 Cam Hub 回到前台时，才会以相同的账号密码再试一次。保存新的账号密码后则立即重新开始。</p>
   </div>
 
   <h3 id="devices-password-missing">没有保存密码的设备</h3>
@@ -703,7 +708,7 @@
     <li>设备没有通过 HTTPS 响应时，画面以橘字显示<span class="ui">这台设备刚才没有通过 HTTPS 响应。</span>，开关无法打开。</li>
     <li>区域下方的说明为<span class="ui">除非您开启，否则保持关闭。开启 HTTPS 后，Cam Hub 与这台设备之间的通信会加密，并且只接受此处显示的证书，或公共证书颁发机构为此地址签发的证书（因此证书自动续期后仍可连接）；如有可能，请与设备自身网页上显示的证书核对。通过 RTSP 传输的视频不会因此设置而加密。</span></li>
     <li><b>关闭 HTTPS</b>：关闭<span class="ui">使用 HTTPS</span>，再点击<span class="ui">保存</span>。Cam Hub 会先确认设备能以已保存的账号密码通过一般 HTTP 响应；不能时不做任何变更，画面显示<span class="ui">这台设备没有通过普通 HTTP 响应，因此 HTTPS 保持开启。</span>关闭 HTTPS 会忘记已信任的证书，再次打开时会重新检查证书。</li>
-    <li><b>证书变更</b>：设备出示的证书与信任的证书不同，而且不是公共证书颁发机构为该地址签发的证书时，Cam Hub 不会连接，缩略图显示<span class="ui">这台设备的安全证书已更改。请在设备编辑菜单的“HTTPS”中检查。</span>此时 HTTPS 画面显示新的指纹与<span class="ui">这台设备当前出示的证书与开启 HTTPS 时信任的证书不同。只有在您知道它为何改变时（例如设备重置后），才点击“保存”信任它。</span>点击<span class="ui">保存</span>后，经过与打开 HTTPS 相同的确认，才会信任新的证书。</li>
+    <li><b>证书变更</b>：设备出示的证书与信任的证书不同，而且不是公共证书颁发机构为该地址签发的证书时，Cam Hub 不会连接，缩略图显示<span class="ui">这台设备的安全证书已更改。请在设备页面的“HTTPS”中检查。</span>此时 HTTPS 画面显示新的指纹与<span class="ui">这台设备当前出示的证书与开启 HTTPS 时信任的证书不同。只有在您知道它为何改变时（例如设备重置后），才点击“保存”信任它。</span>点击<span class="ui">保存</span>后，经过与打开 HTTPS 相同的确认，才会信任新的证书。</li>
     <li>设备改在其他 HTTPS 端口以相同证书响应时，画面显示新的端口，点击<span class="ui">保存</span>即保存，不会出现警告。</li>
     <li>HTTPS 设置连同端口与信任的证书，会随 iCloud 备份与共享代码一起带走，但恢复或导入一律不会关闭 HTTPS，见<a class="xref" href="#share-contents">“备份与代码的内容”</a>。</li>
   </ul>
@@ -787,7 +792,7 @@
       <tr><td><span class="ui">已停用</span></td><td>摄像头已停用，不会传输视频，也不占用套餐的名额。</td><td>出现以摄像头名称为标题的对话框，提供<span class="ui">启用</span>与<span class="ui">取消</span>，见<a class="xref" href="#devices-plan">“套餐限额与启用摄像头”</a>。</td></tr>
       <tr><td>调暗的静态画面，附皇冠符号与<span class="ui">授权数量不足，无法播放实时画面。</span></td><td>摄像头已启用，但套餐未涵盖。画面是这台摄像头的一张截屏，不播放画面。</td><td>打开套餐页并显示原因，见<a class="xref" href="#plans-locked">“套餐未涵盖的摄像头”</a>。</td></tr>
       <tr><td>实时画面</td><td>摄像头已启用、在套餐范围内、未暂停，且设备报告有信号。连接期间显示转圈图标。</td><td>打开单摄像头视图。</td></tr>
-      <tr><td>深色背景上的失败消息</td><td>摄像头状态正常，但视频流无法打开。Cam Hub 会自行重试，每次重试的间隔逐渐拉长。用户名或密码遭拒时，Cam Hub 最多再试一次就停止，以免设备锁定账号；消息会保留到再次打开此页，或 Cam Hub 回到前景为止。没有保存密码时，消息为<span class="ui">没有保存密码，请到“设备”重新输入。</span>，Cam Hub 不会与设备连接，见<a class="xref" href="#devices-password-missing">“没有保存密码的设备”</a>。消息位于摄像头编号与名称的上方；缩略图较小时省略图标，让整句消息完整显示。</td><td>打开单摄像头视图。</td></tr>
+      <tr><td>深色背景上的失败消息</td><td>摄像头状态正常，但视频流无法打开。Cam Hub 会自行重试，每次重试的间隔逐渐拉长。用户名或密码遭拒时，Cam Hub 最多再试一次就停止，以免设备锁定账号；消息会保留到再次打开此页，或 Cam Hub 回到前台为止。没有保存密码时，消息为<span class="ui">没有保存密码，请到“设备”重新输入。</span>，Cam Hub 不会与设备连接，见<a class="xref" href="#devices-password-missing">“没有保存密码的设备”</a>。消息位于摄像头编号与名称的上方；缩略图较小时省略图标，让整句消息完整显示。</td><td>打开单摄像头视图。</td></tr>
       <tr><td>灰色，有斜线摄像头符号与<span class="ui">无信号</span></td><td>设备报告此摄像头没有信号。</td><td>没有反应。</td></tr>
     </tbody>
   </table></div>
@@ -1003,8 +1008,9 @@
   <p>此标签页一次显示一台设备：一台录像机及其所有已启用的摄像头，或一个独立摄像头。画面标题为该设备的名称。要把不同设备的摄像头放在同一面墙上，请使用 LiveView Mix，见<a class="xref" href="#lvm">第 8 章“LiveView Mix 多机墙”</a>。</p>
   <ul>
     <li><b>只显示已启用的摄像头</b>：已停用的摄像头不会出现在此标签页。摄像头在设备页启用，见<a class="xref" href="#devices-menu">“摄像头选项（长按）”</a>。</li>
+    <li><b>缩略图没有声音</b>：墙上的缩略图不播放声音。要收听声音，请打开单摄像头视图，详见<a class="xref" href="#single-controls">“快照、声音与画质”</a>。</li>
     <li><b>此标签页不刷新</b>：设备的摄像头列表在打开设备页时才向设备读取，见<a class="xref" href="#devices-page">“设备页”</a>。</li>
-    <li><b>离开 App</b>：App 离开前景时，所有视频流都会停止；回到 App 后，缩略图重新连接。</li>
+    <li><b>离开 App</b>：App 离开前台时，所有视频流都会停止；回到 App 后，缩略图重新连接。</li>
   </ul>
 
   <h4>打开实时标签页</h4>
@@ -1019,6 +1025,8 @@
     <thead><tr><th>控制项</th><th>位置</th><th>功能</th></tr></thead>
     <tbody>
       <tr><td>列表按钮（<span class="ui">选择设备</span>）</td><td>左上角</td><td>打开设备列表，顺序与设备标签页相同。墙当前显示的设备有勾选标明。</td></tr>
+      <tr><td><span class="ui" data-ui="value">SD</span>或<span class="ui" data-ui="value">HD</span></td><td>右上角，第一个</td><td>一次切换整面墙的画质（<span class="ui">将所有摄像头切换为 HD</span>或<span class="ui">将所有摄像头切换为 SD</span>）。按钮上的文字为当前的画质。见<a class="xref" href="#live-quality">“墙上的 SD 与 HD”</a>。</td></tr>
+      <tr><td>黑边按钮</td><td>右上角，第二个</td><td>依次切换<span class="ui">默认</span>、<span class="ui">放大填满</span>与<span class="ui">拉伸填满</span>，与设备页相同，见<a class="xref" href="#devices-page">“设备页”</a>。此操作仅对当前墙生效，所选模式不会保存。</td></tr>
       <tr><td><span class="ui">全屏墙</span></td><td>右上角，第三个</td><td>打开全屏墙，见<a class="xref" href="#live-wall">“全屏墙”</a>。</td></tr>
     </tbody>
   </table></div>
@@ -1055,7 +1063,7 @@
     <thead><tr><th>缩略图</th><th>意义</th><th>点击缩略图</th></tr></thead>
     <tbody>
       <tr><td>实时画面（连接期间显示转圈图标）</td><td>摄像头已启用、在套餐范围内，且连接中。</td><td>打开单摄像头视图。</td></tr>
-      <tr><td>深色背景上的失败消息</td><td>视频流无法打开。Cam Hub 会自行重试，间隔逐渐拉长。登录被拒绝、设备不受支持或要求太多次时则不重试；此时消息会保留，直到 App 回到前景或再次打开墙。</td><td>打开单摄像头视图。</td></tr>
+      <tr><td>深色背景上的失败消息</td><td>视频流无法打开。Cam Hub 会自行重试，间隔逐渐拉长。登录被拒绝、设备不受支持或要求太多次时则不重试；此时消息会保留，直到 App 回到前台或再次打开墙。</td><td>打开单摄像头视图。</td></tr>
       <tr><td>灰色，有斜线摄像头符号与<span class="ui">无信号</span></td><td>设备报告此摄像头没有信号。</td><td>没有反应。</td></tr>
       <tr><td>灰色，有暂停符号与<span class="ui">已暂停</span></td><td>用户已在设备页手动暂停此摄像头的画面，见<a class="xref" href="#devices-menu">“摄像头选项（长按）”</a>。要恢复时，请在设备页操作。</td><td>打开单摄像头视图。摄像头超出套餐范围时，改为打开套餐页。设备报告此摄像头没有信号时，没有反应。</td></tr>
       <tr><td>调暗的静态画面，附皇冠符号与<span class="ui">授权数量不足，无法播放实时画面。</span></td><td>摄像头已启用，但套餐未涵盖。缩略图上方显示一行，例如<span class="ui">当前套餐可播放  2 个摄像头的实时画面，其余摄像头仅显示静态画面。</span>，点击会打开套餐页。见<a class="xref" href="#plans-locked">“套餐未涵盖的摄像头”</a>。</td><td>打开套餐页并显示原因。</td></tr>
@@ -1078,7 +1086,7 @@
   <h4>标签页没有内容时</h4>
   <ul>
     <li>尚未添加任何设备：画面显示<span class="ui">没有设备</span>与<span class="ui">请先在“设备”标签页中添加设备。</span>添加方式见<a class="xref" href="#add">第 3 章“添加设备”</a>。</li>
-    <li>设备没有已启用的摄像头，或所有摄像头都被<span class="ui">隐藏离线摄像头</span>隐藏：画面显示<span class="ui">没有已启用的摄像头</span>与<span class="ui">在设备页面上启用摄像头。</span>见<a class="xref" href="#devices-choose">“选择显示哪些摄像头”</a>。</li>
+    <li>设备没有已启用的摄像头：画面显示<span class="ui">没有已启用的摄像头</span>与<span class="ui">在设备页面上启用摄像头。</span>见<a class="xref" href="#devices-choose">“选择显示哪些摄像头”</a>。所有摄像头都被<span class="ui">隐藏离线摄像头</span>隐藏时，画面显示<span class="ui">所有摄像头都已隐藏</span>。</li>
   </ul>
   <div class="shots pair">
     <figure class="phone"><picture><source type="image/webp" srcset="guide/img/live-empty-780.webp"><img src="guide/img/live-empty.jpg" alt="尚未添加设备时的实时标签页，显示没有设备的消息" loading="lazy" decoding="async" width="900" height="1956"></picture><figcaption>没有设备时的实时标签页</figcaption></figure>
@@ -1113,7 +1121,7 @@
   <ol class="steps">
     <li class="step">
       <p>点击实时标签页右上角的<span class="ui">全屏墙</span>按钮（斜向箭头）。</p>
-      <p class="check"><b class="check-label">确认：</b>墙布满画面。顶部左侧是关闭按钮，右侧是画质、布局与黑边的按钮。设备没有已启用的摄像头时，画面显示<span class="ui">没有已启用的摄像头</span>。墙面从这排按钮下方开始；墙面比画面短时会居中。iPhone 横向握持时，这些按钮改为在右侧排成一列：关闭按钮在最上方，其他按钮在下方；墙面在按钮旁使用整个屏幕高度。</p>
+      <p class="check"><b class="check-label">确认：</b>墙布满画面。顶部左侧是关闭按钮，右侧是画质、布局与黑边的按钮。这些按钮为圆形或胶囊形，带白色外框，在任何画面上都清晰可见。设备没有已启用的摄像头时，画面显示<span class="ui">没有已启用的摄像头</span>。墙面从这排按钮下方开始；墙面比画面短时会居中。iPhone 横向握持时，这些按钮改为在右侧排成一列：关闭按钮在最上方，其他按钮在下方；墙面在按钮旁使用整个屏幕高度。</p>
       <figure class="phone"><picture><source type="image/webp" srcset="guide/img/fullwall-controls-780.webp"><img src="guide/img/fullwall-controls.jpg" alt="录像机的全屏墙：左上角为关闭按钮，右上角依次为 SD 按钮、布局按钮与黑边按钮" loading="lazy" decoding="async" width="900" height="1956"></picture><figcaption>全屏墙与其按钮</figcaption></figure>
     </li>
   </ol>
@@ -1145,7 +1153,9 @@
     <thead><tr><th>按钮</th><th>功能</th><th>是否保存</th></tr></thead>
     <tbody>
       <tr><td><span class="ui">关闭</span>（左上角；iPhone 横向握持时在右侧按钮列的最上方）</td><td>关闭墙。</td><td>否。</td></tr>
+      <tr><td><span class="ui" data-ui="value">SD</span>或<span class="ui" data-ui="value">HD</span></td><td>一次切换所有摄像头的画质，见<a class="xref" href="#live-quality">“墙上的 SD 与 HD”</a>。</td><td>否。每次打开全屏墙时，初始画质取自<span class="ui">多个摄像头</span>的设置。</td></tr>
       <tr><td><span class="ui">布局</span></td><td>在每行两个（起始值）与每行一个缩略图之间切换。按钮上的符号显示下一次点击所切换到的排列。</td><td>是。设备页的全屏墙使用相同的选择。</td></tr>
+      <tr><td>黑边按钮</td><td>依次切换<span class="ui">默认</span>、<span class="ui">放大填满</span>与<span class="ui">拉伸填满</span>。</td><td>否。每次打开全屏墙时，初始显示模式取自设置中的<span class="ui">黑边</span>选项。</td></tr>
     </tbody>
   </table></div>
 
@@ -1183,12 +1193,12 @@
     </li>
     <li class="step">
       <p>点击<span class="ui">实时</span>标签页。</p>
-      <p class="check"><b class="check-label">确认：</b>没有信号的摄像头不再出现在墙上。设备的摄像头全部被隐藏时，画面显示<span class="ui">没有已启用的摄像头</span>。</p>
+      <p class="check"><b class="check-label">确认：</b>没有信号的摄像头不再出现在墙上。设备的摄像头全部被隐藏时，画面显示<span class="ui">所有摄像头都已隐藏</span>。</p>
     </li>
   </ol>
   <ul>
     <li><b>哪些摄像头会被隐藏</b>：设备报告没有信号的摄像头，以及视频流连续两次无法打开的摄像头。摄像头被隐藏之前，Cam Hub 会再试一次。</li>
-    <li><b>被隐藏的摄像头何时回来</b>：被隐藏的摄像头不会再被尝试，直到 App 回到前景、将开关关闭后再打开，或为该设备保存新的账号密码、保存变更后的 HTTPS 设置为止（见<a class="xref" href="#devices-credentials">“变更设备的用户名与密码”</a>与<a class="xref" href="#devices-https">“已保存设备的 HTTPS”</a>）。此时摄像头会再试一次：有画面时留在墙上，再次失败时又被隐藏。设备报告没有信号的摄像头，在设备再次报告有信号时回来；报告的内容在设备页读取摄像头列表时更新。</li>
+    <li><b>被隐藏的摄像头何时回来</b>：被隐藏的摄像头不会再被尝试，直到 App 回到前台、将开关关闭后再打开，或为该设备保存新的账号密码、保存变更后的 HTTPS 设置为止（见<a class="xref" href="#devices-credentials">“变更设备的用户名与密码”</a>与<a class="xref" href="#devices-https">“已保存设备的 HTTPS”</a>）。此时摄像头会再试一次：有画面时留在墙上，再次失败时又被隐藏。如果摄像头因设备报告无信号而隐藏，设备再次报告有信号时，摄像头就会重新显示。每次在设备页面读取摄像头列表时，Cam Hub 都会更新信号状态。Cam Hub 打开期间，也会大约每 5 分钟更新一次。</li>
     <li><b>适用范围</b>：实时标签页与全屏墙，包含设备页的全屏墙。此设置属于 App 设置的备份内容，并会被<span class="ui">恢复默认设置</span>重置，见<a class="xref" href="#settings-reset">“重置：恢复默认设置、删除所有数据、删除 iCloud 备份”</a>。</li>
   </ul>
 </section>
@@ -1299,7 +1309,7 @@
     <li>喇叭播放的是摄像头的声音。要通过摄像头说话，见<a class="xref" href="#single-talk">“双向对讲”</a>。</li>
     <li>iPhone 的静音开关设为静音时，摄像头的声音仍会播放。</li>
     <li>此选择是整个 App 共用的一个开关。选择会被记住，初始为关闭。缩略图与墙不会播放声音，只有单摄像头视图与摄像头的特写视图会播放。</li>
-    <li>播放摄像头声音期间，iPhone 上的其他音频会被调低音量。App 离开前景时，声音停止。</li>
+    <li>播放摄像头声音期间，iPhone 上的其他音频会被调低音量。App 离开前台时，声音停止。</li>
     <li>回放时，只有在一般速度下才会播放声音，见<a class="xref" href="#playback-speed">“播放速度”</a>。</li>
   </ul>
 
@@ -1379,7 +1389,7 @@
   </ol>
   <ul>
     <li><b>麦克风</b>：只有按住按钮期间才使用麦克风。放开后，摄像头的对讲通道会保持打开约 15 秒，下一次按下时可立即说话。</li>
-    <li><b>结束对讲</b>：离开单摄像头视图、App 离开前景，以及开始回放时，对讲都会结束。回放时不显示对讲按钮。</li>
+    <li><b>结束对讲</b>：离开单摄像头视图、App 离开前台，以及开始回放时，对讲都会结束。回放时不显示对讲按钮。</li>
     <li><b>横向</b>：横向时，对讲按钮位于画面右上角、喇叭按钮旁，见<a class="xref" href="#single-picture">“黑边、旋转与横向”</a>。</li>
     <li><b>旁白</b>：在按钮上点两下开始对讲，再点两下则停止。</li>
   </ul>
@@ -1506,7 +1516,7 @@
     <li><b>被拒绝的移动</b>：设备拒绝控制板的移动指令时，不会显示消息。</li>
     <li><b>已保存的位置</b>：Cam Hub 只会叫出摄像头上已有的位置。位置在设备本身创建与修改，不在 Cam Hub 中。</li>
     <li><b>移动失败时</b>：摄像头无法移到原点位置或已保存的位置时，会显示消息说明原因。</li>
-    <li><b>停止</b>：手指放开、离开单摄像头视图、App 离开前景、折叠控制板，以及开始回放时，移动都会停止。全屏墙与 LiveView Mix 墙上的摄像头特写视图也提供相同的控制板。</li>
+    <li><b>停止</b>：手指放开、离开单摄像头视图、App 离开前台、折叠控制板，以及开始回放时，移动都会停止。全屏墙与 LiveView Mix 墙上的摄像头特写视图也提供相同的控制板。</li>
   </ul>
 
   <h3 id="single-window">在独立窗口中显示摄像头</h3>
@@ -1526,7 +1536,8 @@
     <li>每个窗口都是独立的观看画面，有各自的时间轴与回放。同一个摄像头的两个窗口共用设备的实时画面。</li>
     <li>设备页上每台摄像头的菜单都提供<span class="ui">在新窗口中打开</span>，已停用或已暂停的摄像头也不例外。已停用的摄像头在窗口中显示其静态画面、<span class="ui">授权数量不足，无法播放实时画面。</span>与<span class="ui">查看套餐</span>，即使套餐仍有名额也是如此。要观看该摄像头，请在设备页上启用（见<a class="xref" href="#devices-plan">“套餐限额与启用摄像头”</a>），再关闭窗口并重新打开。以<span class="ui">暂停画面</span>暂停的录像机摄像头，在窗口中照常播放。</li>
     <li>以系统的窗口控件关闭窗口。</li>
-    <li>摄像头已被删除时，窗口显示黑色画面，中央有带斜线的摄像头符号。</li>
+    <li>恢复备份后，若备份中有这个摄像头，窗口会继续显示它。</li>
+    <li>窗口打开期间删除摄像头时，窗口会自动关闭。系统重新打开窗口，而摄像头已不存在时，窗口显示黑色画面，中央有带斜线的摄像头符号。</li>
   </ul>
 
   <h3 id="single-duo">折叠 iPhone Duo 时的单摄像头视图</h3>
@@ -1596,10 +1607,10 @@
       <tr><td><span class="ui">用户名或密码错误。</span>与<span class="ui">重试</span></td><td>设备拒绝了账号。Cam Hub 对一台设备的所有摄像头只登录一次；被拒绝后，约一分钟内不会再登录该设备，以免账号被锁定，因此这段时间内点击<span class="ui">重试</span>会显示相同的消息。设备上的密码变更后，请以<span class="ui">编辑凭据</span>输入新密码，见<a class="xref" href="#devices-credentials">“变更设备的用户名与密码”</a>。</td></tr>
       <tr><td><span class="ui">短时间内请求过于频繁，请稍等一分钟后重试。</span>与<span class="ui">重试</span></td><td>短时间内有过多要求送到设备或其服务。此情况下 Cam Hub 不会自行重试。等待一分钟后，点击<span class="ui">重试</span>。</td></tr>
       <tr><td><span class="ui">没有保存密码，请到“设备”重新输入。</span>与<span class="ui">重试</span></td><td>这部 iPhone 或 iPad 上没有保存该设备的密码，例如换用新机之后。Cam Hub 不会向设备发送任何请求。请重新输入密码，或恢复 iCloud 备份，见<a class="xref" href="#devices-password-missing">“没有保存密码的设备”</a>。</td></tr>
-      <tr><td><span class="ui">这台设备的安全证书已更改。请在设备编辑菜单的“HTTPS”中检查。</span>与<span class="ui">重试</span></td><td>该设备已打开 HTTPS，而设备出示的证书与信任的证书不同。在检查证书之前，Cam Hub 不会连接，见<a class="xref" href="#devices-https">“已保存设备的 HTTPS”</a>。</td></tr>
+      <tr><td><span class="ui">这台设备的安全证书已更改。请在设备页面的“HTTPS”中检查。</span>与<span class="ui">重试</span></td><td>该设备已打开 HTTPS，而设备出示的证书与信任的证书不同。在检查证书之前，Cam Hub 不会连接，见<a class="xref" href="#devices-https">“已保存设备的 HTTPS”</a>。</td></tr>
       <tr><td><span class="ui">无法加载此设备已保存的密码。</span>与<span class="ui">重试</span></td><td>无法读取已保存的密码。请在设备页以<span class="ui">编辑凭据</span>重新输入，见<a class="xref" href="#devices-credentials">“变更设备的用户名与密码”</a>。</td></tr>
       <tr><td><span class="ui">此录像机对视频进行了加密，Cam Hub 无法通过其自有协议读取。请重新添加，并在“连接方式”中选择 ONVIF。</span></td><td>录像机以其专用的协议发送加密的画面。请以 ONVIF 作为连接方式重新添加，见<a class="xref" href="#add-methods">“连接方式的选择”</a>。</td></tr>
-      <tr><td><span class="ui">录像机没有播放这段录像，可能已被覆盖——请选择其他时间。</span></td><td>录像机拒绝播放该段录像，例如录像已被覆盖。请在时间轴上选择其他时间。</td></tr>
+      <tr><td><span class="ui">录像机没有播放这段录像，可能已被覆盖——请选择其他时间。</span>与<span class="ui">重试</span></td><td>录像机拒绝播放该段录像，例如录像已被覆盖。请在时间轴上选择其他时间。</td></tr>
       <tr><td>静态画面与<span class="ui">授权数量不足，无法播放实时画面。</span>、<span class="ui">查看套餐</span></td><td>套餐未涵盖这台摄像头，例如单摄像头视图打开期间订阅已到期，见<a class="xref" href="#plans-locked">“套餐未涵盖的摄像头”</a>。点击<span class="ui">查看套餐</span>打开套餐页，或依<a class="xref" href="#devices-plan">“套餐限额与启用摄像头”</a>的说明释放名额。套餐重新涵盖该摄像头时，录像从停止时的位置继续播放。</td></tr>
       <tr><td><span class="ui">这个摄像头的 HD 画面正被其他设备使用，已切换为 SD。</span>与<span class="ui">重试 HD</span></td><td>其他设备正在使用这台摄像头的 HD 视频流，见<a class="xref" href="#single-hd-busy">“高清被其他设备使用时”</a>。</td></tr>
       <tr><td><span class="ui">录像已播完</span>与<span class="ui">返回实时</span></td><td>播放中的录像没有后续内容，见<a class="xref" href="#playback-playing">“播放录像期间”</a>。</td></tr>
@@ -1607,7 +1618,7 @@
     </tbody>
   </table></div>
   <div class="shots pair">
-    <figure class="phone"><picture><source type="image/webp" srcset="guide/img/single-reconnecting-780.webp"><img src="guide/img/single-reconnecting.jpg" alt="视频流重新连接时的单摄像头视图：黑色的画面区显示转圈图标与“重新连接中…”，右上角为“实时”标签，右下角为镜头控制按钮；其下为控制栏，左侧为“快照”与红色录制按钮，右侧为 SD 与 HD 切换，再下为“无法连接到这台设备。”与时间轴是空的录像区域" loading="lazy" decoding="async" width="900" height="1956"></picture><figcaption>重新连接时的画面</figcaption></figure>
+    <figure class="phone"><picture><source type="image/webp" srcset="guide/img/single-reconnecting-780.webp"><img src="guide/img/single-reconnecting.jpg" alt="视频流重新连接时的单摄像头视图：黑色的画面区显示转圈图标与“正在重新连接…”，右上角为“实时”标签；其下为控制栏，左侧为“快照”与红色录制按钮，右侧为 SD 与 HD 切换，再下为“无法连接到这台设备。”与录像区域，其中时间轴是空的，下方有“重试”按钮" loading="lazy" decoding="async" width="900" height="1956"></picture><figcaption>重新连接时的画面</figcaption></figure>
     <figure class="phone"><picture><source type="image/webp" srcset="guide/img/single-failed-780.webp"><img src="guide/img/single-failed.jpg" alt="单摄像头视图：深色的画面区显示失败消息与重试按钮" loading="lazy" decoding="async" width="900" height="1956"></picture><figcaption>失败消息与重试按钮</figcaption></figure>
   </div>
   <ol class="steps">
@@ -1622,7 +1633,7 @@
   </ol>
   <p>消息以 App 的语言显示。少数来自视频流本身的消息，无论 App 使用哪种语言，都可能以英文显示，例如 <code>Connection closed</code>、<code>No video track in SDP</code> 或 <code>HTTP 404</code>。</p>
   <p>画面一直是黑的而且没有消息时，可能是设备发送了 iPhone 无法解码的画面格式。Cam Hub 只播放 <code>H.264</code> 与 <code>H.265</code> 的画面，而且超出 iPhone 解码器上限的画面尺寸无法显示。在设备上调低分辨率，或改用 <code>H.264</code> 格式，可能有帮助。</p>
-  <p>App 转入后台或 iPhone 锁定时，视频流会停止，在画中画中继续播放时除外（见<a class="xref" href="#single-pip">“画中画”</a>）。App 回到前景后，视频流自动重新连接。播放中的录像会从停止时的位置继续。</p>
+  <p>App 转入后台或 iPhone 锁定时，视频流会停止，在画中画中继续播放时除外（见<a class="xref" href="#single-pip">“画中画”</a>）。App 回到前台后，视频流自动重新连接。播放中的录像会从停止时的位置继续。</p>
 
   <h3 id="single-limits">不提供的功能</h3>
   <ul>
@@ -1801,9 +1812,9 @@
       <tr><td><span class="ui">这一天没有事件。</span></td><td>该日没有事件，适用于其他所有设备。</td></tr>
       <tr><td><span class="ui">此设备无法搜索人员事件索引。</span></td><td>设备不响应检测到人员的搜索时（例如没有人员索引的较旧录像机），在<span class="ui">事件</span>下取代列表显示。此时设备因事件而产生的录像不会列出，但仍可从时间轴上的红色长条播放。连续录像的列表不受影响。</td></tr>
       <tr><td><span class="ui">此设备无法搜索其事件。</span></td><td>同上，适用于标明移动与警报输入的设备。</td></tr>
-      <tr><td>时间轴上方带警告符号的消息：<span class="ui">该账号无法读取这台设备上的录像。</span>、<span class="ui">无法连接到这台设备。</span>、<span class="ui">这台设备无法识别此摄像头的录像。</span>或<span class="ui">此摄像头当前离线。</span></td><td>该日的搜索因消息所述的原因而失败。消息显示期间，仍可更换日期，尝试其他日期。账号的问题，请检查用户名、密码，以及账号在设备上的权限；连接的问题，见<a class="xref" href="#trouble">第 15 章“疑难排解”</a>。</td></tr>
-      <tr><td><span class="ui">短时间内请求过于频繁，请稍等一分钟后重试。</span></td><td>设备或其服务因要求过多而拒绝了搜索，或设备仍在处理先前的搜索。等待一分钟后，重新选择日期。</td></tr>
-      <tr><td>同一位置的其他消息，例如<span class="ui">设备返回了意外的响应。</span>、<span class="ui">连接超时。</span>或<span class="ui">出错了。请重试。</span></td><td>搜索因其他原因而失败。请重新选择日期。消息持续出现时，见<a class="xref" href="#trouble">第 15 章“疑难排解”</a>。</td></tr>
+      <tr><td>时间轴上方带警告符号的消息：<span class="ui">该账号无法读取这台设备上的录像。</span>、<span class="ui">无法连接到这台设备。</span>、<span class="ui">这台设备无法识别此摄像头的录像。</span>或<span class="ui">此摄像头当前离线。</span></td><td>该日的搜索因消息所述的原因而失败。消息显示期间，仍可更换日期，尝试其他日期。列表的位置会出现<span class="ui">重试</span>，点击后再次搜索同一天。账号的问题，请检查用户名、密码，以及账号在设备上的权限；连接的问题，见<a class="xref" href="#trouble">第 15 章“疑难排解”</a>。</td></tr>
+      <tr><td><span class="ui">短时间内请求过于频繁，请稍等一分钟后重试。</span></td><td>设备或其服务因要求过多而拒绝了搜索，或设备仍在处理先前的搜索。等待一分钟后，点击<span class="ui">重试</span>。</td></tr>
+      <tr><td>同一位置的其他消息，例如<span class="ui">设备返回了意外的响应。</span>、<span class="ui">连接超时。</span>或<span class="ui">出错了。请重试。</span></td><td>搜索因其他原因而失败。请点击<span class="ui">重试</span>。消息持续出现时，见<a class="xref" href="#trouble">第 15 章“疑难排解”</a>。</td></tr>
     </tbody>
   </table></div>
 
@@ -1817,7 +1828,7 @@
     <li><b>放大与平移</b>：与实时模式相同，见<a class="xref" href="#single-zoom">“放大与平移”</a>。PTZ 的镜头控制与对讲按钮在回放时隐藏。</li>
     <li><b>被拒绝的录像</b>：录像机不播放某段录像时（例如录像已被覆盖），画面上显示<span class="ui">录像机没有播放这段录像，可能已被覆盖——请选择其他时间。</span>请在时间轴上选择其他时间。</li>
     <li><b>以文件送达的录像</b>：部分设备将录像以文件形式交付。此时画面区显示<span class="ui">正在下载录像…  45%</span>与进度条，之后录像以系统的视频播放器播放，播放器有自己的控件。此情况下，时间轴的光标不会跟随播放。下载的文件保存在 iPhone 的缓存中，上限约 <code>500 MB</code>，因此同一段录像不必重复下载；<span class="ui">删除所有数据</span>会清除缓存，删除设备则会移除从该设备下载的文件。录制按钮的位置改为分享按钮（<span class="ui">共享录像</span>），可分享整个文件，见<a class="xref" href="#single-clip">“录制片段”</a>。</li>
-    <li><b>背景</b>：App 离开前景或 iPhone 锁定时，回放会停止。App 回到前景后，回放从停止时的位置继续。</li>
+    <li><b>后台</b>：App 离开前台或 iPhone 锁定时，回放会停止。App 回到前台后，回放会从上次停止的位置继续。</li>
   </ul>
   <h4>回到实时画面</h4>
   <ol class="steps">
@@ -1881,8 +1892,8 @@
   <ol class="steps">
     <li class="step">
       <p>开始播放一段录像，并将 iPhone 转为横向。</p>
-      <p class="check"><b class="check-label">确认：</b>画面布满屏幕。画面下缘有一条控制条，包含标签<span class="ui">回放  15:00:03</span>、速度按钮、<span class="ui">返回实时</span>与时间轴。</p>
-      <figure class="land"><picture><source type="image/webp" srcset="guide/img/playback-landscape-1100.webp 1100w, guide/img/playback-landscape-1600.webp 1600w" sizes="(min-width: 800px) 760px, 94vw"><img src="guide/img/playback-landscape.jpg" alt="横向的录像回放：画面占满屏幕高度，上方有返回按钮、中央的回放标签与红色录制按钮；下缘的控制条包含回放标签、速度按钮、回到实时与时间轴" loading="lazy" decoding="async" width="1600" height="736"></picture><figcaption>横向的录像回放</figcaption></figure>
+      <p class="check"><b class="check-label">确认：</b>画面布满屏幕。画面上方显示标签<span class="ui">回放  15:00:03</span>；画面下缘有一条控制条，包含速度按钮、<span class="ui">返回实时</span>与时间轴。</p>
+      <figure class="land"><picture><source type="image/webp" srcset="guide/img/playback-landscape-1100.webp 1100w, guide/img/playback-landscape-1600.webp 1600w" sizes="(min-width: 800px) 760px, 94vw"><img src="guide/img/playback-landscape.jpg" alt="横向的录像回放：画面占满屏幕高度，上方有返回按钮、中央的回放标签与红色录制按钮；下缘的控制条包含速度按钮、返回实时与时间轴" loading="lazy" decoding="async" width="1600" height="736"></picture><figcaption>横向的录像回放</figcaption></figure>
     </li>
     <li class="step">
       <p>在控制条中拖动时间轴，并在想看的时间放开手指。</p>
@@ -2077,8 +2088,10 @@
     <thead><tr><th>项目</th><th>说明</th></tr></thead>
     <tbody>
       <tr><td>页面上方的计数</td><td><span class="ui" data-ui="value">已选 6 个摄像头</span>随勾选实时更新，只计算摄像头，不含空格、图片、时钟、标签与控制面板。</td></tr>
+      <tr><td>摄像头行</td><td>每台设备对应一个分区，每个摄像头占一行，依次显示选择圆圈、缩略图、摄像头编号和名称。只有套餐涵盖且能正常播放的摄像头才会显示实时缩略图。其他摄像头的缩略图与墙上对应格子的显示内容相同，可能是<span class="ui">已暂停</span>、<span class="ui">已停用</span>、超出套餐限额的摄像头的静态画面或<span class="ui">无信号</span>，详见<a class="xref" href="#lvm-states">“格子无法显示摄像头时”</a>。</td></tr>
       <tr><td>勾选顺序</td><td>新勾选的摄像头放进墙上第一个未使用的格子；没有未使用的格子时，放在最后一个有内容的格子之后。要把摄像头放进指定的格子，在<span class="ui">排列墙面</span>使用<span class="ui">在这里放摄像头</span>，见<a class="xref" href="#lvm-arrange">“排列墙与格子”</a>。</td></tr>
       <tr><td>重复</td><td>同一个摄像头在同一面墙上只能放一次。</td></tr>
+      <tr><td><span class="ui">SD</span> ｜ <span class="ui">HD</span></td><td>勾选摄像头后，该行右侧会出现画质选择按钮。如果按钮与名称无法并排显示，按钮会显示在名称下方。新添加的摄像头默认使用 <span class="ui">SD</span>。</td></tr>
       <tr><td><span class="ui">全部 SD</span>、<span class="ui">全部 HD</span></td><td>页面上方的两个按钮，一次改变所有已选摄像头的画质。</td></tr>
       <tr><td><span class="ui">没有设备</span></td><td>尚未添加任何设备时显示，并提示先添加设备。</td></tr>
     </tbody>
@@ -2280,7 +2293,7 @@
   <p>预期结果：墙依自己画的布局呈现，大格中是重要的摄像头。控制面板见<a class="xref" href="#webhook">第 9 章“控制面板与 Webhook”</a>。墙的格子、大格的位置与每格的内容都保存在这台设备；换设备时，备份与恢复可一并带走，见<a class="xref" href="#lvm-settings">“设置中的 LiveView Mix”</a>。</p>
 
   <h3 id="lvm-arrange">排列墙与格子</h3>
-  <p>路径：<span class="path"><span class="ui">LiveView Mix</span> › <span class="ui">调整布局</span> › <span class="ui">排列墙面</span></span>。此处决定每个格子放什么。标题为<span class="ui">排列</span>，画面由上而下为：布局列、画布、<span class="ui">提示</span>与<span class="ui">顺序</span>列表。<span class="ui">排列墙面</span>在已选摄像头，或已有设备时即可使用。</p>
+  <p>路径：<span class="path"><span class="ui">LiveView Mix</span> › <span class="ui">调整布局</span> › <span class="ui">排列墙面</span></span>。此处决定每个格子放什么。标题为<span class="ui">排列</span>，画面由上而下为：布局列、画布、<span class="ui">提示</span>与<span class="ui">顺序</span>列表。iPhone 横着拿时，画布位于<span class="ui">提示</span>与<span class="ui">顺序</span>列表的旁边。<span class="ui">排列墙面</span>在已选摄像头，或已有设备时即可使用。</p>
   <figure class="phone clip"><video class="clip" src="guide/vid/rec-arrange-swap.mp4" poster="guide/img/rec-arrange-swap-780.webp" aria-label="调整墙顺序：把一个画面拖到另一个画面上，两者互换；拖到空格则移到该处。" muted loop playsinline preload="metadata"></video><figcaption>调整墙顺序：把一个画面拖到另一个画面上，两者互换；拖到空格则移到该处。</figcaption></figure>
   <figure class="phone"><picture><source type="image/webp" srcset="guide/img/lvm-arrange-full-780.webp"><img src="guide/img/lvm-arrange-full.jpg" alt="排列页面：上方是布局列，中间的画布显示十个格子，第 9 格为控制面板、第 10 格为时钟，下方是提示与顺序列表" loading="lazy" decoding="async" width="900" height="1956"></picture><figcaption>排列页面</figcaption></figure>
   <ul>
@@ -2289,8 +2302,8 @@
     <li><b>尚未使用的格子</b>：以虚线与 + 标明，是没有任何内容的格子，可能位于有内容的格子之间，也可能在最后一格之后。点击后可选择要放入的内容，见下表。</li>
     <li><b>页面切换</b>：格子多于布局容量时，画布下方出现左右箭头与<span class="ui" data-ui="value">第 1 页，共 2 页</span>；也可以左右滑动换页。当前这一页完全没有内容时，箭头旁出现<span class="ui">删除这一页</span>：删除这一页后，其后的页面各往前移一页，格子位置不变。排列页面上的<span class="ui">取消</span>可以复原。</li>
     <li><b><span class="ui">提示</span></b>：可折叠的说明。折叠状态会被记住。</li>
-    <li><b><span class="ui">顺序</span>列表</b>：只列出有内容的格子，每行标明自己的格子编号。摄像头行上方是摄像头名称，下方是设备名称。其他行显示内容种类（<span class="ui">控制</span>、<span class="ui">时钟</span>、<span class="ui">标签</span>、<span class="ui">格子图片</span>，只有颜色的格子则为<span class="ui">空位</span>）；控制面板行另外显示面板标题，标签行显示标签的文本，方便分辨同种类的格子。</li>
-    <li>工具列：左上角<span class="ui">取消</span>，右上角<span class="ui" data-ui="system">编辑</span>与<span class="ui">完成</span>。</li>
+    <li><b><span class="ui">顺序</span>列表</b>：只列出有内容的格子，每行标明自己的格子编号。摄像头行上方是摄像头名称，下方是设备名称；两者相同时只显示一个名称。其他行显示内容种类（<span class="ui">控制</span>、<span class="ui">时钟</span>、<span class="ui">标签</span>、<span class="ui">格子图片</span>，只有颜色的格子则为<span class="ui">空位</span>）；控制面板行另外显示面板标题，标签行显示标签的文本，方便分辨同种类的格子。</li>
+    <li>工具栏左上角是<span class="ui">取消</span>，右上角是<span class="ui">完成</span>。<span class="ui" data-ui="system">编辑</span>位于<span class="ui">顺序</span>标题旁。</li>
   </ul>
   <figure class="phone"><picture><source type="image/webp" srcset="guide/img/lvm-arrange-pages-780.webp"><img src="guide/img/lvm-arrange-pages.jpg" alt="排列页面：墙有两页时，画布下方出现左右箭头与第 1 页，共 2 页" loading="lazy" decoding="async" width="900" height="1956"></picture><figcaption>墙有两页时的页面切换</figcaption></figure>
   <p>点击尚未使用的格子，会出现以格子编号为标题的菜单，例如<span class="ui" data-ui="value">第 7 格</span>：</p>
@@ -2343,7 +2356,7 @@
   <p>以列表互换位置与清空格子：</p>
   <ol class="steps">
     <li class="step">
-      <p>点击右上角的<span class="ui" data-ui="system">编辑</span>。</p>
+      <p>点击标题<span class="ui">顺序</span>旁的<span class="ui" data-ui="system">编辑</span>。</p>
       <p class="check"><b class="check-label">确认：</b><span class="ui">顺序</span>列表的每一行出现排序把手与移除按钮。</p>
     </li>
     <li class="step">
@@ -2645,7 +2658,7 @@
     <li>在 LiveView Mix 标签页中，每张画布都依自己的布局显示墙，并有自己的墙页，与全屏墙相同。没有预览说明，也没有<span class="ui">排列：自动</span>按钮。</li>
     <li>点击画布上的摄像头，会在该画布内打开这台摄像头的单摄像头视图，说明见<a class="xref" href="#lvm-closeup">“打开单一摄像头”</a>中的“从全屏墙打开”。点击超出套餐的摄像头的静态画面没有作用。</li>
     <li><span class="ui">全屏</span>以铺满屏幕方式同时打开两张画布，上方画布左上角有 <span class="ui" data-ui="icon">✕</span> 按钮。</li>
-    <li>只容得下一张画布时（iPhone Duo 完全展开、合上，或像书本一样竖着拿），全屏墙与标签页相同，一次显示一张画布。只有上方画布（或取代它的竖向页面）有 <span class="ui" data-ui="icon">✕</span>。画面显示下方画布时，要关闭墙，先在它的第一个墙页往回滑，回到上方画布，再点击 <span class="ui" data-ui="icon">✕</span>。</li>
+    <li>只容得下一张画布时（iPhone Duo 完全展开、合上，或像书本一样竖着拿），全屏墙与标签页相同，一次显示一张画布。画面上的画布都有 <span class="ui" data-ui="icon">✕</span>，点击即可关闭墙。</li>
     <li>显示两张画布期间，编辑页面没有<span class="ui">横向页面</span>与<span class="ui">竖向页面</span>切换按钮。</li>
     <li>下方画布的控制面板只在两张画布打开期间计入套餐额度，并出现在 Apple Watch 上。</li>
     <li>下方画布会随备份带走。在 iPhone 或 iPad 上恢复时会保留但不显示；再次在 iPhone Duo 上恢复时，下方画布随之恢复。</li>
@@ -3382,7 +3395,7 @@ Content-Type: application/json
   <ol class="steps">
     <li class="step">
       <p>在装有 Cam Hub 的 iPhone 或 iPad 上，点击收到的分享链接。</p>
-      <p class="check"><b class="check-label">确认：</b>Cam Hub 打开<span class="ui">导入摄像头</span>页面，代码已填入文本框。代码已锁定时，显示对应的锁头提示。</p>
+      <p class="check"><b class="check-label">确认：</b>Cam Hub 打开<span class="ui">导入摄像头</span>页面，代码已填入文本框。点击<span class="ui">完成</span>会关闭页面，不进行导入。代码已锁定时，显示对应的锁头提示。</p>
     </li>
     <li class="step">
       <p>点击<span class="ui">导入摄像头</span>，已锁定时再输入 PIN 或密码。</p>
@@ -3447,6 +3460,7 @@ Content-Type: application/json
   <div class="table-wrap"><table>
     <thead><tr><th>项目</th><th>iCloud 备份</th><th>共享代码</th></tr></thead>
     <tbody>
+      <tr><td>设备</td><td>全部设备</td><td>勾选的设备</td></tr>
       <tr><td>每台设备的数据</td><td colspan="2">名称、地址、端口、用户名、密码（制作备份或代码的设备上有保存密码时）、连接方式、HTTPS 设置（含端口与信任的证书）、型号、序号、固件版本、设备在列表中的顺序，以及 NAS 供硬盘健康使用的 SNMP 设置（团体名称与端口）。</td></tr>
       <tr><td>摄像头</td><td colspan="2">摄像头名称与自定义名称、启用状态、暂停状态。</td></tr>
       <tr><td>App 设置</td><td>一律包含</td><td>只在打开<span class="ui">包含 App 设置</span>时包含，且收到的人选择<span class="ui">同时使用对方的设置</span>才会套用</td></tr>
@@ -3455,6 +3469,7 @@ Content-Type: application/json
   <p><b>恢复或导入后的 HTTPS</b>：备份或代码可以为设备打开 HTTPS，并带入其 HTTPS 端口与信任的证书，但不会关闭 HTTPS。只有备份或代码中该设备的 HTTPS 同时带有端口与证书时才会打开；以较早版本的 Cam Hub 制作的备份或代码，不会改变 HTTPS。这台设备上已使用 HTTPS 的设备，保留自己的 HTTPS 端口与信任的证书，除非备份或代码把它改到另一个地址或 HTTP 端口，且带有该设备的 HTTPS。代码中不带密码的设备，见<a class="xref" href="#share-addresses">“代码会变更摄像头地址时”</a>。要关闭 HTTPS，或信任更新后的证书，使用该设备的<span class="ui">HTTPS</span>画面，见<a class="xref" href="#devices-https">“已保存设备的 HTTPS”</a>。备份或代码中不带密码的设备，保留这台设备上保存的密码。</p>
   <p>App 设置包括：语言；LiveView Mix，也就是横向页面、竖向页面与<span class="ui">竖向页面</span>开关，以及 iPhone Duo 的两张画布与<span class="ui">两张画布</span>开关，各含布局、格子图片与控制面板（含标头中的值）；LiveView Mix 标签页预览的排列方式；<span class="ui">翻页时保持摄像头连接</span>选项；<span class="ui">启动时打开</span>的选择；实时标签页的设备与全屏墙的<span class="ui">布局</span>；<span class="ui">默认画质</span>、<span class="ui">黑边</span>、<span class="ui">画面铺满屏幕</span>与<span class="ui">隐藏离线摄像头</span>；声音偏好；以及网段扫描的范围。LiveView Mix 各页面的说明见<a class="xref" href="#lvm-pages">“竖向页面”</a>。</p>
   <p>在 iPhone Duo 以外的设备上，下方画布与<span class="ui">两张画布</span>开关会保留，但不会使用；设置再带到 iPhone Duo 时，便恢复作用。Apple TV 只显示横向页面。</p>
+  <p>不包含：套餐和订阅状态（与 Apple 账户关联，可通过<span class="ui">恢复购买</span>恢复，详见<a class="xref" href="#plans-subscribe">“购买、订阅与恢复购买”</a>）、已保存的设备报告以及上方未列出的其他数据。</p>
 
   <h3 id="share-icloud">备份到 iCloud</h3>
   <p>前提条件：这台设备已在系统设置中登录 iCloud。未登录时，备份只留在这台设备上，不会到达其他设备。</p>
@@ -3492,7 +3507,7 @@ Content-Type: application/json
     <li><b>两个目的地各自独立</b>。每次对<span class="ui">我的备份</span>点击<span class="ui">立即备份</span>，都会添加一份备份，先前的备份保留到删除为止（见<a class="xref" href="#share-versions">“多份命名备份：重命名与删除”</a>）。<span class="ui">Apple TV</span>目的地只保留一份，每次备份都会取代它。备份到其中一个目的地，不会改动另一个。</li>
     <li><b>iPhone 与 iPad 可以恢复任何一份备份，Apple TV 只能恢复<span class="ui">Apple TV</span>那一份</b>。在 iPhone 或 iPad 上改了设备或墙之后，须再备份一次到<span class="ui">Apple TV</span>，电视才会取得新的内容。</li>
     <li><b>备份空间有上限</b>。所有备份，也就是<span class="ui">我的备份</span>的每一份与 Apple TV 副本，合计共用约 <code>1 MB</code> 的 iCloud 空间，其中大部分由格子图片占用。空间已满时，页面显示<span class="ui">Cam Hub 在 iCloud 中的备份空间已满。请删除较早的备份或移除一些格子图片后重试。</span></li>
-    <li>这台设备未登录 iCloud 时，页面显示橙色的<span class="ui">仅保存在这台设备上。登录 iCloud 后才会在云端保留一份副本。</span>无法保存备份时，显示<span class="ui">无法保存备份。请检查是否已登录 iCloud。</span>或<span class="ui">备份失败。请检查是否已登录 iCloud，然后重试。</span></li>
+    <li>这台设备未登录 iCloud 时，页面显示橙色的<span class="ui">仅保存在这台设备上。登录 iCloud 后才会在云端保留一份副本。</span>无法保存备份时，显示<span class="ui">无法保存备份。请重试。</span></li>
     <li><b>删除所有数据之前先备份</b>。<span class="ui">删除所有数据</span>会移除这台设备上的所有设备与已保存的密码，iCloud 备份不受影响，之后可依<a class="xref" href="#share-restore">“从 iCloud 恢复”</a>恢复。没有 iCloud 备份时，设备密码无法找回。见<a class="xref" href="#settings">第 13 章“设置”</a>。</li>
   </ul>
   <div class="callout note">
@@ -3539,7 +3554,7 @@ Content-Type: application/json
     <li>名称开头与结尾的空格会被移除。重命名只改变名称，备份的内容与日期维持不变。</li>
     <li>在使用同一个 Apple 账户的其他设备上创建、重命名或删除的备份，会在 iCloud 同步后反映在列表中，页面打开时也是如此。</li>
     <li>以较早版本的 Cam Hub 制作的备份，会以其中一份备份的形式出现在列表中。</li>
-    <li>新名称无法保存时，出现警示<span class="ui">无法保存备份。请检查是否已登录 iCloud。</span></li>
+    <li>新名称无法保存时，出现警示<span class="ui">无法保存备份。请重试。</span></li>
     <li>要一次删除所有备份，见<a class="xref" href="#share-delete">“删除所有 iCloud 备份”</a>。</li>
   </ul>
 
@@ -3552,7 +3567,7 @@ Content-Type: application/json
     </li>
     <li class="step">
       <p>在<span class="ui">备份与恢复</span>区域点击<span class="ui">从 iCloud 恢复</span>。</p>
-      <p class="check"><b class="check-label">确认：</b>画面显示<span class="ui">从 iCloud 恢复</span>页面，<span class="ui">来源</span>选择器已选取<span class="ui">我的备份</span>，其下是<span class="ui">选择备份</span>列表与<span class="ui">恢复</span>按钮。最新的备份标有对勾。找不到备份时，列表显示<span class="ui">未在 iCloud 中找到备份。请先用相同的 Apple 账户从您的 iPhone 备份。</span>，<span class="ui">恢复</span>按钮无法点击。</p>
+      <p class="check"><b class="check-label">确认：</b>画面显示<span class="ui">从 iCloud 恢复</span>页面，<span class="ui">来源</span>选择器已选取<span class="ui">我的备份</span>，其下是<span class="ui">选择备份</span>列表与<span class="ui">恢复</span>按钮。最新的备份标有对勾。找不到备份时，列表显示<span class="ui">未在 iCloud 中找到备份。请先用登录相同 Apple 账户的 iPhone 或 iPad 进行备份。</span>，<span class="ui">恢复</span>按钮无法点击。</p>
     </li>
     <li class="step">
       <p>点击要恢复的备份。</p>
@@ -3893,7 +3908,7 @@ Content-Type: application/json
 
   <h3 id="plans-lapse">订阅到期或变更时</h3>
   <ul>
-    <li>Cam Hub 在回到前景时重新检查套餐。订阅到期而没有续订，或改为较低的套餐后，可使用的数量随之减少。持有一次买断时，原本由到期订阅涵盖的独立摄像头或录像机，退回一次买断的数量。</li>
+    <li>Cam Hub 在回到前台时重新检查套餐。订阅到期而没有续订，或改为较低的套餐后，可使用的数量随之减少。持有一次买断时，原本由到期订阅涵盖的独立摄像头或录像机，退回一次买断的数量。</li>
     <li>App Store 无法确认购买时（例如设备离线，或已注销 App Store），最后一次确认的套餐最多维持 14 天。Apple 报告已结束、已退款，或已被同组其他套餐取代的购买，则立即结束。</li>
     <li>摄像头的开关状态不会被改写，设备、名称、墙的布局与设置都保留。超出新数量的摄像头改为显示静态画面，见<a class="xref" href="#plans-locked">“套餐未涵盖的摄像头”</a>；保留的顺序同<a class="xref" href="#plans-count">“哪些项目计入套餐”</a>。</li>
     <li>重新订阅或恢复购买后，这些摄像头恢复播放，不必重新添加设备。</li>
@@ -4002,7 +4017,7 @@ Content-Type: application/json
     <thead><tr><th>项目</th><th>意义</th></tr></thead>
     <tbody>
       <tr><td>大字数字</td><td>速度，单位为 <code>km/h</code>，四舍五入为整数。第一次测量之前显示 <span class="ui" data-ui="value">—</span>。设备静止时显示 0。</td></tr>
-      <tr><td><code>km/h</code> 与含有 <code>mph</code> 的一行</td><td>同一速度的两种单位，两者一律显示，没有单位的设置。第一次测量之前，该行显示 <span class="ui" data-ui="value">0 mph</span>。</td></tr>
+      <tr><td><code>km/h</code> 与含有 <code>mph</code> 的一行</td><td>同一速度的两种单位，两者一律显示，没有单位的设置。第一次测量之前，该行显示 <span class="ui" data-ui="value">— mph</span>。</td></tr>
       <tr><td>罗盘</td><td>罗盘在顶端固定的指针下方转动，指针下方就是设备移动或朝向的方向。圆环每 5 度有一个刻度，并标有<span class="ui">北</span>、<span class="ui">东</span>、<span class="ui">南</span>、<span class="ui">西</span>四个字。</td></tr>
       <tr><td>罗盘中央的文本</td><td>方向名称（<span class="ui">北</span>、<span class="ui">东北</span>、<span class="ui">东</span>、<span class="ui">东南</span>、<span class="ui">南</span>、<span class="ui">西南</span>、<span class="ui">西</span>或<span class="ui">西北</span>），以及从正北起顺时针计算的方位角度。取得方位之前显示 <span class="ui" data-ui="value">–</span>。</td></tr>
     </tbody>
@@ -4032,7 +4047,7 @@ Content-Type: application/json
       <p class="check"><b class="check-label">确认：</b><span class="ui" data-ui="system">位置</span>项目显示<span class="ui" data-ui="system">使用 App 期间</span>。</p>
     </li>
     <li class="step">
-      <p>回到 Cam Hub，点击时速表的返回按钮，再次点击<span class="ui">速度计</span>列。</p>
+      <p>回到 Cam Hub，时速表仍在画面上。</p>
       <p class="check"><b class="check-label">确认：</b>画面显示<span class="ui">正在等待 GPS…</span>，接着显示速度与方位。</p>
     </li>
   </ol>
@@ -4055,7 +4070,7 @@ Content-Type: application/json
     <li><b>高速时才打开</b>：在高速时打开语音，已经超过的数字不会补报，第一个报告的是下一个十位数。</li>
     <li><b>语音的语言</b>：语音使用 App 的语言（<span class="path"><span class="ui">设置</span> › <span class="ui" data-ui="value">Language</span></span>）。设备没有该语言的语音时，改用英文语音。</li>
     <li><b>其他声音</b>：同时播放的音乐或其他声音，在语音报出数字时会变小声，之后继续播放。</li>
-    <li><b>备份与重置</b>：此开关不属于备份内容，<span class="ui">恢复默认设置</span>也不会变更它。</li>
+    <li><b>备份与重置</b>：此开关不属于备份内容，<span class="ui">恢复默认设置</span>会将它重新打开。</li>
   </ul>
 
   <h4>离开时速表</h4>
@@ -4071,7 +4086,7 @@ Content-Type: application/json
   </ul>
 
   <h3 id="tools-widgets">主屏幕小组件与控制中心</h3>
-  <p>LiveView Mix 控制面板的按钮，也可以不打开 Cam Hub，直接从主屏幕、控制中心、锁定屏幕或操作按钮按下。Cam Hub 为此提供两种系统小组件：放在主屏幕、显示一个面板按钮的<span class="ui">控制面板</span>小组件，以及发送单个按钮请求的<span class="ui">Cam Hub 按钮</span>控件。控制面板见<a class="xref" href="#webhook">第 9 章“控制面板与 Webhook”</a>。</p>
+  <p>LiveView Mix 控制面板的按钮，也可以不打开 Cam Hub，直接从主屏幕、控制中心、锁定屏幕或操作按钮按下。Cam Hub 提供两种方式。您可以在主屏幕或锁定屏幕上添加<span class="ui">控制面板</span>小组件，按小组件的尺寸显示面板上的部分或全部按钮，也可以用 <span class="ui">Cam Hub 按钮</span>控件发送单个按钮的请求。控制面板见<a class="xref" href="#webhook">第 9 章“控制面板与 Webhook”</a>。</p>
 
   <h4>设计主屏幕小组件</h4>
   <p>前提：LiveView Mix 至少有一个控制面板，否则页面显示<span class="ui">请先在 LiveView Mix 中添加控制面板，它的按钮会出现在这里。</span></p>
@@ -4090,10 +4105,11 @@ Content-Type: application/json
     </li>
     <li class="step">
       <p>在主屏幕以设计时的尺寸添加 Cam Hub 的<span class="ui">控制面板</span>小组件，长按它并选择<span class="ui" data-ui="system">编辑小工具</span>，再于<span class="ui">面板</span>中选择设计好的小组件。</p>
-      <p class="check"><b class="check-label">确认：</b>小组件显示这些按钮。点击按钮即发送请求，与在墙上按下相同。</p>
+      <p class="check"><b class="check-label">确认：</b>小组件显示这些按钮。点击按钮即发送请求，与在墙上按下相同。设置为发送前先询问的按钮会变成琥珀色并显示<span class="ui">再点一次确认</span>，5 秒内再点一次才发送。</p>
     </li>
   </ol>
   <p>编辑页最后的<span class="ui">删除小组件</span>可删除设计。已从墙上移除的按钮，在编辑页显示<span class="ui">已不在 LiveView Mix 墙上</span>。</p>
+  <p>放在锁定屏幕时，<span class="ui">控制面板</span>小组件是圆形或长方形：圆形显示面板的第一个按钮，长方形显示前两个。圆形小组件中，需要确认的按钮在点第一下后显示感叹号，5 秒内再点一次才发送。</p>
 
   <h4>控制中心的按钮</h4>
   <ol class="steps">
@@ -4125,7 +4141,7 @@ Content-Type: application/json
     <li><b>只会添加一次</b>：点击之后，按钮变暗。演示设备已经存在时，按钮不会再添加任何设备。</li>
     <li><b>与真实设备同样计算</b>：演示录像机计入套餐的录像机数量，已打开的演示摄像头也计入套餐的摄像头数量。在免费套餐下添加真实的录像机之前，请先删除演示设备，见<a class="xref" href="#devices-list">“设备列表”</a>。</li>
     <li><b>跟随套餐</b>：App 每次启动，以及套餐每次变更时，都会重新开关演示摄像头，使它们一律显示套餐可使用的内容。在演示摄像头上以手动变更的开关不会被保留。</li>
-    <li><b>功能有限</b>：演示设备没有录像回放、镜头控制与快照，设备页也无法刷新它们的摄像头列表。</li>
+    <li><b>功能有限</b>：演示设备没有录像回放与镜头控制，设备页也无法刷新它们的摄像头列表。</li>
   </ul>
 </section>
 
@@ -4333,7 +4349,8 @@ Content-Type: application/json
   <div class="table-wrap"><table>
     <thead><tr><th>项目</th><th>移除的内容</th><th>保留的内容</th></tr></thead>
     <tbody>
-      <tr><td><span class="ui">恢复默认设置</span></td><td>下表所列的设置，包含每一个 LiveView Mix 页面。</td><td>设备、摄像头与其启用状态和名称、已保存的密码与 SNMP 设置、iCloud 备份、订阅。</td></tr>
+      <tr><td><span class="ui">恢复默认设置</span></td><td>下表所列的设置，包含每一个 LiveView Mix 页面。</td><td>设备、摄像头与其启用状态和名称、已保存的密码与 SNMP 设置、iCloud 备份、切换备份的地点与时间、订阅。</td></tr>
+      <tr><td><span class="ui">删除所有数据</span></td><td>所有设备及其摄像头、所有已保存的密码和 SNMP 设置、已下载的录像、在单个摄像头画面中录制的片段、保存的最后画面、已保存的设备报告，以及切换备份的地点和时间。随后，App 还会执行<span class="ui">恢复默认设置</span>。</td><td>iCloud 备份和订阅、首次使用设备报告前的说明确认记录，以及第三方直播服务的使用同意记录。</td></tr>
       <tr><td><span class="ui">删除 iCloud 备份</span></td><td>iCloud 中的所有备份，包括<span class="ui">我的备份</span>的每一份与另外为 Apple TV 制作的副本。没有任何备份时，此列无法使用。</td><td>这台设备上的一切。</td></tr>
     </tbody>
   </table></div>
@@ -4359,13 +4376,13 @@ Content-Type: application/json
       <tr><td>网络扫描保存的范围</td><td>重新带入设备所在的网络，见<a class="xref" href="#tools-overview">“工具标签页的内容”</a></td></tr>
     </tbody>
   </table></div>
-  <p>时速表的<span class="ui">语音报速</span>开关不会被此动作变更。</p>
+  <p>此动作也会将时速表的<span class="ui">语音报速</span>开关重新打开。</p>
 
   <h4>恢复默认设置</h4>
   <ol class="steps">
     <li class="step">
       <p>在<span class="ui">重置</span>区域中，点击<span class="ui">恢复默认设置</span>。</p>
-      <p class="check"><b class="check-label">确认：</b>设置页上方出现对话框<span class="ui">要将所有设置恢复为默认值吗？</span>，有<span class="ui">恢复默认</span>按钮。无论在 iPhone 或 iPad 上，对话框都没有取消按钮。对话框的文本说明所有设置（包含语言）都会回到默认值，LiveView Mix 墙（布局、控制面板、Webhook 按钮与图片）会被清空，设备与 iCloud 备份则会保留。</p>
+      <p class="check"><b class="check-label">确认：</b>设置页上方出现对话框<span class="ui">要将所有设置恢复为默认值吗？</span>，有<span class="ui">恢复默认</span>按钮。无论在 iPhone 或 iPad 上，对话框都没有取消按钮。对话框的文本说明所有设置（包含语言）都会回到默认值，LiveView Mix 墙（布局、控制面板、Webhook 按钮与图片）会被清空，设备、iCloud 备份，以及切换备份的地点与时间则会保留。</p>
       <figure class="phone"><picture><source type="image/webp" srcset="guide/img/settings-restore-defaults-780.webp"><img src="guide/img/settings-restore-defaults.jpg" alt="设置页上方的对话框“要将所有设置恢复为默认值吗？”，其中有“恢复默认值”按钮" loading="lazy" decoding="async" width="900" height="1956"></picture><figcaption>恢复默认设置前的确认</figcaption></figure>
     </li>
     <li class="step">
@@ -4375,7 +4392,7 @@ Content-Type: application/json
   </ol>
 
   <h4>删除所有数据</h4>
-  <p>这个动作用来清空 App，例如在转让设备之前。此动作不会删除已保存的设备报告；要删除这些报告，请在报告页面点击<span class="ui">删除已保存的报告</span>，见<a class="xref" href="#add-report">“设备报告（实验性功能）”</a>。此动作无法复原。没有 iCloud 备份或导出代码时，摄像头的密码无法找回，因为这个动作会将密码从这台设备上移除。</p>
+  <p>这个动作用来清空 App，例如在转让设备之前。此动作也会删除已保存的设备报告；仅删除这些报告时，请在报告页面点击<span class="ui">删除已保存的报告</span>，见<a class="xref" href="#add-report">“设备报告（实验性功能）”</a>。此动作无法复原。没有 iCloud 备份或导出代码时，摄像头的密码无法找回，因为这个动作会将密码从这台设备上移除。</p>
   <ol class="steps">
     <li class="step">
       <p>在<span class="ui">重置</span>区域中，点击<span class="ui">删除所有数据</span>。</p>
@@ -4497,7 +4514,7 @@ Content-Type: application/json
     </li>
     <li class="step">
       <p>选取<span class="ui">恢复</span>。恢复会变更哪些内容，见<a class="xref" href="#share-restore">“从 iCloud 恢复”</a>。</p>
-      <p class="check"><b class="check-label">确认：</b>画面显示恢复了几台设备。Apple TV 的设备标签栏出这些设备，LiveView Mix 标签页显示墙。</p>
+      <p class="check"><b class="check-label">确认：</b>屏幕上会显示已恢复的设备数量。Apple TV 的设备标签页列出这些设备，LiveView Mix 标签页显示墙。</p>
     </li>
     <li class="step">
       <p>在 Apple TV 的<span class="ui">设置</span>标签页选取<span class="ui">套餐</span>。</p>
@@ -4538,7 +4555,7 @@ Content-Type: application/json
     </li>
     <li class="step">
       <p>在<span class="ui">已新增 3 个摄像头</span>提示中选取<span class="ui">完成</span>。</p>
-      <p class="check"><b class="check-label">确认：</b>画面回到设置列表，设备标签栏出新添加的设备。</p>
+      <p class="check"><b class="check-label">确认：</b>画面回到设置列表，设备标签页列出新添加的设备。</p>
     </li>
   </ol>
   <p>添加摄像头之前，可能出现与 iPhone 或 iPad 相同的询问：</p>
@@ -4593,7 +4610,7 @@ Content-Type: application/json
     </li>
     <li class="step">
       <p>选取一个摄像头。</p>
-      <p class="check"><b class="check-label">确认：</b>该行显示勾选记号与 SD，表示摄像头以 SD 添加到墙。摄像头列表上方的区域标明墙上的摄像头数量（例如<span class="ui">已選:3 个摄像头</span>），并提供<span class="ui">全部 SD</span>与<span class="ui">全部 HD</span>。</p>
+      <p class="check"><b class="check-label">确认：</b>该行会显示对勾和 SD，表示摄像头已添加到墙上，画质为 SD。摄像头列表上方会显示墙上的摄像头数量（例如<span class="ui">已选择——3 个摄像头</span>），并提供<span class="ui">全部 SD</span>和<span class="ui">全部 HD</span>两个选项。</p>
     </li>
     <li class="step">
       <p>再次选取同一个摄像头。</p>
@@ -4615,6 +4632,7 @@ Content-Type: application/json
     <thead><tr><th>字段或开关</th><th>内容</th></tr></thead>
     <tbody>
       <tr><td><span class="ui">名称（可选）</span></td><td>设备在 App 中的名称。</td></tr>
+      <tr><td><span class="ui">IP 地址或主机名</span></td><td>设备的地址。</td></tr>
       <tr><td><span class="ui">HTTP 端口</span>与<span class="ui">RTSP 端口</span></td><td>默认为 <code>80</code> 与 <code>554</code>。设备位于转送端口或非标准端口之后时，请修改。</td></tr>
       <tr><td><span class="ui">用户名</span>与<span class="ui">密码</span></td><td>设备的登录信息。用户名预先填入 <code>admin</code>。</td></tr>
       <tr><td><span class="ui">通过 ONVIF 连接</span></td><td>不自动寻找连接方式，改以 ONVIF 连接，见<a class="xref" href="#brands-methods">“连接方式”</a>。</td></tr>
@@ -4645,6 +4663,7 @@ Content-Type: application/json
   <p>在列表中选取设备，即打开它的设备页。设备名称位于右上角，下方是一排按钮：</p>
   <ul>
     <li><span class="ui">返回</span>回到列表。</li>
+    <li><span class="ui">显示详情</span>或<span class="ui">隐藏详情</span>：显示或隐藏设备的详细信息，包括<span class="ui">型号</span>、<span class="ui">IP 地址</span>、<span class="ui">类型</span>（<span class="ui">录像机</span>或<span class="ui">摄像头</span>）、<span class="ui">用户名</span>（仅在已保存用户名时显示）和<span class="ui">摄像头</span>（摄像头数量）。如果设备提供序列号和固件信息，还会显示<span class="ui">序列号</span>和<span class="ui">固件</span>。启用 HTTPS 后，<span class="ui">HTTPS</span>一栏会显示端口号。</li>
     <li><span class="ui">重命名</span>打开<span class="ui">重命名设备</span>，内有<span class="ui">名称</span>字段与<span class="ui">保存</span>。</li>
     <li><span class="ui">编辑凭据</span>：设备有自己的登录账号时提供，用来保存新的用户名与密码，见<a class="xref" href="#devices-credentials">“变更设备的用户名与密码”</a>。没有保存密码的设备，缩略图上显示<span class="ui">没有保存密码，请到“设备”重新输入。</span>；在 Apple TV 上，密码在这里输入。</li>
     <li><span class="ui">HTTPS</span>：设备提供 HTTPS 或已打开 HTTPS 时出现，打开该设备的 HTTPS 设置，见<a class="xref" href="#devices-https">“已保存设备的 HTTPS”</a>。</li>
@@ -4653,7 +4672,7 @@ Content-Type: application/json
   <p>墙下方的<span class="ui">删除设备</span>会询问<span class="ui">要删除这台设备吗？</span>消息列出要移除的设备与其摄像头数量，有保存密码时也一并移除密码，并说明此动作无法复原。选取<span class="ui">删除</span>即移除设备，或选取<span class="ui">取消</span>。</p>
 
   <h3 id="appletv-single">单摄像头视图、录像回放与事件</h3>
-  <p>从墙打开的摄像头占满整个屏幕。从实时标签页或设备页打开时，以<span class="ui">单个摄像头</span>的画质开始；从 LiveView Mix 打开时，以 HD 开始。左上角的标记显示<span class="ui">实时</span>，播放录像时则显示录像的时间。按钮位于右上角：</p>
+  <p>从墙打开的摄像头占满整个屏幕。从实时标签页或设备页打开时，以<span class="ui">单个摄像头</span>的画质开始；从 LiveView Mix 打开时，以 HD 开始。右上角的标记显示<span class="ui">实时</span>，播放录像时则显示录像的时间。按钮位于标记旁：</p>
   <div class="table-wrap"><table>
     <thead><tr><th>按钮</th><th>出现时机</th><th>作用</th></tr></thead>
     <tbody>
@@ -4664,7 +4683,7 @@ Content-Type: application/json
       <tr><td><span class="ui">关闭</span></td><td>一律出现。</td><td>回到墙。</td></tr>
     </tbody>
   </table></div>
-  <p>除了 SD 或 HD 之外，每个按钮只显示图标；按钮成为选取位置时，图标旁才出现名称。约 5 秒没有按键时，按钮与时间轴隐藏；在遥控器上滑动，或按下选取键或播放/暂停键，即再次显示。按返回键关闭画面。连接期间显示<span class="ui">连接中…</span>或<span class="ui">正在重新连接…</span>；视频流失败时显示原因与<span class="ui">重试</span>。套餐未包含的摄像头显示变暗的静态画面、皇冠与<span class="ui">授权数量不足，无法播放实时画面。</span>，并有<span class="ui">选择要显示的摄像头</span>按钮，打开同名页面；摄像头的 HD 视频流正被其他设备使用时，画面依<a class="xref" href="#single-hd-busy">“高清被其他设备使用时”</a>改为 SD；见<a class="xref" href="#appletv-settings">“设置标签页”</a>。没有快照、录制片段、对讲、PTZ 与缩放。</p>
+  <p>除了 SD 或 HD 之外，每个按钮只显示图标；按钮成为选取位置时，图标旁才出现名称。如果约 5 秒没有按键，按钮和时间轴就会隐藏。在遥控器上滑动，或按下“选择”按钮或“播放／暂停”按钮，即可再次显示按钮和时间轴。按返回键关闭画面。连接期间显示<span class="ui">连接中…</span>或<span class="ui">正在重新连接…</span>；视频流失败时显示原因与<span class="ui">重试</span>。套餐未包含的摄像头显示变暗的静态画面、皇冠与<span class="ui">授权数量不足，无法播放实时画面。</span>，并有<span class="ui">选择要显示的摄像头</span>按钮，打开同名页面；摄像头的 HD 视频流正被其他设备使用时，画面依<a class="xref" href="#single-hd-busy">“高清被其他设备使用时”</a>改为 SD；见<a class="xref" href="#appletv-settings">“设置标签页”</a>。没有快照、录制片段、对讲、PTZ 与缩放。</p>
   <h4>播放录像</h4>
   <p>支持回放的设备，画面底部有一条时间轴。蓝色长条代表连续录像，红色长条代表事件录像。时间轴左上角显示日期，固定的中心线所在的时间显示在上方中央。时间轴一开始显示 4 小时。</p>
   <ol class="steps">
@@ -4677,8 +4696,8 @@ Content-Type: application/json
       <p class="check"><b class="check-label">确认：</b>中心线所在的时间移动当前显示范围的二十分之一，且不会超出所选的日期。此时尚未播放。</p>
     </li>
     <li class="step">
-      <p>选取<span class="ui">播放</span>。</p>
-      <p class="check"><b class="check-label">确认：</b>从中心线所在的时间开始播放录像。左上角的标记改为显示录像的时间，不再显示<span class="ui">实时</span>，按钮列中出现<span class="ui">实时</span>按钮。</p>
+      <p>选中时间轴后，按下遥控器的“选择”按钮或“播放／暂停”按钮，也可以选择时间轴上方的<span class="ui">播放</span>。</p>
+      <p class="check"><b class="check-label">确认：</b>从中心线所在的时间开始播放录像。右上角的标记改为显示录像的时间，不再显示<span class="ui">实时</span>，按钮列中出现<span class="ui">实时</span>按钮。</p>
     </li>
     <li class="step">
       <p>选取<span class="ui">实时</span>。</p>
@@ -4731,7 +4750,7 @@ Content-Type: application/json
   <h4>重置</h4>
   <p><span class="ui">恢复默认设置</span>会询问<span class="ui">要将所有设置恢复为默认值吗？</span>，<span class="ui">删除所有数据</span>会询问<span class="ui">要删除所有数据吗？</span>。这两个对话框及其效果都与 iPhone 或 iPad 相同，分别以<span class="ui">恢复默认</span>与<span class="ui">全部删除</span>确认，见<a class="xref" href="#settings-reset">“重置：恢复默认设置、删除所有数据、删除 iCloud 备份”</a>。因此，<span class="ui">恢复默认设置</span>也会清除 Apple TV 上的 LiveView Mix 墙。<span class="ui">删除 iCloud 备份</span>会询问<span class="ui">要删除 iCloud 备份吗？</span>，只移除 Apple TV 那一份备份；<span class="ui">我的备份</span>中具名的备份会保留，Apple TV 上的设备与设置也不受影响。没有 Apple TV 那一份备份时，这一行无法使用。</p>
   <h4>隐藏无信号摄像头</h4>
-  <p><span class="ui">隐藏离线摄像头</span>打开时，没有信号的摄像头不会出现在实时标签页与设备页的墙，也不会出现在 LiveView Mix 标签页的预览中。只有全屏的 LiveView Mix 墙保留它们的位置。这一点与 iPhone 及 iPad 不同，在 iPhone 与 iPad 上设备页仍会列出这些摄像头，见<a class="xref" href="#live-hide">“隐藏无信号摄像头”</a>。墙上没有任何摄像头剩下时，墙保持空白。打开或关闭这个开关时，所有摄像头都会重新检查。</p>
+  <p><span class="ui">隐藏离线摄像头</span>打开时，没有信号的摄像头不会出现在实时标签页与设备页的墙，也不会出现在 LiveView Mix 标签页的预览中。只有全屏的 LiveView Mix 墙保留它们的位置。这一点与 iPhone 及 iPad 不同，在 iPhone 与 iPad 上设备页仍会列出这些摄像头，见<a class="xref" href="#live-hide">“隐藏无信号摄像头”</a>。墙上的摄像头全部隐藏时，会显示<span class="ui">所有摄像头都已隐藏</span>。打开或关闭这个开关时，所有摄像头都会重新检查。</p>
   <h4>套餐</h4>
   <p>Apple TV 的套餐页面与 iPhone、iPad 相同，见<a class="xref" href="#plans-choose">“选择显示哪些摄像头”</a>：<span class="ui">选择方案</span>、附购买按钮的一次买断，接着是<span class="ui">订阅</span>下的摄像头套餐与 NVR 套餐。套餐会立即列出；App Store 响应后才出现购买按钮。选取购买按钮，即以 Apple TV 的 Apple 账户购买。页面最后是<span class="ui">恢复购买</span>、<span class="ui">使用条款</span>与<span class="ui">隐私政策</span>；两份文档在 App 内打开。</p>
   <p>未完成的购买会在该套餐的卡片上显示说明：<span class="ui">购买失败。请重试。</span>、<span class="ui">正在处理购买请求</span>与<span class="ui">正在处理您的购买请求。处理完成后，套餐会自动生效。</span>，或<span class="ui">App Store 无法确认这笔购买。请尝试“恢复购买”。</span>没有<span class="ui">管理订阅</span>；这一项在 iPhone 与 iPad 上提供，见<a class="xref" href="#settings-subscription">“订阅”</a>。一次买断与订阅都涵盖使用同一个 Apple 账户的每一台设备。</p>
@@ -4758,9 +4777,10 @@ Content-Type: application/json
       <tr><td>标签页与启动</td><td>五个标签页。App 打开时显示<span class="ui">LiveView Mix</span>，或依<span class="ui">启动时打开</span>的选择。</td><td>四个标签页，没有<span class="ui">工具</span>。App 一律从<span class="ui">LiveView Mix</span>打开；打开过的全屏墙，在 App 重新启动后会再次显示。没有<span class="ui">启动时打开</span>。</td></tr>
       <tr><td>操作方式</td><td>触摸，并有捏合、拖动与长按等手势。</td><td>遥控器。选取框以方向键或滑动移动，选取键相当于点击，返回键回到上一层。没有触摸手势。</td></tr>
       <tr><td>实时标签页</td><td>列表按钮、墙的 SD 或 HD、黑边按钮与<span class="ui">全屏墙</span>，见<a class="xref" href="#live-tab">“实时标签页”</a>。</td><td>一排按钮，每台设备一个。墙依<span class="ui">设置</span>标签页的<span class="ui">多个摄像头</span>与<span class="ui">黑边</span>显示；没有画质与黑边的按钮，也没有<span class="ui">全屏墙</span>。见<a class="xref" href="#appletv-live">“实时标签页”</a>。</td></tr>
+      <tr><td>添加设备</td><td>表单会自动检测连接方式和端口，这两项都在<span class="ui">高级</span>中。您还可以扫描网段、查看检查列表和设备报告。</td><td>表单较为精简，用两个开关代替连接方式列表。不提供网段扫描、品牌列表、检查列表或设备报告。详见<a class="xref" href="#appletv-devices">“设备标签页与设备页”</a>。</td></tr>
       <tr><td>设备页</td><td>重命名、<span class="ui">编辑凭据</span>、设备提供时的<span class="ui">HTTPS</span>、设备有报告时的<span class="ui">磁盘健康</span>，以及每台摄像头的菜单：重命名、启用或停用、暂停。设备从列表中删除。</td><td>详细信息、<span class="ui">重命名</span>、<span class="ui">编辑凭据</span>，以及提供时的<span class="ui">HTTPS</span>等按钮，其下是墙与<span class="ui">删除设备</span>。摄像头没有菜单，也没有<span class="ui">磁盘健康</span>。摄像头的开关在<span class="path"><span class="ui">设置</span> › <span class="ui">选择要显示的摄像头</span></span>。见<a class="xref" href="#appletv-devices">“设备标签页与设备页”</a>。</td></tr>
       <tr><td>实时画面与单摄像头视图</td><td>SD 与 HD、声音、快照、录制片段、双向对讲、PTZ、捏合缩放、横向画面。</td><td>SD 与 HD、声音，以及符合画面与填满屏幕的选择。没有快照、录制片段、对讲、PTZ 与缩放。见<a class="xref" href="#appletv-single">“单摄像头视图、录像回放与事件”</a>。</td></tr>
-      <tr><td>录像回放</td><td>标出有录像日期的月历、可拖动的时间轴、2×、4× 与 8× 的速度、事件列表。</td><td>以遥控器移动、以<span class="ui">播放</span>开始播放的时间轴；设备提供时，另有<span class="ui">事件</span>按钮打开的列表。没有月历，也没有加速，必须先下载的录像不会播放。见<a class="xref" href="#appletv-single">“单摄像头视图、录像回放与事件”</a>。</td></tr>
+      <tr><td>录像回放</td><td>标出有录像日期的月历、可拖动的时间轴、2×、4× 与 8× 的速度、事件列表。</td><td>用遥控器在时间轴上选择时间。按下“选择”按钮或“播放／暂停”按钮，或选择屏幕上的<span class="ui">播放</span>，即可开始播放。如果设备支持事件录像，选择<span class="ui">事件</span>即可查看列表。没有月历，也没有加速，必须先下载的录像不会播放。见<a class="xref" href="#appletv-single">“单摄像头视图、录像回放与事件”</a>。</td></tr>
       <tr><td>LiveView Mix</td><td>选择摄像头、排列、绘制布局、编辑格子、水印、保持摄像头连接、竖向页面，以及 iPhone Duo 的两张画布。</td><td>只显示横向的墙。标签页以格状排列显示摄像头，不依墙的布局；控制面板只在全屏墙上出现并可按下，无法编辑。<span class="path"><span class="ui">设置</span> › <span class="ui">LiveView Mix</span></span>的编辑页面可选择摄像头与 SD 或 HD、所有现成布局与黑边；在 iPhone 或 iPad 绘制的自定义布局可以选用，但无法编辑。排列、编辑格子、设置水印与保持摄像头连接都没有提供。见<a class="xref" href="#appletv-lvm">“LiveView Mix 标签页”</a>。</td></tr>
       <tr><td>备份与分享</td><td>创建具名的备份、恢复、导出代码、导入代码。</td><td>恢复备份中<span class="ui">Apple TV</span>那一份，以及导入输入的代码。无法创建备份或代码。<span class="ui">删除 iCloud 备份</span>只会移除 Apple TV 那一份。</td></tr>
       <tr><td>套餐</td><td>套餐页面与<span class="ui">管理订阅</span>。</td><td>相同的套餐页面，含<span class="ui">恢复购买</span>。没有<span class="ui">管理订阅</span>。超出套餐可使用数量的摄像头以提示拒绝，不会打开套餐页。见<a class="xref" href="#appletv-settings">“设置标签页”</a>。</td></tr>
@@ -4809,19 +4829,20 @@ Content-Type: application/json
     <tbody>
       <tr><td><span class="ui">设备</span>标签页</td><td><span class="ui">没有设备</span>与<span class="ui">添加您的第一个摄像头或录像机即可开始。</span></td><td>尚未添加任何设备。点击<span class="ui">添加设备</span>，见<a class="xref" href="#add-form">“添加设备表单”</a>。</td></tr>
       <tr><td><span class="ui">实时</span>标签页</td><td><span class="ui">没有设备</span>与<span class="ui">请先在“设备”标签页中添加设备。</span></td><td>尚无设备。请先在<span class="ui">设备</span>标签页添加。</td></tr>
-      <tr><td><span class="ui">实时</span>标签页</td><td><span class="ui">没有已启用的摄像头</span>与<span class="ui">在设备页面上启用摄像头。</span></td><td>所选设备没有已启用的摄像头，或<span class="ui">隐藏离线摄像头</span>隐藏了全部摄像头。依<a class="xref" href="#devices-menu">“摄像头选项（长按）”</a>启用摄像头、关闭<span class="ui">隐藏离线摄像头</span>，或以左上角的菜单改选其他设备，见<a class="xref" href="#live-tab">“实时标签页”</a>。</td></tr>
+      <tr><td><span class="ui">实时</span>标签页</td><td><span class="ui">没有已启用的摄像头</span>与<span class="ui">在设备页面上启用摄像头。</span></td><td>所选设备没有已启用的摄像头。请按照<a class="xref" href="#devices-menu">“摄像头选项（长按）”</a>中的说明启用摄像头，或从左上角的菜单中选择其他设备，详见<a class="xref" href="#live-tab">“实时标签页”</a>。</td></tr>
+      <tr><td><span class="ui">实时</span>标签页与全屏墙；Apple TV 上也包含设备页</td><td><span class="ui">所有摄像头都已隐藏</span></td><td><span class="ui">隐藏离线摄像头</span>已打开，目前墙上没有任何摄像头有画面。画面恢复后，摄像头会回到墙上。要查看全部摄像头时，关闭<span class="ui">隐藏离线摄像头</span>，见<a class="xref" href="#live-hide">“隐藏无信号摄像头”</a>。</td></tr>
       <tr><td>设备页</td><td><span class="ui">未找到摄像头。</span></td><td>设备没有报告任何摄像头。在页面向下拉动，重新读取摄像头列表，并检查连接与设备，见<a class="xref" href="#devices-page">“设备页”</a>。</td></tr>
       <tr><td><span class="ui">LiveView Mix</span>标签页</td><td><span class="ui">LiveView Mix</span>、<span class="ui">选择不同设备的摄像头，它们就会一起出现在这面墙上。</span>与按钮<span class="ui">设置 LiveView Mix</span></td><td>尚未设置墙。点击<span class="ui">设置 LiveView Mix</span>，见<a class="xref" href="#lvm-tab">“LiveView Mix 标签页与预览”</a>。</td></tr>
       <tr><td>LiveView Mix 墙，以及<span class="ui">LiveView Mix</span>标签页中的预览</td><td><span class="ui">LiveView Mix 为空</span></td><td>墙上没有任何格子。在预览中，每一格都是显示<span class="ui">摄像头已移除</span>的摄像头时，也会出现这段文本。到<span class="path"><span class="ui">设置</span> › <span class="ui">LiveView Mix</span></span>添加摄像头。</td></tr>
       <tr><td>LiveView Mix 墙</td><td><span class="ui">这些摄像头不在此设备上</span>与<span class="ui">在 iPhone 或 iPad 的“设置”→“LiveView Mix”中添加摄像头。</span></td><td>从第一格到最后一个已填入的格子，每一格都是无法显示的摄像头：<span class="ui">无信号</span>、<span class="ui">已停用</span>、<span class="ui">授权数量不足，无法播放实时画面。</span>或<span class="ui">摄像头已移除</span>。有任何一格是其他类型（即使是空格）时，墙照常显示。请检查设备与套餐，或重新选择摄像头，见<a class="xref" href="#lvm-states">“格子无法显示摄像头时”</a>。</td></tr>
       <tr><td><span class="ui">选择摄像头</span>与<span class="ui">选择要显示的摄像头</span>；Apple TV 上为<span class="path"><span class="ui">设置</span> › <span class="ui">LiveView Mix</span></span>与<span class="ui">选择要显示的摄像头</span></td><td><span class="ui">没有设备</span></td><td>尚无设备。请先添加设备。</td></tr>
       <tr><td>Apple TV 的<span class="ui">实时</span>标签页</td><td><span class="ui">没有设备</span>与<span class="ui">在“设备”标签页中添加摄像头或录像机。</span></td><td>Apple TV 上没有任何设备。请恢复备份中的 Apple TV 副本、导入代码，或以<span class="ui">添加 IP 设备</span>添加设备，见<a class="xref" href="#appletv-bring">“把设置带到 Apple TV”</a>。</td></tr>
-      <tr><td>Apple TV 的<span class="ui">实时</span>标签页与设备页</td><td><span class="ui">没有已启用的摄像头</span>，以及<span class="ui">请在 iPhone 或 iPad 上启用此设备的摄像头。</span>或<span class="ui">在“设置”中选择要显示的摄像头。</span></td><td>该设备没有已启用的摄像头。在 Apple TV 上以<span class="path"><span class="ui">设置</span> › <span class="ui">选择要显示的摄像头</span></span>打开摄像头（套餐的两项额度都不限数量时，不提供此列），或在 iPhone 或 iPad 上打开后重新备份，见<a class="xref" href="#appletv-settings">“设置标签页”</a>。</td></tr>
-      <tr><td>Apple TV 的<span class="ui">LiveView Mix</span>标签页</td><td><span class="ui">LiveView Mix 为空</span>与<span class="ui">请在 iPhone 或 iPad 的“设置 → LiveView Mix”添加摄像头，再用“备份与恢复”带过来。</span></td><td>尚未设置墙。在 Apple TV 的<span class="path"><span class="ui">设置</span> › <span class="ui">LiveView Mix</span></span>选择摄像头，或恢复备份中的 Apple TV 副本，见<a class="xref" href="#appletv-bring">“把设置带到 Apple TV”</a>。</td></tr>
+      <tr><td>Apple TV 的<span class="ui">实时</span>标签页与设备页</td><td><span class="ui">没有已启用的摄像头</span>，以及<span class="ui">在“设置”中选择要显示的摄像头。</span></td><td>该设备没有已启用的摄像头。在 Apple TV 上以<span class="path"><span class="ui">设置</span> › <span class="ui">选择要显示的摄像头</span></span>打开摄像头（套餐的两项额度都不限数量时，不提供此列），或在 iPhone 或 iPad 上打开后重新备份，见<a class="xref" href="#appletv-settings">“设置标签页”</a>。</td></tr>
+      <tr><td>Apple TV 的<span class="ui">LiveView Mix</span>标签页</td><td><span class="ui">LiveView Mix 为空</span>与<span class="ui">在“设置”→“LiveView Mix”中添加摄像头。</span></td><td>尚未设置墙。在 Apple TV 的<span class="path"><span class="ui">设置</span> › <span class="ui">LiveView Mix</span></span>选择摄像头，或恢复备份中的 Apple TV 副本，见<a class="xref" href="#appletv-bring">“把设置带到 Apple TV”</a>。</td></tr>
       <tr><td>Apple TV 的<span class="ui">LiveView Mix</span>标签页</td><td><span class="ui">打开全屏</span>与<span class="ui">您的 LiveView Mix 面板会显示在全屏墙上。</span></td><td>墙已设置，但没有任何一格是这台 Apple TV 上有的摄像头，例如墙上只有控制面板、图片与标签，或摄像头所属的设备不在这台 Apple TV 上。选择<span class="ui">全屏</span>查看墙，见<a class="xref" href="#appletv-lvm">“LiveView Mix 标签页”</a>。</td></tr>
       <tr><td><span class="ui">工具</span>标签页的扫描</td><td><span class="ui">正在扫描…</span>与<span class="ui">尚未找到设备。</span></td><td>扫描进行中，或没有找到任何设备。结果为空时，见<a class="xref" href="#add-scan">“以网段扫描寻找设备”</a>与<a class="xref" href="#trouble-permissions">“权限要求与系统对话框”</a>。</td></tr>
       <tr><td>录像面板</td><td><span class="ui">正在加载录像…</span>、<span class="ui">这一天没有连续录像。</span>、<span class="ui">这台摄像头本身不保存录像。如果有录像机为它录像，请从录像机回放。</span>、<span class="ui">这一天未检测到人员。</span>、<span class="ui">这一天没有事件。</span>、<span class="ui">所选时间没有录像。</span>与<span class="ui">录像已播完</span></td><td>见<a class="xref" href="#trouble-playback">“录像回放”</a>。</td></tr>
-      <tr><td>iCloud 备份与恢复页面</td><td><span class="ui">iCloud 中尚无备份。</span>与<span class="ui">未在 iCloud 中找到备份。请先用相同的 Apple 账户从您的 iPhone 备份。</span></td><td>见<a class="xref" href="#trouble-share">“分享、导入与 iCloud 备份”</a>。</td></tr>
+      <tr><td>iCloud 备份与恢复页面</td><td><span class="ui">iCloud 中尚无备份。</span>与<span class="ui">未在 iCloud 中找到备份。请先用登录相同 Apple 账户的 iPhone 或 iPad 进行备份。</span></td><td>见<a class="xref" href="#trouble-share">“分享、导入与 iCloud 备份”</a>。</td></tr>
       <tr><td><span class="ui">磁盘健康</span></td><td><span class="ui">此设备没有磁盘。</span></td><td>设备没有报告任何硬盘。请在设备上确认已装上硬盘且已被识别，见<a class="xref" href="#trouble-health">“硬盘健康”</a>。</td></tr>
       <tr><td>缩略图与格子</td><td><span class="ui">已暂停</span>、<span class="ui">已停用</span>、<span class="ui">无信号</span>、<span class="ui">授权数量不足，无法播放实时画面。</span>、<span class="ui">摄像头已移除</span>、<span class="ui">连接中…</span>与<span class="ui">正在重新连接…</span></td><td>设备页见<a class="xref" href="#devices-states">“缩略图的状态”</a>，墙见<a class="xref" href="#lvm-states">“格子无法显示摄像头时”</a>。</td></tr>
     </tbody>
@@ -4833,11 +4854,11 @@ Content-Type: application/json
   <div class="table-wrap"><table>
     <thead><tr><th>画面显示</th><th>可能的原因</th><th>处理方式</th></tr></thead>
     <tbody>
-      <tr><td>设备列表中出现红色、带斜线的 Wi‑Fi 符号</td><td>设备在约 4 秒内没有在 HTTP 端口接受连接。设备可能未开机、位于其他网络，或被防火墙挡住。在<span class="ui">连接方式</span>选择品牌添加的设备，或画面使用其他端口的设备，画面可以播放，指示符号仍可能为红色。</td><td>检查电源与网络。画面可以播放时，可以忽略此符号。见<a class="xref" href="#devices-list">“设备列表”</a>。</td></tr>
+      <tr><td>设备列表中出现红色、带斜线的 Wi‑Fi 符号</td><td>设备在约 4 秒内未通过 Web 端口（启用 HTTPS 时使用 HTTPS，否则使用 HTTP）或 RTSP 端口接受连接。设备可能未开机、位于其他网络，或被防火墙挡住。</td><td>检查电源与网络。见<a class="xref" href="#devices-list">“设备列表”</a>。</td></tr>
       <tr><td>昨天还能用的设备，今天连不上</td><td>设备的地址改变了。设备沿用添加时的地址。</td><td>在路由器查出新地址，删除旧设备，再以新地址重新添加，见<a class="xref" href="#add-form">“添加设备表单”</a>。在设备或路由器设置固定地址，可避免再次发生。</td></tr>
       <tr><td>已保存的密码失效，设备页显示<span class="ui">用户名或密码错误。</span>与按钮<span class="ui">编辑凭据</span></td><td>设备上的密码或用户名已变更。</td><td>点击<span class="ui">编辑凭据</span>，输入新的账号。新的账号会先在设备上确认后才保存；摄像头、摄像头名称与墙都维持不变。见<a class="xref" href="#devices-credentials">“变更设备的用户名与密码”</a>。</td></tr>
       <tr><td>所有缩略图都显示<span class="ui">没有保存密码，请到“设备”重新输入。</span>，例如在新的 iPhone、iPad 或 Mac 上</td><td>设备列表搬过来了，密码却没有，例如新机没有沿用旧机的钥匙串。</td><td>恢复 Cam Hub 的 iCloud 备份（备份包含所有密码），或在每台设备的设备页点击<span class="ui">重新输入密码</span>逐台输入。在 Apple TV 上，选择设备页的<span class="ui">编辑凭据</span>。见<a class="xref" href="#devices-password-missing">“没有保存密码的设备”</a>。</td></tr>
-      <tr><td>缩略图显示<span class="ui">这台设备的安全证书已更改。请在设备编辑菜单的“HTTPS”中检查。</span></td><td>该设备已打开 HTTPS，而设备出示的证书与信任的证书不同，例如设备重置后，或在设备上产生了新证书。</td><td>从设备页的铅笔菜单打开<span class="ui">HTTPS</span>，先将新的指纹与设备网页的证书比对，再点击<span class="ui">保存</span>。在 Apple TV 上，选择设备页摄像头墙上方的<span class="ui">HTTPS</span>。见<a class="xref" href="#devices-https">“已保存设备的 HTTPS”</a>。</td></tr>
+      <tr><td>缩略图显示<span class="ui">这台设备的安全证书已更改。请在设备页面的“HTTPS”中检查。</span></td><td>该设备已打开 HTTPS，而设备出示的证书与信任的证书不同，例如设备重置后，或在设备上产生了新证书。</td><td>从设备页的铅笔菜单打开<span class="ui">HTTPS</span>，先将新的指纹与设备网页的证书比对，再点击<span class="ui">保存</span>。在 Apple TV 上，选择设备页摄像头墙上方的<span class="ui">HTTPS</span>。见<a class="xref" href="#devices-https">“已保存设备的 HTTPS”</a>。</td></tr>
       <tr><td>添加录像机时打开套餐页</td><td>套餐的录像机额度已用完。示例设备与真实设备一样计入额度。</td><td>见<a class="xref" href="#trouble-plans">“套餐与购买”</a>。</td></tr>
       <tr><td>设备完全无法添加，而且只能在原厂的 App 使用</td><td>设备不提供局域网上的连接，或只接受 HTTPS，但添加时没有打开<span class="ui">使用 HTTPS</span>。</td><td>只接受 HTTPS 的设备，添加时打开<span class="ui">使用 HTTPS</span>，见<a class="xref" href="#add-https">“通过 HTTPS 添加设备”</a>。其他情况见<a class="xref" href="#brands-requirements">“需求与限制”</a>。</td></tr>
     </tbody>
@@ -4847,12 +4868,13 @@ Content-Type: application/json
   <div class="table-wrap"><table>
     <thead><tr><th>画面显示</th><th>可能的原因</th><th>处理方式</th></tr></thead>
     <tbody>
-      <tr><td>灰色缩略图，有划掉的摄像头图标与<span class="ui">无信号</span></td><td>设备报告此摄像头没有画面信号。摄像头已关机、与录像机断线，或网络链接中断。</td><td>检查摄像头的电源，以及网络线或网络连接。恢复后，打开设备页，或在设备页向下拉动，重新读取摄像头列表。摄像头完全没有出现在<span class="ui">实时</span>标签页时，检查<span class="ui">隐藏离线摄像头</span>是否已打开，见<a class="xref" href="#live-hide">“隐藏无信号摄像头”</a>。</td></tr>
+      <tr><td>灰色缩略图，有划掉的摄像头图标与<span class="ui">无信号</span></td><td>设备报告此摄像头没有画面信号。摄像头已关机、与录像机断线，或网络链接中断。</td><td>检查摄像头的电源，以及网络线或网络连接。Cam Hub 打开期间，约每 5 分钟重新读取一次摄像头列表；要立即读取时，打开设备页，或在设备页向下拉动。摄像头完全没有出现在<span class="ui">实时</span>标签页时，检查<span class="ui">隐藏离线摄像头</span>是否已打开，见<a class="xref" href="#live-hide">“隐藏无信号摄像头”</a>。</td></tr>
       <tr><td>带警告符号的消息，以及按钮<span class="ui">重试</span></td><td>视频流无法打开。消息指出原因，用字与添加设备时相同。</td><td>在<a class="xref" href="#add-failed">“添加失败时的检查列表”</a>或<a class="xref" href="#trouble-errors">“其他错误消息”</a>找到该句，排除原因后，点击<span class="ui">重试</span>。</td></tr>
-      <tr><td>原本可用的设备出现<span class="ui">用户名或密码错误。</span></td><td>设备上的密码已变更，或账号已被锁定或移除。遭拒绝一次后，同一台设备的其他缩略图会立即显示失败，不再各自登录，以免设备替每个缩略图都记一次登录失败。约一分钟后，或 App 回到前景时，才会再询问设备一次。</td><td>在设备上修正账号，或等待锁定结束，通常约 30 分钟。要保存新密码时，点击设备页的<span class="ui">编辑凭据</span>，见<a class="xref" href="#devices-credentials">“变更设备的用户名与密码”</a>。</td></tr>
+      <tr><td>原本可用的设备出现<span class="ui">用户名或密码错误。</span></td><td>设备上的密码已变更，或账号已被锁定或移除。遭拒绝一次后，同一台设备的其他缩略图会立即显示失败，不再各自登录，以免设备替每个缩略图都记一次登录失败。约一分钟后，或 App 回到前台时，才会再询问设备一次。</td><td>在设备上修正账号，或等待锁定结束，通常约 30 分钟。要保存新密码时，点击设备页的<span class="ui">编辑凭据</span>，见<a class="xref" href="#devices-credentials">“变更设备的用户名与密码”</a>。</td></tr>
       <tr><td><span class="ui">连接中…</span>停留很久，或<span class="ui">正在重新连接…</span>一再出现</td><td>网络信号弱，或设备没有响应。Cam Hub 以逐渐拉长的间隔重试，最长约 15 秒；连续失败十次后，最长约一分钟。视频流约 15 秒没有任何画面时，视为中断并重新连接；摄像头仍有响应、但画面已冻结时也一样。设备同时可服务的观看者数量也可能有限。</td><td>检查 Wi‑Fi 信号。关闭同一个其他设备或 App 对该摄像头的观看。摄像头很多的墙，改用 SD 而非 HD，见<a class="xref" href="#devices-quality">“设备画面上的 SD 与 HD”</a>。</td></tr>
       <tr><td>画面全黑，没有任何消息，或<span class="ui">Cam Hub 无法从这台摄像头获得可以播放的画面。如果摄像头支持，请将其视频流改为 H.264 或 H.265。</span></td><td>摄像头发送了手机无法解码的画面格式。Cam Hub 只播放 <code>H.264</code> 与 <code>H.265</code>。iPhone 没有 <code>H.265</code> 的硬件支持，或画面尺寸超出解码器的上限时，不会显示画面。</td><td>在摄像头的视频流设置中，选择 <code>H.264</code> 与较低的分辨率。画面要等很久才出现时，将关键帧间隔设为一到两秒会有帮助。见<a class="xref" href="#single-states">“连接状态与消息”</a>。</td></tr>
       <tr><td>画面模糊或出现方块</td><td>墙或画面使用 SD，或设备只提供一路视频流。部分设备的 SD 与 HD 是同一路视频流。</td><td>在单摄像头视图切换为 HD。默认值在<span class="ui">设置</span>标签页调整，见<a class="xref" href="#devices-quality">“设备画面上的 SD 与 HD”</a>。</td></tr>
+      <tr><td>没有喇叭按钮，或没有声音</td><td>点击喇叭按钮之前，声音一律关闭。只有视频流包含受支持的音频（<code>G.711</code> 或 <code>AAC-LC</code>）时，才会显示该按钮。声音只在单摄像头视图与墙的特写视图中播放，墙的格子不播放，App 在后台时也不播放。高于 1× 的回放会静音。有人通过摄像头对讲时，摄像头本身的声音会暂停。</td><td>点击喇叭按钮。按钮没有出现时，表示视频流没有可用的声音；请在摄像头设置中改用支持的音频格式。</td></tr>
       <tr><td>单摄像头视图没有对讲按钮</td><td>对讲只在实时画面中提供，摄像头须有 Cam Hub 可以使用的对讲通道，且该摄像头不能超出套餐额度。录像机上的摄像头没有对讲。</td><td>见<a class="xref" href="#single-talk">“双向对讲”</a>。</td></tr>
       <tr><td><span class="ui">Cam Hub 的麦克风访问权限已关闭。请在“设置”中打开，才能通过摄像头说话。</span></td><td>麦克风权限遭拒绝。</td><td>在系统设置中打开权限，见<a class="xref" href="#trouble-permissions">“权限要求与系统对话框”</a>。</td></tr>
       <tr><td><span class="ui">此摄像头的对讲音频编码为  G.726。请在摄像头的音频设置中改为 G.711，才能从 Cam Hub 对讲。</span>（格式名称依摄像头而异）</td><td>摄像头的对讲通道使用 Cam Hub 不发送的声音格式。</td><td>在摄像头的音频设置中，将对讲通道改为 <code>G.711</code>。</td></tr>
@@ -4879,11 +4901,11 @@ Content-Type: application/json
       <tr><td><span class="ui">这一天未检测到人员。</span>或<span class="ui">这一天没有事件。</span></td><td>设备在这一天没有记录任何事件。</td><td>改用连续录像列表或时间轴，见<a class="xref" href="#playback-list">“录像列表与事件”</a>。</td></tr>
       <tr><td><span class="ui">此设备无法搜索人员事件索引。</span>或<span class="ui">此设备无法搜索其事件。</span></td><td>设备没有响应事件的搜索，或没有保存检测到的人员索引。</td><td>重新选择日期。改从连续录像列表或时间轴播放录像，见<a class="xref" href="#playback-list">“录像列表与事件”</a>。</td></tr>
       <tr><td><span class="ui">该账号无法读取这台设备上的录像。</span></td><td>设备拒绝了登录：该账号没有回放录像的权限，或用户名或密码错误，例如密码已在设备上变更。</td><td>在设备页以<span class="ui">编辑凭据</span>检查用户名与密码，见<a class="xref" href="#devices-credentials">“变更设备的用户名与密码”</a>。两者都正确时，改用有回放权限的账号，或在设备上授予权限。</td></tr>
-      <tr><td><span class="ui">无法连接到这台设备。</span>或<span class="ui">连接超时。</span></td><td>设备没有响应当日录像的搜索。</td><td>检查网络，再重新选择日期。</td></tr>
+      <tr><td><span class="ui">无法连接到这台设备。</span>或<span class="ui">连接超时。</span></td><td>设备没有响应当日录像的搜索。</td><td>检查网络，再点击时间轴下方的<span class="ui">重试</span>。</td></tr>
       <tr><td><span class="ui">这台设备无法识别此摄像头的录像。</span></td><td>设备找不到这台摄像头的录像，例如摄像头没有存储空间，或以非预期的方式报告录像。</td><td>在设备上确认摄像头有录像。换一个摄像头或换一天可能可行。</td></tr>
       <tr><td><span class="ui">录像机没有播放这段录像，可能已被覆盖——请选择其他时间。</span></td><td>列表中列出了这段录像，但设备拒绝播放，通常是因为已被较新的录像取代。</td><td>选择较晚的时间，或其他日期。</td></tr>
       <tr><td><span class="ui">此摄像头当前离线。</span></td><td>该摄像头没有信号。</td><td>见<a class="xref" href="#trouble-live">“实时画面”</a>。</td></tr>
-      <tr><td><span class="ui">短时间内请求过于频繁，请稍等一分钟后重试。</span></td><td>设备或其服务因要求过多而拒绝。</td><td>等待一分钟，再重新选择日期。</td></tr>
+      <tr><td><span class="ui">短时间内请求过于频繁，请稍等一分钟后重试。</span></td><td>设备或其服务因要求过多而拒绝。</td><td>等待一分钟，再点击时间轴下方的<span class="ui">重试</span>。</td></tr>
       <tr><td><span class="ui">所选时间没有录像。</span></td><td>放开时间轴的时间点没有录像，而且之后也没有其他录像。</td><td>将时间轴移到蓝色或红色的长条，或点击列表中的一行，见<a class="xref" href="#playback-timeline">“使用时间轴”</a>。</td></tr>
       <tr><td><span class="ui">录像已播完</span></td><td>正在播放的录像之后没有其他录像。</td><td>点击<span class="ui">返回实时</span>，或选择其他时间。</td></tr>
       <tr><td>时间与手机的时钟不同</td><td>所有时间都是设备自己的时钟，原样显示，不会转换成手机的时区。</td><td>在设备上设置日期、时间与时区，例如使用网络时间同步，见<a class="xref" href="#playback-playing">“播放录像期间”</a>。</td></tr>
@@ -4956,10 +4978,10 @@ Content-Type: application/json
       <tr><td><span class="ui">无法保存摄像头，请重试。</span></td><td>代码中的设备无法保存。</td><td>再试一次。消息持续出现时，重新启动 App 再试一次，见<a class="xref" href="#trouble-contact">“联系开发者”</a>。</td></tr>
       <tr><td>导入或恢复之后，摄像头显示静态画面与<span class="ui">授权数量不足，无法播放实时画面。</span>，或显示<span class="ui">已停用</span></td><td>导入与恢复都不检查录像机的数量。在免费套餐下，超出免费数量的摄像头维持打开并显示静态画面，直到套餐涵盖为止；在 <span class="ui" data-ui="system">App Store</span> 尚未报告购买的新设备上也是如此。已购买或订阅时，超出可使用数量的摄像头会被关闭。</td><td>等待套餐出现，或点击<span class="ui">恢复购买</span>。套餐涵盖之后，依<a class="xref" href="#plans-choose">“选择显示哪些摄像头”</a>重新打开这些摄像头。</td></tr>
       <tr><td><span class="ui">部分密码未能保存到此设备。请打开这些设备，使用“编辑凭据”重新输入。</span></td><td>恢复已带回设备，但其中部分设备的密码无法保存在这台设备上。</td><td>逐一打开这些设备，以<span class="ui">编辑凭据</span>输入密码，见<a class="xref" href="#devices-credentials">“变更设备的用户名与密码”</a>。</td></tr>
-      <tr><td><span class="ui">无法保存备份。请检查是否已登录 iCloud。</span>或<span class="ui">备份失败。请检查是否已登录 iCloud，然后重试。</span></td><td>设备未登录 iCloud，或无法连上 iCloud。</td><td>在系统设置中登录 iCloud，检查连接后再备份一次。见<a class="xref" href="#share-icloud">“备份到 iCloud”</a>。</td></tr>
+      <tr><td><span class="ui">无法保存备份。请重试。</span></td><td>备份无法保存。</td><td>再试一次。消息持续出现时，重新启动 App 再试一次，见<a class="xref" href="#trouble-contact">“联系开发者”</a>。见<a class="xref" href="#share-icloud">“备份到 iCloud”</a>。</td></tr>
       <tr><td><span class="ui">Cam Hub 在 iCloud 中的备份空间已满。请删除较早的备份或移除一些格子图片后重试。</span></td><td>Cam Hub 的所有备份，包括具名的备份与 Apple TV 那一份，共用 iCloud 中约 <code>1 MB</code> 的空间。墙格子中的图片占用其中大部分。</td><td>在<span class="ui">iCloud 中的备份</span>列表删除较旧的备份（见<a class="xref" href="#share-versions">“多份命名备份：重命名与删除”</a>），或移除墙格子中的部分图片，再备份一次。</td></tr>
       <tr><td><span class="ui">仅保存在这台设备上。登录 iCloud 后才会在云端保留一份副本。</span></td><td>设备未登录 iCloud。备份只保留在这台设备上，不会传到其他设备。</td><td>在系统设置中登录 iCloud，再备份一次。</td></tr>
-      <tr><td><span class="ui">iCloud 中尚无备份。</span>或<span class="ui">未在 iCloud 中找到备份。请先用相同的 Apple 账户从您的 iPhone 备份。</span></td><td>这个 Apple 账户没有备份、备份尚未同步完成，或备份创建在另一个目的地（<span class="ui">我的备份</span>或<span class="ui">Apple TV</span>）。</td><td>先在来源设备以相同的 Apple 账户备份，并选择相符的目的地。等待 iCloud 同步，再重新打开恢复页面。见<a class="xref" href="#share-restore">“从 iCloud 恢复”</a>。</td></tr>
+      <tr><td><span class="ui">iCloud 中尚无备份。</span>或<span class="ui">未在 iCloud 中找到备份。请先用登录相同 Apple 账户的 iPhone 或 iPad 进行备份。</span></td><td>这个 Apple 账户没有备份、备份尚未同步完成，或备份创建在另一个目的地（<span class="ui">我的备份</span>或<span class="ui">Apple TV</span>）。</td><td>先在来源设备以相同的 Apple 账户备份，并选择相符的目的地。等待 iCloud 同步，再重新打开恢复页面。见<a class="xref" href="#share-restore">“从 iCloud 恢复”</a>。</td></tr>
       <tr><td>备份列表中少了某一份备份</td><td>该备份已在登录相同 Apple 账户的另一台设备上删除，或<span class="ui">设置</span>标签页的<span class="ui">删除 iCloud 备份</span>移除了所有备份，包括 Apple TV 那一份。</td><td>在存有这些设备的设备上重新备份。见<a class="xref" href="#share-versions">“多份命名备份：重命名与删除”</a>。</td></tr>
       <tr><td><span class="ui">无法读取这个备份，请重新备份以替换它。</span></td><td>备份已损坏，或由旧版 App 创建。</td><td>在原来的设备上重新备份。</td></tr>
       <tr><td><span class="ui">恢复失败。请重试。</span>或<span class="ui">没有可恢复的备份。</span></td><td>没有可读取的备份，或恢复过程中断。</td><td>确认 iCloud 已登录并完成同步，再试一次。</td></tr>
@@ -5001,7 +5023,7 @@ Content-Type: application/json
       <tr><td><span class="ui" data-ui="value">录像机回应 HTTP 500。</span></td><td>录像机以错误状态响应要求。</td><td>稍后再试，必要时重新启动录像机，并检查其固件。</td></tr>
       <tr><td><span class="ui">此录像机对视频进行了加密，Cam Hub 无法通过其自有协议读取。请重新添加，并在“连接方式”中选择 ONVIF。</span></td><td>录像机是通过它专用的协议添加的，而它以该方式发送的画面经过加密。</td><td>删除该设备，再于<span class="path"><span class="ui">高级</span> › <span class="ui">连接方式</span></span>选择<span class="ui">ONVIF</span>重新添加。</td></tr>
       <tr><td><span class="ui">没有保存密码，请到“设备”重新输入。</span></td><td>这部 iPhone 或 iPad 上没有保存该设备的密码，Cam Hub 没有向设备发送任何请求。</td><td>在设备页点击<span class="ui">重新输入密码</span>输入密码，或恢复 iCloud 备份，见<a class="xref" href="#devices-password-missing">“没有保存密码的设备”</a>。在 Apple TV 上，选择设备页的<span class="ui">编辑凭据</span>。</td></tr>
-      <tr><td><span class="ui">这台设备的安全证书已更改。请在设备编辑菜单的“HTTPS”中检查。</span></td><td>已打开 HTTPS，而设备出示的证书与信任的证书不同。</td><td>在<span class="ui">HTTPS</span>画面检查新的证书，见<a class="xref" href="#devices-https">“已保存设备的 HTTPS”</a>。</td></tr>
+      <tr><td><span class="ui">这台设备的安全证书已更改。请在设备页面的“HTTPS”中检查。</span></td><td>已打开 HTTPS，而设备出示的证书与信任的证书不同。</td><td>在<span class="ui">HTTPS</span>画面检查新的证书，见<a class="xref" href="#devices-https">“已保存设备的 HTTPS”</a>。</td></tr>
       <tr><td><span class="ui">这台设备刚才没有通过 HTTPS 响应。</span></td><td>Cam Hub 寻找 HTTPS 时，没有任何端口出示证书。</td><td>检查 HTTPS 端口，或不打开<span class="ui">使用 HTTPS</span>添加设备，见<a class="xref" href="#add-https">“通过 HTTPS 添加设备”</a>。</td></tr>
       <tr><td><span class="ui">这台设备没有通过普通 HTTP 响应，因此 HTTPS 保持开启。</span></td><td>要关闭 HTTPS，但设备不通过一般 HTTP 响应，例如设备上的 HTTP 已关闭。</td><td>先在设备上打开 HTTP，或保持 HTTPS 打开，见<a class="xref" href="#devices-https">“已保存设备的 HTTPS”</a>。</td></tr>
       <tr><td><span class="ui">无法加载此设备已保存的密码。</span></td><td>无法读取保存在这台 iPhone 或 iPad 上的密码。</td><td>以<span class="ui">编辑凭据</span>重新输入密码，见<a class="xref" href="#devices-credentials">“变更设备的用户名与密码”</a>。</td></tr>
@@ -5146,7 +5168,7 @@ Content-Type: application/json
   </details>
   <details class="faq">
     <summary>为什么屏幕不会自动关闭？</summary>
-    <p>画面上有实时画面或录像时，App 会让屏幕保持打开。离开视频画面或离开 App 后，这个行为就结束。在 Apple TV 上，Cam Hub 位于前景期间，无论显示哪个画面，App 都会让 Apple TV 不进入睡眠，Apple TV 的睡眠设置因此不会中断墙。离开 App 后，这个行为就结束。</p>
+    <p>画面上有实时画面或录像时，App 会让屏幕保持打开。离开视频画面或离开 App 后，这个行为就结束。在 Apple TV 上，Cam Hub 在前台运行时，无论显示哪个画面，App 都会让 Apple TV 不进入睡眠，Apple TV 的睡眠设置因此不会中断墙。离开 App 后，这个行为就结束。</p>
   </details>
   <details class="faq">
     <summary>为什么切换到其他 App 时，画面会停止？</summary>
@@ -5356,9 +5378,9 @@ Content-Type: application/json
 
   <h3 id="brands-compat">App 内的兼容性参考</h3>
   <p>路径：<span class="path"><span class="ui">设备</span> › <span class="ui" data-ui="icon">＋</span> › <span class="ui">添加设备</span> › <span class="ui">兼容性参考</span></span>。<span class="ui">兼容性</span>页面列出开发者声明支持与不支持的项目。</p>
-  <figure class="phone"><picture><source type="image/webp" srcset="guide/img/brands-compat-780.webp"><img src="guide/img/brands-compat.jpg" alt="兼容性页面：支持区域列出标明“推荐”的 Hikvision 与 Dahua、Synology、雄迈（XMEye）、仅限局域网连接的品牌、多数 RTSP 摄像头与多数 ONVIF 摄像头，下方为不支持区域" loading="lazy" decoding="async" width="900" height="1947"></picture><figcaption>兼容性页面</figcaption></figure>
+  <figure class="phone"><picture><source type="image/webp" srcset="guide/img/brands-compat-780.webp"><img src="guide/img/brands-compat.jpg" alt="兼容性页面：支持区域列出标明“推荐”的 Hikvision 与 Dahua、Synology、雄迈（XMEye）、仅限局域网连接的品牌、TP-Link Tapo、多数 RTSP 摄像头与多数 ONVIF 摄像头，下方为不支持区域" loading="lazy" decoding="async" width="900" height="1956"></picture><figcaption>兼容性页面</figcaption></figure>
   <ul>
-    <li><span class="ui">支持</span>：Hikvision 与 Dahua，两者都标明<span class="ui">推荐</span>，接着是 Synology、<span class="ui">Xiongmai (XMEye)</span>、附注为局域网连接的 <span class="ui" data-ui="value">SoCatch (iWatch)</span>、<span class="ui">大多数 RTSP 摄像头</span>与<span class="ui">大多数 ONVIF 摄像头</span>。</li>
+    <li><span class="ui">支持</span>：Hikvision 与 Dahua，两者都标明<span class="ui">推荐</span>，接着是 Synology、<span class="ui">Xiongmai (XMEye)</span>、附注为局域网连接的 <span class="ui" data-ui="value">SoCatch (iWatch)</span>、<span class="ui" data-ui="value">TP-Link Tapo</span>、<span class="ui">大多数 RTSP 摄像头</span>与<span class="ui">大多数 ONVIF 摄像头</span>。</li>
     <li><span class="ui">不支持</span>：<span class="ui" data-ui="value">SoCatch (iWatch)</span> 的广域网连接，因为它通过原厂的远程访问服务，而该服务不对其他 App 开放。这类摄像头请在局域网上添加。</li>
     <li>Hikvision 的项目有按钮<span class="ui">如何让它不连接互联网</span>，内容是不给摄像头网关、阻挡摄像头连上互联网，以及这样做之后只能在摄像头所在的网络中观看。在部分地区，这个按钮不会显示。</li>
     <li>页面底部的说明指出：名称为各权利人的商标，Cam Hub 为独立开发，成功连接仅代表技术兼容。</li>
@@ -5369,7 +5391,7 @@ Content-Type: application/json
   <p>这些设备的用户最常问的问题，简短回答如下；详细内容见上方各节。</p>
   <details class="faq">
     <summary>不用 Hik-Connect，也能用 iPhone 看 Hikvision 的 NVR 监视主机吗？</summary>
-    <p>可以。Cam Hub 用设备本身的用户名与密码，直接连接 Hikvision 录像机或摄像头，不需要 Hik-Connect、它的云端或任何其他账号。录像机会列出所有摄像头的名称与信号状态；提供实时画面、SD 与 HD、录像回放、快照与录制片段；倍速播放、录像日历、PTZ、点画面转向，以及通过独立摄像头对讲，则依设备支持而定；<span class="ui">磁盘健康</span>会显示硬盘状态。iPad 与 Apple TV 也一样能用。见<a class="xref" href="#brands-matrix">“各方式可使用的功能”</a>。</p>
+    <p>可以。Cam Hub 用设备本身的用户名与密码，直接连接 Hikvision 录像机或摄像头，不需要 Hik-Connect、它的云端或任何其他账号。录像机会列出所有摄像头的名称与信号状态；提供实时画面、SD 与 HD、录像回放、快照与录制片段；倍速播放、录像日历、PTZ、点画面转向，以及通过独立摄像头对讲，则依设备支持而定；<span class="ui">磁盘健康</span>会显示硬盘状态。iPad 和 Apple TV 也能直接连接。Apple TV 不支持部分功能，详见<a class="xref" href="#brands-matrix">“各方式可使用的功能”</a>和<a class="xref" href="#appletv-differs">“Apple TV 上有哪些不同”</a>。</p>
   </details>
   <details class="faq">
     <summary>需要云端账号吗？</summary>
@@ -5377,7 +5399,7 @@ Content-Type: application/json
   </details>
   <details class="faq">
     <summary>支持录像回放吗？</summary>
-    <p>支持。Hikvision、Dahua、Synology Surveillance Station、ACTi 与 Xiongmai (XMEye) 都能回放；其他品牌通过 ONVIF 时，录像机需提供 ONVIF 的搜索与回放服务。单纯的 RTSP 没有回放。Hikvision、Dahua 与 ONVIF 录像机在设备允许时，可用 2×、4×、8× 播放；会报告录像日期的 Hikvision 录像机，日历上会标出有录像的日子。</p>
+    <p>支持。Hikvision、Dahua、Synology Surveillance Station、ACTi 与 Xiongmai (XMEye) 都能回放；其他品牌通过 ONVIF 时，录像机需提供 ONVIF 的搜索与回放服务。单纯的 RTSP 没有回放。在 iPhone 和 iPad 上，如果 Hikvision、Dahua 或 ONVIF 录像机支持倍速播放，就能以 2×、4× 或 8× 回放。如果 Hikvision 录像机提供录像日期，日历上就会标出有录像的日期。</p>
   </details>
   <details class="faq">
     <summary>人在外面，也能看家里的监视器吗？</summary>
@@ -5396,7 +5418,8 @@ Content-Type: application/json
   <h3 id="about-scope">适用范围</h3>
   <ul>
     <li><b>App 与设备</b>：iPhone、iPad、iPhone Duo，以及运行 iPad 版 App 的 Apple 芯片 Mac 上的 Cam Hub 1.10。它们使用同一个 App，手册在彼此不同之处会另行注明；Mac 不提供摄像头模式，见<a class="xref" href="#tools-camera">“把 iPhone 或 iPad 当作摄像头”</a>；iPhone Duo 的屏幕见<a class="xref" href="#tour-duo">“iPhone Duo”</a>。Apple TV 版 App 不逐一说明各个画面；<a class="xref" href="#appletv">第 14 章“Apple TV”</a>提供把设置带到 Apple TV 的建议做法，并列出有哪些不同。发送控制面板按钮请求的 Apple Watch App，与控制面板一起在<a class="xref" href="#webhook-watch">“Apple Watch 上的按钮”</a>说明。</li>
-    <li><b>App 没有的项目</b>：Cam Hub 不发送通知，没有自己的账号，画面也不经过任何云端服务。画面与声音直接在设备与 iPhone 或 iPad 之间发送。</li>
+    <li><b>内容</b>：App 提供给用户的每一项功能都有说明：添加设备、实时画面与通过摄像头对讲、录像回放、LiveView Mix、控制面板、磁盘健康、分享与备份、套餐、摄像头模式、主屏幕小组件、工具与设置，以及可能出现的错误消息与权限要求。</li>
+    <li><b>App 不提供的功能</b>：Cam Hub 不发送通知，也没有自己的账号系统。视频不经过任何云服务。视频和音频直接在设备与 iPhone 或 iPad 之间传输。</li>
     <li><b>品牌</b>：只有<a class="xref" href="#brands">第 16 章“支持的品牌与连接方式”</a>列出摄像头与录像机的品牌名称。其他章节一律依功能描述，例如“支持录像回放的设备”。</li>
   </ul>
 

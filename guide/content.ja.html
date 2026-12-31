@@ -167,7 +167,7 @@
   <p>プランの上限内のカメラだけが有効になります。上限は、信号を報告しているカメラに先に割り当てられ、次に信号のないカメラに割り当てられます。それぞれのグループ内では、デバイスでの順序に従います。残りのカメラは<span class="ui">無効</span>と表示されます。<a class="xref" href="#devices-plan">「プランの上限とカメラの有効化」</a>を参照してください。プランで許可されているレコーダーの台数に達している場合は、プランのページが開きます。無料プランのレコーダーの枠をデモ用デバイスが使用している場合は、ページにその旨が表示されます。デモ用デバイスを削除すると、枠が空きます。YouTube のライブ配信と Twitch のチャンネルは、プランに数えられません。上限については<a class="xref" href="#plans">第11章「プランと上限」</a>を参照してください。</p>
   <div class="callout note">
     <strong class="t">保存したデバイスのアドレスは編集できません</strong>
-    <p>保存したデバイスは名前を変更でき、<span class="ui">認証情報を編集</span>でユーザー名とパスワードも変更できます。<a class="xref" href="#devices-credentials">「デバイスのユーザー名とパスワードの変更」</a>を参照してください。アドレスは変更できません。IP アドレスが変わった場合は、新しいアドレスが別のデバイスとして扱われ、レコーダーの場合はレコーダーの上限にも数えられます。その場合は、先に古いデバイスを削除し（<a class="xref" href="#devices">第4章「デバイスタブとカメラ」</a>を参照）、新しいアドレスを追加します。同じアドレス、ポート、ユーザー名でデバイスをもう一度追加すると、2 台目のデバイスは作成されず、保存済みのデバイスがその場で更新されます。既存のカメラのスイッチは、そのまま保持されます。<span class="ui">名前（任意）</span>に入力した名前は、保存済みの名前を置き換えます。この欄が空欄の場合は、保存済みの名前が保持されます。入力したパスワードは、保存済みのパスワードを置き換えます。<span class="ui">HTTPS を使用</span>がオンの場合は、保存済みのデバイスの HTTPS がオンになります。オフの場合は、デバイスの HTTPS の設定は変わりません。</p>
+    <p>保存したデバイスは名前を変更でき、<span class="ui">認証情報を編集</span>でユーザー名とパスワードも変更できます。<a class="xref" href="#devices-credentials">「デバイスのユーザー名とパスワードの変更」</a>を参照してください。アドレスは変更できません。IP アドレスが変わった場合は、新しいアドレスが別のデバイスとして扱われ、レコーダーの場合はレコーダーの上限にも数えられます。その場合は、先に古いデバイスを削除し（<a class="xref" href="#devices">第4章「デバイスタブとカメラ」</a>を参照）、新しいアドレスを追加します。同じアドレス、ポート、ユーザー名でデバイスをもう一度追加すると、2 台目のデバイスは作成されず、保存済みのデバイスがその場で更新されます。既存のカメラのスイッチは、そのまま保持されます。RTSP で追加したカメラは、RTSP ポートとストリームパスも同じ場合にのみ、同じデバイスとして扱われます。<span class="ui">名前（任意）</span>に入力した名前は、保存済みの名前を置き換えます。この欄が空欄の場合は、保存済みの名前が保持されます。入力したパスワードは、保存済みのパスワードを置き換えます。<span class="ui">HTTPS を使用</span>がオンの場合は、保存済みのデバイスの HTTPS がオンになります。オフの場合は、デバイスの HTTPS の設定は変わりません。</p>
   </div>
 
   <h3 id="add-auto">ブランドを選ばずに追加する</h3>
@@ -286,7 +286,7 @@
     <li class="step">
       <p><span class="ui">デバイス</span>タブで、右上の<span class="ui" data-ui="icon">＋</span>ボタンをタップします。</p>
       <p class="check"><b class="check-label">確認：</b>メニューに<span class="ui">デバイスを追加</span>、<span class="ui">YouTube ライブ配信</span>、<span class="ui">Twitch チャンネル</span>が表示されます。</p>
-      <figure class="phone"><picture><source type="image/webp" srcset="guide/img/devices-add-menu-780.webp"><img src="guide/img/devices-add-menu.jpg" alt="＋メニューを開いたデバイスタブ。「デバイスを追加」「YouTube ライブ配信」「Twitch チャンネル」がある" loading="lazy" decoding="async" width="900" height="1947"></picture><figcaption>デバイスタブの＋メニュー</figcaption></figure>
+      <figure class="phone"><picture><source type="image/webp" srcset="guide/img/devices-add-menu-780.webp"><img src="guide/img/devices-add-menu.jpg" alt="＋メニューを開いたデバイスタブ。「デバイスを追加」「YouTube ライブ配信」「Twitch チャンネル」がある" loading="lazy" decoding="async" width="900" height="1956"></picture><figcaption>デバイスタブの＋メニュー</figcaption></figure>
     </li>
     <li class="step">
       <p><span class="ui">YouTube ライブ配信</span>を選択します。</p>
@@ -361,7 +361,8 @@
           <li>ホームネットワーク上のデバイスを追加している間は、端末の VPN をオフにします。</li>
           <li>デバイスの電源が入っていて、ネットワークケーブルまたは Wi-Fi が接続されていることを確認します。</li>
           <li>HTTP ポートと RTSP ポートを確認します。一般的なポートは <code>80</code> と <code>554</code> です。<code>8000</code>、<code>8080</code>、<code>8899</code>、<code>37777</code> を使用するデバイスもあります。</li>
-          <li>デバイスの設定で、ONVIF と RTSP をオンにします。デバイスに ONVIF 専用のユーザー一覧がある場合は、そこにユーザーを作成します。ブランドによっては、先にメーカーのアプリで設定をオンにし、専用のアカウントを作成する必要があります。<a class="xref" href="#brands-profiles">「一覧のブランド」</a>を参照してください。</li>
+          <li>ブランドによっては、先にメーカーのアプリで設定をオンにし、専用のアカウントを作成する必要があります。<a class="xref" href="#brands-profiles">「一覧のブランド」</a>を参照してください。</li>
+          <li>デバイスの設定で、ONVIF と RTSP をオンにします。デバイスに ONVIF 専用のユーザー一覧がある場合は、そこにユーザーを作成します。</li>
         </ol></td>
       </tr>
       <tr>
@@ -371,7 +372,8 @@
           <li>新品のデバイスは、どのアプリでもサインインする前にアクティベートが必要です。通常は、管理者パスワードを設定します。<a class="xref" href="#brands-activate">「新しいデバイスのアクティベート」</a>を参照してください。</li>
           <li>間違った試行が続くと、アカウントが一定時間ロックされることがあります。多くの場合、約 30 分間です。待ってから、正しいパスワードで 1 回だけ試します。</li>
           <li>デバイスの時計を、ネットワークタイムなどで正しい時刻に合わせます。数分ずれているだけで、ONVIF のサインインに失敗します。</li>
-          <li>デバイスの設定で、ONVIF と RTSP をオンにします。デバイスに ONVIF 専用のユーザー一覧がある場合は、そこにユーザーを作成します。ブランドによっては、先にメーカーのアプリで設定をオンにし、専用のアカウントを作成する必要があります。<a class="xref" href="#brands-profiles">「一覧のブランド」</a>を参照してください。</li>
+          <li>ブランドによっては、先にメーカーのアプリで設定をオンにし、専用のアカウントを作成する必要があります。<a class="xref" href="#brands-profiles">「一覧のブランド」</a>を参照してください。</li>
+          <li>デバイスの設定で、ONVIF と RTSP をオンにします。デバイスに ONVIF 専用のユーザー一覧がある場合は、そこにユーザーを作成します。</li>
           <li><span class="ui">詳細</span>の<span class="ui">接続方法</span>で、別の選択肢（ONVIF、または一覧にあるカメラのブランド）を試します。</li>
         </ol></td>
       </tr>
@@ -379,7 +381,8 @@
         <td><span class="ui">対応していないデバイスです。</span></td>
         <td><ol>
           <li><span class="ui">詳細</span>の<span class="ui">接続方法</span>で、別の選択肢（ONVIF、または一覧にあるカメラのブランド）を試します。</li>
-          <li>デバイスの設定で、ONVIF と RTSP をオンにします。デバイスに ONVIF 専用のユーザー一覧がある場合は、そこにユーザーを作成します。ブランドによっては、先にメーカーのアプリで設定をオンにし、専用のアカウントを作成する必要があります。<a class="xref" href="#brands-profiles">「一覧のブランド」</a>を参照してください。</li>
+          <li>ブランドによっては、先にメーカーのアプリで設定をオンにし、専用のアカウントを作成する必要があります。<a class="xref" href="#brands-profiles">「一覧のブランド」</a>を参照してください。</li>
+          <li>デバイスの設定で、ONVIF と RTSP をオンにします。デバイスに ONVIF 専用のユーザー一覧がある場合は、そこにユーザーを作成します。</li>
           <li>HTTP ポートと RTSP ポートを確認します。</li>
           <li>デバイスによっては、メーカーのクラウドアプリ経由でしか動作せず、ローカル接続を提供しません。Cam Hub は、そのようなデバイスには接続できません。</li>
         </ol></td>
@@ -568,7 +571,7 @@
 
   <h3 id="devices-list">デバイスの一覧</h3>
   <p>パス：画面下部の<span class="ui">デバイス</span>タブ</p>
-  <p>各行には、デバイスの名前、モデル、アドレスが表示されます。左のアイコンは、レコーダーかカメラかを示します。右側では、接続インジケータの下に、種類を示すラベル（<span class="ui">レコーダー</span>または<span class="ui">カメラ</span>）が表示されます。インジケータは、デバイスが HTTP ポートで接続を受け付けるかどうかを示します。デバイスの HTTPS がオンの間は、HTTPS ポートで確認します（<a class="xref" href="#devices-https">「保存したデバイスの HTTPS」</a>を参照）。確認は、その行が画面に表示されるたびに始まり、約 4 秒間、応答を待ちます。</p>
+  <p>各行には、デバイスの名前、モデル、アドレスが表示されます。左のアイコンは、レコーダーかカメラかを示します。右側では、接続インジケータの下に、種類を示すラベル（<span class="ui">レコーダー</span>または<span class="ui">カメラ</span>）が表示されます。インジケータは、デバイスが HTTP ポート（デバイスの HTTPS がオンの間は HTTPS ポート。<a class="xref" href="#devices-https">「保存したデバイスの HTTPS」</a>を参照）または RTSP ポートで接続を受け付けるかどうかを示します。確認は、その行が画面に表示されるたびに始まり、約 4 秒間、応答を待ちます。</p>
   <div class="table-wrap"><table>
     <thead><tr><th>インジケータ</th><th>意味</th></tr></thead>
     <tbody>
@@ -579,11 +582,11 @@
     </tbody>
   </table></div>
   <div class="callout note">
-    <strong class="t">インジケータが確認するのは 1 つのポートだけです</strong>
-    <p>確認するポートで接続を受け付けないデバイスは、映像が正常に動作していても、赤い記号が表示されることがあります。たとえば、一覧のブランドで追加したカメラです。サンプルカメラはアドレス <code>demo</code> を使用します。これはネットワーク上のデバイスではないため、常に赤い記号が表示されます。</p>
+    <strong class="t">緑の記号の意味</strong>
+    <p>どれか 1 つのポートが接続を受け付ければ、緑の記号が表示されます。ユーザー名、パスワード、映像が正しいことを示すものではありません。サンプルカメラはネットワーク上のデバイスではないため、その行にはインジケータの代わりに緑のチェックマークが表示されます。</p>
   </div>
   <p>右上のプラスボタンでメニューが開きます。<span class="ui">デバイスを追加</span>は、レコーダーまたはカメラを追加します。詳しくは<a class="xref" href="#add">第3章「デバイスの追加」</a>を参照してください。各サービスを利用できる国や地域では、メニューに<span class="ui">YouTube ライブ配信</span>と<span class="ui">Twitch チャンネル</span>もあり、ライブ配信をカメラとして追加できます。詳しくは<a class="xref" href="#add-streams">「YouTube のライブ配信と Twitch のチャンネルを追加する」</a>を参照してください。</p>
-  <figure class="phone"><picture><source type="image/webp" srcset="guide/img/devices-list-780.webp"><img src="guide/img/devices-list.jpg" alt="3 台のレコーダーと 2 台のカメラが並ぶデバイスの一覧。各行の右側に接続インジケータと種類のラベルがあり、上部に編集ボタンとプラスボタンがある" loading="lazy" decoding="async" width="900" height="1956"></picture><figcaption>デバイスの一覧</figcaption></figure>
+  <figure class="phone"><picture><source type="image/webp" srcset="guide/img/devices-list-780.webp"><img src="guide/img/devices-list.jpg" alt="3 台のレコーダーと 2 台のカメラが並ぶデバイスの一覧です。各行の右側に緑のチェックマークと種類のラベルがあり、上部に編集ボタンとプラスボタンがあります。" loading="lazy" decoding="async" width="900" height="1956"></picture><figcaption>デバイスの一覧</figcaption></figure>
 
   <h4>デバイスを開く</h4>
   <ol class="steps">
@@ -626,7 +629,7 @@
     <li class="step">
       <p><span class="ui">削除</span>をタップします。</p>
       <p class="check"><b class="check-label">確認：</b><span class="ui">このデバイスを削除しますか？</span>のダイアログが表示されます。デバイスの名前とカメラ数が示され、この操作は取り消せないことが説明されます。デバイスにパスワードが保存されている場合は、そのパスワードも削除されることが説明されます。</p>
-      <figure class="phone"><picture><source type="image/webp" srcset="guide/img/devices-delete-confirm-780.webp"><img src="guide/img/devices-delete-confirm.jpg" alt="デバイスの一覧に重なって表示された「このデバイスを削除しますか？」の確認ダイアログ。削除ボタンがある" loading="lazy" decoding="async" width="900" height="1947"></picture><figcaption>デバイスを削除する前の確認</figcaption></figure>
+      <figure class="phone"><picture><source type="image/webp" srcset="guide/img/devices-delete-confirm-780.webp"><img src="guide/img/devices-delete-confirm.jpg" alt="デバイスの一覧に重なって表示された「このデバイスを削除しますか？」の確認ダイアログ。削除ボタンがある" loading="lazy" decoding="async" width="900" height="1956"></picture><figcaption>デバイスを削除する前の確認</figcaption></figure>
     </li>
     <li class="step">
       <p>ダイアログの<span class="ui">削除</span>をタップします。デバイスを残す場合は、代わりにダイアログの外側をタップします。</p>
@@ -639,7 +642,7 @@
   <p>デバイスのページの上部には情報カードがあり、対応するデバイスでは<span class="ui">ディスクの状態</span>の行が続きます。その下の<span class="ui">カメラ</span>の見出しの下に、デバイスのカメラがサムネイルで表示されます。タイトルはデバイスの名前です。サムネイルは、画面に収まる列数で並びます。</p>
   <figure class="phone"><picture><source type="image/webp" srcset="guide/img/device-detail-780.webp"><img src="guide/img/device-detail.jpg" alt="レコーダーのデバイスのページ。上部に情報カード、その下に「カメラ」の見出しと 3 台のカメラのライブサムネイル、右上に 3 つのボタンがある" loading="lazy" decoding="async" width="900" height="1956"></picture><figcaption>デバイスのページ</figcaption></figure>
   <ul>
-    <li><b>情報カード</b>：デバイスの名前と種類のほか、<span class="ui">モデル</span>、<span class="ui">IP アドレス</span>、<span class="ui">ポート</span>（HTTP ポート）、<span class="ui">HTTPS</span>（HTTPS ポート。HTTPS がオンの場合のみ）、<span class="ui">シリアル番号</span>、<span class="ui">ファームウェア</span>、<span class="ui">カメラ</span>（カメラ数）の行を表示します。シリアル番号とファームウェアは、デバイスが報告した場合にのみ表示されます。YouTube または Twitch の配信では、<span class="ui">IP アドレス</span>と<span class="ui">ポート</span>の代わりに<span class="ui">リンク</span>の行が表示されます。</li>
+    <li><b>情報カード</b>：デバイスの名前と種類のほか、<span class="ui">モデル</span>、<span class="ui">IP アドレス</span>、<span class="ui">ポート</span>（HTTP ポート）、<span class="ui">HTTPS</span>（HTTPS ポート。HTTPS がオンの場合のみ）、<span class="ui">ユーザー名</span>（保存されている場合のみ）、<span class="ui">シリアル番号</span>、<span class="ui">ファームウェア</span>、<span class="ui">カメラ</span>（カメラ数）の行を表示します。シリアル番号とファームウェアは、デバイスが報告した場合にのみ表示されます。通常の RTSP で追加したカメラとカメラモードの端末では、<span class="ui">ポート</span>の代わりに<span class="ui">RTSP ポート</span>の行が表示されます。YouTube または Twitch の配信では、<span class="ui">IP アドレス</span>と<span class="ui">ポート</span>の代わりに<span class="ui">リンク</span>の行が表示されます。</li>
     <li><b><span class="ui">ディスクの状態</span></b>：デバイスのディスクのレポートを開きます。詳しくは<a class="xref" href="#devices-health">「ディスクの状態」</a>を参照してください。行の右側のオレンジ色の三角形または赤い記号は、前回の読み取りで最も悪かったディスクの判定を示します。</li>
     <li><b>サムネイル</b>：レコーダーではカメラごとに 1 つ、単体カメラではサムネイルが 1 つ表示されます。各サムネイルの左下には、カメラの番号と名前が表示されます。サムネイルは、<span class="path"><span class="ui">設定</span> › <span class="ui">デフォルトの画質</span> › <span class="ui">複数のカメラ</span></span>に従って SD または HD になります（変更しない限り SD）。設定を変更すると、このページにすぐに反映されます。このページには、SD と HD を切り替える専用のボタンはありません。</li>
     <li><b>更新</b>：Cam Hub は、ページを開いたとき（同じデバイスについては最大で 1 分に 1 回）と、ページを下に引いたときに毎回、デバイスからカメラの一覧を読み取ります。名前とオンラインの状態が更新され、デバイスに追加されたカメラが表示され、デバイスから削除されたカメラが消えます。新しいカメラは、プランに空き枠がある場合にのみ有効になり、空き枠は信号のあるカメラに先に割り当てられます（<a class="xref" href="#devices-plan">「プランの上限とカメラの有効化」</a>を参照）。枠のない新しいカメラは<span class="ui">無効</span>と表示されます。すでに一覧にあったカメラの有効・無効はそのまま保持され、Cam Hub で付けた名前も保持されます。デバイスが応答しない場合や、不完全に見える一覧（カメラがまったくない、または複数あるはずのカメラが 1 台だけ）が返された場合は、一覧はそのままで、メッセージは表示されません。</li>
@@ -776,7 +779,7 @@
     <li>デバイスが HTTPS で応答しない場合は、画面に<span class="ui">このデバイスは先ほど HTTPS で応答しませんでした。</span>がオレンジ色で表示され、スイッチをオンにできません。</li>
     <li>セクションの下のメモには、<span class="ui">オンにしない限りオフのままです。HTTPS をオンにすると、Cam Hub はこのデバイスと暗号化して通信し、ここに表示された証明書、またはこのアドレス向けに公的な認証局が発行した証明書だけを受け入れます（自動更新された証明書でも接続が続きます）。可能であれば、デバイス自体のウェブページに表示される証明書と照合してください。RTSP で送られる映像は、この設定では暗号化されません。</span>と書かれています。</li>
     <li><b>HTTPS をオフにする</b>：<span class="ui">HTTPS を使用</span>をオフにし、<span class="ui">保存</span>をタップします。Cam Hub はまず、保存済みの認証情報でデバイスが通常の HTTP で応答することを確認します。応答しない場合は何も変更されず、画面に<span class="ui">このデバイスは通常の HTTP で応答しなかったため、HTTPS はオンのままです。</span>と表示されます。HTTPS をオフにすると、信頼した証明書は破棄されます。そのため、もう一度オンにするときは、証明書を改めて確認します。</li>
-    <li><b>証明書の変更</b>：デバイスが信頼した証明書とは別の証明書を提示し、それがそのアドレス向けに公的な認証局が発行したものでもない場合、Cam Hub は接続せず、サムネイルに<span class="ui">このデバイスのセキュリティ証明書が変更されました。デバイスの編集メニューの「HTTPS」で確認してください。</span>と表示されます。このとき HTTPS の画面には、新しいフィンガープリントとともに<span class="ui">このデバイスは現在、HTTPS をオンにしたときに信頼した証明書とは別の証明書を提示しています。変わった理由（リセット後など）がわかっている場合にのみ、「保存」をタップして信頼してください。</span>と表示されます。<span class="ui">保存</span>をタップすると、HTTPS をオンにするときと同じ確認を経て、新しい証明書が信頼されます。</li>
+    <li><b>証明書の変更</b>：デバイスが信頼した証明書とは別の証明書を提示し、それがそのアドレス向けに公的な認証局が発行したものでもない場合、Cam Hub は接続せず、サムネイルに<span class="ui">このデバイスのセキュリティ証明書が変更されました。デバイスのページの「HTTPS」で確認してください。</span>と表示されます。このとき HTTPS の画面には、新しいフィンガープリントとともに<span class="ui">このデバイスは現在、HTTPS をオンにしたときに信頼した証明書とは別の証明書を提示しています。変わった理由（リセット後など）がわかっている場合にのみ、「保存」をタップして信頼してください。</span>と表示されます。<span class="ui">保存</span>をタップすると、HTTPS をオンにするときと同じ確認を経て、新しい証明書が信頼されます。</li>
     <li>デバイスが同じ証明書のまま別の HTTPS ポートで応答した場合は、画面に新しいポートが表示され、<span class="ui">保存</span>で警告なしにそのポートが保存されます。</li>
     <li>HTTPS の設定は、ポートと信頼した証明書を含めて、iCloud バックアップと共有コードに引き継がれます。ただし、復元や取り込みによって HTTPS がオフになることはありません。<a class="xref" href="#share-contents">「バックアップとコードに含まれる内容」</a>を参照してください。</li>
   </ul>
@@ -1169,7 +1172,7 @@
   <h4>タブが空のとき</h4>
   <ul>
     <li>デバイスを追加していない場合：<span class="ui">デバイスがありません</span>と<span class="ui">先に「デバイス」タブでデバイスを追加してください。</span>が表示されます。追加の手順は<a class="xref" href="#add">第3章「デバイスの追加」</a>を参照してください。</li>
-    <li>デバイスに有効なカメラがない場合、またはすべてのカメラが<span class="ui">オフラインのカメラを非表示</span>で隠されている場合：<span class="ui">有効なカメラがありません</span>と<span class="ui">デバイスのページでカメラを有効にしてください。</span>が表示されます。詳しくは<a class="xref" href="#devices-choose">「表示するカメラを選択する」</a>を参照してください。</li>
+    <li>デバイスに有効なカメラがない場合：<span class="ui">有効なカメラがありません</span>と<span class="ui">デバイスのページでカメラを有効にしてください。</span>が表示されます。詳しくは<a class="xref" href="#devices-choose">「表示するカメラを選択する」</a>を参照してください。<span class="ui">オフラインのカメラを非表示</span>ですべてのカメラが隠されている場合は、<span class="ui">すべてのカメラが非表示です</span>と表示されます。</li>
   </ul>
   <div class="shots pair">
     <figure class="phone"><picture><source type="image/webp" srcset="guide/img/live-empty-780.webp"><img src="guide/img/live-empty.jpg" alt="デバイスを追加する前のライブタブ。「デバイスがありません」のメッセージが表示されている" loading="lazy" decoding="async" width="900" height="1956"></picture><figcaption>デバイスがない状態のライブタブ</figcaption></figure>
@@ -1276,12 +1279,12 @@
     </li>
     <li class="step">
       <p><span class="ui">ライブ</span>タブをタップします。</p>
-      <p class="check"><b class="check-label">確認：</b>信号のないカメラは、ウォールに表示されなくなります。デバイスにカメラが残っていない場合は、<span class="ui">有効なカメラがありません</span>と表示されます。</p>
+      <p class="check"><b class="check-label">確認：</b>信号のないカメラは、ウォールに表示されなくなります。デバイスのすべてのカメラが非表示になると、<span class="ui">すべてのカメラが非表示です</span>と表示されます。</p>
     </li>
   </ol>
   <ul>
     <li><b>隠されるカメラ</b>：デバイスが信号なしと報告しているカメラと、ストリームを 2 回続けて開けなかったカメラです。カメラを隠す前に、Cam Hub はもう一度試します。</li>
-    <li><b>隠されたカメラが戻るとき</b>：隠されたカメラは、アプリがフォアグラウンドに戻るか、スイッチをいったんオフにしてからオンにするか、そのデバイスの新しい認証情報や変更した HTTPS の設定が保存されるまで、再試行されません（<a class="xref" href="#devices-credentials">「デバイスのユーザー名とパスワードの変更」</a>と<a class="xref" href="#devices-https">「保存したデバイスの HTTPS」</a>を参照）。その後、カメラがもう一度試され、映像が表示されればウォールに残り、再び失敗すれば再び隠されます。デバイスが信号なしと報告しているカメラは、デバイスが再び信号を報告したときに戻ります。この報告は、デバイスのページがカメラ一覧を読み取るときに更新されます。</li>
+    <li><b>隠されたカメラが戻るとき</b>：隠されたカメラは、アプリがフォアグラウンドに戻るか、スイッチをいったんオフにしてからオンにするか、そのデバイスの新しい認証情報や変更した HTTPS の設定が保存されるまで、再試行されません（<a class="xref" href="#devices-credentials">「デバイスのユーザー名とパスワードの変更」</a>と<a class="xref" href="#devices-https">「保存したデバイスの HTTPS」</a>を参照）。その後、カメラがもう一度試され、映像が表示されればウォールに残り、再び失敗すれば再び隠されます。デバイスが信号なしと報告しているカメラは、デバイスが再び信号を報告したときに戻ります。この報告は、デバイスのページがカメラ一覧を読み取るときと、Cam Hub を開いている間は約 5 分ごとに更新されます。</li>
     <li><b>適用される場所</b>：ライブタブとフルスクリーンウォール（デバイスのページのフルスクリーンウォールを含む）です。この設定はアプリ設定のバックアップに含まれ、<span class="ui">設定をデフォルトに戻す</span>でリセットされます。詳しくは<a class="xref" href="#settings-reset">「リセット：デフォルトに戻す、すべてのデータを削除、iCloud バックアップを削除」</a>を参照してください。</li>
   </ul>
 </section>
@@ -1619,7 +1622,8 @@
     <li>各ウインドウは独立したビューアで、それぞれ独自のタイムラインと再生を持ちます。同じカメラの 2 つのウインドウは、デバイスのライブ映像を共有します。</li>
     <li>メニューには、デバイスページのすべてのカメラについて<span class="ui">新しいウインドウで開く</span>があり、無効なカメラや一時停止中のカメラも含まれます。無効なカメラは、プランに空きがあっても、静止画、<span class="ui">ライセンスが不足しているため、ライブ映像を表示できません。</span>、<span class="ui">プランを表示</span>とともにウインドウで開きます。見るには、デバイスページでカメラを有効にし（<a class="xref" href="#devices-plan">「プランの上限とカメラの有効化」</a>を参照）、ウインドウを閉じてから開き直します。<span class="ui">映像を一時停止</span>で一時停止したレコーダーのカメラは、ウインドウで再生されます。</li>
     <li>ウインドウは、システムのウインドウ操作で閉じます。</li>
-    <li>カメラが削除された場合、ウインドウには、斜線の入ったカメラの記号が付いた黒いページが表示されます。</li>
+    <li>そのカメラを含むバックアップを復元しても、ウインドウはそのカメラを引き続き表示します。</li>
+    <li>ウインドウを開いている間にカメラを削除すると、ウインドウは自動的に閉じます。システムがウインドウを開き直したときにカメラがすでにない場合は、斜線の入ったカメラの記号が付いた黒いページが表示されます。</li>
   </ul>
 
   <h3 id="single-duo">折り曲げた iPhone Duo での表示</h3>
@@ -1731,10 +1735,10 @@
       <tr><td><span class="ui">ユーザー名またはパスワードが違います。</span>と<span class="ui">再試行</span></td><td>デバイスがアカウントを拒否しました。Cam Hub は、デバイスのすべてのカメラについて 1 回だけサインインし、拒否された後は、アカウントがロックされないように約 1 分間はそのデバイスにサインインし直しません。その 1 分以内に<span class="ui">再試行</span>をタップしても、同じメッセージが表示されます。デバイスでパスワードを変更した場合は、<span class="ui">認証情報を編集</span>で新しいパスワードを入力します。詳しくは<a class="xref" href="#devices-credentials">「デバイスのユーザー名とパスワードの変更」</a>を参照してください。</td></tr>
       <tr><td><span class="ui">短時間にリクエストが多すぎます。1 分ほど待ってからもう一度お試しください。</span>と<span class="ui">再試行</span></td><td>短時間に、デバイスまたはそのサービスに届いたリクエストが多すぎます。この場合、Cam Hub は自動では再試行しません。1 分待ってから、<span class="ui">再試行</span>をタップします。</td></tr>
       <tr><td><span class="ui">パスワードが保存されていません。「デバイス」でもう一度入力してください。</span>と<span class="ui">再試行</span></td><td>新しい端末に移行した後など、この iPhone または iPad にデバイスのパスワードが保存されていません。デバイスには何も送信されません。パスワードを入力するか、iCloud バックアップを復元します。詳しくは<a class="xref" href="#devices-password-missing">「パスワードが保存されていないデバイス」</a>を参照してください。</td></tr>
-      <tr><td><span class="ui">このデバイスのセキュリティ証明書が変更されました。デバイスの編集メニューの「HTTPS」で確認してください。</span>と<span class="ui">再試行</span></td><td>デバイスの HTTPS がオンになっていて、デバイスが信頼した証明書とは別の証明書を提示しています。証明書を確認するまで、Cam Hub は接続しません。詳しくは<a class="xref" href="#devices-https">「保存したデバイスの HTTPS」</a>を参照してください。</td></tr>
+      <tr><td><span class="ui">このデバイスのセキュリティ証明書が変更されました。デバイスのページの「HTTPS」で確認してください。</span>と<span class="ui">再試行</span></td><td>デバイスの HTTPS がオンになっていて、デバイスが信頼した証明書とは別の証明書を提示しています。証明書を確認するまで、Cam Hub は接続しません。詳しくは<a class="xref" href="#devices-https">「保存したデバイスの HTTPS」</a>を参照してください。</td></tr>
       <tr><td><span class="ui">このデバイスの保存済みパスワードを読み込めませんでした。</span>と<span class="ui">再試行</span></td><td>保存されたパスワードを読み取れません。デバイスのページの<span class="ui">認証情報を編集</span>で、パスワードをもう一度入力します。詳しくは<a class="xref" href="#devices-credentials">「デバイスのユーザー名とパスワードの変更」</a>を参照してください。</td></tr>
       <tr><td><span class="ui">このレコーダーは映像を暗号化しているため、Cam Hub は独自のプロトコルでは読み取れません。もう一度追加し、「接続方法」で ONVIF を選んでください。</span></td><td>レコーダーが、独自のプロトコルで暗号化された映像を送っています。接続方法に ONVIF を選んで、もう一度追加します。詳しくは<a class="xref" href="#add-methods">「接続方法の選び方」</a>を参照してください。</td></tr>
-      <tr><td><span class="ui">レコーダーがこの録画を再生しませんでした。上書きされた可能性があります。別の時間を選んでください。</span></td><td>上書きされたなどの理由で、レコーダーがこの録画を拒否しました。タイムラインで別の時刻を選びます。</td></tr>
+      <tr><td><span class="ui">レコーダーがこの録画を再生しませんでした。上書きされた可能性があります。別の時間を選んでください。</span>と<span class="ui">再試行</span></td><td>上書きされたなどの理由で、レコーダーがこの録画を拒否しました。タイムラインで別の時刻を選びます。</td></tr>
       <tr><td>静止画と<span class="ui">ライセンスが不足しているため、ライブ映像を表示できません。</span>、<span class="ui">プランを表示</span></td><td>カメラがプランの対象外です。たとえば、表示を開いている間にサブスクリプションが終了した場合です。<a class="xref" href="#plans-locked">「プランの対象外のカメラ」</a>を参照してください。<span class="ui">プランを表示</span>をタップしてプランのページを開くか、<a class="xref" href="#devices-plan">「プランの上限とカメラの有効化」</a>の説明に従って枠を空けます。プランが再びカメラを対象とすると、録画は途中から再生が続きます。</td></tr>
       <tr><td><span class="ui">このカメラの HD 映像はほかのデバイスで使用中のため、SD に切り替えました。</span>と<span class="ui">HD を再試行</span></td><td>別のデバイスがカメラの HD ストリームを使用しています。<a class="xref" href="#single-hd-busy">「HD がほかのデバイスで使用中の場合」</a>を参照してください。</td></tr>
       <tr><td><span class="ui">録画はここまでです</span>と<span class="ui">ライブに戻る</span></td><td>再生していた録画には、続きがありません。詳しくは<a class="xref" href="#playback-playing">「録画の再生中」</a>を参照してください。</td></tr>
@@ -1742,7 +1746,7 @@
     </tbody>
   </table></div>
   <div class="shots pair">
-    <figure class="phone"><picture><source type="image/webp" srcset="guide/img/single-reconnecting-780.webp"><img src="guide/img/single-reconnecting.jpg" alt="ストリームの再接続中の 1 台表示。黒い映像領域に「再接続中…」のスピナー、右上にライブのバッジ、右下にカメラ操作ボタン、その下に、左端にスナップショットと赤い録画ボタン、右端に SD と HD のスイッチがあるコントロールバー、「このデバイスに接続できませんでした。」の行、空のタイムラインがある録画パネル" loading="lazy" decoding="async" width="900" height="1956"></picture><figcaption>接続をやり直している間の映像</figcaption></figure>
+    <figure class="phone"><picture><source type="image/webp" srcset="guide/img/single-reconnecting-780.webp"><img src="guide/img/single-reconnecting.jpg" alt="ストリームの再接続中の 1 台表示。黒い映像領域に「再接続中…」のスピナー、右上にライブのバッジ、その下に、左端にスナップショットと赤い録画ボタン、右端に SD と HD のスイッチがあるコントロールバー、「このデバイスに接続できませんでした。」の行、空のタイムラインと「再試行」ボタンがある録画パネル" loading="lazy" decoding="async" width="900" height="1956"></picture><figcaption>接続をやり直している間の映像</figcaption></figure>
     <figure class="phone"><picture><source type="image/webp" srcset="guide/img/single-failed-780.webp"><img src="guide/img/single-failed.jpg" alt="暗い映像領域の上に失敗メッセージと再試行ボタンが表示された 1 台表示" loading="lazy" decoding="async" width="900" height="1956"></picture><figcaption>失敗メッセージと再試行</figcaption></figure>
   </div>
   <ol class="steps">
@@ -1936,9 +1940,9 @@
       <tr><td><span class="ui">この日のイベントはありません。</span></td><td>それ以外のデバイスで、その日にイベントがありません。</td></tr>
       <tr><td><span class="ui">このデバイスでは人物イベントのインデックスを検索できませんでした。</span></td><td>デバイスが検出された人物の検索に応答しない場合（たとえば、人物のインデックスがない古いレコーダー）に、<span class="ui">イベント</span>の下に一覧の代わりに表示されます。この場合、デバイスがイベントをきっかけに録画した映像は一覧に表示されませんが、タイムライン上の赤いバーから再生できます。連続録画の一覧には影響しません。</td></tr>
       <tr><td><span class="ui">このデバイスのイベントを検索できませんでした。</span></td><td>動きとアラーム入力を記録するデバイスでの、同様の表示です。</td></tr>
-      <tr><td>タイムラインの上に警告の記号付きで表示されるメッセージ：<span class="ui">このアカウントではこのデバイスの録画を表示できません。</span>、<span class="ui">このデバイスに接続できませんでした。</span>、<span class="ui">このデバイスはこのカメラの録画を認識できませんでした。</span>、または<span class="ui">このカメラはオフラインです。</span></td><td>メッセージが示す理由で、その日の検索に失敗しました。メッセージの表示中も、日付を変更して別の日を試せます。アカウントについては、ユーザー名、パスワード、デバイスでの権限を確認します。接続については、<a class="xref" href="#trouble">第15章「トラブルシューティング」</a>を参照してください。</td></tr>
-      <tr><td><span class="ui">短時間にリクエストが多すぎます。1 分ほど待ってからもう一度お試しください。</span></td><td>リクエストが多すぎるため、デバイスまたはそのサービスが検索を拒否したか、デバイスが以前の検索をまだ処理していました。1 分待ってから、もう一度日付を選びます。</td></tr>
-      <tr><td>同じ場所に表示されるその他のメッセージ（たとえば<span class="ui">デバイスから予期しない応答が返されました。</span>、<span class="ui">接続がタイムアウトしました。</span>、<span class="ui">問題が発生しました。もう一度お試しください。</span>）</td><td>別の理由で検索に失敗しました。もう一度日付を選びます。メッセージが続く場合は、<a class="xref" href="#trouble">第15章「トラブルシューティング」</a>を参照してください。</td></tr>
+      <tr><td>タイムラインの上に警告の記号付きで表示されるメッセージ：<span class="ui">このアカウントではこのデバイスの録画を表示できません。</span>、<span class="ui">このデバイスに接続できませんでした。</span>、<span class="ui">このデバイスはこのカメラの録画を認識できませんでした。</span>、または<span class="ui">このカメラはオフラインです。</span></td><td>メッセージが示す理由で、その日の検索に失敗しました。メッセージの表示中も、日付を変更して別の日を試せます。一覧の代わりに表示される<span class="ui">再試行</span>をタップすると、同じ日をもう一度検索します。アカウントについては、ユーザー名、パスワード、デバイスでの権限を確認します。接続については、<a class="xref" href="#trouble">第15章「トラブルシューティング」</a>を参照してください。</td></tr>
+      <tr><td><span class="ui">短時間にリクエストが多すぎます。1 分ほど待ってからもう一度お試しください。</span></td><td>リクエストが多すぎるため、デバイスまたはそのサービスが検索を拒否したか、デバイスが以前の検索をまだ処理していました。1 分待ってから、<span class="ui">再試行</span>をタップします。</td></tr>
+      <tr><td>同じ場所に表示されるその他のメッセージ（たとえば<span class="ui">デバイスから予期しない応答が返されました。</span>、<span class="ui">接続がタイムアウトしました。</span>、<span class="ui">問題が発生しました。もう一度お試しください。</span>）</td><td>別の理由で検索に失敗しました。<span class="ui">再試行</span>をタップします。メッセージが続く場合は、<a class="xref" href="#trouble">第15章「トラブルシューティング」</a>を参照してください。</td></tr>
     </tbody>
   </table></div>
 
@@ -2016,8 +2020,8 @@
   <ol class="steps">
     <li class="step">
       <p>録画を開始し、iPhone を横向きにします。</p>
-      <p class="check"><b class="check-label">確認：</b>映像が画面全体に表示されます。映像の下端に重なるバーに、<span class="ui">再生 15:00:03</span>のバッジ、速度ボタン、<span class="ui">ライブに戻る</span>、タイムラインが表示されます。</p>
-      <figure class="land"><picture><source type="image/webp" srcset="guide/img/playback-landscape-1100.webp 1100w, guide/img/playback-landscape-1600.webp 1600w" sizes="(min-width: 800px) 760px, 94vw"><img src="guide/img/playback-landscape.jpg" alt="横向きでの再生。画面の高さいっぱいの映像、上部に戻るボタン、中央の再生バッジ、赤い録画ボタン、下端に再生バッジ、速度ボタン、「ライブに戻る」、タイムラインがあるバーが表示されている" loading="lazy" decoding="async" width="1600" height="736"></picture><figcaption>横向きでの再生</figcaption></figure>
+      <p class="check"><b class="check-label">確認：</b>映像が画面全体に表示されます。映像の上部に<span class="ui">再生 15:00:03</span>のバッジが表示されます。映像の下端に重なるバーに、速度ボタン、<span class="ui">ライブに戻る</span>、タイムラインが表示されます。</p>
+      <figure class="land"><picture><source type="image/webp" srcset="guide/img/playback-landscape-1100.webp 1100w, guide/img/playback-landscape-1600.webp 1600w" sizes="(min-width: 800px) 760px, 94vw"><img src="guide/img/playback-landscape.jpg" alt="横向きでの再生。画面の高さいっぱいの映像、上部に戻るボタン、中央の再生バッジ、赤い録画ボタン、下端に速度ボタン、「ライブに戻る」、タイムラインがあるバーが表示されています。" loading="lazy" decoding="async" width="1600" height="736"></picture><figcaption>横向きでの再生</figcaption></figure>
     </li>
     <li class="step">
       <p>バーのタイムラインをドラッグし、目的の時刻で指を離します。</p>
@@ -2215,7 +2219,7 @@
       <tr><td>カメラの行</td><td>デバイスごとに 1 つのセクション、カメラごとに 1 行：円、サムネイル、カメラ番号、名前。サムネイルにライブ映像が表示されるのは、プランの対象で再生できるカメラだけです。それ以外はウォールのタイルと同じ表示です：<span class="ui">一時停止中</span>、<span class="ui">無効</span>、プランの対象外のカメラの静止画、または<span class="ui">信号なし</span>。<a class="xref" href="#lvm-states">「タイルがカメラを表示できないとき」</a>を参照してください。YouTube と Twitch のストリームは名前だけが表示されます。</td></tr>
       <tr><td>チェックした順番</td><td>新しくチェックしたカメラは、ウォールの最初の未使用のタイルに入ります。未使用のタイルがない場合は、最後の使用中のタイルの後に入ります。カメラを特定のタイルに入れるには、<span class="ui">ウォールの配置</span>の<span class="ui">ここにカメラを置く</span>を使います。<a class="xref" href="#lvm-arrange">「ウォールとタイルの配置」</a>を参照してください。</td></tr>
       <tr><td>重複</td><td>1 台のカメラは、1 つのウォールに 1 回だけ配置できます。</td></tr>
-      <tr><td><span class="ui">SD</span> | <span class="ui">HD</span></td><td>カメラにチェックを入れると、行の右側に画質の選択が表示されます。新しく追加したカメラは<span class="ui">SD</span>に設定されます。YouTube と Twitch の配信には選択がなく、画質はタイルのサイズに従います。</td></tr>
+      <tr><td><span class="ui">SD</span> | <span class="ui">HD</span></td><td>カメラにチェックを入れると、行の右側に画質の選択が表示されます。名前と横に並べられない場合は、名前の下に表示されます。新しく追加したカメラは<span class="ui">SD</span>に設定されます。YouTube と Twitch の配信には選択がなく、画質はタイルのサイズに従います。</td></tr>
       <tr><td><span class="ui">すべて SD</span>、<span class="ui">すべて HD</span></td><td>ページ上部にある 2 つのボタンで、選択したすべてのカメラの画質を一度に設定します。</td></tr>
       <tr><td><span class="ui">デバイスがありません</span></td><td>デバイスをまだ追加していない場合に表示され、先にデバイスを追加するよう案内します。</td></tr>
     </tbody>
@@ -2417,7 +2421,7 @@
   <p>期待される結果：ウォールが描いたレイアウトに従い、大きなタイルに重要なカメラが表示されます。コントロールパネルについては、<a class="xref" href="#webhook">第9章「コントロールパネルと Webhook」</a>を参照してください。タイル、大きなタイルの位置、各タイルの内容は、この端末に保存されます。端末を変更する場合は、バックアップと復元で引き継げます。詳しくは<a class="xref" href="#lvm-settings">「設定の LiveView Mix」</a>を参照してください。</p>
 
   <h3 id="lvm-arrange">ウォールとタイルの配置</h3>
-  <p>パス：<span class="path"><span class="ui">LiveView Mix</span> › <span class="ui">レイアウトを調整</span> › <span class="ui">ウォールの配置</span></span>。このページで、各タイルに何を入れるかを決めます。タイトルは<span class="ui">配置</span>です。ページは上から順に、レイアウトの行、キャンバス、<span class="ui">ヒント</span>、<span class="ui">並び順</span>の一覧で構成されます。<span class="ui">ウォールの配置</span>は、カメラを選択済みか、デバイスがある時点で使用できます。</p>
+  <p>パス：<span class="path"><span class="ui">LiveView Mix</span> › <span class="ui">レイアウトを調整</span> › <span class="ui">ウォールの配置</span></span>。このページで、各タイルに何を入れるかを決めます。タイトルは<span class="ui">配置</span>です。ページは上から順に、レイアウトの行、キャンバス、<span class="ui">ヒント</span>、<span class="ui">並び順</span>の一覧で構成されます。iPhone を横向きに持つと、キャンバスは<span class="ui">ヒント</span>と<span class="ui">並び順</span>の一覧の横に並びます。<span class="ui">ウォールの配置</span>は、カメラを選択済みか、デバイスがある時点で使用できます。</p>
   <figure class="phone clip"><video class="clip" src="guide/vid/rec-arrange-swap.mp4" poster="guide/img/rec-arrange-swap-780.webp" aria-label="ウォールの配置：タイルを別のタイルの上にドラッグすると 2 つが入れ替わり、空のセルにドラッグするとそこに移動します。" muted loop playsinline preload="metadata"></video><figcaption>ウォールの配置：タイルを別のタイルの上にドラッグすると 2 つが入れ替わり、空のセルにドラッグするとそこに移動します。</figcaption></figure>
   <figure class="phone"><picture><source type="image/webp" srcset="guide/img/lvm-arrange-full-780.webp"><img src="guide/img/lvm-arrange-full.jpg" alt="「配置」ページ。上部にレイアウトの行、中央に 10 個のタイルがあるキャンバス（タイル 9 はコントロールパネル、タイル 10 は時計）、その下に「ヒント」と「並び順」の一覧がある" loading="lazy" decoding="async" width="900" height="1956"></picture><figcaption>「配置」ページ</figcaption></figure>
   <ul>
@@ -2426,8 +2430,8 @@
     <li><b>未使用のタイル</b>：破線の枠と + で表示されます。内容のあるタイルの間、または最後のタイルの後にある、何も入っていないタイルです。タップすると、入れるものを選べます。下の表を参照してください。</li>
     <li><b>ページの切り替え</b>：レイアウトに収まるよりも多くのタイルがある場合、キャンバスの下に矢印と<span class="ui" data-ui="value">1 / 2 ページ</span>が表示されます。左右にスワイプしてもページが切り替わります。表示中のページに何もない場合は、矢印の横に<span class="ui">このページを削除</span>が表示されます。これを使うとそのページが削除され、後ろのページが 1 つずつ前に詰まります。タイルの位置は変わりません。配置のページの<span class="ui">キャンセル</span>で元に戻せます。</li>
     <li><b><span class="ui">ヒント</span></b>：折りたたみできるメモです。折りたたんだ状態は記憶されます。</li>
-    <li><b><span class="ui">並び順</span>の一覧</b>：内容のあるタイルだけが、それぞれのタイルの番号の下に並びます。カメラの行には、デバイス名の上にカメラ名が表示されます。ほかの行には内容の種類（<span class="ui">コントロール</span>、<span class="ui">時計</span>、<span class="ui">ラベル</span>、<span class="ui">スロット画像</span>、または色だけのタイルでは<span class="ui">空きスロット</span>）が表示されます。コントロールパネルの行にはパネルのタイトルも、ラベルの行にはラベルのテキストも表示されるので、同じ種類のタイルを区別できます。</li>
-    <li>ツールバー：左上に<span class="ui">キャンセル</span>、右上に<span class="ui" data-ui="system">編集</span>と<span class="ui">完了</span>があります。</li>
+    <li><b><span class="ui">並び順</span>の一覧</b>：内容のあるタイルだけが、それぞれのタイルの番号の下に並びます。カメラの行には、デバイス名の上にカメラ名が表示されます。両方が同じ場合は、名前は 1 つだけ表示されます。ほかの行には内容の種類（<span class="ui">コントロール</span>、<span class="ui">時計</span>、<span class="ui">ラベル</span>、<span class="ui">スロット画像</span>、または色だけのタイルでは<span class="ui">空きスロット</span>）が表示されます。コントロールパネルの行にはパネルのタイトルも、ラベルの行にはラベルのテキストも表示されるので、同じ種類のタイルを区別できます。</li>
+    <li>ツールバー：左上に<span class="ui">キャンセル</span>、右上に<span class="ui">完了</span>があります。<span class="ui" data-ui="system">編集</span>は見出し<span class="ui">並び順</span>の横にあります。</li>
   </ul>
   <figure class="phone"><picture><source type="image/webp" srcset="guide/img/lvm-arrange-pages-780.webp"><img src="guide/img/lvm-arrange-pages.jpg" alt="2 ページ構成のウォールの「配置」ページ。キャンバスの下に矢印と「1 / 2 ページ」がある" loading="lazy" decoding="async" width="900" height="1956"></picture><figcaption>2 ページのウォールでのページ切り替え</figcaption></figure>
   <p>未使用のタイルをタップすると、タイルの番号（例：<span class="ui" data-ui="value">スロット 7</span>）をタイトルにしたメニューが開きます。</p>
@@ -2480,7 +2484,7 @@
   <p>一覧で位置を入れ替えたり、タイルを空にしたりするには：</p>
   <ol class="steps">
     <li class="step">
-      <p>右上の<span class="ui" data-ui="system">編集</span>をタップします。</p>
+      <p>見出し<span class="ui">並び順</span>の横にある<span class="ui" data-ui="system">編集</span>をタップします。</p>
       <p class="check"><b class="check-label">確認：</b><span class="ui">並び順</span>の一覧のすべての行に、並べ替えのハンドルと削除ボタンが表示されます。</p>
     </li>
     <li class="step">
@@ -2783,7 +2787,7 @@
     <li>LiveView Mix タブでは、フルスクリーンウォールと同様に、各キャンバスがそれぞれのレイアウトとウォールのページでウォールを表示します。プレビューについてのメモと<span class="ui">配置：自動</span>ボタンはありません。</li>
     <li>キャンバス上のカメラをタップすると、<a class="xref" href="#lvm-closeup">「1 台のカメラを開く」</a>の「フルスクリーンウォールから」で説明するように、キャンバス内でそのカメラの単一カメラ表示が開きます。プランの対象外のカメラの静止画をタップしても何も起こりません。</li>
     <li><span class="ui">フルスクリーン</span>で、両方のキャンバスが画面いっぱいに開き、上のキャンバスの左上に<span class="ui" data-ui="icon">✕</span>ボタンが表示されます。</li>
-    <li>キャンバスが 1 つしか収まらない間（iPhone Duo を平らに開いたとき、閉じたとき、本のように縦向きに持ったとき）は、タブと同様に、フルスクリーンウォールにはキャンバスが 1 つずつ表示されます。<span class="ui" data-ui="icon">✕</span>があるのは、上のキャンバス（またはその代わりの縦向きページ）だけです。下のキャンバスの表示中にウォールを閉じるには、最初のウォールのページよりさらに戻る方向にスワイプして上のキャンバスに戻り、<span class="ui" data-ui="icon">✕</span>をタップします。</li>
+    <li>キャンバスが 1 つしか収まらない間（iPhone Duo を平らに開いたとき、閉じたとき、本のように縦向きに持ったとき）は、タブと同様に、フルスクリーンウォールにはキャンバスが 1 つずつ表示されます。表示中のキャンバスには<span class="ui" data-ui="icon">✕</span>があり、タップするとウォールが閉じます。</li>
     <li>2 つのキャンバスが表示されている間は、エディタに<span class="ui">横向きページ</span>と<span class="ui">縦向きページ</span>の切り替えはありません。</li>
     <li>下のキャンバスのコントロールパネルがプランに数えられ、Apple Watch に表示されるのは、2 つのキャンバスがオンの間だけです。</li>
     <li>下のキャンバスはバックアップに含まれます。iPhone または iPad に復元した場合は保持されますが表示されず、再び iPhone Duo に復元すると元に戻ります。</li>
@@ -3535,7 +3539,7 @@ Content-Type: application/json
   <ol class="steps">
     <li class="step">
       <p>Cam Hub がある iPhone または iPad で、受け取った共有リンクをタップします。</p>
-      <p class="check"><b class="check-label">確認：</b>Cam Hub が<span class="ui">カメラを取り込む</span>ページを開き、テキストボックスにコードが入力済みの状態になります。ロックされたコードでは、対応するロックの注記が表示されます。</p>
+      <p class="check"><b class="check-label">確認：</b>Cam Hub が<span class="ui">カメラを取り込む</span>ページを開き、テキストボックスにコードが入力済みの状態になります。<span class="ui">完了</span>をタップすると、取り込まずにページを閉じます。ロックされたコードでは、対応するロックの注記が表示されます。</p>
     </li>
     <li class="step">
       <p><span class="ui">カメラを取り込む</span>をタップし、ロックされたコードでは PIN またはパスワードを入力します。</p>
@@ -3648,7 +3652,7 @@ Content-Type: application/json
     <li><b>2 つの宛先は独立しています</b>。<span class="ui">自分のバックアップ</span>に<span class="ui">今すぐバックアップ</span>するたびにバックアップが追加され、それ以前のバックアップは削除するまで保持されます（<a class="xref" href="#share-versions">「複数の名前付きバックアップ：名前の変更と削除」</a>を参照）。<span class="ui">Apple TV</span>の宛先にはコピーが 1 つだけ保持され、新しいバックアップのたびに置き換えられます。一方の宛先にバックアップしても、もう一方は変わりません。</li>
     <li><b>iPhone と iPad はどのバックアップも復元できますが、Apple TV が復元できるのは<span class="ui">Apple TV</span>のコピーだけです</b>。iPhone または iPad でデバイスやウォールを変更した後は、テレビに新しい内容が届くように、もう一度<span class="ui">Apple TV</span>にバックアップします。</li>
     <li><b>バックアップの容量には上限があります</b>。<span class="ui">自分のバックアップ</span>のすべてのバックアップと Apple TV のコピーを合わせて、iCloud の約 <code>1 MB</code> の領域を共有します。その大部分を占めるのはタイルの画像です。領域がいっぱいになると、ページに<span class="ui">iCloud 上の Cam Hub のバックアップ領域がいっぱいです。古いバックアップを削除するか、スロット画像をいくつか削除してからもう一度お試しください。</span>と表示されます。</li>
-    <li>この端末が iCloud にサインインしていない場合、ページにオレンジ色のテキスト<span class="ui">この端末にのみ保存されました。クラウドにも保存するには iCloud にサインインしてください。</span>が表示されます。バックアップを保存できない場合は、<span class="ui">バックアップを保存できませんでした。iCloud にサインインしているか確認してください。</span>または<span class="ui">バックアップに失敗しました。iCloud にサインインしているか確認して、もう一度お試しください。</span>と表示されます。</li>
+    <li>この端末が iCloud にサインインしていない場合、ページにオレンジ色のテキスト<span class="ui">この端末にのみ保存されました。クラウドにも保存するには iCloud にサインインしてください。</span>が表示されます。バックアップを保存できない場合は、<span class="ui">バックアップを保存できませんでした。もう一度お試しください。</span>と表示されます。</li>
     <li><b>すべてのデータを削除する前にバックアップしてください</b>。<span class="ui">すべてのデータを削除</span>は、この端末からすべてのデバイスと保存済みパスワードを削除します。iCloud のバックアップには影響せず、その後、<a class="xref" href="#share-restore">「iCloud から復元する」</a>の説明に従って復元できます。iCloud バックアップがない場合、デバイスのパスワードは復元できません。<a class="xref" href="#settings">第13章「設定」</a>を参照してください。</li>
   </ul>
   <div class="callout note">
@@ -3695,7 +3699,7 @@ Content-Type: application/json
     <li>名前の先頭と末尾のスペースは削除されます。名前を変更しても変わるのは名前だけで、バックアップの内容と日付はそのままです。</li>
     <li>同じ Apple アカウントのほかの端末で作成、名前の変更、削除をしたバックアップは、iCloud で同期されると一覧に反映されます。ページを開いている間も同様です。</li>
     <li>以前のバージョンの Cam Hub で作成したバックアップは、バックアップの 1 つとして一覧に表示されます。</li>
-    <li>新しい名前を保存できない場合は、<span class="ui">バックアップを保存できませんでした。iCloud にサインインしているか確認してください。</span>のアラートが表示されます。</li>
+    <li>新しい名前を保存できない場合は、<span class="ui">バックアップを保存できませんでした。もう一度お試しください。</span>のアラートが表示されます。</li>
     <li>すべてのバックアップを一度に削除するには、<a class="xref" href="#share-delete">「すべての iCloud バックアップを削除する」</a>を参照してください。</li>
   </ul>
 
@@ -3708,7 +3712,7 @@ Content-Type: application/json
     </li>
     <li class="step">
       <p><span class="ui">バックアップと復元</span>セクションで、<span class="ui">iCloud から復元</span>をタップします。</p>
-      <p class="check"><b class="check-label">確認：</b><span class="ui">iCloud から復元</span>ページが開き、<span class="ui">ソース</span>の選択で<span class="ui">自分のバックアップ</span>が選ばれ、<span class="ui">バックアップを選択</span>の一覧と<span class="ui">復元</span>ボタンが表示されます。最新のバックアップにチェックマークが付いています。バックアップが見つからない場合は、一覧に<span class="ui">iCloud にバックアップが見つかりません。まず同じ Apple アカウントでサインインした iPhone からバックアップしてください。</span>と表示され、<span class="ui">復元</span>ボタンは使用できません。</p>
+      <p class="check"><b class="check-label">確認：</b><span class="ui">iCloud から復元</span>ページが開き、<span class="ui">ソース</span>の選択で<span class="ui">自分のバックアップ</span>が選ばれ、<span class="ui">バックアップを選択</span>の一覧と<span class="ui">復元</span>ボタンが表示されます。最新のバックアップにチェックマークが付いています。バックアップが見つからない場合は、一覧に<span class="ui">iCloud にバックアップが見つかりません。まず同じ Apple アカウントでサインインした iPhone または iPad からバックアップしてください。</span>と表示され、<span class="ui">復元</span>ボタンは使用できません。</p>
     </li>
     <li class="step">
       <p>復元するバックアップをタップします。</p>
@@ -4159,7 +4163,7 @@ Content-Type: application/json
     <thead><tr><th>要素</th><th>意味</th></tr></thead>
     <tbody>
       <tr><td>大きな数字</td><td>速度（<code>km/h</code>）を整数に丸めて表示します。最初の測定までは、<span class="ui" data-ui="value">—</span>と表示されます。静止している端末では 0 と表示されます。</td></tr>
-      <tr><td><code>km/h</code> と <code>mph</code> の行</td><td>同じ速度を 2 つの単位で表示します。どちらも常に表示されます。単位の設定はありません。最初の測定までは、この行は<span class="ui" data-ui="value">0 mph</span>です。</td></tr>
+      <tr><td><code>km/h</code> と <code>mph</code> の行</td><td>同じ速度を 2 つの単位で表示します。どちらも常に表示されます。単位の設定はありません。最初の測定までは、この行は<span class="ui" data-ui="value">— mph</span>です。</td></tr>
       <tr><td>コンパスの文字盤</td><td>文字盤は、上部に固定された指針の下で回転します。端末が移動している、または向いている方角が、指針の下の方角です。リングには 5 度ごとに目盛りがあり、文字<span class="ui">北</span>、<span class="ui">東</span>、<span class="ui">南</span>、<span class="ui">西</span>が付いています。</td></tr>
       <tr><td>文字盤の中央のテキスト</td><td>方角の名前（<span class="ui">北</span>、<span class="ui">北東</span>、<span class="ui">東</span>、<span class="ui">南東</span>、<span class="ui">南</span>、<span class="ui">南西</span>、<span class="ui">西</span>、<span class="ui">北西</span>）と、北から時計回りに数えた角度（度）です。方位が得られるまでは、テキストに<span class="ui" data-ui="value">–</span>と表示されます。</td></tr>
     </tbody>
@@ -4189,7 +4193,7 @@ Content-Type: application/json
       <p class="check"><b class="check-label">確認：</b><span class="ui" data-ui="system">位置情報</span>の項目に、<span class="ui" data-ui="system">App の使用中のみ</span>と表示されます。</p>
     </li>
     <li class="step">
-      <p>Cam Hub に戻り、スピードメーターの戻るボタンをタップして、<span class="ui">スピードメーター</span>の行をもう一度開きます。</p>
+      <p>Cam Hub に戻ります。スピードメーターは開いたままです。</p>
       <p class="check"><b class="check-label">確認：</b>画面に<span class="ui">GPS を待っています…</span>と表示され、続いて速度と方位が表示されます。</p>
     </li>
   </ol>
@@ -4212,7 +4216,7 @@ Content-Type: application/json
     <li><b>高速時にオンにした場合</b>：高い速度のときに音声をオンにしても、すでに超えた数字は読み上げません。次の 10 の倍数が最初の読み上げになります。</li>
     <li><b>音声の言語</b>：音声は、アプリの言語（<span class="path"><span class="ui">設定</span> › <span class="ui" data-ui="value">Language</span></span>）に従います。その言語の音声が端末にない場合は、英語の音声が使われます。</li>
     <li><b>ほかの音声</b>：同時に再生している音楽などの音声は、数字が読み上げられている間は小さくなり、その後に元に戻ります。</li>
-    <li><b>バックアップとリセット</b>：このスイッチはバックアップに含まれず、<span class="ui">設定をデフォルトに戻す</span>でも変わりません。</li>
+    <li><b>バックアップとリセット</b>：このスイッチはバックアップに含まれません。<span class="ui">設定をデフォルトに戻す</span>を実行すると、オンに戻ります。</li>
   </ul>
 
   <h4>スピードメーターを閉じる</h4>
@@ -4228,7 +4232,7 @@ Content-Type: application/json
   </ul>
 
   <h3 id="tools-widgets">ホーム画面ウィジェットとコントロールセンター</h3>
-  <p>LiveView Mix のコントロールパネルのボタンは、Cam Hub を開かずに、ホーム画面、コントロールセンター、ロック画面、アクションボタンからも押せます。そのために Cam Hub には 2 つのシステムウィジェットがあります。パネルのボタンを表示するホーム画面用の<span class="ui">コントロールパネル</span>ウィジェットと、1 つのボタンのリクエストを送る<span class="ui">Cam Hub ボタン</span>コントロールです。<a class="xref" href="#webhook">第9章「コントロールパネルと Webhook」</a>を参照してください。</p>
+  <p>LiveView Mix のコントロールパネルのボタンは、Cam Hub を開かずに、ホーム画面、コントロールセンター、ロック画面、アクションボタンからも押せます。そのために Cam Hub には 2 つのシステムウィジェットがあります。ホーム画面とロック画面で使える<span class="ui">コントロールパネル</span>ウィジェットには、パネルのボタンがウィジェットに収まる数だけ表示されます。<span class="ui">Cam Hub ボタン</span>コントロールは、1 つのボタンに対応するリクエストを送信します。<a class="xref" href="#webhook">第9章「コントロールパネルと Webhook」</a>を参照してください。</p>
 
   <h4>ホーム画面ウィジェットをデザインする</h4>
   <p>前提条件：LiveView Mix にコントロールパネルが 1 つ以上あること。ない場合は<span class="ui">先に LiveView Mix にコントロールパネルを追加してください。そのボタンがここに表示されます。</span>と表示されます。</p>
@@ -4247,10 +4251,11 @@ Content-Type: application/json
     </li>
     <li class="step">
       <p>ホーム画面で、デザインと同じサイズの Cam Hub の<span class="ui">コントロールパネル</span>ウィジェットを追加し、長押しして<span class="ui" data-ui="system">ウィジェットを編集</span>を選び、<span class="ui">パネル</span>でデザインを選びます。</p>
-      <p class="check"><b class="check-label">確認：</b>ウィジェットにボタンが表示されます。ボタンをタップすると、ウォールと同じように送信されます。</p>
+      <p class="check"><b class="check-label">確認：</b>ウィジェットにボタンが表示されます。ボタンをタップすると、ウォールと同じように送信されます。送信前に確認するよう設定したボタンは、琥珀色に変わって<span class="ui">もう一度タップして確定</span>と表示され、5 秒以内にもう一度タップすると送信されます。</p>
     </li>
   </ol>
   <p>エディタの最後にある<span class="ui">ウィジェットを削除</span>でデザインを削除します。ウォールから削除されたボタンには、エディタで<span class="ui">LiveView Mix のウォールにありません</span>と表示されます。</p>
+  <p>ロック画面では、<span class="ui">コントロールパネル</span>ウィジェットは円形または長方形です。円形にはパネルの最初のボタン、長方形には最初の 2 つのボタンが表示されます。円形では、確認が必要なボタンを 1 回タップすると感嘆符が表示され、5 秒以内にもう一度タップすると送信されます。</p>
 
   <h4>コントロールセンターのボタン</h4>
   <ol class="steps">
@@ -4282,7 +4287,7 @@ Content-Type: application/json
     <li><b>追加は 1 回のみ</b>：タップすると、ボタンは淡色表示になります。サンプルデバイスがすでにある場合、このボタンは何も追加しません。</li>
     <li><b>実際のデバイスと同じく数えられる</b>：サンプルレコーダーはプランのレコーダーの台数に、オンにしたサンプルカメラはプランのカメラに数えられます。無料プランで実際のレコーダーを追加する前に、サンプルデバイスを削除してください。<a class="xref" href="#devices-list">「デバイスの一覧」</a>を参照してください。</li>
     <li><b>プランに従う</b>：アプリは起動するたび、プランが変わるたびにサンプルカメラのオン／オフを設定し直し、常にプランの範囲を示すようにします。サンプルカメラのスイッチを手動で変えても保持されません。</li>
-    <li><b>機能の制限</b>：サンプルデバイスには録画の再生、カメラの操作、スナップショットがなく、デバイスページでカメラの一覧を更新することもできません。</li>
+    <li><b>機能の制限</b>：サンプルデバイスでは録画を再生したり、カメラを操作したりすることはできません。デバイスのページでカメラの一覧を更新することもできません。</li>
   </ul>
 </section>
 
@@ -4490,8 +4495,8 @@ Content-Type: application/json
   <div class="table-wrap"><table>
     <thead><tr><th>行</th><th>削除されるもの</th><th>保持されるもの</th></tr></thead>
     <tbody>
-      <tr><td><span class="ui">設定をデフォルトに戻す</span></td><td>次の表に示す設定。LiveView Mix のすべてのページを含みます。</td><td>デバイス、有効状態と名前を含むカメラ、保存済みパスワードと SNMP 設定、iCloud バックアップ、サブスクリプション。</td></tr>
-      <tr><td><span class="ui">すべてのデータを削除</span></td><td>カメラを含むすべてのデバイス、保存済みのすべてのパスワードと SNMP 設定、ダウンロードした録画、1 台表示で録画したクリップ、保存された最後の画像。さらに、<span class="ui">設定をデフォルトに戻す</span>でリセットされるすべてのもの。</td><td>iCloud バックアップとサブスクリプション、保存済みのデバイスレポート、デバイスレポートを初めて使う前に表示される案内の確認、YouTube と Twitch の案内で行った同意、<span class="ui">速度を音声で知らせる</span>スイッチ。</td></tr>
+      <tr><td><span class="ui">設定をデフォルトに戻す</span></td><td>次の表に示す設定。LiveView Mix のすべてのページを含みます。</td><td>デバイス、有効状態と名前を含むカメラ、保存済みパスワードと SNMP 設定、iCloud バックアップ、バックアップを切り替える場所と時間の設定、サブスクリプション。</td></tr>
+      <tr><td><span class="ui">すべてのデータを削除</span></td><td>カメラを含むすべてのデバイス、保存済みのすべてのパスワードと SNMP 設定、ダウンロードした録画、1 台表示で録画したクリップ、保存された最後の画像、保存済みのデバイスレポート、バックアップを切り替える場所と時間の設定。さらに、<span class="ui">設定をデフォルトに戻す</span>でリセットされるすべてのもの。</td><td>iCloud バックアップとサブスクリプション、デバイスレポートを初めて使う前に表示される案内の確認、YouTube と Twitch の案内で行った同意。</td></tr>
       <tr><td><span class="ui">iCloud バックアップを削除</span></td><td>iCloud 内のすべてのバックアップ：<span class="ui">自分のバックアップ</span>のすべてのバックアップと、Apple TV 向けの別のコピー。バックアップがない間、この行は使用できません。</td><td>この端末のすべてのもの。</td></tr>
     </tbody>
   </table></div>
@@ -4517,13 +4522,13 @@ Content-Type: application/json
       <tr><td>ネットワークスキャンの保存された範囲</td><td>端末のネットワークで入力し直されます（<a class="xref" href="#tools-overview">「ツールタブの内容」</a>を参照）</td></tr>
     </tbody>
   </table></div>
-  <p>スピードメーターの<span class="ui">速度を音声で知らせる</span>スイッチは、この操作では変更されません。</p>
+  <p>この操作により、スピードメーターの<span class="ui">速度を音声で知らせる</span>スイッチもオンに戻ります。</p>
 
   <h4>設定をデフォルトに戻す</h4>
   <ol class="steps">
     <li class="step">
       <p><span class="ui">リセット</span>セクションで、<span class="ui">設定をデフォルトに戻す</span>をタップします。</p>
-      <p class="check"><b class="check-label">確認：</b>設定ページに重なって<span class="ui">すべての設定をデフォルトに戻しますか？</span>のダイアログが表示され、<span class="ui">デフォルトに戻す</span>のボタンがあります。iPhone でも iPad でも、このダイアログにキャンセルのボタンはありません。ダイアログのテキストには、言語を含むすべての設定がデフォルトに戻ること、LiveView Mix のウォール（レイアウト、コントロールパネル、Webhook ボタン、画像）が消去されること、デバイスと iCloud バックアップは保持されることが書かれています。</p>
+      <p class="check"><b class="check-label">確認：</b>設定ページに重なって<span class="ui">すべての設定をデフォルトに戻しますか？</span>のダイアログが表示され、<span class="ui">デフォルトに戻す</span>のボタンがあります。iPhone でも iPad でも、このダイアログにキャンセルのボタンはありません。ダイアログのテキストには、言語を含むすべての設定がデフォルトに戻ること、LiveView Mix のウォール（レイアウト、コントロールパネル、Webhook ボタン、画像）が消去されること、デバイス、iCloud バックアップ、バックアップを切り替える場所と時間の設定は保持されることが書かれています。</p>
       <figure class="phone"><picture><source type="image/webp" srcset="guide/img/settings-restore-defaults-780.webp"><img src="guide/img/settings-restore-defaults.jpg" alt="設定ページに重なって表示された「すべての設定をデフォルトに戻しますか？」のダイアログと「デフォルトに戻す」ボタン" loading="lazy" decoding="async" width="900" height="1956"></picture><figcaption>設定をデフォルトに戻す前の確認</figcaption></figure>
     </li>
     <li class="step">
@@ -4533,7 +4538,7 @@ Content-Type: application/json
   </ol>
 
   <h4>すべてのデータを削除する</h4>
-  <p>この操作は、アプリを空にするために使用します。たとえば、端末を手放す前に使います。この操作では、保存済みのデバイスレポートは削除されません。削除するには、レポートのページで<span class="ui">保存済みのレポートを削除</span>をタップします。<a class="xref" href="#add-report">「デバイスレポート（実験的）」</a>を参照してください。この操作は取り消しできません。iCloud バックアップや書き出したコードがない場合、この操作でカメラのパスワードがこの端末から削除されるため、パスワードは復元できません。</p>
+  <p>この操作は、アプリを空にするために使用します。たとえば、端末を手放す前に使います。この操作では、保存済みのデバイスレポートも削除されます。レポートだけを削除するには、レポートのページで<span class="ui">保存済みのレポートを削除</span>をタップします。<a class="xref" href="#add-report">「デバイスレポート（実験的）」</a>を参照してください。この操作は取り消しできません。iCloud バックアップや書き出したコードがない場合、この操作でカメラのパスワードがこの端末から削除されるため、パスワードは復元できません。</p>
   <ol class="steps">
     <li class="step">
       <p><span class="ui">リセット</span>セクションで、<span class="ui">すべてのデータを削除</span>をタップします。</p>
@@ -4804,7 +4809,7 @@ Content-Type: application/json
   <p>一覧でデバイスを選択すると、そのページが開きます。右上にデバイスの名前が表示され、その下にボタンが並びます。</p>
   <ul>
     <li><span class="ui">戻る</span>で一覧に戻ります。</li>
-    <li><span class="ui">詳細を表示</span>または<span class="ui">詳細を非表示</span>で、詳細の表示と非表示を切り替えます。詳細は、<span class="ui">モデル</span>、<span class="ui">IP アドレス</span>（YouTube や Twitch の配信では<span class="ui">リンク</span>）、<span class="ui">種類</span>（<span class="ui">レコーダー</span>または<span class="ui">カメラ</span>）、デバイスが報告する場合は<span class="ui">シリアル番号</span>と<span class="ui">ファームウェア</span>、カメラの数を示す<span class="ui">カメラ</span>、HTTPS がオンの間はポートを示す<span class="ui">HTTPS</span>です。</li>
+    <li><span class="ui">詳細を表示</span>または<span class="ui">詳細を非表示</span>で、詳細の表示と非表示を切り替えます。詳細は、<span class="ui">モデル</span>、<span class="ui">IP アドレス</span>（YouTube や Twitch の配信では<span class="ui">リンク</span>）、<span class="ui">種類</span>（<span class="ui">レコーダー</span>または<span class="ui">カメラ</span>）、<span class="ui">ユーザー名</span>（保存されている場合のみ）、デバイスが報告する場合は<span class="ui">シリアル番号</span>と<span class="ui">ファームウェア</span>、カメラの数を示す<span class="ui">カメラ</span>、HTTPS がオンの間はポートを示す<span class="ui">HTTPS</span>です。</li>
     <li><span class="ui">名前を変更</span>で、<span class="ui">名前</span>欄と<span class="ui">保存</span>がある<span class="ui">デバイス名を変更</span>が開きます。</li>
     <li><span class="ui">認証情報を編集</span>は、独自のサインインを持つデバイスで、新しいユーザー名とパスワードを保存します。<a class="xref" href="#devices-credentials">「デバイスのユーザー名とパスワードの変更」</a>を参照してください。パスワードが保存されていないデバイスでは、タイルに<span class="ui">パスワードが保存されていません。「デバイス」でもう一度入力してください。</span>と表示されます。Apple TV では、パスワードはここで入力します。</li>
     <li><span class="ui">HTTPS</span>は、デバイスが HTTPS を提供している場合、またはすでに HTTPS がオンの場合に表示され、デバイスの HTTPS の設定を開きます。<a class="xref" href="#devices-https">「保存したデバイスの HTTPS」</a>を参照してください。</li>
@@ -4813,7 +4818,7 @@ Content-Type: application/json
   <p>ウォールの下の<span class="ui">デバイスを削除</span>を選択すると、<span class="ui">このデバイスを削除しますか？</span>と確認されます。メッセージには、デバイスの名前と、削除されるカメラの数（保存されたパスワードがある場合はそれも）が示され、取り消せないことが記載されています。デバイスを削除するには<span class="ui">削除</span>を、やめるには<span class="ui">キャンセル</span>を選択します。</p>
 
   <h3 id="appletv-single">1 台表示、再生、イベント</h3>
-  <p>ウォールから開いたカメラは、画面全体に表示されます。ライブタブやデバイスのページから開いたカメラは<span class="ui">1 台のカメラ</span>の画質で始まり、LiveView Mix から開いたカメラは HD で始まります。左上のバッジには、<span class="ui">ライブ</span>、または再生中の録画の時刻が表示されます。ボタンは右上にあります。</p>
+  <p>ウォールから開いたカメラは、画面全体に表示されます。ライブタブやデバイスのページから開いたカメラは<span class="ui">1 台のカメラ</span>の画質で始まり、LiveView Mix から開いたカメラは HD で始まります。右上のバッジには、<span class="ui">ライブ</span>、または再生中の録画の時刻が表示されます。ボタンはその横にあります。</p>
   <div class="table-wrap"><table>
     <thead><tr><th>ボタン</th><th>表示</th><th>動作</th></tr></thead>
     <tbody>
@@ -4837,8 +4842,8 @@ Content-Type: application/json
       <p class="check"><b class="check-label">確認：</b>中心線の下の時刻が、表示範囲の 20 分の 1 ずつ動き、選んだ日の範囲内にとどまります。まだ何も再生されません。</p>
     </li>
     <li class="step">
-      <p><span class="ui">再生</span>を選択します。</p>
-      <p class="check"><b class="check-label">確認：</b>中心線の下の時刻から録画が再生されます。左上のバッジに、<span class="ui">ライブ</span>の代わりに録画の時刻が表示され、列に<span class="ui">ライブ</span>ボタンが表示されます。</p>
+      <p>タイムラインが選択されている状態で「選択」または再生／一時停止を押すか、上の列の<span class="ui">再生</span>を選択します。</p>
+      <p class="check"><b class="check-label">確認：</b>中心線の下の時刻から録画が再生されます。右上のバッジに、<span class="ui">ライブ</span>の代わりに録画の時刻が表示され、列に<span class="ui">ライブ</span>ボタンが表示されます。</p>
     </li>
     <li class="step">
       <p><span class="ui">ライブ</span>を選択します。</p>
@@ -4891,7 +4896,7 @@ Content-Type: application/json
   <h4>リセット</h4>
   <p><span class="ui">設定をデフォルトに戻す</span>では<span class="ui">すべての設定をデフォルトに戻しますか？</span>、<span class="ui">すべてのデータを削除</span>では<span class="ui">すべてのデータを削除しますか？</span>と確認されます。どちらのダイアログもその効果も iPhone や iPad と同じで、<span class="ui">デフォルトに戻す</span>と<span class="ui">すべて削除</span>で確定します。<a class="xref" href="#settings-reset">「リセット：デフォルトに戻す、すべてのデータを削除、iCloud バックアップを削除」</a>を参照してください。そのため、<span class="ui">設定をデフォルトに戻す</span>は、Apple TV の LiveView Mix のウォールも消去します。<span class="ui">iCloud バックアップを削除</span>では<span class="ui">iCloud バックアップを削除しますか？</span>と確認され、削除されるのはバックアップの Apple TV 用コピーだけです。<span class="ui">自分のバックアップ</span>の名前付きのバックアップと、Apple TV のデバイスと設定は残ります。Apple TV 用コピーがない間は、この行は使用できません。</p>
   <h4>オフラインのカメラを非表示</h4>
-  <p><span class="ui">オフラインのカメラを非表示</span>がオンの間は、信号のないカメラが、ライブタブとデバイスのページのウォール、および LiveView Mix タブのプレビューから除かれます。位置を保つのは、LiveView Mix のフルスクリーンウォールだけです。これは、デバイスのページにカメラが残る iPhone や iPad とは異なります。<a class="xref" href="#live-hide">「信号のないカメラを隠す」</a>を参照してください。ウォールにカメラが 1 台も残らない場合、ウォールは空のままです。スイッチをオンまたはオフにすると、すべてのカメラがもう一度確認されます。</p>
+  <p><span class="ui">オフラインのカメラを非表示</span>がオンの間は、信号のないカメラが、ライブタブとデバイスのページのウォール、および LiveView Mix タブのプレビューから除かれます。位置を保つのは、LiveView Mix のフルスクリーンウォールだけです。これは、デバイスのページにカメラが残る iPhone や iPad とは異なります。<a class="xref" href="#live-hide">「信号のないカメラを隠す」</a>を参照してください。ウォールにカメラが 1 台も残らない場合は、<span class="ui">すべてのカメラが非表示です</span>と表示されます。スイッチをオンまたはオフにすると、すべてのカメラがもう一度確認されます。</p>
   <h4>プラン</h4>
   <p>Apple TV のプランのページは、iPhone や iPad と同じです。<a class="xref" href="#plans-choose">「表示するカメラを選択する」</a>を参照してください。<span class="ui">プランを選択</span>、購入ボタン付きの買い切り、続いて<span class="ui">サブスクリプション</span>のカメラプランと NVR プランが表示されます。プランはすぐに表示され、購入ボタンは App Store が応答すると表示されます。購入ボタンを選ぶと、Apple TV の Apple アカウントで購入します。最後に<span class="ui">購入を復元</span>、<span class="ui">利用規約</span>、<span class="ui">プライバシーポリシー</span>があり、2 つの文書はアプリ内で開きます。</p>
   <p>完了しなかった購入は、カードにメモを表示します：<span class="ui">購入に失敗しました。もう一度お試しください。</span>、<span class="ui">購入処理中</span>と<span class="ui">購入手続きを処理しています。完了すると、プランが自動的に有効になります。</span>、または<span class="ui">App Store でこの購入を確認できませんでした。「購入を復元」をお試しください。</span> <span class="ui">サブスクリプションを管理</span>はありません。iPhone と iPad にあります。<a class="xref" href="#settings-subscription">「サブスクリプション」</a>を参照してください。買い切りもサブスクリプションも、同じ Apple アカウントを使うすべてのデバイスが対象です。</p>
@@ -4922,7 +4927,7 @@ Content-Type: application/json
       <tr><td>デバイスのページ</td><td>名前の変更、<span class="ui">認証情報を編集</span>、デバイスが提供する場合は<span class="ui">HTTPS</span>、デバイスが報告する場合は<span class="ui">ディスクの状態</span>、カメラごとのメニュー（名前の変更、有効化と無効化、一時停止）。デバイスは一覧から削除します。</td><td>詳細、<span class="ui">名前を変更</span>、<span class="ui">認証情報を編集</span>、表示される場合は<span class="ui">HTTPS</span>のボタン、その下にウォールと<span class="ui">デバイスを削除</span>。カメラごとのメニューと<span class="ui">ディスクの状態</span>はありません。カメラは、<span class="path"><span class="ui">設定</span> › <span class="ui">表示するカメラを選択</span></span>でオンとオフを切り替えます。<a class="xref" href="#appletv-devices">「デバイスタブとデバイスのページ」</a>を参照してください。</td></tr>
       <tr><td>ライブ表示と 1 台表示</td><td>SD と HD、音声、スナップショット、クリップの録画、双方向のトーク、PTZ、ピンチズーム、横向き表示。</td><td>SD と HD、音声、映像を収める表示と画面を埋める表示の選択。スナップショット、クリップの録画、トーク、PTZ、ズームはありません。<a class="xref" href="#appletv-single">「1 台表示、再生、イベント」</a>を参照してください。</td></tr>
       <tr><td>YouTube と Twitch</td><td>タイル、1 台表示、フルスクリーンで、各サービス独自のプレーヤーにより再生されます。</td><td>名前だけが表示され、<span class="ui">YouTube のライブ配信は iPhone と iPad でのみ再生できます。</span>または<span class="ui">Twitch の配信は iPhone と iPad でのみ再生できます。</span>というメッセージが付きます。デバイスの一覧では<span class="ui">iPhone / iPad のみ</span>と表示されます。Apple TV で再生されることはありません。詳しくは<a class="xref" href="#trouble-streams">「YouTube と Twitch」</a>を参照してください。</td></tr>
-      <tr><td>録画再生</td><td>録画のある日に印が付くカレンダー、ドラッグするタイムライン、2×、4×、8× の速度、イベントの一覧。</td><td>リモコンで動かすタイムライン（<span class="ui">再生</span>で再生）と、デバイスが提供する場合は<span class="ui">イベント</span>の一覧。カレンダーと高速再生はなく、先にダウンロードが必要な録画は再生されません。<a class="xref" href="#appletv-single">「1 台表示、再生、イベント」</a>を参照してください。</td></tr>
+      <tr><td>録画再生</td><td>録画のある日に印が付くカレンダー、ドラッグするタイムライン、2×、4×、8× の速度、イベントの一覧。</td><td>リモコンでタイムライン上の時刻を選びます。選択ボタンまたは再生／一時停止ボタンを押すか、画面上の<span class="ui">再生</span>を選択すると、録画が再生されます。対応するデバイスでは、<span class="ui">イベント</span>を選択すると一覧が表示されます。カレンダーと高速再生はなく、先にダウンロードが必要な録画は再生されません。<a class="xref" href="#appletv-single">「1 台表示、再生、イベント」</a>を参照してください。</td></tr>
       <tr><td>LiveView Mix</td><td>カメラの選択、配置、レイアウトの作成、スロットの編集、透かし、接続の維持、縦向きページ、iPhone Duo では 2 つのキャンバス。</td><td>表示されるのは横向きのウォールだけです。タブには、カメラがウォールのレイアウトではなく単純なグリッドで表示されます。コントロールパネルが表示され、押せるのはフルスクリーンウォールだけで、編集はできません。<span class="path"><span class="ui">設定</span> › <span class="ui">LiveView Mix</span></span>のエディタでは、SD または HD を指定したカメラ、すべての既製のレイアウト、黒帯を設定できます。iPhone または iPad で作成したカスタムレイアウトは選択できますが、編集できません。配置、スロットの編集、透かしの設定、接続の維持は提供されません。<a class="xref" href="#appletv-lvm">「LiveView Mix タブ」</a>を参照してください。</td></tr>
       <tr><td>バックアップと共有</td><td>名前付きのバックアップの作成、復元、コードの書き出し、コードの取り込み。</td><td>バックアップの<span class="ui">Apple TV</span>用コピーの復元と、入力したコードの取り込み。バックアップやコードは作成できません。<span class="ui">iCloud バックアップを削除</span>で削除されるのは、Apple TV 用コピーだけです。</td></tr>
       <tr><td>プラン</td><td>プランのページと<span class="ui">サブスクリプションを管理</span>。</td><td>同じプランのページと<span class="ui">購入を復元</span>。<span class="ui">サブスクリプションを管理</span>はありません。プランの範囲を超えるカメラは、プランの画面ではなくアラートで拒否されます。<a class="xref" href="#appletv-settings">「設定タブ」</a>を参照してください。</td></tr>
@@ -4972,19 +4977,20 @@ Content-Type: application/json
     <tbody>
       <tr><td><span class="ui">デバイス</span>タブ</td><td><span class="ui">デバイスがありません</span>と<span class="ui">最初のカメラまたはレコーダーを追加して始めましょう。</span></td><td>デバイスが追加されていません。<span class="ui">デバイスを追加</span>をタップします。詳しくは<a class="xref" href="#add-form">「デバイス追加フォーム」</a>を参照してください。</td></tr>
       <tr><td><span class="ui">ライブ</span>タブ</td><td><span class="ui">デバイスがありません</span>と<span class="ui">先に「デバイス」タブでデバイスを追加してください。</span></td><td>まだデバイスがありません。<span class="ui">デバイス</span>タブで追加します。</td></tr>
-      <tr><td><span class="ui">ライブ</span>タブ</td><td><span class="ui">有効なカメラがありません</span>と<span class="ui">デバイスのページでカメラを有効にしてください。</span></td><td>選択したデバイスに有効なカメラがないか、<span class="ui">オフラインのカメラを非表示</span>ですべてのカメラが隠されています。カメラを有効にする（<a class="xref" href="#devices-menu">「カメラのオプション（長押し）」</a>を参照）、<span class="ui">オフラインのカメラを非表示</span>をオフにする、または左上のメニューで別のデバイスを選択します（<a class="xref" href="#live-tab">「ライブタブ」</a>を参照）。</td></tr>
+      <tr><td><span class="ui">ライブ</span>タブ</td><td><span class="ui">有効なカメラがありません</span>と<span class="ui">デバイスのページでカメラを有効にしてください。</span></td><td>選択したデバイスに有効なカメラがありません。カメラを有効にする（<a class="xref" href="#devices-menu">「カメラのオプション（長押し）」</a>を参照）か、左上のメニューで別のデバイスを選択します（<a class="xref" href="#live-tab">「ライブタブ」</a>を参照）。</td></tr>
+      <tr><td><span class="ui">ライブ</span>タブとフルスクリーンウォール。Apple TV ではデバイスのページも含みます</td><td><span class="ui">すべてのカメラが非表示です</span></td><td><span class="ui">オフラインのカメラを非表示</span>がオンで、現在、ウォールに映像のあるカメラがありません。映像が戻ったカメラは、ウォールに再び表示されます。すべてのカメラを表示するには、<span class="ui">オフラインのカメラを非表示</span>をオフにします。詳しくは<a class="xref" href="#live-hide">「信号のないカメラを隠す」</a>を参照してください。</td></tr>
       <tr><td>デバイスのページ</td><td><span class="ui">カメラが見つかりません。</span></td><td>デバイスがカメラを返しませんでした。ページを下に引いてカメラの一覧を読み取り直し、接続とデバイスを確認します。詳しくは<a class="xref" href="#devices-page">「デバイスのページ」</a>を参照してください。</td></tr>
       <tr><td><span class="ui">LiveView Mix</span>タブ</td><td><span class="ui">LiveView Mix</span>、<span class="ui">複数のデバイスからカメラを選ぶと、ここに 1 つのウォールとしてまとめて表示されます。</span>と<span class="ui">LiveView Mix を設定</span>ボタン</td><td>ウォールが設定されていません。<span class="ui">LiveView Mix を設定</span>をタップします。詳しくは<a class="xref" href="#lvm-tab">「LiveView Mix タブとプレビュー」</a>を参照してください。</td></tr>
       <tr><td>LiveView Mix ウォールと、<span class="ui">LiveView Mix</span>タブのプレビュー</td><td><span class="ui">LiveView Mix は空です</span></td><td>ウォールにタイルがありません。プレビューでは、すべてのタイルが<span class="ui">カメラを削除しました</span>と表示されるカメラの場合にも、このテキストが表示されます。<span class="path"><span class="ui">設定</span> › <span class="ui">LiveView Mix</span></span>でカメラを追加します。</td></tr>
       <tr><td>LiveView Mix のウォール</td><td><span class="ui">これらのカメラはこの端末にありません</span>と<span class="ui">iPhone または iPad の「設定」→「LiveView Mix」でカメラを追加してください。</span></td><td>最後に埋まったタイルまでのウォールのすべてのタイルが、表示できないカメラです：<span class="ui">信号なし</span>、<span class="ui">無効</span>、<span class="ui">ライセンスが不足しているため、ライブ映像を表示できません。</span>、<span class="ui">カメラを削除しました</span>。ほかの種類のタイルが 1 つでもあれば、空のタイルでも、ウォールは画面に残ります。デバイスとプランを確認するか、カメラを選び直してください。<a class="xref" href="#lvm-states">「タイルがカメラを表示できないとき」</a>を参照してください。</td></tr>
       <tr><td><span class="ui">カメラを選択</span>と<span class="ui">表示するカメラを選択</span>。Apple TV では<span class="path"><span class="ui">設定</span> › <span class="ui">LiveView Mix</span></span>と<span class="ui">表示するカメラを選択</span></td><td><span class="ui">デバイスがありません</span></td><td>まだデバイスがありません。先にデバイスを追加します。</td></tr>
       <tr><td>Apple TV の<span class="ui">ライブ</span>タブ</td><td><span class="ui">デバイスがありません</span>と<span class="ui">「デバイス」タブでカメラまたはレコーダーを追加してください。</span></td><td>Apple TV にデバイスがありません。バックアップの Apple TV 用コピーを復元するか、コードを取り込むか、<span class="ui">IP デバイスを追加</span>でデバイスを追加します。詳しくは<a class="xref" href="#appletv-bring">「設定を Apple TV に移す」</a>を参照してください。</td></tr>
-      <tr><td>Apple TV の<span class="ui">ライブ</span>タブとデバイスのページ</td><td><span class="ui">有効なカメラがありません</span>と、<span class="ui">iPhone または iPad で、このデバイスのカメラを有効にしてください。</span>または<span class="ui">「設定」で表示するカメラを選択してください。</span></td><td>デバイスに有効なカメラがありません。Apple TV の<span class="path"><span class="ui">設定</span> › <span class="ui">表示するカメラを選択</span></span>（プランの 2 つの上限がどちらも無制限でない限り表示されます）でカメラをオンにするか、iPhone または iPad でオンにしてから新しいバックアップを作成します。詳しくは<a class="xref" href="#appletv-settings">「設定タブ」</a>を参照してください。</td></tr>
-      <tr><td>Apple TV の<span class="ui">LiveView Mix</span>タブ</td><td><span class="ui">LiveView Mix は空です</span>と<span class="ui">iPhone または iPad の「設定」→「LiveView Mix」でカメラを追加し、「バックアップと復元」でこちらに移してください。</span></td><td>ウォールが設定されていません。Apple TV の<span class="path"><span class="ui">設定</span> › <span class="ui">LiveView Mix</span></span>でカメラを選ぶか、バックアップの Apple TV 用コピーを復元します。詳しくは<a class="xref" href="#appletv-bring">「設定を Apple TV に移す」</a>を参照してください。</td></tr>
+      <tr><td>Apple TV の<span class="ui">ライブ</span>タブとデバイスのページ</td><td><span class="ui">有効なカメラがありません</span>と、<span class="ui">「設定」で表示するカメラを選択してください。</span></td><td>デバイスに有効なカメラがありません。Apple TV の<span class="path"><span class="ui">設定</span> › <span class="ui">表示するカメラを選択</span></span>（プランの 2 つの上限がどちらも無制限でない限り表示されます）でカメラをオンにするか、iPhone または iPad でオンにしてから新しいバックアップを作成します。詳しくは<a class="xref" href="#appletv-settings">「設定タブ」</a>を参照してください。</td></tr>
+      <tr><td>Apple TV の<span class="ui">LiveView Mix</span>タブ</td><td><span class="ui">LiveView Mix は空です</span>と<span class="ui">「設定」→「LiveView Mix」でカメラを追加してください。</span></td><td>ウォールが設定されていません。Apple TV の<span class="path"><span class="ui">設定</span> › <span class="ui">LiveView Mix</span></span>でカメラを選ぶか、バックアップの Apple TV 用コピーを復元します。詳しくは<a class="xref" href="#appletv-bring">「設定を Apple TV に移す」</a>を参照してください。</td></tr>
       <tr><td>Apple TV の<span class="ui">LiveView Mix</span>タブ</td><td><span class="ui">フルスクリーンで開く</span>と<span class="ui">LiveView Mix のパネルはフルスクリーンウォールに表示されます。</span></td><td>ウォールは設定されていますが、そのタイルにこの Apple TV にあるカメラが 1 台もありません。たとえば、コントロールパネル、画像、ラベルだけのウォールや、デバイスがないカメラだけのウォールです。ウォールを見るには、<span class="ui">フルスクリーン</span>を選択します。詳しくは<a class="xref" href="#appletv-lvm">「LiveView Mix タブ」</a>を参照してください。</td></tr>
       <tr><td><span class="ui">ツール</span>タブのスキャン</td><td><span class="ui">スキャン中…</span>と<span class="ui">デバイスはまだ見つかっていません。</span></td><td>スキャンの実行中か、何も見つかりませんでした。結果が空の場合は、<a class="xref" href="#add-scan">「ネットワークスキャンでデバイスを探す」</a>と<a class="xref" href="#trouble-permissions">「許可の要求とシステムのダイアログ」</a>を参照してください。</td></tr>
       <tr><td>録画パネル</td><td><span class="ui">録画を読み込み中…</span>、<span class="ui">この日の連続録画はありません。</span>、<span class="ui">このカメラ自体は録画を保存していません。レコーダーで録画している場合は、レコーダーから再生してください。</span>、<span class="ui">この日は人物が検出されませんでした。</span>、<span class="ui">この日のイベントはありません。</span>、<span class="ui">選択した時刻に録画がありません。</span>、<span class="ui">録画はここまでです</span></td><td>詳しくは<a class="xref" href="#trouble-playback">「録画再生」</a>を参照してください。</td></tr>
-      <tr><td>iCloud のバックアップと復元のページ</td><td><span class="ui">iCloud にバックアップがまだありません。</span>と<span class="ui">iCloud にバックアップが見つかりません。まず同じ Apple アカウントでサインインした iPhone からバックアップしてください。</span></td><td>詳しくは<a class="xref" href="#trouble-share">「共有、取り込み、iCloud バックアップ」</a>を参照してください。</td></tr>
+      <tr><td>iCloud のバックアップと復元のページ</td><td><span class="ui">iCloud にバックアップがまだありません。</span>と<span class="ui">iCloud にバックアップが見つかりません。まず同じ Apple アカウントでサインインした iPhone または iPad からバックアップしてください。</span></td><td>詳しくは<a class="xref" href="#trouble-share">「共有、取り込み、iCloud バックアップ」</a>を参照してください。</td></tr>
       <tr><td><span class="ui">ディスクの状態</span></td><td><span class="ui">このデバイスにはディスクがありません。</span></td><td>デバイスがディスクを報告していません。デバイスで、ディスクが取り付けられ、認識されていることを確認します。詳しくは<a class="xref" href="#trouble-health">「ディスクの状態」</a>を参照してください。</td></tr>
       <tr><td>サムネイルとタイル</td><td><span class="ui">一時停止中</span>、<span class="ui">無効</span>、<span class="ui">信号なし</span>、<span class="ui">ライセンスが不足しているため、ライブ映像を表示できません。</span>、<span class="ui">カメラを削除しました</span>、<span class="ui">接続中…</span>、<span class="ui">再接続中…</span></td><td>デバイスページは<a class="xref" href="#devices-states">「サムネイルの表示内容」</a>、ウォールは<a class="xref" href="#lvm-states">「タイルがカメラを表示できないとき」</a>を参照してください。</td></tr>
     </tbody>
@@ -4996,11 +5002,11 @@ Content-Type: application/json
   <div class="table-wrap"><table>
     <thead><tr><th>表示</th><th>考えられる原因</th><th>対処</th></tr></thead>
     <tbody>
-      <tr><td>デバイスの一覧の、赤い斜線入りの Wi-Fi 記号</td><td>デバイスが約 4 秒以内に、HTTP ポートでの接続を受け付けませんでした。電源が切れている、別のネットワークにある、またはファイアウォールでブロックされている可能性があります。<span class="ui">接続方法</span>でブランドを選んで追加したデバイスや、映像に別のポートを使うデバイスでは、映像は動作していても赤い記号が表示されることがあります。</td><td>電源とネットワークを確認します。映像が再生されていれば、記号は無視して構いません。詳しくは<a class="xref" href="#devices-list">「デバイスの一覧」</a>を参照してください。</td></tr>
+      <tr><td>デバイスの一覧の、赤い斜線入りの Wi-Fi 記号</td><td>デバイスは約 4 秒以内に、Web ポート（HTTPS がオンの場合は HTTPS、オフの場合は HTTP）と RTSP ポートのどちらでも接続を受け付けませんでした。電源が切れている、別のネットワークにある、またはファイアウォールでブロックされている可能性があります。</td><td>電源とネットワークを確認します。詳しくは<a class="xref" href="#devices-list">「デバイスの一覧」</a>を参照してください。</td></tr>
       <tr><td>昨日まで使えていたデバイスが、今日は接続できない</td><td>デバイスのアドレスが変わりました。デバイスは、追加したときのアドレスを保持します。</td><td>ルーターで新しいアドレスを調べ、古いデバイスを削除して、新しいアドレスでデバイスをもう一度追加します。詳しくは<a class="xref" href="#add-form">「デバイス追加フォーム」</a>を参照してください。デバイスまたはルーターで固定アドレスにしておくと、再発を防げます。</td></tr>
       <tr><td>保存したパスワードが使えなくなり、デバイスのページに<span class="ui">ユーザー名またはパスワードが違います。</span>と<span class="ui">認証情報を編集</span>ボタンが表示される</td><td>デバイスでパスワードまたはユーザー名が変更されました。</td><td><span class="ui">認証情報を編集</span>をタップし、新しいアカウントを入力します。アカウントは保存する前にデバイスで確認されます。カメラ、その名前、ウォールはそのままです。詳しくは<a class="xref" href="#devices-credentials">「デバイスのユーザー名とパスワードの変更」</a>を参照してください。</td></tr>
       <tr><td>新しい iPhone、iPad、Mac などで、すべてのサムネイルに<span class="ui">パスワードが保存されていません。「デバイス」でもう一度入力してください。</span>と表示される</td><td>デバイスの一覧だけが、パスワードなしで移行されています。古い端末のキーチェーンを引き継がずに新しい端末を設定した場合などに起こります。</td><td>すべてのパスワードを含む Cam Hub の iCloud バックアップを復元するか、各デバイスのページの<span class="ui">パスワードを入力</span>で、パスワードを 1 つずつ入力します。Apple TV では、デバイスのページで<span class="ui">認証情報を編集</span>を選択します。詳しくは<a class="xref" href="#devices-password-missing">「パスワードが保存されていないデバイス」</a>を参照してください。</td></tr>
-      <tr><td>サムネイルに<span class="ui">このデバイスのセキュリティ証明書が変更されました。デバイスの編集メニューの「HTTPS」で確認してください。</span>と表示される</td><td>デバイスの HTTPS がオンになっていて、デバイスが信頼した証明書とは別の証明書を提示しています。リセットした後や、デバイスで新しい証明書を作成した後などに起こります。</td><td>デバイスのページの鉛筆ボタンのメニューから<span class="ui">HTTPS</span>を開き、新しいフィンガープリントをデバイスの Web ページと照合してから、<span class="ui">保存</span>をタップします。Apple TV では、デバイスのページのカメラのウォールの上にある<span class="ui">HTTPS</span>を選択します。詳しくは<a class="xref" href="#devices-https">「保存したデバイスの HTTPS」</a>を参照してください。</td></tr>
+      <tr><td>サムネイルに<span class="ui">このデバイスのセキュリティ証明書が変更されました。デバイスのページの「HTTPS」で確認してください。</span>と表示される</td><td>デバイスの HTTPS がオンになっていて、デバイスが信頼した証明書とは別の証明書を提示しています。リセットした後や、デバイスで新しい証明書を作成した後などに起こります。</td><td>デバイスのページの鉛筆ボタンのメニューから<span class="ui">HTTPS</span>を開き、新しいフィンガープリントをデバイスの Web ページと照合してから、<span class="ui">保存</span>をタップします。Apple TV では、デバイスのページのカメラのウォールの上にある<span class="ui">HTTPS</span>を選択します。詳しくは<a class="xref" href="#devices-https">「保存したデバイスの HTTPS」</a>を参照してください。</td></tr>
       <tr><td>レコーダーを追加するとプランの画面が開く</td><td>プランのレコーダーの上限を使い切っています。サンプルデバイスも実際のデバイスと同じように数えられます。</td><td>詳しくは<a class="xref" href="#trouble-plans">「プランと購入」</a>を参照してください。</td></tr>
       <tr><td>デバイスをまったく追加できず、メーカーのアプリでしか動作しない</td><td>デバイスがローカルネットワークでの接続を提供していません。または、HTTPS しか受け付けないデバイスを、<span class="ui">HTTPS を使用</span>をオフのまま追加しようとしています。</td><td>HTTPS しか受け付けないデバイスは、追加するときに<span class="ui">HTTPS を使用</span>をオンにします。<a class="xref" href="#add-https">「HTTPS でデバイスを追加する」</a>を参照してください。それ以外の場合は、<a class="xref" href="#brands-requirements">「要件と制限」</a>を参照してください。</td></tr>
     </tbody>
@@ -5010,7 +5016,7 @@ Content-Type: application/json
   <div class="table-wrap"><table>
     <thead><tr><th>表示</th><th>考えられる原因</th><th>対処</th></tr></thead>
     <tbody>
-      <tr><td>グレーのタイルで、斜線の入ったカメラの記号と<span class="ui">信号なし</span></td><td>デバイスが、このカメラには映像信号がないと報告しています。カメラの電源が切れている、レコーダーから外れている、またはネットワークの接続が失われています。</td><td>カメラの電源とケーブル、またはネットワークを確認します。復旧したら、デバイスのページを開くか、ページを下に引いて、カメラの一覧を読み取り直します。カメラが<span class="ui">ライブ</span>タブにまったく表示されない場合は、<span class="ui">オフラインのカメラを非表示</span>がオンになっていないか確認します。詳しくは<a class="xref" href="#live-hide">「信号のないカメラを隠す」</a>を参照してください。</td></tr>
+      <tr><td>グレーのタイルで、斜線の入ったカメラの記号と<span class="ui">信号なし</span></td><td>デバイスが、このカメラには映像信号がないと報告しています。カメラの電源が切れている、レコーダーから外れている、またはネットワークの接続が失われています。</td><td>カメラの電源とケーブル、またはネットワークを確認します。Cam Hub は、開いている間、約 5 分ごとにカメラの一覧を読み取り直します。すぐに読み取るには、デバイスのページを開くか、ページを下に引きます。カメラが<span class="ui">ライブ</span>タブにまったく表示されない場合は、<span class="ui">オフラインのカメラを非表示</span>がオンになっていないか確認します。詳しくは<a class="xref" href="#live-hide">「信号のないカメラを隠す」</a>を参照してください。</td></tr>
       <tr><td>警告の記号付きのメッセージと<span class="ui">再試行</span>ボタン</td><td>ストリームを開けませんでした。メッセージには、デバイスの追加時と同じ文言で原因が示されます。</td><td>該当する文を<a class="xref" href="#add-failed">「追加に失敗したとき：チェックリスト」</a>または<a class="xref" href="#trouble-errors">「その他のエラーメッセージ」</a>で探して原因を解消し、<span class="ui">再試行</span>をタップします。</td></tr>
       <tr><td>以前は動作していたデバイスで<span class="ui">ユーザー名またはパスワードが違います。</span></td><td>デバイスでパスワードが変更されたか、アカウントがロックまたは削除されました。1 回拒否されると、同じデバイスのほかのタイルはサインインせずにすぐに失敗します。タイルごとにサインインの拒否がデバイスに数えられないようにするためです。デバイスには、約 1 分後、またはアプリがフォアグラウンドに戻ったときに、もう一度問い合わせます。</td><td>デバイスでアカウントを修正するか、ロックが解除されるまで待ちます（通常は約 30 分）。新しいパスワードを保存するには、デバイスのページで<span class="ui">認証情報を編集</span>をタップします。詳しくは<a class="xref" href="#devices-credentials">「デバイスのユーザー名とパスワードの変更」</a>を参照してください。</td></tr>
       <tr><td><span class="ui">接続中…</span>が長く続く、または<span class="ui">再接続中…</span>が繰り返される</td><td>ネットワークが不安定か、デバイスが応答しません。Cam Hub は、最長約 15 秒まで間隔を延ばしながら再試行し、10 回続けて失敗した後は、最長約 1 分まで間隔を延ばします。約 15 秒間映像が届かないストリームは、中断されたものとして扱われ、接続し直されます。カメラが応答していても映像が止まっている場合も同様です。デバイスが同時に提供できる視聴者の数にも限りがあります。</td><td>Wi-Fi の電波を確認します。同じカメラを見ているほかのビューアを閉じます。多くのカメラがあるウォールでは、HD の代わりに SD を使います。詳しくは<a class="xref" href="#devices-quality">「デバイスの画面での SD と HD」</a>を参照してください。</td></tr>
@@ -5043,11 +5049,11 @@ Content-Type: application/json
       <tr><td><span class="ui">この日は人物が検出されませんでした。</span>または<span class="ui">この日のイベントはありません。</span></td><td>デバイスが、その日にイベントを記録していません。</td><td>連続録画の一覧またはタイムラインを使います。詳しくは<a class="xref" href="#playback-list">「録画とイベントの一覧」</a>を参照してください。</td></tr>
       <tr><td><span class="ui">このデバイスでは人物イベントのインデックスを検索できませんでした。</span>または<span class="ui">このデバイスのイベントを検索できませんでした。</span></td><td>デバイスがイベントの検索に応答しなかったか、検出された人物のインデックスを保持していません。</td><td>もう一度日付を選びます。録画は、連続録画の一覧またはタイムラインから再生します。詳しくは<a class="xref" href="#playback-list">「録画とイベントの一覧」</a>を参照してください。</td></tr>
       <tr><td><span class="ui">このアカウントではこのデバイスの録画を表示できません。</span></td><td>デバイスがサインインを拒否しました。アカウントに録画を再生する権限がないか、ユーザー名またはパスワードが間違っています。たとえば、デバイスでパスワードが変更された場合です。</td><td>デバイスのページの<span class="ui">認証情報を編集</span>で、ユーザー名とパスワードを確認します。<a class="xref" href="#devices-credentials">「デバイスのユーザー名とパスワードの変更」</a>を参照してください。正しい場合は、再生の権限があるアカウントを使うか、デバイスで権限を付与します。</td></tr>
-      <tr><td><span class="ui">このデバイスに接続できませんでした。</span>または<span class="ui">接続がタイムアウトしました。</span></td><td>デバイスが、その日の検索に応答しませんでした。</td><td>ネットワークを確認し、もう一度日付を選びます。</td></tr>
+      <tr><td><span class="ui">このデバイスに接続できませんでした。</span>または<span class="ui">接続がタイムアウトしました。</span></td><td>デバイスが、その日の検索に応答しませんでした。</td><td>ネットワークを確認し、タイムラインの下の<span class="ui">再試行</span>をタップします。</td></tr>
       <tr><td><span class="ui">このデバイスはこのカメラの録画を認識できませんでした。</span></td><td>デバイスがこのカメラの録画を見つけられません。たとえば、カメラにストレージがない、または録画が想定外の形で報告されている場合です。</td><td>デバイスで、カメラが録画していることを確認します。別のカメラや別の日付なら動作することがあります。</td></tr>
       <tr><td><span class="ui">レコーダーがこの録画を再生しませんでした。上書きされた可能性があります。別の時間を選んでください。</span></td><td>録画は一覧にありましたが、デバイスが再生を拒否しました。通常は、新しい映像で上書きされたためです。</td><td>もっと後の時刻か、別の日付を選びます。</td></tr>
       <tr><td><span class="ui">このカメラはオフラインです。</span></td><td>カメラに信号がありません。</td><td>詳しくは<a class="xref" href="#trouble-live">「ライブ表示」</a>を参照してください。</td></tr>
-      <tr><td><span class="ui">短時間にリクエストが多すぎます。1 分ほど待ってからもう一度お試しください。</span></td><td>リクエストが多すぎるため、デバイスまたはそのサービスが拒否しました。</td><td>1 分待ってから、もう一度日付を選びます。</td></tr>
+      <tr><td><span class="ui">短時間にリクエストが多すぎます。1 分ほど待ってからもう一度お試しください。</span></td><td>リクエストが多すぎるため、デバイスまたはそのサービスが拒否しました。</td><td>1 分待ってから、タイムラインの下の<span class="ui">再試行</span>をタップします。</td></tr>
       <tr><td><span class="ui">選択した時刻に録画がありません。</span></td><td>録画のない時刻でタイムラインから指を離し、それ以降の録画もありません。</td><td>タイムラインを青いバーか赤いバーまで動かすか、一覧の行をタップします。詳しくは<a class="xref" href="#playback-timeline">「タイムラインの使い方」</a>を参照してください。</td></tr>
       <tr><td><span class="ui">録画はここまでです</span></td><td>再生していた録画の後に続く録画がありません。</td><td><span class="ui">ライブに戻る</span>をタップするか、別の時刻を選びます。</td></tr>
       <tr><td>時刻が端末の時計と異なる</td><td>すべての時刻は、デバイスの時計をそのまま表示したもので、端末のタイムゾーンには変換されません。</td><td>デバイスで、日付、時刻、タイムゾーンを、ネットワークタイムなどで設定します。詳しくは<a class="xref" href="#playback-playing">「録画の再生中」</a>を参照してください。</td></tr>
@@ -5139,10 +5145,10 @@ Content-Type: application/json
       <tr><td><span class="ui">カメラを保存できませんでした。もう一度お試しください。</span></td><td>コードのデバイスを保存できませんでした。</td><td>もう一度試します。メッセージが続く場合は、アプリを再起動してもう一度試します。詳しくは<a class="xref" href="#trouble-contact">「開発者への連絡」</a>を参照してください。</td></tr>
       <tr><td>読み込みや復元の後、カメラに<span class="ui">ライセンスが不足しているため、ライブ映像を表示できません。</span>または<span class="ui">無効</span>付きの静止画が表示される</td><td>読み込みと復元では、レコーダーの台数は確認されません。無料プランでは、無料の利用枠を超えるカメラはオンのままで、プランの対象になるまで静止画を表示します。App Store がまだ購入を報告していない新しいデバイスでも同じです。購入またはプランがある場合、その対象外のカメラはオフになります。</td><td>プランが表示されるまで待つか、<span class="ui">購入を復元</span>をタップします。プランの対象になったら、<a class="xref" href="#plans-choose">「表示するカメラを選択する」</a>の説明に従ってカメラを再びオンにします。</td></tr>
       <tr><td><span class="ui">一部のパスワードをこの端末に保存できませんでした。該当するデバイスを開いて「認証情報を編集」を使ってください。</span></td><td>復元でデバイスは戻りましたが、一部のデバイスのパスワードをこの端末に保存できませんでした。</td><td>該当するデバイスをそれぞれ開き、<span class="ui">認証情報を編集</span>でパスワードを入力します。詳しくは<a class="xref" href="#devices-credentials">「デバイスのユーザー名とパスワードの変更」</a>を参照してください。</td></tr>
-      <tr><td><span class="ui">バックアップを保存できませんでした。iCloud にサインインしているか確認してください。</span>または<span class="ui">バックアップに失敗しました。iCloud にサインインしているか確認して、もう一度お試しください。</span></td><td>端末が iCloud にサインインしていないか、iCloud に接続できません。</td><td>システム設定で iCloud にサインインし、接続を確認してから、もう一度バックアップします。詳しくは<a class="xref" href="#share-icloud">「iCloud にバックアップする」</a>を参照してください。</td></tr>
+      <tr><td><span class="ui">バックアップを保存できませんでした。もう一度お試しください。</span></td><td>バックアップを保存できませんでした。</td><td>もう一度試します。メッセージが続く場合は、アプリを再起動してもう一度試します。詳しくは<a class="xref" href="#trouble-contact">「開発者への連絡」</a>を参照してください。詳しくは<a class="xref" href="#share-icloud">「iCloud にバックアップする」</a>を参照してください。</td></tr>
       <tr><td><span class="ui">iCloud 上の Cam Hub のバックアップ領域がいっぱいです。古いバックアップを削除するか、スロット画像をいくつか削除してからもう一度お試しください。</span></td><td>名前付きのバックアップと Apple TV のコピーを含む、Cam Hub のすべてのバックアップで、iCloud の約 <code>1 MB</code> を共有します。その大部分を占めるのは、ウォールのスロットの画像です。</td><td><span class="ui">iCloud のバックアップ</span>の一覧で古いバックアップを削除するか（<a class="xref" href="#share-versions">「複数の名前付きバックアップ：名前の変更と削除」</a>を参照）、ウォールのスロットから画像をいくつか削除してから、もう一度バックアップします。</td></tr>
       <tr><td><span class="ui">この端末にのみ保存されました。クラウドにも保存するには iCloud にサインインしてください。</span></td><td>端末が iCloud にサインインしていません。バックアップはこの端末にだけ保存され、ほかの端末には届きません。</td><td>システム設定で iCloud にサインインしてから、もう一度バックアップします。</td></tr>
-      <tr><td><span class="ui">iCloud にバックアップがまだありません。</span>または<span class="ui">iCloud にバックアップが見つかりません。まず同じ Apple アカウントでサインインした iPhone からバックアップしてください。</span></td><td>この Apple アカウントのバックアップが存在しないか、バックアップの同期が完了していないか、もう一方の宛先（<span class="ui">自分のバックアップ</span>または<span class="ui">Apple TV</span>）に作成されています。</td><td>まず元の端末で、同じ Apple アカウントでサインインしてバックアップし、対応する宛先を選びます。iCloud の同期を待ってから、復元ページをもう一度開きます。詳しくは<a class="xref" href="#share-restore">「iCloud から復元する」</a>を参照してください。</td></tr>
+      <tr><td><span class="ui">iCloud にバックアップがまだありません。</span>または<span class="ui">iCloud にバックアップが見つかりません。まず同じ Apple アカウントでサインインした iPhone または iPad からバックアップしてください。</span></td><td>この Apple アカウントのバックアップが存在しないか、バックアップの同期が完了していないか、もう一方の宛先（<span class="ui">自分のバックアップ</span>または<span class="ui">Apple TV</span>）に作成されています。</td><td>まず元の端末で、同じ Apple アカウントでサインインしてバックアップし、対応する宛先を選びます。iCloud の同期を待ってから、復元ページをもう一度開きます。詳しくは<a class="xref" href="#share-restore">「iCloud から復元する」</a>を参照してください。</td></tr>
       <tr><td>バックアップの一覧からバックアップがなくなった</td><td>同じ Apple アカウントでサインインしている別の端末で削除されたか、<span class="ui">設定</span>タブの<span class="ui">iCloud バックアップを削除</span>で、Apple TV のコピーを含むすべてのバックアップが削除されました。</td><td>デバイスがある端末で、新しいバックアップを作成します。詳しくは<a class="xref" href="#share-versions">「複数の名前付きバックアップ：名前の変更と削除」</a>を参照してください。</td></tr>
       <tr><td><span class="ui">このバックアップを読み込めませんでした。もう一度バックアップして置き換えてください。</span></td><td>バックアップが破損しているか、古いバージョンのアプリで作成されました。</td><td>元の端末で新しいバックアップを作成します。</td></tr>
       <tr><td><span class="ui">復元に失敗しました。もう一度お試しください。</span>または<span class="ui">復元できるバックアップがありません。</span></td><td>読み取れるバックアップがないか、復元が中断されました。</td><td>iCloud にサインインして同期されていることを確認してから、もう一度試します。</td></tr>
@@ -5184,7 +5190,7 @@ Content-Type: application/json
       <tr><td><span class="ui" data-ui="value">レコーダーが HTTP 500 を返しました。</span></td><td>レコーダーが、リクエストにエラーのステータスで応答しました。</td><td>しばらくしてからもう一度試し、必要に応じてレコーダーを再起動して、ファームウェアを確認します。</td></tr>
       <tr><td><span class="ui">このレコーダーは映像を暗号化しているため、Cam Hub は独自のプロトコルでは読み取れません。もう一度追加し、「接続方法」で ONVIF を選んでください。</span></td><td>レコーダーが独自のプロトコルで追加されていて、その方法で送る映像を暗号化しています。</td><td>デバイスを削除し、<span class="path"><span class="ui">詳細</span> › <span class="ui">接続方法</span></span>で<span class="ui">ONVIF</span>を選んで、もう一度追加します。</td></tr>
       <tr><td><span class="ui">パスワードが保存されていません。「デバイス」でもう一度入力してください。</span></td><td>この iPhone または iPad に、デバイスのパスワードが保存されていません。デバイスには何も送信されていません。</td><td>デバイスのページの<span class="ui">パスワードを入力</span>でパスワードを入力するか、iCloud バックアップを復元します。詳しくは<a class="xref" href="#devices-password-missing">「パスワードが保存されていないデバイス」</a>を参照してください。Apple TV では、デバイスのページで<span class="ui">認証情報を編集</span>を選択します。</td></tr>
-      <tr><td><span class="ui">このデバイスのセキュリティ証明書が変更されました。デバイスの編集メニューの「HTTPS」で確認してください。</span></td><td>HTTPS がオンになっていて、デバイスが信頼した証明書とは別の証明書を提示しています。</td><td><span class="ui">HTTPS</span>の画面で新しい証明書を確認します。詳しくは<a class="xref" href="#devices-https">「保存したデバイスの HTTPS」</a>を参照してください。</td></tr>
+      <tr><td><span class="ui">このデバイスのセキュリティ証明書が変更されました。デバイスのページの「HTTPS」で確認してください。</span></td><td>HTTPS がオンになっていて、デバイスが信頼した証明書とは別の証明書を提示しています。</td><td><span class="ui">HTTPS</span>の画面で新しい証明書を確認します。詳しくは<a class="xref" href="#devices-https">「保存したデバイスの HTTPS」</a>を参照してください。</td></tr>
       <tr><td><span class="ui">このデバイスは先ほど HTTPS で応答しませんでした。</span></td><td>Cam Hub が HTTPS を探したとき、証明書を提示したポートがありませんでした。</td><td>HTTPS ポートを確認するか、<span class="ui">HTTPS を使用</span>をオフにしてデバイスを追加します。詳しくは<a class="xref" href="#add-https">「HTTPS でデバイスを追加する」</a>を参照してください。</td></tr>
       <tr><td><span class="ui">このデバイスは通常の HTTP で応答しなかったため、HTTPS はオンのままです。</span></td><td>HTTPS をオフにしようとしましたが、デバイスで HTTP がオフになっているなどの理由で、デバイスが通常の HTTP で応答しません。</td><td>先にデバイスで HTTP をオンにするか、HTTPS をオンのままにします。詳しくは<a class="xref" href="#devices-https">「保存したデバイスの HTTPS」</a>を参照してください。</td></tr>
       <tr><td><span class="ui">このデバイスの保存済みパスワードを読み込めませんでした。</span></td><td>この iPhone または iPad に保存されているパスワードを読み取れませんでした。</td><td><span class="ui">認証情報を編集</span>でパスワードをもう一度入力します。詳しくは<a class="xref" href="#devices-credentials">「デバイスのユーザー名とパスワードの変更」</a>を参照してください。</td></tr>
@@ -5539,14 +5545,37 @@ Content-Type: application/json
 
   <h3 id="brands-compat">アプリ内の対応リファレンス</h3>
   <p>パス：<span class="path"><span class="ui">デバイス</span> › <span class="ui" data-ui="icon">＋</span> › <span class="ui">デバイスを追加</span> › <span class="ui">対応リファレンス</span></span>。<span class="ui">対応状況</span>ページには、開発者が対応としているものと非対応としているものが一覧表示されます。</p>
-  <figure class="phone"><picture><source type="image/webp" srcset="guide/img/brands-compat-780.webp"><img src="guide/img/brands-compat.jpg" alt="「対応状況」ページ。「おすすめ」が付いた Hikvision と Dahua、Synology、Xiongmai (XMEye)、ローカルネットワークでの SoCatch (iWatch)、「ほとんどの RTSP カメラ」「ほとんどの ONVIF カメラ」がある「対応」と、その下の「非対応」" loading="lazy" decoding="async" width="900" height="1947"></picture><figcaption>対応状況ページ</figcaption></figure>
+  <figure class="phone"><picture><source type="image/webp" srcset="guide/img/brands-compat-780.webp"><img src="guide/img/brands-compat.jpg" alt="「対応状況」ページ。「おすすめ」が付いた Hikvision と Dahua、Synology、Xiongmai (XMEye)、ローカルネットワークでの SoCatch (iWatch)、TP-Link Tapo、「ほとんどの RTSP カメラ」「ほとんどの ONVIF カメラ」がある「対応」と、その下の「非対応」" loading="lazy" decoding="async" width="900" height="1956"></picture><figcaption>対応状況ページ</figcaption></figure>
   <ul>
-    <li><span class="ui">対応</span>：Hikvision と Dahua（どちらも<span class="ui">おすすめ</span>が付いています）、続いて Synology、<span class="ui">Xiongmai (XMEye)</span>、<span class="ui">ローカルネットワーク（LAN）接続</span>の注記が付いた<span class="ui" data-ui="value">SoCatch (iWatch)</span>、<span class="ui">ほとんどの RTSP カメラ</span>、<span class="ui">ほとんどの ONVIF カメラ</span>です。</li>
+    <li><span class="ui">対応</span>：Hikvision と Dahua（どちらも<span class="ui">おすすめ</span>が付いています）、続いて Synology、<span class="ui">Xiongmai (XMEye)</span>、<span class="ui">ローカルネットワーク（LAN）接続</span>の注記が付いた<span class="ui" data-ui="value">SoCatch (iWatch)</span>、<span class="ui" data-ui="value">TP-Link Tapo</span>、<span class="ui">ほとんどの RTSP カメラ</span>、<span class="ui">ほとんどの ONVIF カメラ</span>です。</li>
     <li><span class="ui">非対応</span>：広域ネットワーク経由の<span class="ui" data-ui="value">SoCatch (iWatch)</span>の接続。メーカーのリモートアクセスサービスを経由し、他のアプリには公開されていないためです。このようなカメラは、ローカルネットワークで追加します。</li>
     <li>Hikvision の項目には、<span class="ui">インターネットに接続させない方法</span>ボタンがあり、ゲートウェイなしでカメラを使い続ける方法、インターネットアクセスを遮断する方法、そしてそうしたカメラはそのカメラがあるネットワークからしか見られなくなることについての注意が載っています。地域によっては、このボタンが表示されません。</li>
     <li>下部の注記には、名前がそれぞれの所有者の商標であること、Cam Hub が独立して開発されていること、接続できたことは技術的な互換性のみを意味することが記載されています。</li>
     <li>デバイスのブランドを示したスキャン結果から開いたフォームには、<span class="ui">対応リファレンス</span>の項目は表示されません。</li>
   </ul>
+
+  <h3 id="brands-faq">よくある質問</h3>
+  <p>これらのデバイスをお使いの方からよく寄せられる質問に、簡潔にお答えします。詳しい内容は上の各セクションにあります。</p>
+  <details class="faq">
+    <summary>Hik-Connect を使わずに、Hikvision の NVR を iPhone で見られますか。</summary>
+    <p>はい。Cam Hub は、デバイスのユーザー名とパスワードを使って Hikvision のレコーダーやカメラに直接接続します。Hik-Connect やそのクラウド、その他のアカウントは必要ありません。レコーダーでは、すべてのカメラが名前と信号の状態とともに表示されます。ライブビューでは SD と HD を切り替えられます。録画の再生、スナップショットの撮影、クリップの録画もできます。デバイスが対応している場合は、倍速再生、録画カレンダー、PTZ、画面をタップしてカメラの向きを変える操作、単体カメラを通した通話も利用できます。<span class="ui">ディスクの状態</span>でディスクの状態を確認できます。iPad と Apple TV でも直接接続できます。Apple TV では一部の機能を利用できません。詳しくは<a class="xref" href="#brands-matrix">「方法ごとにできること」</a>と<a class="xref" href="#appletv-differs">「Apple TV で異なる点」</a>を参照してください。</p>
+  </details>
+  <details class="faq">
+    <summary>クラウドのアカウントは必要ですか。</summary>
+    <p>いいえ。Cam Hub は各デバイスと直接通信し、独自のクラウドサービスはありません。どの接続方法でも、メーカーのクラウドアカウントにサインインすることはありません。必要なのは、デバイスのユーザー名とパスワードだけです。メーカーのリモートアクセスサービス経由でしか接続できないデバイスは追加できません。詳しくは<a class="xref" href="#brands-compat">「アプリ内の対応リファレンス」</a>を参照してください。</p>
+  </details>
+  <details class="faq">
+    <summary>録画の再生に対応していますか。</summary>
+    <p>はい。Hikvision、Dahua、Synology Surveillance Station、ACTi、Xiongmai (XMEye) で録画を再生できます。他社のレコーダーでも、ONVIF の検索サービスと再生サービスに対応していれば、ONVIF 経由で録画を再生できます。RTSP だけでは録画を再生できません。iPhone と iPad では、Hikvision、Dahua、ONVIF のレコーダーが対応していれば、2 倍速、4 倍速、8 倍速で再生できます。Hikvision のレコーダーから録画日を取得できる場合は、その日がカレンダーに表示されます。</p>
+  </details>
+  <details class="faq">
+    <summary>自宅のネットワークの外からカメラを見られますか。</summary>
+    <p>はい。インターネット経由でデバイスに接続できれば、映像を見られます。VPN で自宅のネットワークに接続するか、デバイスへのポート転送を設定した接続先やデバイスを指す DDNS 名を使います。Cam Hub は独自のクラウドサービスを使わないため、デバイスへの接続方法はご自身でお決めください。VPN を使う場合、デバイス自体はインターネットに公開されません。インターネット経由で接続するデバイスが HTTPS に対応している場合は、HTTPS をオンにしてください。詳しくは<a class="xref" href="#add-https">「HTTPS でデバイスを追加する」</a>と<a class="xref" href="#devices-https">「保存したデバイスの HTTPS」</a>を参照してください。</p>
+  </details>
+  <details class="faq">
+    <summary>Dahua、Synology、ACTi などのカメラでも使えますか。</summary>
+    <p>はい。Dahua、Synology Surveillance Station、ACTi、Xiongmai (XMEye) に対応しており、ライブビューと録画の再生を利用できます。ACTi のレコーダーは<span class="ui">自動判別</span>で追加します。ブランドの一覧にある <span class="ui" data-ui="value">ACTi</span> は、RTSP で接続する旧型の ACTi カメラ用です。その他のブランドのカメラとレコーダーは、ONVIF または RTSP で接続します。<span class="ui">自動判別</span>は、これらも自動的に試します。接続方法ごとの機能については、<a class="xref" href="#brands-matrix">「方法ごとにできること」</a>を参照してください。</p>
+  </details>
 </section>
 
 <section class="chapter" id="about">

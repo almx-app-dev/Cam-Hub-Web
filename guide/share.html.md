@@ -136,7 +136,7 @@ Cancel in the Enter PIN or Enter Password dialog closes it without importing. A 
 ### Importing from a link
 
 1. On an iPhone or iPad that has Cam Hub, tap the received sharing link.
-   **Check:** Cam Hub opens the Import Cameras page with the code already in the text box. For a locked code, the matching lock note is shown.
+   **Check:** Cam Hub opens the Import Cameras page with the code already in the text box. Done closes the page without an import. For a locked code, the matching lock note is shown.
 2. Tap Import Cameras and, for a locked code, enter the PIN or the password.
    **Check:** The screen shows Added 3 cameras, or first one or both of the dialogs described in the steps for pasting a code: This code changes camera addresses, then, for a code that carries app settings, This code also has the sender's app settings.
 3. Answer each dialog that appears, as in the steps for pasting a code.
@@ -229,7 +229,7 @@ Prerequisite: this device is signed in to iCloud in the system settings. Without
 - **The two destinations are independent**. Each Back Up Now to My Backup adds a backup and keeps the earlier ones until they are deleted (see [“Several named backups: renaming and deleting”](https://cam-hub.almx.cc/guide/share.html#share-versions)). The Apple TV destination keeps one copy, which each new backup replaces. Backing up to one destination does not change the other.
 - **An iPhone and an iPad can restore any backup; an Apple TV can restore only the Apple TV copy**. After devices or walls have been changed on an iPhone or iPad, back up to Apple TV again so that the television receives the new content.
 - **The backup space is limited**. All backups together, every backup of My Backup and the Apple TV copy, share about `1 MB` of iCloud space. Tile pictures take most of it. When the space is full, the page shows Cam Hub's backup space in iCloud is full. Delete an older backup or remove some slot images, then try again.
-- When this device is not signed in to iCloud, the page shows the orange text Saved on this device only. Sign in to iCloud to keep a copy in the cloud. When the backup cannot be stored, it shows Couldn't save the backup. Check that you're signed in to iCloud. or Backup failed. Make sure you're signed in to iCloud and try again.
+- When this device is not signed in to iCloud, the page shows the orange text Saved on this device only. Sign in to iCloud to keep a copy in the cloud. When the backup cannot be stored, it shows Couldn't save the backup. Please try again.
 - **Back up before deleting all data**. Delete All Data removes every device and saved password from this device. iCloud backups are not affected and can be restored afterwards as described in [“Restoring from iCloud”](https://cam-hub.almx.cc/guide/share.html#share-restore). Without an iCloud backup, the device passwords cannot be recovered. See [Chapter 13, “Settings”](https://cam-hub.almx.cc/guide/settings.html).
 
 **How a backup is encrypted and protected**
@@ -263,7 +263,7 @@ The Backups in iCloud list under My Backup shows every backup, newest first. A n
 - Spaces at the start and end of a name are removed. Renaming changes only the name; the contents and the date of the backup stay the same.
 - Backups made, renamed or deleted on another device with the same Apple Account appear in the list when iCloud has synced them, also while the page is open.
 - A backup made with an earlier version of Cam Hub appears in the list as one of the backups.
-- When a new name cannot be stored, the alert Couldn't save the backup. Check that you're signed in to iCloud. appears.
+- When a new name cannot be stored, the alert Couldn't save the backup. Please try again. appears.
 - To delete every backup at once, see [“Deleting all iCloud backups”](https://cam-hub.almx.cc/guide/share.html#share-delete).
 
 ## Restoring from iCloud
@@ -273,7 +273,7 @@ Prerequisite: this device is signed in with the Apple Account to which the backu
 1. Tap the Settings tab at the bottom of the screen.
    **Check:** The screen shows the settings list.
 2. In the Backup & Restore section, tap Restore from iCloud.
-   **Check:** The Restore from iCloud page opens with My Backup selected in the Source selector, the Choose a Backup list and the Restore button. The newest backup is marked with a checkmark. When no backup is found, the list shows No backup found in iCloud. Back up from your iPhone first, signed in to the same Apple Account. and the Restore button is unavailable.
+   **Check:** The Restore from iCloud page opens with My Backup selected in the Source selector, the Choose a Backup list and the Restore button. The newest backup is marked with a checkmark. When no backup is found, the list shows No backup found in iCloud. Back up from an iPhone or iPad first, signed in to the same Apple Account. and the Restore button is unavailable.
 3. Tap the backup to restore.
    **Check:** The checkmark moves to that backup.
 4. Tap Restore.

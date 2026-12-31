@@ -755,7 +755,7 @@ Only the cameras within the allowance of the plan are enabled. Cameras that repo
 
 **The address of a stored device cannot be edited**
 
-A stored device can be renamed, and its username and password can be changed with Edit Credentials; see [“Changing the user name and password of a device”](https://cam-hub.almx.cc/guide/devices.html#devices-credentials). Its address cannot be changed. When the IP address changes, the new address is treated as a different device, and a recorder also counts against the recorder allowance. In that case, delete the old device first (see [Chapter 4, “The Devices tab and cameras”](https://cam-hub.almx.cc/guide/devices.html)) and add the new address. Adding a device again with the same address, port and username updates the stored device in place instead of creating a second one. Its existing cameras keep their switches. A name entered in Name (optional) replaces the stored name; with the field empty, the stored name is kept. The password entered replaces the stored one. With Use HTTPS on, HTTPS is turned on for the stored device; without it, the HTTPS setting of the device stays as it was.
+A stored device can be renamed, and its username and password can be changed with Edit Credentials; see [“Changing the user name and password of a device”](https://cam-hub.almx.cc/guide/devices.html#devices-credentials). Its address cannot be changed. When the IP address changes, the new address is treated as a different device, and a recorder also counts against the recorder allowance. In that case, delete the old device first (see [Chapter 4, “The Devices tab and cameras”](https://cam-hub.almx.cc/guide/devices.html)) and add the new address. Adding a device again with the same address, port and username updates the stored device in place instead of creating a second one. Its existing cameras keep their switches. Cameras added over RTSP count as the same device only when the RTSP port and the stream path match as well. A name entered in Name (optional) replaces the stored name; with the field empty, the stored name is kept. The password entered replaces the stored one. With Use HTTPS on, HTTPS is turned on for the stored device; without it, the HTTPS setting of the device stays as it was.
 
 ## Adding without choosing a brand
 
@@ -891,9 +891,9 @@ When adding fails, the form shows the error message in red. With Auto-detect, th
 
 | Error message | Checks (from top to bottom) |
 | --- | --- |
-| Device unreachable. Check the address and your network. | Check the IP address. Look it up on the router or in the manufacturer's own app, or use the scan in the Tools tab. Connect the phone to the same Wi-Fi network as the device. Guest networks, a separate VLAN, or client isolation on the router block the connection. Allow Local Network access: Settings › Privacy & Security › Local Network › Cam Hub Turn off any VPN on the phone while adding a device on the home network. Make sure the device is powered on and its network cable or Wi-Fi is connected. Check the HTTP and RTSP ports. The usual ones are `80` and `554`; some devices use `8000`, `8080`, `8899` or `37777`. In the device settings, turn on ONVIF and RTSP. When the device has a separate ONVIF user list, create a user there. Some brands first need a setting turned on and a separate account created in the app of the maker; see [“The brands in the list”](https://cam-hub.almx.cc/guide/brands.html#brands-profiles). |
-| Wrong username or password. | Sign in once on the web page of the device itself to check the username and password. They are case-sensitive. A brand-new device must be activated first, usually by setting an administrator password, before any app can sign in; see [“Activating a new device”](https://cam-hub.almx.cc/guide/brands.html#brands-activate). Too many wrong attempts can lock the account for a while, often about 30 minutes. Wait, then try once with the correct password. Set the clock of the device to the correct time, for example with network time. A clock that is off by minutes makes ONVIF sign-in fail. In the device settings, turn on ONVIF and RTSP. When the device has a separate ONVIF user list, create a user there. Some brands first need a setting turned on and a separate account created in the app of the maker; see [“The brands in the list”](https://cam-hub.almx.cc/guide/brands.html#brands-profiles). Try a different Connect using option under Advanced: ONVIF, or the brand of the camera from the list. |
-| Not a supported device. | Try a different Connect using option under Advanced: ONVIF, or the brand of the camera from the list. In the device settings, turn on ONVIF and RTSP. When the device has a separate ONVIF user list, create a user there. Some brands first need a setting turned on and a separate account created in the app of the maker; see [“The brands in the list”](https://cam-hub.almx.cc/guide/brands.html#brands-profiles). Check the HTTP and RTSP ports. Some devices work only through the cloud app of the manufacturer and offer no local connection. Cam Hub cannot connect to those devices. |
+| Device unreachable. Check the address and your network. | Check the IP address. Look it up on the router or in the manufacturer's own app, or use the scan in the Tools tab. Connect the phone to the same Wi-Fi network as the device. Guest networks, a separate VLAN, or client isolation on the router block the connection. Allow Local Network access: Settings › Privacy & Security › Local Network › Cam Hub Turn off any VPN on the phone while adding a device on the home network. Make sure the device is powered on and its network cable or Wi-Fi is connected. Check the HTTP and RTSP ports. The usual ones are `80` and `554`; some devices use `8000`, `8080`, `8899` or `37777`. Some brands first need a setting turned on and a separate account created in the app of the maker; see [“The brands in the list”](https://cam-hub.almx.cc/guide/brands.html#brands-profiles). In the device settings, turn on ONVIF and RTSP. When the device has a separate ONVIF user list, create a user there. |
+| Wrong username or password. | Sign in once on the web page of the device itself to check the username and password. They are case-sensitive. A brand-new device must be activated first, usually by setting an administrator password, before any app can sign in; see [“Activating a new device”](https://cam-hub.almx.cc/guide/brands.html#brands-activate). Too many wrong attempts can lock the account for a while, often about 30 minutes. Wait, then try once with the correct password. Set the clock of the device to the correct time, for example with network time. A clock that is off by minutes makes ONVIF sign-in fail. Some brands first need a setting turned on and a separate account created in the app of the maker; see [“The brands in the list”](https://cam-hub.almx.cc/guide/brands.html#brands-profiles). In the device settings, turn on ONVIF and RTSP. When the device has a separate ONVIF user list, create a user there. Try a different Connect using option under Advanced: ONVIF, or the brand of the camera from the list. |
+| Not a supported device. | Try a different Connect using option under Advanced: ONVIF, or the brand of the camera from the list. Some brands first need a setting turned on and a separate account created in the app of the maker; see [“The brands in the list”](https://cam-hub.almx.cc/guide/brands.html#brands-profiles). In the device settings, turn on ONVIF and RTSP. When the device has a separate ONVIF user list, create a user there. Check the HTTP and RTSP ports. Some devices work only through the cloud app of the manufacturer and offer no local connection. Cam Hub cannot connect to those devices. |
 | Too many requests just now. Try again in a minute. | Wait a minute, then try once more. When the request is still refused, the account may be locked temporarily after too many wrong attempts, often for about 30 minutes. Wait, then try once with the correct password. |
 | Something went wrong. Please try again., This device did not answer over HTTPS just now. and any other message not listed above | Check the IP address. Connect the phone to the same Wi-Fi network as the device. Check the HTTP and RTSP ports. Sign in once on the web page of the device itself to check the username and password. Try a different Connect using option under Advanced: ONVIF, or the brand of the camera from the list. Some devices work only through the cloud app of the manufacturer and offer no local connection. Cam Hub cannot connect to those devices. |
 
@@ -1021,7 +1021,7 @@ The Devices tab lists every recorder and camera that has been added, together wi
 
 Path: Devices tab at the bottom of the screen.
 
-Each row shows the name of the device, its model and its address. The icon on the left marks a recorder or a camera. On the right, a connection indicator sits above a label that names the type: Recorder or Camera. The indicator reports whether the device accepts a connection on its HTTP port, or on its HTTPS port while HTTPS is on for the device (see [“HTTPS for a saved device”](https://cam-hub.almx.cc/guide/devices.html#devices-https)). The check starts every time the row appears on the screen and waits for an answer for about 4 seconds.
+Each row shows the name of the device, its model and its address. The icon on the left marks a recorder or a camera. On the right, a connection indicator sits above a label that names the type: Recorder or Camera. The indicator reports whether the device accepts a connection on its HTTP port, or on its HTTPS port while HTTPS is on for the device (see [“HTTPS for a saved device”](https://cam-hub.almx.cc/guide/devices.html#devices-https)), or on its RTSP port. The check starts every time the row appears on the screen and waits for an answer for about 4 seconds.
 
 | Indicator | Meaning |
 | --- | --- |
@@ -1030,9 +1030,9 @@ Each row shows the name of the device, its model and its address. The icon on th
 | Red, crossed-out Wi-Fi symbol | The device did not answer (Can't reach this device — check the network or firewall). The device may be switched off, on a different network, or blocked by a firewall. |
 | Red play symbol or purple TV symbol | A YouTube stream or a Twitch channel. These have no device to test; see [“YouTube and Twitch streams”](https://cam-hub.almx.cc/guide/devices.html#devices-streams). |
 
-**The indicator tests one port only**
+**What the green symbol means**
 
-A device that does not accept connections on the tested port can show the red symbol while its video works, for example a camera that was added through a brand from the list. The sample cameras use the address `demo`, which is not a device on the network, and always show the red symbol.
+One port that accepts a connection is enough for the green symbol. It says nothing about the username, the password or the video. The sample cameras are not devices on the network; their rows show a green check mark instead of the indicator.
 
 The plus button at the top right opens a menu. Add Device adds a recorder or a camera; see [Chapter 3, “Adding a device”](https://cam-hub.almx.cc/guide/add.html). Where the services are offered, the menu also holds YouTube Live Stream and Twitch Channels, which add a live stream as a camera; see [“Adding YouTube live streams and Twitch channels”](https://cam-hub.almx.cc/guide/add.html#add-streams).
 
@@ -1069,7 +1069,7 @@ A deleted recorder no longer counts against the number of recorders that the pla
 
 The device page shows an information card at the top, the Disk Health row for devices that support it, and, under the heading Cameras, the cameras of the device as thumbnails. The title is the name of the device. The thumbnails are arranged in as many columns as fit on the screen.
 
-- **Information card**: shows the name and the type of the device and the rows Model, IP address, Port (the HTTP port), HTTPS (the HTTPS port, only while HTTPS is on), Serial number, Firmware and Cameras (the number of cameras). The serial number and the firmware appear only when the device reports them. For a YouTube or Twitch stream, the row Link replaces IP address and Port.
+- **Information card**: shows the name and the type of the device and the rows Model, IP address, Port (the HTTP port), HTTPS (the HTTPS port, only while HTTPS is on), Username (only if a username is saved), Serial number, Firmware and Cameras (the number of cameras). The serial number and the firmware appear only when the device reports them. For a camera added over plain RTSP and for a device in camera mode, the row RTSP Port replaces Port. For a YouTube or Twitch stream, the row Link replaces IP address and Port.
 - **Disk Health**: opens the disk report of the device; see [“Disk Health”](https://cam-hub.almx.cc/guide/devices.html#devices-health). An orange triangle or a red symbol on the right of the row repeats the worst disk verdict of the last reading.
 - **Thumbnails**: a recorder shows one thumbnail per camera; a standalone camera shows one thumbnail. The lower-left corner of every thumbnail shows the number and the name of the camera. The thumbnails use SD or HD according to Settings › Default quality › Multiple cameras (SD unless changed). A change in Settings applies to this page at once; the page has no SD/HD button of its own.
 - **Refresh**: Cam Hub reads the camera list from the device when the page opens, at most once a minute for the same device, and every time the page is pulled down. Names and online states are updated, cameras that the device has added appear, and cameras that the device has removed disappear. A new camera is enabled only while the plan has a free place, and cameras with a signal get the free places first (see [“Plan limits and enabling cameras”](https://cam-hub.almx.cc/guide/devices.html#devices-plan)); a new camera without a place is shown as Disabled. Cameras that were already listed stay enabled or disabled as they were, and names that were set in Cam Hub are kept. When the device does not answer, or returns a list that looks incomplete (no camera at all, or a single camera in place of several), the list stays as it was and no message is shown.
@@ -1168,7 +1168,7 @@ The pencil menu offers HTTPS for a device that answered over HTTPS, and for a de
 - When the device does not answer over HTTPS, the screen shows This device did not answer over HTTPS just now. in orange, and the switch cannot be turned on.
 - The note below the section reads Off unless you turn it on. With HTTPS, Cam Hub talks to this device encrypted and accepts only the certificate shown here, or a certificate that a public certificate authority issued for this address, so automatic renewals keep working; if you can, compare it with the one on the device's own web page. Video sent over RTSP is not encrypted by this setting.
 - **Turning HTTPS off**: turn off Use HTTPS and tap Save. Cam Hub first checks that the device answers over plain HTTP with the saved credentials. When it does not, nothing is changed and the screen shows This device did not answer over plain HTTP, so HTTPS stays on. Turning HTTPS off forgets the trusted certificate, so turning it on again checks the certificate afresh.
-- **Changed certificate**: when the device presents a certificate other than the trusted one, and no public certificate authority issued it for the address, Cam Hub does not connect, and the thumbnails show This device's security certificate has changed. Check it under HTTPS in the device's edit menu. The HTTPS screen then shows the new fingerprint with The device now presents a different certificate from the one trusted when HTTPS was turned on. Save to trust it only if you know why it changed, for example after a reset. Save trusts the new certificate after the same check as when HTTPS is turned on.
+- **Changed certificate**: when the device presents a certificate other than the trusted one, and no public certificate authority issued it for the address, Cam Hub does not connect, and the thumbnails show This device's security certificate has changed. Check it under HTTPS on the device's page. The HTTPS screen then shows the new fingerprint with The device now presents a different certificate from the one trusted when HTTPS was turned on. Save to trust it only if you know why it changed, for example after a reset. Save trusts the new certificate after the same check as when HTTPS is turned on.
 - When the device answers on another HTTPS port with the same certificate, the screen shows the new port, and Save stores it without a warning.
 - The HTTPS setting, with its port and trusted certificate, travels with iCloud backups and sharing codes, but a restore or an import never turns HTTPS off; see [“What backups and codes contain”](https://cam-hub.almx.cc/guide/share.html#share-contents).
 
@@ -1470,7 +1470,7 @@ The tiles keep the 16:9 shape. When they do not fit on the screen, the wall scro
 ### When the tab is empty
 
 - No device has been added: the screen shows No Devices and Add a device in the Devices tab first. See [Chapter 3, “Adding a device”](https://cam-hub.almx.cc/guide/add.html).
-- The device has no enabled camera, or every camera is hidden by Hide offline cameras: the screen shows No Enabled Cameras and Enable cameras on the device page. See [“Choosing which cameras show”](https://cam-hub.almx.cc/guide/devices.html#devices-choose).
+- The device has no enabled camera: the screen shows No Enabled Cameras and Enable cameras on the device page. See [“Choosing which cameras show”](https://cam-hub.almx.cc/guide/devices.html#devices-choose). When Hide offline cameras hides every camera, the screen shows All cameras are hidden.
 
 ## SD and HD on a wall
 
@@ -1541,10 +1541,10 @@ The setting Hide offline cameras removes cameras without a signal from the Live 
 2. Turn on Hide offline cameras.
    **Check:** The switch is on. All cameras are checked again.
 3. Tap the Live tab.
-   **Check:** Cameras without a signal no longer appear on the wall. When no camera of the device remains, the screen shows No Enabled Cameras.
+   **Check:** Cameras without a signal no longer appear on the wall. If all cameras on the device are hidden, the screen shows All cameras are hidden.
 
 - **Which cameras are hidden**: cameras that the device reports as having no signal, and cameras whose stream could not be opened twice in a row. Cam Hub tries once more before a camera is hidden.
-- **When a hidden camera returns**: a hidden camera is not tried again until the app returns to the foreground, until the switch is turned off and on again, or until new credentials or a changed HTTPS setting are saved for its device (see [“Changing the user name and password of a device”](https://cam-hub.almx.cc/guide/devices.html#devices-credentials) and [“HTTPS for a saved device”](https://cam-hub.almx.cc/guide/devices.html#devices-https)). The camera is then tried once more: it stays on the wall when it shows a picture, and it is hidden again when it fails again. A camera that the device reports as having no signal returns when the device reports a signal again; the report is updated when the device page reads the camera list.
+- **When a hidden camera returns**: a hidden camera is not tried again until the app returns to the foreground, until the switch is turned off and on again, or until new credentials or a changed HTTPS setting are saved for its device (see [“Changing the user name and password of a device”](https://cam-hub.almx.cc/guide/devices.html#devices-credentials) and [“HTTPS for a saved device”](https://cam-hub.almx.cc/guide/devices.html#devices-https)). The camera is then tried once more: it stays on the wall when it shows a picture, and it is hidden again when it fails again. A camera that the device reports as having no signal returns when the device reports a signal again; the report is updated when the device page reads the camera list, and about every 5 minutes while Cam Hub is open.
 - **Where it applies**: to the Live tab and to the Full Screen Wall, including the Full Screen Wall of the device page. The setting is part of the backup of the app settings and is reset by Restore Default Settings; see [“Reset: defaults, delete all data, delete iCloud backup”](https://cam-hub.almx.cc/guide/settings.html#settings-reset).
 
 ---
@@ -1796,7 +1796,8 @@ In the single-camera view itself, the Open in New Window button at the right of 
 - Each window is a viewer of its own, with its own timeline and playback. Two windows of the same camera share the live picture of the device.
 - The menu offers Open in New Window for every camera of the device page, including one that is disabled or paused. A disabled camera opens in its window with its still picture, License limit reached. Live view unavailable. and View Plans, even when the plan has a free place. To watch it, enable it on the device page (see [“Plan limits and enabling cameras”](https://cam-hub.almx.cc/guide/devices.html#devices-plan)), then close the window and open it again. A camera of a recorder that is paused with Pause Video plays in its window.
 - The window is closed with the window controls of the system.
-- When the camera has been deleted, the window shows a black page with a crossed-out camera symbol.
+- If you restore a backup that includes the camera, the window continues to show that camera.
+- When the camera is deleted while its window is open, the window closes by itself. When the system opens a window again whose camera no longer exists, the window shows a black page with a crossed-out camera symbol.
 
 ## The view on a folded iPhone Duo
 
@@ -1887,10 +1888,10 @@ The state of the stream is shown over the picture.
 | Wrong username or password. with Retry | The device refused the account. Cam Hub signs in once for all cameras of a device, and after a refusal it does not sign in to the device again for about a minute, so that the account is not locked; Retry within that minute shows the same message. After a password change on the device, enter the new one with Edit Credentials; see [“Changing the user name and password of a device”](https://cam-hub.almx.cc/guide/devices.html#devices-credentials). |
 | Too many requests just now. Try again in a minute. with Retry | Too many requests reached the device or its service in a short time. Cam Hub does not try again by itself in this case. Wait a minute, then tap Retry. |
 | No password saved. Enter it again under Devices. with Retry | No password is saved for the device on this iPhone or iPad, for example after a move to a new one. Nothing is sent to the device. Enter the password, or restore an iCloud backup; see [“A device without a saved password”](https://cam-hub.almx.cc/guide/devices.html#devices-password-missing). |
-| This device's security certificate has changed. Check it under HTTPS in the device's edit menu. with Retry | HTTPS is on for the device, and it presents a certificate other than the trusted one. Cam Hub does not connect until the certificate has been checked; see [“HTTPS for a saved device”](https://cam-hub.almx.cc/guide/devices.html#devices-https). |
+| This device's security certificate has changed. Check it under HTTPS on the device's page. with Retry | HTTPS is on for the device, and it presents a certificate other than the trusted one. Cam Hub does not connect until the certificate has been checked; see [“HTTPS for a saved device”](https://cam-hub.almx.cc/guide/devices.html#devices-https). |
 | Could not load the saved password for this device. with Retry | The saved password cannot be read. Enter it again with Edit Credentials on the device page; see [“Changing the user name and password of a device”](https://cam-hub.almx.cc/guide/devices.html#devices-credentials). |
 | This recorder encrypts its video, which Cam Hub cannot read over its own protocol. Add it again and choose ONVIF under “Connect using”. | The recorder sends encrypted video over its own protocol. Add it again with ONVIF as the connection method; see [“Choosing the connection method”](https://cam-hub.almx.cc/guide/add.html#add-methods). |
-| The recorder would not play this recording. It may have been overwritten — choose another time. | The recorder refused the recording, for example because it was overwritten. Choose another time on the timeline. |
+| The recorder would not play this recording. It may have been overwritten — choose another time. with Retry | The recorder refused the recording, for example because it was overwritten. Choose another time on the timeline. |
 | A still picture with License limit reached. Live view unavailable. and View Plans | The plan does not cover the camera, for example because a subscription ended while the view was open; see [“Cameras the plan does not cover”](https://cam-hub.almx.cc/guide/plans.html#plans-locked). Tap View Plans to open the plans page, or free a place as described in [“Plan limits and enabling cameras”](https://cam-hub.almx.cc/guide/devices.html#devices-plan). When the plan covers the camera again, a recording continues where it had reached. |
 | This camera's HD is being used by another device. Switched to SD. with Try HD Again | Another device has the HD stream of the camera; see [“When HD is in use by another device”](https://cam-hub.almx.cc/guide/single.html#single-hd-busy). |
 | End of recording with Back to Live | The recording that was playing has no continuation; see [“While a recording plays”](https://cam-hub.almx.cc/guide/playback.html#playback-playing). |
@@ -2051,9 +2052,9 @@ Which kinds of event a device lists is shown in [“What works with which method
 | No events on this day. | The day has no event, on any other device. |
 | This device could not search its person-event index. | Shown under Events in place of the list when the device does not answer the search for detected people, for example an older recorder without an index of people. Recordings that the device made because of an event are then not listed, but can still be played from their red bars on the timeline. The continuous list is not affected. |
 | This device could not search its events. | The same, on a device that marks motion and alarm inputs. |
-| Message with a warning symbol above the timeline: This account cannot read recordings on this device., Could not reach the device., The device did not recognize this camera's recordings. or This camera is offline. | The search for the day failed for the reason that the message names. The day can be changed, and another day tried, while the message is shown. For the account, check its username, password and rights on the device; for the connection, see [Chapter 15, “Troubleshooting”](https://cam-hub.almx.cc/guide/trouble.html). |
-| Too many requests just now. Try again in a minute. | The device or its service refused the search because of too many requests, or the device was still busy with an earlier search. Wait a minute and choose the day again. |
-| Other messages in the same place, for example The device sent an unexpected reply., The connection timed out. or Something went wrong. Please try again. | The search failed for another reason. Choose the day again. When the message persists, see [Chapter 15, “Troubleshooting”](https://cam-hub.almx.cc/guide/trouble.html). |
+| Message with a warning symbol above the timeline: This account cannot read recordings on this device., Could not reach the device., The device did not recognize this camera's recordings. or This camera is offline. | The search for the day failed for the reason that the message names. The day can be changed, and another day tried, while the message is shown. In place of the list, Retry searches the same day again. For the account, check its username, password and rights on the device; for the connection, see [Chapter 15, “Troubleshooting”](https://cam-hub.almx.cc/guide/trouble.html). |
+| Too many requests just now. Try again in a minute. | The device or its service refused the search because of too many requests, or the device was still busy with an earlier search. Wait a minute, then tap Retry. |
+| Other messages in the same place, for example The device sent an unexpected reply., The connection timed out. or Something went wrong. Please try again. | The search failed for another reason. Tap Retry. When the message persists, see [Chapter 15, “Troubleshooting”](https://cam-hub.almx.cc/guide/trouble.html). |
 
 ## While a recording plays
 
@@ -2109,7 +2110,7 @@ Not every device accepts a faster speed. When the device cannot play the recordi
 Prerequisite: the rotation lock of the iPhone is off. On an iPad, the layout does not change with the orientation; the steps below apply to the iPhone. On a half-folded iPhone Duo, the timeline stays on the lower half; see [“The view on a folded iPhone Duo”](https://cam-hub.almx.cc/guide/single.html#single-duo).
 
 1. Start a recording and turn the iPhone sideways.
-   **Check:** The picture fills the screen. A strip over the lower edge of the picture holds the badge PLAYBACK 15:00:03, the speed button, Back to Live and the timeline.
+   **Check:** The picture fills the screen. The badge PLAYBACK 15:00:03 is at the top of the picture. A strip over the lower edge of the picture holds the speed button, Back to Live and the timeline.
 2. Drag the timeline in the strip and lift the finger at the wanted time.
    **Check:** The picture plays the recording from that time, as in upright orientation.
 3. Leave the strip untouched for about 5 seconds.
@@ -2248,7 +2249,7 @@ Path: LiveView Mix › Choose Cameras. The page can also be opened from Settings
 | Camera rows | One section per device and one row per camera: a circle, a thumbnail, the camera number and the name. The thumbnail shows a live picture only for cameras that the plan covers and that can play. Otherwise it shows the same plate as a tile on the wall: Paused, Disabled, the still picture of a camera beyond the plan, or No signal; see [“When a tile cannot show a camera”](https://cam-hub.almx.cc/guide/lvm.html#lvm-states). YouTube and Twitch streams are listed with their name only. |
 | Order of ticking | A newly ticked camera goes into the first unused tile of the wall, or after the last filled tile when no tile is unused. To put a camera in a particular tile, use Put a camera here in Arrange the wall; see [“Arranging the wall and its tiles”](https://cam-hub.almx.cc/guide/lvm.html#lvm-arrange). |
 | Duplicates | A camera can be placed on a wall only once. |
-| SD \| HD | After a camera is ticked, a quality selector appears on the right of its row. A newly added camera is set to SD. YouTube and Twitch streams have no selector; their quality follows the size of their tile. |
+| SD \| HD | After a camera is ticked, a quality selector appears on the right of its row, or below the name when both do not fit side by side. A newly added camera is set to SD. YouTube and Twitch streams have no selector; their quality follows the size of their tile. |
 | All SD, All HD | Two buttons at the top of the page that set the quality of all selected cameras at once. |
 | No Devices | Shown when no device has been added yet, with a prompt to add one first. |
 
@@ -2391,15 +2392,15 @@ Expected outcome: the wall follows the layout that was drawn, and the large tile
 
 ## Arranging the wall and its tiles
 
-Path: LiveView Mix › Adjust the Layout › Arrange the wall. This page decides what goes into each tile. Its title is Arrange. From top to bottom, the page holds the layout row, the canvas, Tips and the Order list. Arrange the wall is available as soon as cameras have been selected or a device exists.
+Path: LiveView Mix › Adjust the Layout › Arrange the wall. This page decides what goes into each tile. Its title is Arrange. From top to bottom, the page holds the layout row, the canvas, Tips and the Order list. On an iPhone held sideways, the canvas stands beside Tips and the Order list. Arrange the wall is available as soon as cameras have been selected or a device exists.
 
 - **Layout row**: the same layout diagrams as on Adjust the Layout; the layout can be changed here directly. The Custom diagram appears once a layout has been drawn or while it is in use, and can only be selected here.
 - **Canvas**: drawn in 16:9 landscape for the landscape page and in 9:16 portrait for the portrait page, showing the current wall page. The number of each filled tile is in its top-left corner. Camera tiles show a live picture (SD); a camera that is offline or outside the plan shows a black tile with a crossed-out camera icon, and a YouTube or Twitch stream shows its name. While the watermark is off, the camera name is in the bottom-left corner; when it is on, the watermark is previewed. Control panels on the canvas look as they do on the wall, without the crown of a panel that the plan does not cover; tapping one opens its editor and does not send a request. On a device held upright, the real landscape wall is flipped, but each tile keeps its number.
 - **Unused tiles**: shown with a dashed outline and a +. They are tiles with nothing in them, either between filled tiles or after the last one. Tapping one offers what to put in it; see the table below.
 - **Changing pages**: when there are more tiles than the layout holds, arrows and Page 1 of 2 appear below the canvas. Swiping left or right also changes the page. When the page shown holds nothing at all, Delete This Page appears next to the arrows: it removes the page, and the pages after it move up one, with their tiles in the same places. Cancel on the Arrange page restores it.
 - **Tips**: a note that can be folded away. The folded state is remembered.
-- **Order list**: the filled tiles only, each under its own tile number. A camera row shows the camera name over the device name. Other rows show the kind of content (Control, Clock, Label, Slot image or Empty slot for a tile that only has a color); a control panel row also shows the panel title, and a label row the text of the label, so tiles of the same kind can be told apart.
-- Toolbar: Cancel in the top-left corner, Edit and Done in the top-right corner.
+- **Order list**: the filled tiles only, each under its own tile number. A camera row shows the camera name over the device name, or a single name when both are the same. Other rows show the kind of content (Control, Clock, Label, Slot image or Empty slot for a tile that only has a color); a control panel row also shows the panel title, and a label row the text of the label, so tiles of the same kind can be told apart.
+- Toolbar: Cancel in the top-left corner, Done in the top-right corner. Edit is beside the heading Order.
 
 Tapping an unused tile opens a menu titled with the tile number, for example Slot 7:
 
@@ -2435,7 +2436,7 @@ To swap the places of two tiles:
 
 To change places and empty tiles with the list:
 
-1. Tap Edit in the top-right corner.
+1. Tap Edit beside the heading Order.
    **Check:** Every row of the Order list shows a reorder handle and a remove button.
 2. Drag the reorder handle on the right of a row to a new position in the list.
    **Check:** The row moves to the new position, and each row in between moves up or down by one place. The contents change places among the same filled tiles; the empty tiles stay empty. The canvas is updated, across wall pages as well.
@@ -2641,7 +2642,7 @@ To switch on the two canvases and set up the lower one:
 - In the LiveView Mix tab, each canvas shows its wall in its own layout, with its own wall pages, as on the full-screen wall. There is no preview note and no Arrangement: Automatic button.
 - Tapping a camera on a canvas opens the single-camera view of that camera inside the canvas, as described under "From the full-screen wall" in [“Opening a single camera”](https://cam-hub.almx.cc/guide/lvm.html#lvm-closeup). Tapping the still picture of a camera beyond the plan does nothing.
 - Full screen opens both canvases edge to edge, with the ✕ button in the top-left corner of the upper canvas.
-- While only one canvas fits (the iPhone Duo opened flat, closed or held upright like a book), the full-screen wall shows one canvas at a time, as in the tab. Only the upper canvas, or the portrait page in its place, carries ✕. To close the wall while the lower canvas is on screen, swipe back past its first wall page to return to the upper canvas, then tap ✕.
+- While only one canvas fits (the iPhone Duo opened flat, closed or held upright like a book), the full-screen wall shows one canvas at a time, as in the tab. Tap ✕ on the visible canvas to close the wall.
 - While the two canvases are shown, the editors have no Landscape page and Portrait page switch.
 - The control panels of the lower canvas count toward the plan, and appear on the Apple Watch, only while the two canvases are switched on.
 - The lower canvas travels in a backup. Restored on an iPhone or an iPad, it is kept but not shown; restored on an iPhone Duo again, it returns.
@@ -3187,7 +3188,7 @@ Cancel in the Enter PIN or Enter Password dialog closes it without importing. A 
 ### Importing from a link
 
 1. On an iPhone or iPad that has Cam Hub, tap the received sharing link.
-   **Check:** Cam Hub opens the Import Cameras page with the code already in the text box. For a locked code, the matching lock note is shown.
+   **Check:** Cam Hub opens the Import Cameras page with the code already in the text box. Done closes the page without an import. For a locked code, the matching lock note is shown.
 2. Tap Import Cameras and, for a locked code, enter the PIN or the password.
    **Check:** The screen shows Added 3 cameras, or first one or both of the dialogs described in the steps for pasting a code: This code changes camera addresses, then, for a code that carries app settings, This code also has the sender's app settings.
 3. Answer each dialog that appears, as in the steps for pasting a code.
@@ -3280,7 +3281,7 @@ Prerequisite: this device is signed in to iCloud in the system settings. Without
 - **The two destinations are independent**. Each Back Up Now to My Backup adds a backup and keeps the earlier ones until they are deleted (see [“Several named backups: renaming and deleting”](https://cam-hub.almx.cc/guide/share.html#share-versions)). The Apple TV destination keeps one copy, which each new backup replaces. Backing up to one destination does not change the other.
 - **An iPhone and an iPad can restore any backup; an Apple TV can restore only the Apple TV copy**. After devices or walls have been changed on an iPhone or iPad, back up to Apple TV again so that the television receives the new content.
 - **The backup space is limited**. All backups together, every backup of My Backup and the Apple TV copy, share about `1 MB` of iCloud space. Tile pictures take most of it. When the space is full, the page shows Cam Hub's backup space in iCloud is full. Delete an older backup or remove some slot images, then try again.
-- When this device is not signed in to iCloud, the page shows the orange text Saved on this device only. Sign in to iCloud to keep a copy in the cloud. When the backup cannot be stored, it shows Couldn't save the backup. Check that you're signed in to iCloud. or Backup failed. Make sure you're signed in to iCloud and try again.
+- When this device is not signed in to iCloud, the page shows the orange text Saved on this device only. Sign in to iCloud to keep a copy in the cloud. When the backup cannot be stored, it shows Couldn't save the backup. Please try again.
 - **Back up before deleting all data**. Delete All Data removes every device and saved password from this device. iCloud backups are not affected and can be restored afterwards as described in [“Restoring from iCloud”](https://cam-hub.almx.cc/guide/share.html#share-restore). Without an iCloud backup, the device passwords cannot be recovered. See [Chapter 13, “Settings”](https://cam-hub.almx.cc/guide/settings.html).
 
 **How a backup is encrypted and protected**
@@ -3312,7 +3313,7 @@ The Backups in iCloud list under My Backup shows every backup, newest first. A n
 - Spaces at the start and end of a name are removed. Renaming changes only the name; the contents and the date of the backup stay the same.
 - Backups made, renamed or deleted on another device with the same Apple Account appear in the list when iCloud has synced them, also while the page is open.
 - A backup made with an earlier version of Cam Hub appears in the list as one of the backups.
-- When a new name cannot be stored, the alert Couldn't save the backup. Check that you're signed in to iCloud. appears.
+- When a new name cannot be stored, the alert Couldn't save the backup. Please try again. appears.
 - To delete every backup at once, see [“Deleting all iCloud backups”](https://cam-hub.almx.cc/guide/share.html#share-delete).
 
 ## Restoring from iCloud
@@ -3322,7 +3323,7 @@ Prerequisite: this device is signed in with the Apple Account to which the backu
 1. Tap the Settings tab at the bottom of the screen.
    **Check:** The screen shows the settings list.
 2. In the Backup & Restore section, tap Restore from iCloud.
-   **Check:** The Restore from iCloud page opens with My Backup selected in the Source selector, the Choose a Backup list and the Restore button. The newest backup is marked with a checkmark. When no backup is found, the list shows No backup found in iCloud. Back up from your iPhone first, signed in to the same Apple Account. and the Restore button is unavailable.
+   **Check:** The Restore from iCloud page opens with My Backup selected in the Source selector, the Choose a Backup list and the Restore button. The newest backup is marked with a checkmark. When no backup is found, the list shows No backup found in iCloud. Back up from an iPhone or iPad first, signed in to the same Apple Account. and the Restore button is unavailable.
 3. Tap the backup to restore.
    **Check:** The checkmark moves to that backup.
 4. Tap Restore.
@@ -3677,7 +3678,7 @@ Prerequisite: the iPhone or iPad has a clear view of the sky. Indoors, the posit
 | Element | Meaning |
 | --- | --- |
 | Large number | The speed in `km/h`, rounded to whole numbers. The number shows — until the first measurement. A device at rest shows 0. |
-| `km/h` and the line with `mph` | The same speed in both units. Both are always shown. There is no setting for the unit. Before the first measurement, the line reads 0 mph. |
+| `km/h` and the line with `mph` | The same speed in both units. Both are always shown. There is no setting for the unit. Before the first measurement, the line reads — mph. |
 | Compass dial | The dial turns below a fixed pointer at the top. The direction in which the device moves or points is the one below the pointer. The ring has a tick every 5 degrees and the letters N, E, S and W. |
 | Text in the middle of the dial | The name of the direction (N, NE, E, SE, S, SW, W or NW) and the heading in degrees, counted clockwise from north. The text shows – until a heading is available. |
 
@@ -3698,7 +3699,7 @@ The heading comes from two sources. While the device moves at 8 `km/h` or faster
    **Check:** The system settings of Cam Hub open.
 2. Tap Location and select While Using the App.
    **Check:** The entry Location shows While Using the App.
-3. Return to Cam Hub, tap the back button of the speedometer and open the row Speedometer again.
+3. Return to Cam Hub. The speedometer is still open.
    **Check:** The screen shows Waiting for GPS… and then the speed and the heading.
 
 ### Announcing the speed by voice
@@ -3715,7 +3716,7 @@ The switch Announce speed at the bottom of the screen is on by default. Its text
 - **Switching on at speed**: when the voice is switched on at a high speed, numbers that have already been passed are not announced. The next multiple of ten is the first one.
 - **Language of the voice**: the voice follows the language of the app (Settings › Language). When the device has no voice for that language, the English voice is used.
 - **Other audio**: music or other audio that plays at the same time becomes quieter while a number is spoken and continues afterwards.
-- **Backup and reset**: the switch is not part of the backups, and Restore Default Settings does not change it.
+- **Backup and reset**: the switch is not part of the backups, and Restore Default Settings turns it on again.
 
 ### Leaving the speedometer
 
@@ -3727,7 +3728,7 @@ The switch Announce speed at the bottom of the screen is on by default. Its text
 
 ## Home Screen widgets and Control Center
 
-The buttons of the LiveView Mix control panels can also be pressed from the Home Screen, from Control Center, from the Lock Screen and with the Action button, without opening Cam Hub. Cam Hub offers two system widgets for this: the Control Panel widget for the Home Screen, which shows the buttons of a panel, and the Cam Hub Button control, which sends the request for one button. See [Chapter 9, “Control panels and webhooks”](https://cam-hub.almx.cc/guide/webhook.html).
+The buttons of the LiveView Mix control panels can also be pressed from the Home Screen, from Control Center, from the Lock Screen and with the Action button, without opening Cam Hub. Cam Hub offers two options. On the Home Screen or Lock Screen, the Control Panel widget shows as many of the panel’s buttons as will fit. The Cam Hub Button control sends the request for a single button. See [Chapter 9, “Control panels and webhooks”](https://cam-hub.almx.cc/guide/webhook.html).
 
 ### Designing a Home Screen widget
 
@@ -3740,9 +3741,11 @@ Prerequisite: LiveView Mix has at least one control panel. Otherwise the page sh
 3. Under Look, set the button size, Show Labels, Solid Buttons, One Colour for All Buttons and Custom Background. Tap a button to change its Label or give it its Own Colour.
    **Check:** The preview follows every change. Changes are saved as they are made.
 4. On the Home Screen, add the Cam Hub Control Panel widget in the size of the design, touch and hold it, choose Edit Widget, and pick the design under Panel.
-   **Check:** The widget shows the buttons. Tapping one sends its request, as on the wall.
+   **Check:** The widget shows the buttons. Tapping one sends its request, as on the wall. If a button requires confirmation, it turns amber and displays Tap again to confirm. Tap it again within 5 seconds to send the request.
 
 Delete Widget at the end of the editor removes a design. A button that has been removed from the wall shows No longer on your LiveView Mix wall in the editor.
+
+On the Lock Screen, the Control Panel widget is a circle with the first button of the panel, or a rectangle with the first two. In the circle, a button that requires confirmation shows an exclamation mark after the first tap. Tap it again within 5 seconds to send the request.
 
 ### A button in Control Center
 
@@ -3765,7 +3768,7 @@ The button Add Demo Devices (App Review) is at the end of the menu. Its note sta
 - **Added once**: after a tap, the button is dimmed. When the sample devices already exist, it adds nothing.
 - **Counted like real devices**: the sample recorders count toward the number of recorders of the plan, and switched-on sample cameras count toward its cameras. Delete the sample devices before a real recorder is added on the free plan; see [“The device list”](https://cam-hub.almx.cc/guide/devices.html#devices-list).
 - **Follow the plan**: the app switches the sample cameras on and off again whenever it starts and whenever the plan changes, so that they always show what the plan covers. A switch that was changed by hand on a sample camera is not kept.
-- **Limited functions**: sample devices have no recording playback, no camera control and no snapshot, and the device page cannot refresh their list of cameras.
+- **Limited functions**: sample devices have no recording playback and no camera control, and the device page cannot refresh their list of cameras.
 
 ---
 
@@ -3930,8 +3933,8 @@ The section Reset has three rows. Each one asks for a confirmation before it act
 
 | Row | Removes | Keeps |
 | --- | --- | --- |
-| Restore Default Settings | The settings listed in the table below, including every LiveView Mix page. | Devices, cameras with their enabled state and names, saved passwords and SNMP settings, iCloud backups, subscriptions. |
-| Delete All Data | Every device with its cameras, every saved password and SNMP setting, the downloaded recordings, the clips recorded in the single-camera view and the stored last pictures. Then everything that Restore Default Settings resets. | iCloud backups and subscriptions, the saved device reports, the confirmation of the notice that the device report shows before its first use, the agreement given in the notices of YouTube and Twitch, and the switch Announce speed. |
+| Restore Default Settings | The settings listed in the table below, including every LiveView Mix page. | Devices, cameras with their enabled state and names, saved passwords and SNMP settings, iCloud backups, the places and times set for switching backups, subscriptions. |
+| Delete All Data | Every device with its cameras, every saved password and SNMP setting, the downloaded recordings, the clips recorded in the single-camera view, the stored last pictures, the saved device reports, and the places and times set for switching backups. Then everything that Restore Default Settings resets. | iCloud backups and subscriptions, the confirmation of the notice that the device report shows before its first use, and the agreement given in the notices of YouTube and Twitch. |
 | Delete iCloud Backup | Every backup in iCloud: all backups of My Backup and the separate copy for Apple TV. The row is unavailable while no backup exists. | Everything on this device. |
 
 **Restore Default Settings also deletes every LiveView Mix page**
@@ -3954,18 +3957,18 @@ The confirmation dialog states that the LiveView Mix wall is cleared, with its l
 | Device of the Live tab and Layout of the Full Screen Wall | The first device, and two tiles per row |
 | Stored range of the network scan | Filled in again with the network of the device; see [“What the Tools tab contains”](https://cam-hub.almx.cc/guide/tools.html#tools-overview) |
 
-The switch Announce speed of the speedometer is not changed by the action.
+The action also turns the switch Announce speed of the speedometer on again.
 
 ### Restoring the default settings
 
 1. In the section Reset, tap Restore Default Settings.
-   **Check:** The dialog Restore all settings to defaults? appears over the settings page, with the button Restore Defaults. On both iPhone and iPad, the dialog has no Cancel button. The text of the dialog states that every setting, including the language, returns to its default, that the LiveView Mix wall (layouts, control panels, webhook buttons and pictures) is cleared, and that the devices and the iCloud backup are kept.
+   **Check:** The dialog Restore all settings to defaults? appears over the settings page, with the button Restore Defaults. On both iPhone and iPad, the dialog has no Cancel button. The text of the dialog states that every setting, including the language, returns to its default, that the LiveView Mix wall (layouts, control panels, webhook buttons and pictures) is cleared, and that the devices, the iCloud backups, and the places and times set for switching backups are kept.
 2. Tap Restore Defaults. To keep everything as it is, tap anywhere outside the dialog instead; the dialog closes and nothing changes.
    **Check:** The settings show their defaults, and the language follows the system. The row LiveView Mix shows Not set up, and the switch Portrait page is off. The devices are still listed in the Devices tab.
 
 ### Deleting all data
 
-Use this action to empty the app, for example before the device is passed on. The action does not delete the saved device reports. To delete them, tap Delete saved reports on the report page; see [“Device report (experimental)”](https://cam-hub.almx.cc/guide/add.html#add-report). The action cannot be undone. Without an iCloud backup or an export code, the passwords of the cameras cannot be recovered, because this action removes them from this device.
+Use this action to empty the app, for example before the device is passed on. The action also deletes the saved device reports. To delete only the reports, tap Delete saved reports on the report page; see [“Device report (experimental)”](https://cam-hub.almx.cc/guide/add.html#add-report). The action cannot be undone. Without an iCloud backup or an export code, the passwords of the cameras cannot be recovered, because this action removes them from this device.
 
 1. In the section Reset, tap Delete All Data.
    **Check:** The dialog Delete all data? appears over the settings page, with the button Delete Everything. On both iPhone and iPad, the dialog has no Cancel button. Its text depends on the iCloud backup. With a backup, it reads This removes every device, camera, and saved password from this app. Your iCloud backup and subscription are not affected. Without a backup, it reads There's no iCloud backup, so this can't be undone — camera passwords live only on this device and can't be recovered. Your subscription is not affected.
@@ -4176,7 +4179,7 @@ Add is unavailable while the address or the username is empty. Cancel stops a co
 Select a device in the list to open its page. The name of the device appears at the top right, above a row of buttons:
 
 - Back returns to the list.
-- Show details or Hide details shows or hides the details: Model, IP address (Link for a YouTube or Twitch stream), Type (Recorder or Camera), Serial number and Firmware where the device reports them, Cameras with the number of cameras, and HTTPS with the port while HTTPS is on.
+- Show details or Hide details shows or hides the details: Model, IP address (Link for a YouTube or Twitch stream), Type (Recorder or Camera), Username (only if a username is saved), Serial number and Firmware where the device reports them, Cameras with the number of cameras, and HTTPS with the port while HTTPS is on.
 - Rename opens Rename Device, with the field Name and Save.
 - Edit Credentials, for a device with a sign-in of its own, stores a new username and password; see [“Changing the user name and password of a device”](https://cam-hub.almx.cc/guide/devices.html#devices-credentials). A device without a saved password shows No password saved. Enter it again under Devices. on its tiles; on the Apple TV, the password is entered here.
 - HTTPS, offered when the device serves HTTPS or HTTPS is on already, opens the HTTPS settings of the device; see [“HTTPS for a saved device”](https://cam-hub.almx.cc/guide/devices.html#devices-https).
@@ -4187,7 +4190,7 @@ Delete Device, below the wall, asks Delete this device? The message names the de
 
 ## The single-camera view, playback and events
 
-A camera opened from a wall fills the whole screen. A camera opened from the Live tab or a device page starts at the quality of Single camera; a camera opened from LiveView Mix starts in HD. A badge at the top left shows LIVE, or the time of the recording that plays. The buttons sit at the top right:
+A camera opened from a wall fills the whole screen. A camera opened from the Live tab or a device page starts at the quality of Single camera; a camera opened from LiveView Mix starts in HD. A badge at the top right shows LIVE, or the time of the recording that plays. The buttons sit beside it:
 
 | Button | Shown | Action |
 | --- | --- | --- |
@@ -4207,8 +4210,8 @@ For a device that supports playback, a timeline runs along the bottom of the pic
    **Check:** The timeline is outlined in cyan, and a row of buttons appears above it: Previous day, Next day, Zoom out, Zoom in and Play. Each button shows a symbol, and its name appears while it has the selection.
 2. Press left or right on the remote.
    **Check:** The time under the center line moves by one twentieth of the visible span and stays within the chosen day. Nothing plays yet.
-3. Select Play.
-   **Check:** The recording plays from the time under the center line. The badge at the top left shows the time of the recording instead of LIVE, and the button Live appears in the row.
+3. With the timeline selected, press Select or the Play/Pause button, or select Play in the row above the timeline.
+   **Check:** The recording plays from the time under the center line. The badge at the top right shows the time of the recording instead of LIVE, and the button Live appears in the row.
 4. Select Live.
    **Check:** The live picture returns.
 
@@ -4254,7 +4257,7 @@ Restore Default Settings asks Restore all settings to defaults? and Delete All D
 
 ### Hide offline cameras
 
-While Hide offline cameras is on, cameras without a signal are left out of the walls of the Live tab and of the device pages, and out of the preview of the LiveView Mix tab. Only the full-screen LiveView Mix wall keeps their places. This differs from the iPhone and iPad, where the device page keeps them; see [“Hiding cameras without signal”](https://cam-hub.almx.cc/guide/live.html#live-hide). When no camera of a wall remains, the wall stays empty. Turning the switch on or off checks all cameras again.
+While Hide offline cameras is on, cameras without a signal are left out of the walls of the Live tab and of the device pages, and out of the preview of the LiveView Mix tab. Only the full-screen LiveView Mix wall keeps their places. This differs from the iPhone and iPad, where the device page keeps them; see [“Hiding cameras without signal”](https://cam-hub.almx.cc/guide/live.html#live-hide). When no camera of a wall remains, All cameras are hidden is shown. Turning the switch on or off checks all cameras again.
 
 ### Plans
 
@@ -4288,7 +4291,7 @@ The Apple TV has no Open on launch, no Edge-to-edge video, no export of a code a
 | Device page | Rename, Edit Credentials, HTTPS where the device serves it, Disk Health where the device reports it, and a menu for each camera: rename, enable or disable, pause. A device is deleted from the list. | Buttons for the details, Rename, Edit Credentials and, where offered, HTTPS, then the wall and Delete Device. There is no menu for a camera and no Disk Health. Cameras are switched on and off in Settings › Choose which cameras to show. See [“The Devices tab and the device page”](https://cam-hub.almx.cc/guide/appletv.html#appletv-devices). |
 | Live view and single camera | SD and HD, sound, snapshot, clip recording, two-way talk, PTZ, pinch zoom, landscape view. | SD and HD, sound, and a choice between fitting the picture and filling the screen. There is no snapshot, no clip recording, no talk, no PTZ and no zoom. See [“The single-camera view, playback and events”](https://cam-hub.almx.cc/guide/appletv.html#appletv-single). |
 | YouTube and Twitch | Played by the services' own players in tiles, on the camera page and full screen. | Shown by name only, with YouTube live streams play only on iPhone and iPad. or Twitch streams play only on iPhone and iPad.; the device list marks them iPhone or iPad only. They never play on the Apple TV; see [“YouTube and Twitch”](https://cam-hub.almx.cc/guide/trouble.html#trouble-streams). |
-| Recording playback | A calendar that marks the days with recordings, a timeline that is dragged, speeds of 2×, 4× and 8×, a list of events. | A timeline moved with the remote, played with Play, and the list behind Events where the device offers it. There is no calendar and no faster speed, and a recording that has to be downloaded first is not played. See [“The single-camera view, playback and events”](https://cam-hub.almx.cc/guide/appletv.html#appletv-single). |
+| Recording playback | A calendar that marks the days with recordings, a timeline that is dragged, speeds of 2×, 4× and 8×, a list of events. | Use the remote to move along the timeline. To start playback, press Select or the Play/Pause button, or select Play on screen. If the device supports events, select Events to see the list. There is no calendar and no faster speed, and a recording that has to be downloaded first is not played. See [“The single-camera view, playback and events”](https://cam-hub.almx.cc/guide/appletv.html#appletv-single). |
 | LiveView Mix | Choosing cameras, arranging, drawing layouts, editing slots, watermark, keeping cameras connected, a portrait page and, on iPhone Duo, two canvases. | Only the landscape wall is shown. The tab shows the cameras as a plain grid, not in the layout of the wall; control panels appear and can be pressed on the full-screen wall only, and they cannot be edited. The editor in Settings › LiveView Mix offers the cameras with SD or HD, every ready-made layout and black bars; a custom layout drawn on an iPhone or iPad can be chosen but not edited. Arranging, slot editing, setting the watermark and keeping cameras connected are not offered. See [“The LiveView Mix tab”](https://cam-hub.almx.cc/guide/appletv.html#appletv-lvm). |
 | Backup and sharing | Creating named backups, restoring, exporting a code, importing a code. | Restoring the Apple TV copy of a backup and importing a typed code. A backup or a code cannot be created. Delete iCloud Backup removes only the Apple TV copy. |
 | Plans | The plans page and Manage Subscription. | The same plans page, with Restore Purchases. There is no Manage Subscription. A camera beyond what the plan covers is refused with an alert instead of the plans screen. See [“The Settings tab”](https://cam-hub.almx.cc/guide/appletv.html#appletv-settings). |
@@ -4341,19 +4344,20 @@ An empty screen is not an error. It states that nothing has been set up yet, or 
 | --- | --- | --- |
 | Devices tab | No Devices and Add your first camera or recorder to get started. | No device has been added. Tap Add Device; see [“The Add Device form”](https://cam-hub.almx.cc/guide/add.html#add-form). |
 | Live tab | No Devices and Add a device in the Devices tab first. | No device exists yet. Add one in the Devices tab. |
-| Live tab | No Enabled Cameras and Enable cameras on the device page. | The selected device has no enabled camera, or Hide offline cameras has hidden every one of them. Enable cameras as described in [“Camera options (long press)”](https://cam-hub.almx.cc/guide/devices.html#devices-menu), switch Hide offline cameras off, or choose another device with the menu at the top left; see [“The Live tab”](https://cam-hub.almx.cc/guide/live.html#live-tab). |
+| Live tab | No Enabled Cameras and Enable cameras on the device page. | The selected device has no enabled camera. Enable cameras as described in [“Camera options (long press)”](https://cam-hub.almx.cc/guide/devices.html#devices-menu), or choose another device with the menu at the top left; see [“The Live tab”](https://cam-hub.almx.cc/guide/live.html#live-tab). |
+| Live tab and Full Screen Wall; on Apple TV, also the device page | All cameras are hidden | Hide offline cameras is on, and no camera of the wall has a picture at the moment. A camera returns to the wall when its picture does. To see all cameras, switch Hide offline cameras off; see [“Hiding cameras without signal”](https://cam-hub.almx.cc/guide/live.html#live-hide). |
 | Device page | No cameras found. | The device returned no camera. Pull down on the page to read the camera list again, and check the connection and the device; see [“The device page”](https://cam-hub.almx.cc/guide/devices.html#devices-page). |
 | LiveView Mix tab | LiveView Mix, Pick cameras from different devices, and they'll appear here on one wall. and the button Set Up LiveView Mix | The wall has not been set up. Tap Set Up LiveView Mix; see [“The LiveView Mix tab and its preview”](https://cam-hub.almx.cc/guide/lvm.html#lvm-tab). |
 | LiveView Mix wall, and the preview in the LiveView Mix tab | LiveView Mix is empty | The wall holds no tile. In the preview, the text also appears when every tile is a camera that shows Camera removed. Add cameras in Settings › LiveView Mix. |
 | LiveView Mix wall | These cameras aren't set up here and Add cameras in Settings → LiveView Mix on your iPhone or iPad. | Every tile of the wall, up to the last filled one, is a camera that cannot be shown: No signal, Disabled, License limit reached. Live view unavailable. or Camera removed. A single tile of another kind, even an empty one, keeps the wall on the screen. Check the devices and the plan, or choose the cameras again; see [“When a tile cannot show a camera”](https://cam-hub.almx.cc/guide/lvm.html#lvm-states). |
 | Choose Cameras and Choose which cameras to show; on Apple TV, Settings › LiveView Mix and Choose which cameras to show | No Devices | No device exists yet. Add a device first. |
 | Live tab on Apple TV | No Devices and Add a camera or recorder in the Devices tab. | No device exists on the Apple TV. Restore the Apple TV copy of a backup, import a code, or add a device with Add IP Device; see [“Bringing the setup to the Apple TV”](https://cam-hub.almx.cc/guide/appletv.html#appletv-bring). |
-| Live tab and device page on Apple TV | No Enabled Cameras with Enable cameras for this device on your iPhone or iPad. or In Settings, choose which cameras to show. | The device has no enabled camera. Turn cameras on with Settings › Choose which cameras to show on the Apple TV, which is offered unless both limits of the plan are unlimited, or on the iPhone or iPad followed by a new backup; see [“The Settings tab”](https://cam-hub.almx.cc/guide/appletv.html#appletv-settings). |
-| LiveView Mix tab on Apple TV | LiveView Mix is empty and Add cameras in Settings → LiveView Mix on your iPhone or iPad, then bring them over with Backup & Restore. | The wall has not been set up. Choose cameras in Settings › LiveView Mix on the Apple TV, or restore the Apple TV copy of a backup; see [“Bringing the setup to the Apple TV”](https://cam-hub.almx.cc/guide/appletv.html#appletv-bring). |
+| Live tab and device page on Apple TV | No Enabled Cameras with In Settings, choose which cameras to show. | The device has no enabled camera. Turn cameras on with Settings › Choose which cameras to show on the Apple TV, which is offered unless both limits of the plan are unlimited, or on the iPhone or iPad followed by a new backup; see [“The Settings tab”](https://cam-hub.almx.cc/guide/appletv.html#appletv-settings). |
+| LiveView Mix tab on Apple TV | LiveView Mix is empty and Add cameras in Settings → LiveView Mix. | The wall has not been set up. Choose cameras in Settings › LiveView Mix on the Apple TV, or restore the Apple TV copy of a backup; see [“Bringing the setup to the Apple TV”](https://cam-hub.almx.cc/guide/appletv.html#appletv-bring). |
 | LiveView Mix tab on Apple TV | Open full screen and Your LiveView Mix panels appear on the full-screen wall. | The wall is set up, but none of its tiles is a camera that this Apple TV has, for example a wall of control panels, pictures and labels only, or of cameras whose devices are missing. Select Full screen to see the wall; see [“The LiveView Mix tab”](https://cam-hub.almx.cc/guide/appletv.html#appletv-lvm). |
 | Tools tab, scan | Scanning… and No devices found yet. | The scan is running, or it found nothing. For an empty result, see [“Finding devices with the network scan”](https://cam-hub.almx.cc/guide/add.html#add-scan) and [“Permission requests and system dialogs”](https://cam-hub.almx.cc/guide/trouble.html#trouble-permissions). |
 | Recordings panel | Loading recordings…, No continuous recordings on this day., This camera doesn't keep recordings of its own. If a recorder records it, play the footage back from the recorder., No people detected on this day., No events on this day., No recording at the selected time. and End of recording | See [“Recording playback”](https://cam-hub.almx.cc/guide/trouble.html#trouble-playback). |
-| iCloud backup and restore pages | No backup in iCloud yet. and No backup found in iCloud. Back up from your iPhone first, signed in to the same Apple Account. | See [“Sharing, import and iCloud backup”](https://cam-hub.almx.cc/guide/trouble.html#trouble-share). |
+| iCloud backup and restore pages | No backup in iCloud yet. and No backup found in iCloud. Back up from an iPhone or iPad first, signed in to the same Apple Account. | See [“Sharing, import and iCloud backup”](https://cam-hub.almx.cc/guide/trouble.html#trouble-share). |
 | Disk Health | This device has no disks. | The device reports no disk. Check on the device that a disk is installed and recognized; see [“Disk Health”](https://cam-hub.almx.cc/guide/trouble.html#trouble-health). |
 | Thumbnails and tiles | Paused, Disabled, No signal, License limit reached. Live view unavailable., Camera removed, Connecting… and Reconnecting… | See [“What a thumbnail shows”](https://cam-hub.almx.cc/guide/devices.html#devices-states) for the device page and [“When a tile cannot show a camera”](https://cam-hub.almx.cc/guide/lvm.html#lvm-states) for the wall. |
 
@@ -4363,11 +4367,11 @@ The checklist after a failed attempt and the device report are described in [“
 
 | What is shown | Likely cause | What to do |
 | --- | --- | --- |
-| A red, crossed-out Wi-Fi symbol in the device list | The device did not accept a connection on its HTTP port within about 4 seconds. It may be switched off, on another network, or blocked by a firewall. A device that was added with a brand chosen under Connect using, or one that uses another port for video, can show the red symbol while its video works. | Check the power and the network. When the video plays, the symbol can be ignored. See [“The device list”](https://cam-hub.almx.cc/guide/devices.html#devices-list). |
+| A red, crossed-out Wi-Fi symbol in the device list | The device did not accept a connection within about 4 seconds on either its web port (HTTPS if enabled, otherwise HTTP) or its RTSP port. It may be switched off, on another network, or blocked by a firewall. | Check the power and the network. See [“The device list”](https://cam-hub.almx.cc/guide/devices.html#devices-list). |
 | A device that worked yesterday is unreachable today | The address of the device changed. A device keeps the address with which it was added. | Look up the new address on the router, delete the old device and add the device again with the new address; see [“The Add Device form”](https://cam-hub.almx.cc/guide/add.html#add-form). A fixed address in the device or in the router prevents a repetition. |
 | A saved password no longer works, and the device page shows Wrong username or password. with the button Edit Credentials | The password or the username was changed on the device. | Tap Edit Credentials and enter the new account. It is checked on the device before it is saved; the cameras, their names and the walls stay as they are. See [“Changing the user name and password of a device”](https://cam-hub.almx.cc/guide/devices.html#devices-credentials). |
 | Every thumbnail shows No password saved. Enter it again under Devices., for example on a new iPhone, iPad or Mac | The device list arrived without the passwords, for example on a device that was set up without the Keychain of the old one. | Restore an iCloud backup of Cam Hub, which carries every password, or enter the passwords one by one with Enter Password on each device page. On Apple TV, select Edit Credentials on the device page. See [“A device without a saved password”](https://cam-hub.almx.cc/guide/devices.html#devices-password-missing). |
-| The thumbnails show This device's security certificate has changed. Check it under HTTPS in the device's edit menu. | HTTPS is on for the device, and the device presents a certificate other than the trusted one, for example after a reset or after a new certificate was made on the device. | Open HTTPS from the pencil menu of the device page and compare the new fingerprint with the device's web page before tapping Save. On Apple TV, select HTTPS above the camera wall of the device page. See [“HTTPS for a saved device”](https://cam-hub.almx.cc/guide/devices.html#devices-https). |
+| The thumbnails show This device's security certificate has changed. Check it under HTTPS on the device's page. | HTTPS is on for the device, and the device presents a certificate other than the trusted one, for example after a reset or after a new certificate was made on the device. | Open HTTPS from the pencil menu of the device page and compare the new fingerprint with the device's web page before tapping Save. On Apple TV, select HTTPS above the camera wall of the device page. See [“HTTPS for a saved device”](https://cam-hub.almx.cc/guide/devices.html#devices-https). |
 | The plans screen opens when a recorder is added | The recorder allowance of the plan is used up. Sample devices count like real ones. | See [“Plans and purchases”](https://cam-hub.almx.cc/guide/trouble.html#trouble-plans). |
 | A device cannot be added at all, and it only works in the app of its maker | The device offers no connection on the local network, or it accepts HTTPS only and was added without Use HTTPS. | For a device that accepts HTTPS only, turn on Use HTTPS when adding it; see [“Adding a device over HTTPS”](https://cam-hub.almx.cc/guide/add.html#add-https). Otherwise see [“Requirements and limits”](https://cam-hub.almx.cc/guide/brands.html#brands-requirements). |
 
@@ -4375,7 +4379,7 @@ The checklist after a failed attempt and the device report are described in [“
 
 | What is shown | Likely cause | What to do |
 | --- | --- | --- |
-| A grey tile with a crossed-out camera and No signal | The device reports that this camera has no video signal. The camera is off, disconnected from the recorder, or has lost its network link. | Check the power and the cable or network of the camera. When it is back, open the device page, or pull down on it, to read the camera list again. When a camera is missing from the Live tab altogether, check whether Hide offline cameras is on; see [“Hiding cameras without signal”](https://cam-hub.almx.cc/guide/live.html#live-hide). |
+| A grey tile with a crossed-out camera and No signal | The device reports that this camera has no video signal. The camera is off, disconnected from the recorder, or has lost its network link. | Check the power and the cable or network of the camera. While Cam Hub is open, it reads the camera list again about every 5 minutes. To read it at once, open the device page or pull down on it. When a camera is missing from the Live tab altogether, check whether Hide offline cameras is on; see [“Hiding cameras without signal”](https://cam-hub.almx.cc/guide/live.html#live-hide). |
 | A message with a warning symbol and the button Retry | The stream could not be opened. The message names the cause, with the same wording as when a device is added. | Find the sentence in [“When adding fails: the checklist”](https://cam-hub.almx.cc/guide/add.html#add-failed) or [“Other error sentences”](https://cam-hub.almx.cc/guide/trouble.html#trouble-errors), correct the cause, then tap Retry. |
 | Wrong username or password. for a device that worked before | The password was changed on the device, or the account was locked or removed. After one refusal, the other tiles of the same device fail at once without signing in, so that the device does not count a refused sign-in for every tile. The device is asked again after about a minute, or when the app returns to the foreground. | Correct the account on the device, or wait until a lock ends, usually about 30 minutes. To store a new password, tap Edit Credentials on the device page; see [“Changing the user name and password of a device”](https://cam-hub.almx.cc/guide/devices.html#devices-credentials). |
 | Connecting… for a long time, or Reconnecting… again and again | The network is weak, or the device does not answer. Cam Hub tries again at growing intervals of up to about 15 seconds, and after ten failed attempts in a row up to about a minute. A stream that delivers no picture for about 15 seconds is treated as interrupted and connected again, also when the camera still answers but its picture has frozen. A device can also serve only a limited number of viewers at the same time. | Check the Wi-Fi signal. Close other viewers of the same camera. In a wall with many cameras, use SD instead of HD; see [“SD and HD on device screens”](https://cam-hub.almx.cc/guide/devices.html#devices-quality). |
@@ -4402,11 +4406,11 @@ The checklist after a failed attempt and the device report are described in [“
 | No people detected on this day. or No events on this day. | The device registered no event on this day. | Use the continuous list or the timeline; see [“The list of recordings and events”](https://cam-hub.almx.cc/guide/playback.html#playback-list). |
 | This device could not search its person-event index. or This device could not search its events. | The device did not answer the search for events, or it keeps no index of detected people. | Choose the day again. Play the recordings from the continuous list or from the timeline; see [“The list of recordings and events”](https://cam-hub.almx.cc/guide/playback.html#playback-list). |
 | This account cannot read recordings on this device. | The device refused the sign-in: the account has no right to play back recordings, or the username or password is wrong, for example because it was changed on the device. | Check the username and password with Edit Credentials on the device page; see [“Changing the user name and password of a device”](https://cam-hub.almx.cc/guide/devices.html#devices-credentials). When they are correct, use an account with playback rights, or grant the right on the device. |
-| Could not reach the device. or The connection timed out. | The device did not answer the search for the day. | Check the network and choose the day again. |
+| Could not reach the device. or The connection timed out. | The device did not answer the search for the day. | Check the network, then tap Retry below the timeline. |
 | The device did not recognize this camera's recordings. | The device cannot find the recordings of this camera, for example because the camera has no storage or reports its recordings in an unexpected way. | Check on the device that the camera records. Another camera or another day may work. |
 | The recorder would not play this recording. It may have been overwritten — choose another time. | The recording was listed, but the device refused to play it, usually because newer footage has replaced it. | Choose a later time or another day. |
 | This camera is offline. | The camera has no signal. | See [“Live view”](https://cam-hub.almx.cc/guide/trouble.html#trouble-live). |
-| Too many requests just now. Try again in a minute. | The device or its service refused the request because of too many requests. | Wait one minute, then choose the day again. |
+| Too many requests just now. Try again in a minute. | The device or its service refused the request because of too many requests. | Wait one minute, then tap Retry below the timeline. |
 | No recording at the selected time. | The timeline was released at a time without a recording, and no later recording exists. | Move the timeline to a blue or red bar, or tap a row in the list; see [“Using the timeline”](https://cam-hub.almx.cc/guide/playback.html#playback-timeline). |
 | End of recording | No recording follows the one that was playing. | Tap Back to Live, or choose another time. |
 | The times differ from the clock of the phone | All times are the clock of the device, shown as it is and never converted to the time zone of the phone. | Set the date, time and time zone on the device, for example with network time; see [“While a recording plays”](https://cam-hub.almx.cc/guide/playback.html#playback-playing). |
@@ -4490,10 +4494,10 @@ The Disk Health page reads the state of the disks of devices that report it; see
 | The cameras could not be saved. Try again. | The devices of the code could not be stored. | Try again. When the message persists, restart the app and try once more; see [“Reaching the developer”](https://cam-hub.almx.cc/guide/trouble.html#trouble-contact). |
 | After an import or a restore, cameras show a still picture with License limit reached. Live view unavailable. or Disabled | An import or a restore does not check the number of recorders. On the free plan, cameras beyond the free allowance stay switched on and show the still picture until a plan covers them, also on a new device where the App Store has not reported the purchase yet. With a purchase or a plan, cameras beyond what it covers are switched off. | Wait until the plan appears, or tap Restore Purchases. Switch cameras on again as described in [“Choosing which cameras show”](https://cam-hub.almx.cc/guide/plans.html#plans-choose) once the plan covers them. |
 | Some passwords could not be saved on this device. Open those devices and use Edit Credentials. | The restore brought the devices back, but the passwords of some could not be stored on this device. | Open each of those devices and enter the password with Edit Credentials; see [“Changing the user name and password of a device”](https://cam-hub.almx.cc/guide/devices.html#devices-credentials). |
-| Couldn't save the backup. Check that you're signed in to iCloud. or Backup failed. Make sure you're signed in to iCloud and try again. | The device is not signed in to iCloud, or iCloud cannot be reached. | Sign in to iCloud in the system settings, check the connection, then back up again. See [“Backing up to iCloud”](https://cam-hub.almx.cc/guide/share.html#share-icloud). |
+| Couldn't save the backup. Please try again. | The backup could not be stored. | Try again. When the message persists, restart the app and try once more; see [“Reaching the developer”](https://cam-hub.almx.cc/guide/trouble.html#trouble-contact). See [“Backing up to iCloud”](https://cam-hub.almx.cc/guide/share.html#share-icloud). |
 | Cam Hub's backup space in iCloud is full. Delete an older backup or remove some slot images, then try again. | All backups of Cam Hub, the named ones and the Apple TV copy, share about `1 MB` in iCloud. Pictures in the slots of the wall take most of it. | Delete an older backup in the list Backups in iCloud (see [“Several named backups: renaming and deleting”](https://cam-hub.almx.cc/guide/share.html#share-versions)), or remove some pictures from the slots of the wall, then back up again. |
 | Saved on this device only. Sign in to iCloud to keep a copy in the cloud. | The device is not signed in to iCloud. The backup was kept on this device only and reaches no other device. | Sign in to iCloud in the system settings, then back up again. |
-| No backup in iCloud yet. or No backup found in iCloud. Back up from your iPhone first, signed in to the same Apple Account. | No backup exists for this Apple Account, the backup has not finished syncing, or it was made to the other destination (My Backup or Apple TV). | Back up on the source device first, signed in with the same Apple Account, and choose the matching destination. Wait for iCloud to sync, then open the restore page again. See [“Restoring from iCloud”](https://cam-hub.almx.cc/guide/share.html#share-restore). |
+| No backup in iCloud yet. or No backup found in iCloud. Back up from an iPhone or iPad first, signed in to the same Apple Account. | No backup exists for this Apple Account, the backup has not finished syncing, or it was made to the other destination (My Backup or Apple TV). | Back up on the source device first, signed in with the same Apple Account, and choose the matching destination. Wait for iCloud to sync, then open the restore page again. See [“Restoring from iCloud”](https://cam-hub.almx.cc/guide/share.html#share-restore). |
 | A backup is missing from the list of backups | It was deleted on another device signed in to the same Apple Account, or Delete iCloud Backup in the Settings tab removed all backups, including the Apple TV copy. | Make a new backup on the device that holds the devices. See [“Several named backups: renaming and deleting”](https://cam-hub.almx.cc/guide/share.html#share-versions). |
 | This backup couldn't be read. Back up again to replace it. | The backup is damaged, or an older version of the app made it. | Make a new backup on the original device. |
 | Restore failed. Please try again. or No backup available to restore. | No readable backup, or the restore was interrupted. | Check that iCloud is signed in and synced, then try again. |
@@ -4533,7 +4537,7 @@ These sentences appear in the failure message over a picture, above the timeline
 | The recorder answered with HTTP 500. | The recorder answered a request with an error status. | Try again later, restart the recorder if needed, and check its firmware. |
 | This recorder encrypts its video, which Cam Hub cannot read over its own protocol. Add it again and choose ONVIF under “Connect using”. | The recorder was added through its own protocol, and it encrypts the video sent that way. | Delete the device and add it again with ONVIF chosen under Advanced › Connect using. |
 | No password saved. Enter it again under Devices. | No password is saved for the device on this iPhone or iPad. Nothing was sent to the device. | Enter the password with Enter Password on the device page, or restore an iCloud backup; see [“A device without a saved password”](https://cam-hub.almx.cc/guide/devices.html#devices-password-missing). On Apple TV, select Edit Credentials on the device page. |
-| This device's security certificate has changed. Check it under HTTPS in the device's edit menu. | HTTPS is on, and the device presents a certificate other than the trusted one. | Check the new certificate on the screen HTTPS; see [“HTTPS for a saved device”](https://cam-hub.almx.cc/guide/devices.html#devices-https). |
+| This device's security certificate has changed. Check it under HTTPS on the device's page. | HTTPS is on, and the device presents a certificate other than the trusted one. | Check the new certificate on the screen HTTPS; see [“HTTPS for a saved device”](https://cam-hub.almx.cc/guide/devices.html#devices-https). |
 | This device did not answer over HTTPS just now. | No port presented a certificate when Cam Hub looked for HTTPS. | Check the HTTPS port, or add the device without Use HTTPS; see [“Adding a device over HTTPS”](https://cam-hub.almx.cc/guide/add.html#add-https). |
 | This device did not answer over plain HTTP, so HTTPS stays on. | HTTPS was to be turned off, but the device does not answer over plain HTTP, for example because HTTP is switched off on it. | Switch HTTP on at the device first, or keep HTTPS on; see [“HTTPS for a saved device”](https://cam-hub.almx.cc/guide/devices.html#devices-https). |
 | Could not load the saved password for this device. | The password stored on this iPhone or iPad could not be read. | Enter the password again with Edit Credentials; see [“Changing the user name and password of a device”](https://cam-hub.almx.cc/guide/devices.html#devices-credentials). |
@@ -4856,7 +4860,7 @@ If adding still fails, see [“When adding fails: the checklist”](https://cam-
 
 Path: Devices › ＋ › Add Device › Compatibility reference. The page Compatibility lists what the developer states as supported and not supported.
 
-- Supported: Hikvision and Dahua, both marked Recommended, then Synology, Xiongmai (XMEye), SoCatch (iWatch) with the note Local-network (LAN) connection, Most RTSP cameras and Most ONVIF cameras.
+- Supported: Hikvision and Dahua, both marked Recommended, then Synology, Xiongmai (XMEye), SoCatch (iWatch) with the note Local-network (LAN) connection, TP-Link Tapo, Most RTSP cameras and Most ONVIF cameras.
 - Not supported: the connection of SoCatch (iWatch) over the wide area, because it runs through the remote-access service of its maker, which is closed to other apps. Such cameras are to be added on the local network.
 - The Hikvision entry has the button How to keep it off the internet, with notes on keeping a camera without a gateway, on blocking its internet access, and on the trade-off that such a camera can then be watched only from the network it is on. In some regions, the button is not shown.
 - A note at the bottom states that the names are trademarks of their owners, that Cam Hub is developed independently, and that a successful connection means technical compatibility only.
@@ -4868,7 +4872,7 @@ Short answers to what owners of these devices ask most. The sections above give 
 
 ### Can I watch a Hikvision NVR on iPhone without Hik-Connect?
 
-Yes. Cam Hub connects to a Hikvision recorder or camera directly, with the user name and password of the device; Hik-Connect, its cloud and any other account are not needed. A recorder shows all its cameras with their names and signal state. Live view, SD and HD, recording playback, snapshots and clip recording are offered; faster playback, the recording calendar, PTZ, aiming by touch and talking through a standalone camera appear where the device supports them; Disk Health shows the state of its disks. The same works on iPad and Apple TV. See [“What works with which method”](https://cam-hub.almx.cc/guide/brands.html#brands-matrix).
+Yes. Cam Hub connects to a Hikvision recorder or camera directly, with the user name and password of the device; Hik-Connect, its cloud and any other account are not needed. A recorder shows all its cameras with their names and signal state. Live view, SD and HD, recording playback, snapshots and clip recording are offered; faster playback, the recording calendar, PTZ, aiming by touch and talking through a standalone camera appear where the device supports them; Disk Health shows the state of its disks. You can also connect directly on iPad and Apple TV. Some features are unavailable on Apple TV. See [“What works with which method”](https://cam-hub.almx.cc/guide/brands.html#brands-matrix) and [“What differs on the Apple TV”](https://cam-hub.almx.cc/guide/appletv.html#appletv-differs).
 
 ### Do I need a cloud account?
 
@@ -4876,7 +4880,7 @@ No. Cam Hub talks to each device directly and has no cloud service of its own, a
 
 ### Is recording playback supported?
 
-Yes, with Hikvision, Dahua, Synology Surveillance Station, ACTi and Xiongmai (XMEye), and through ONVIF on recorders of other brands that offer its search and replay services. Plain RTSP has no playback. Hikvision, Dahua and ONVIF recorders can also play at 2×, 4× and 8× where the recorder allows it, and a Hikvision recorder that reports its recording days has them marked in the calendar.
+Yes, with Hikvision, Dahua, Synology Surveillance Station, ACTi and Xiongmai (XMEye), and through ONVIF on recorders of other brands that offer its search and replay services. Plain RTSP has no playback. On iPhone and iPad, Hikvision, Dahua and ONVIF recorders support 2×, 4× and 8× playback where available. The calendar marks days with recordings when a Hikvision recorder reports them.
 
 ### Can I watch my cameras from outside my home network?
 

@@ -151,7 +151,7 @@ Add is unavailable while the address or the username is empty. Cancel stops a co
 Select a device in the list to open its page. The name of the device appears at the top right, above a row of buttons:
 
 - Back returns to the list.
-- Show details or Hide details shows or hides the details: Model, IP address (Link for a YouTube or Twitch stream), Type (Recorder or Camera), Serial number and Firmware where the device reports them, Cameras with the number of cameras, and HTTPS with the port while HTTPS is on.
+- Show details or Hide details shows or hides the details: Model, IP address (Link for a YouTube or Twitch stream), Type (Recorder or Camera), Username (only if a username is saved), Serial number and Firmware where the device reports them, Cameras with the number of cameras, and HTTPS with the port while HTTPS is on.
 - Rename opens Rename Device, with the field Name and Save.
 - Edit Credentials, for a device with a sign-in of its own, stores a new username and password; see [“Changing the user name and password of a device”](https://cam-hub.almx.cc/guide/devices.html#devices-credentials). A device without a saved password shows No password saved. Enter it again under Devices. on its tiles; on the Apple TV, the password is entered here.
 - HTTPS, offered when the device serves HTTPS or HTTPS is on already, opens the HTTPS settings of the device; see [“HTTPS for a saved device”](https://cam-hub.almx.cc/guide/devices.html#devices-https).
@@ -162,7 +162,7 @@ Delete Device, below the wall, asks Delete this device? The message names the de
 
 ## The single-camera view, playback and events
 
-A camera opened from a wall fills the whole screen. A camera opened from the Live tab or a device page starts at the quality of Single camera; a camera opened from LiveView Mix starts in HD. A badge at the top left shows LIVE, or the time of the recording that plays. The buttons sit at the top right:
+A camera opened from a wall fills the whole screen. A camera opened from the Live tab or a device page starts at the quality of Single camera; a camera opened from LiveView Mix starts in HD. A badge at the top right shows LIVE, or the time of the recording that plays. The buttons sit beside it:
 
 | Button | Shown | Action |
 | --- | --- | --- |
@@ -182,8 +182,8 @@ For a device that supports playback, a timeline runs along the bottom of the pic
    **Check:** The timeline is outlined in cyan, and a row of buttons appears above it: Previous day, Next day, Zoom out, Zoom in and Play. Each button shows a symbol, and its name appears while it has the selection.
 2. Press left or right on the remote.
    **Check:** The time under the center line moves by one twentieth of the visible span and stays within the chosen day. Nothing plays yet.
-3. Select Play.
-   **Check:** The recording plays from the time under the center line. The badge at the top left shows the time of the recording instead of LIVE, and the button Live appears in the row.
+3. With the timeline selected, press Select or the Play/Pause button, or select Play in the row above the timeline.
+   **Check:** The recording plays from the time under the center line. The badge at the top right shows the time of the recording instead of LIVE, and the button Live appears in the row.
 4. Select Live.
    **Check:** The live picture returns.
 
@@ -229,7 +229,7 @@ Restore Default Settings asks Restore all settings to defaults? and Delete All D
 
 ### Hide offline cameras
 
-While Hide offline cameras is on, cameras without a signal are left out of the walls of the Live tab and of the device pages, and out of the preview of the LiveView Mix tab. Only the full-screen LiveView Mix wall keeps their places. This differs from the iPhone and iPad, where the device page keeps them; see [“Hiding cameras without signal”](https://cam-hub.almx.cc/guide/live.html#live-hide). When no camera of a wall remains, the wall stays empty. Turning the switch on or off checks all cameras again.
+While Hide offline cameras is on, cameras without a signal are left out of the walls of the Live tab and of the device pages, and out of the preview of the LiveView Mix tab. Only the full-screen LiveView Mix wall keeps their places. This differs from the iPhone and iPad, where the device page keeps them; see [“Hiding cameras without signal”](https://cam-hub.almx.cc/guide/live.html#live-hide). When no camera of a wall remains, All cameras are hidden is shown. Turning the switch on or off checks all cameras again.
 
 ### Plans
 
@@ -263,7 +263,7 @@ The Apple TV has no Open on launch, no Edge-to-edge video, no export of a code a
 | Device page | Rename, Edit Credentials, HTTPS where the device serves it, Disk Health where the device reports it, and a menu for each camera: rename, enable or disable, pause. A device is deleted from the list. | Buttons for the details, Rename, Edit Credentials and, where offered, HTTPS, then the wall and Delete Device. There is no menu for a camera and no Disk Health. Cameras are switched on and off in Settings › Choose which cameras to show. See [“The Devices tab and the device page”](https://cam-hub.almx.cc/guide/appletv.html#appletv-devices). |
 | Live view and single camera | SD and HD, sound, snapshot, clip recording, two-way talk, PTZ, pinch zoom, landscape view. | SD and HD, sound, and a choice between fitting the picture and filling the screen. There is no snapshot, no clip recording, no talk, no PTZ and no zoom. See [“The single-camera view, playback and events”](https://cam-hub.almx.cc/guide/appletv.html#appletv-single). |
 | YouTube and Twitch | Played by the services' own players in tiles, on the camera page and full screen. | Shown by name only, with YouTube live streams play only on iPhone and iPad. or Twitch streams play only on iPhone and iPad.; the device list marks them iPhone or iPad only. They never play on the Apple TV; see [“YouTube and Twitch”](https://cam-hub.almx.cc/guide/trouble.html#trouble-streams). |
-| Recording playback | A calendar that marks the days with recordings, a timeline that is dragged, speeds of 2×, 4× and 8×, a list of events. | A timeline moved with the remote, played with Play, and the list behind Events where the device offers it. There is no calendar and no faster speed, and a recording that has to be downloaded first is not played. See [“The single-camera view, playback and events”](https://cam-hub.almx.cc/guide/appletv.html#appletv-single). |
+| Recording playback | A calendar that marks the days with recordings, a timeline that is dragged, speeds of 2×, 4× and 8×, a list of events. | Use the remote to move along the timeline. To start playback, press Select or the Play/Pause button, or select Play on screen. If the device supports events, select Events to see the list. There is no calendar and no faster speed, and a recording that has to be downloaded first is not played. See [“The single-camera view, playback and events”](https://cam-hub.almx.cc/guide/appletv.html#appletv-single). |
 | LiveView Mix | Choosing cameras, arranging, drawing layouts, editing slots, watermark, keeping cameras connected, a portrait page and, on iPhone Duo, two canvases. | Only the landscape wall is shown. The tab shows the cameras as a plain grid, not in the layout of the wall; control panels appear and can be pressed on the full-screen wall only, and they cannot be edited. The editor in Settings › LiveView Mix offers the cameras with SD or HD, every ready-made layout and black bars; a custom layout drawn on an iPhone or iPad can be chosen but not edited. Arranging, slot editing, setting the watermark and keeping cameras connected are not offered. See [“The LiveView Mix tab”](https://cam-hub.almx.cc/guide/appletv.html#appletv-lvm). |
 | Backup and sharing | Creating named backups, restoring, exporting a code, importing a code. | Restoring the Apple TV copy of a backup and importing a typed code. A backup or a code cannot be created. Delete iCloud Backup removes only the Apple TV copy. |
 | Plans | The plans page and Manage Subscription. | The same plans page, with Restore Purchases. There is no Manage Subscription. A camera beyond what the plan covers is refused with an alert instead of the plans screen. See [“The Settings tab”](https://cam-hub.almx.cc/guide/appletv.html#appletv-settings). |

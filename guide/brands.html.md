@@ -179,11 +179,11 @@ If adding still fails, see [“When adding fails: the checklist”](https://cam-
 
 Path: Devices › ＋ › Add Device › Compatibility reference. The page Compatibility lists what the developer states as supported and not supported.
 
-![The Compatibility page: Supported with Hikvision and Dahua marked Recommended, Synology, Xiongmai (XMEye), SoCatch (iWatch) on the local network, Most RTSP cameras and Most ONVIF cameras, and Not supported below](https://cam-hub.almx.cc/guide/img/brands-compat.jpg)
+![The Compatibility page: Supported with Hikvision and Dahua marked Recommended, Synology, Xiongmai (XMEye), SoCatch (iWatch) on the local network, TP-Link Tapo, Most RTSP cameras and Most ONVIF cameras, and Not supported below](https://cam-hub.almx.cc/guide/img/brands-compat.jpg)
 
 The Compatibility page
 
-- Supported: Hikvision and Dahua, both marked Recommended, then Synology, Xiongmai (XMEye), SoCatch (iWatch) with the note Local-network (LAN) connection, Most RTSP cameras and Most ONVIF cameras.
+- Supported: Hikvision and Dahua, both marked Recommended, then Synology, Xiongmai (XMEye), SoCatch (iWatch) with the note Local-network (LAN) connection, TP-Link Tapo, Most RTSP cameras and Most ONVIF cameras.
 - Not supported: the connection of SoCatch (iWatch) over the wide area, because it runs through the remote-access service of its maker, which is closed to other apps. Such cameras are to be added on the local network.
 - The Hikvision entry has the button How to keep it off the internet, with notes on keeping a camera without a gateway, on blocking its internet access, and on the trade-off that such a camera can then be watched only from the network it is on. In some regions, the button is not shown.
 - A note at the bottom states that the names are trademarks of their owners, that Cam Hub is developed independently, and that a successful connection means technical compatibility only.
@@ -195,7 +195,7 @@ Short answers to what owners of these devices ask most. The sections above give 
 
 ### Can I watch a Hikvision NVR on iPhone without Hik-Connect?
 
-Yes. Cam Hub connects to a Hikvision recorder or camera directly, with the user name and password of the device; Hik-Connect, its cloud and any other account are not needed. A recorder shows all its cameras with their names and signal state. Live view, SD and HD, recording playback, snapshots and clip recording are offered; faster playback, the recording calendar, PTZ, aiming by touch and talking through a standalone camera appear where the device supports them; Disk Health shows the state of its disks. The same works on iPad and Apple TV. See [“What works with which method”](https://cam-hub.almx.cc/guide/brands.html#brands-matrix).
+Yes. Cam Hub connects to a Hikvision recorder or camera directly, with the user name and password of the device; Hik-Connect, its cloud and any other account are not needed. A recorder shows all its cameras with their names and signal state. Live view, SD and HD, recording playback, snapshots and clip recording are offered; faster playback, the recording calendar, PTZ, aiming by touch and talking through a standalone camera appear where the device supports them; Disk Health shows the state of its disks. You can also connect directly on iPad and Apple TV. Some features are unavailable on Apple TV. See [“What works with which method”](https://cam-hub.almx.cc/guide/brands.html#brands-matrix) and [“What differs on the Apple TV”](https://cam-hub.almx.cc/guide/appletv.html#appletv-differs).
 
 ### Do I need a cloud account?
 
@@ -203,7 +203,7 @@ No. Cam Hub talks to each device directly and has no cloud service of its own, a
 
 ### Is recording playback supported?
 
-Yes, with Hikvision, Dahua, Synology Surveillance Station, ACTi and Xiongmai (XMEye), and through ONVIF on recorders of other brands that offer its search and replay services. Plain RTSP has no playback. Hikvision, Dahua and ONVIF recorders can also play at 2×, 4× and 8× where the recorder allows it, and a Hikvision recorder that reports its recording days has them marked in the calendar.
+Yes, with Hikvision, Dahua, Synology Surveillance Station, ACTi and Xiongmai (XMEye), and through ONVIF on recorders of other brands that offer its search and replay services. Plain RTSP has no playback. On iPhone and iPad, Hikvision, Dahua and ONVIF recorders support 2×, 4× and 8× playback where available. The calendar marks days with recordings when a Hikvision recorder reports them.
 
 ### Can I watch my cameras from outside my home network?
 

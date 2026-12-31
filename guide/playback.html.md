@@ -150,9 +150,9 @@ Which kinds of event a device lists is shown in [“What works with which method
 | No events on this day. | The day has no event, on any other device. |
 | This device could not search its person-event index. | Shown under Events in place of the list when the device does not answer the search for detected people, for example an older recorder without an index of people. Recordings that the device made because of an event are then not listed, but can still be played from their red bars on the timeline. The continuous list is not affected. |
 | This device could not search its events. | The same, on a device that marks motion and alarm inputs. |
-| Message with a warning symbol above the timeline: This account cannot read recordings on this device., Could not reach the device., The device did not recognize this camera's recordings. or This camera is offline. | The search for the day failed for the reason that the message names. The day can be changed, and another day tried, while the message is shown. For the account, check its username, password and rights on the device; for the connection, see [Chapter 15, “Troubleshooting”](https://cam-hub.almx.cc/guide/trouble.html). |
-| Too many requests just now. Try again in a minute. | The device or its service refused the search because of too many requests, or the device was still busy with an earlier search. Wait a minute and choose the day again. |
-| Other messages in the same place, for example The device sent an unexpected reply., The connection timed out. or Something went wrong. Please try again. | The search failed for another reason. Choose the day again. When the message persists, see [Chapter 15, “Troubleshooting”](https://cam-hub.almx.cc/guide/trouble.html). |
+| Message with a warning symbol above the timeline: This account cannot read recordings on this device., Could not reach the device., The device did not recognize this camera's recordings. or This camera is offline. | The search for the day failed for the reason that the message names. The day can be changed, and another day tried, while the message is shown. In place of the list, Retry searches the same day again. For the account, check its username, password and rights on the device; for the connection, see [Chapter 15, “Troubleshooting”](https://cam-hub.almx.cc/guide/trouble.html). |
+| Too many requests just now. Try again in a minute. | The device or its service refused the search because of too many requests, or the device was still busy with an earlier search. Wait a minute, then tap Retry. |
+| Other messages in the same place, for example The device sent an unexpected reply., The connection timed out. or Something went wrong. Please try again. | The search failed for another reason. Tap Retry. When the message persists, see [Chapter 15, “Troubleshooting”](https://cam-hub.almx.cc/guide/trouble.html). |
 
 ## While a recording plays
 
@@ -220,8 +220,8 @@ The notice for a device that cannot play faster
 Prerequisite: the rotation lock of the iPhone is off. On an iPad, the layout does not change with the orientation; the steps below apply to the iPhone. On a half-folded iPhone Duo, the timeline stays on the lower half; see [“The view on a folded iPhone Duo”](https://cam-hub.almx.cc/guide/single.html#single-duo).
 
 1. Start a recording and turn the iPhone sideways.
-   **Check:** The picture fills the screen. A strip over the lower edge of the picture holds the badge PLAYBACK 15:00:03, the speed button, Back to Live and the timeline.
-   ![Playback in landscape: the picture over the full height of the screen, the back button, the playback badge in the middle and the red record button at the top, and a strip at the lower edge that holds the playback badge, the speed button, Back to Live and the timeline](https://cam-hub.almx.cc/guide/img/playback-landscape.jpg)
+   **Check:** The picture fills the screen. The badge PLAYBACK 15:00:03 is at the top of the picture. A strip over the lower edge of the picture holds the speed button, Back to Live and the timeline.
+   ![Playback in landscape: the picture over the full height of the screen, the back button, the playback badge in the middle and the red record button at the top, and a strip at the lower edge that holds the speed button, Back to Live and the timeline](https://cam-hub.almx.cc/guide/img/playback-landscape.jpg)
    Playback in landscape
 2. Drag the timeline in the strip and lift the finger at the wanted time.
    **Check:** The picture plays the recording from that time, as in upright orientation.

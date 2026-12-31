@@ -167,7 +167,7 @@
   <p>只有方案額度內的攝影機會啟用。回報有訊號的攝影機優先取得額度，其次是沒有訊號的攝影機，兩者各依設備的順序；其餘攝影機顯示為<span class="ui">已停用</span>。見<a class="xref" href="#devices-plan">「方案限額與啟用攝影機」</a>。已達方案允許的錄影主機數量時，畫面開啟方案頁。範例設備占用免費方案的錄影主機名額時，方案頁會說明此情況；刪除範例設備即可釋出名額。YouTube 直播與 Twitch 頻道一律不計入方案額度。額度說明見<a class="xref" href="#plans">第 11 章「方案與限制」</a>。</p>
   <div class="callout note">
     <strong class="t">已加入設備的位址無法編輯</strong>
-    <p>已加入的設備可以重新命名，使用者名稱與密碼可透過<span class="ui">編輯帳號密碼</span>變更，見<a class="xref" href="#devices-credentials">「變更設備的使用者名稱與密碼」</a>。位址則無法變更。IP 位址變更時，新位址會被視為另一台設備，錄影主機也會占用錄影主機額度。此時請先刪除舊設備（見<a class="xref" href="#devices">第 4 章「設備頁與攝影機」</a>），再以新位址新增。以相同的位址、連接埠與使用者名稱再次新增時，會就地更新已儲存的設備，而不是建立第二台。既有的攝影機保留各自的開關狀態。在<span class="ui">名稱（選填）</span>輸入的名稱會取代已儲存的名稱；欄位留空時，保留已儲存的名稱。輸入的密碼會取代已儲存的密碼。開啟<span class="ui">使用 HTTPS</span>時，已儲存的設備改為開啟 HTTPS；未開啟時，設備的 HTTPS 設定維持不變。</p>
+    <p>已加入的設備可以重新命名，使用者名稱與密碼可透過<span class="ui">編輯帳號密碼</span>變更，見<a class="xref" href="#devices-credentials">「變更設備的使用者名稱與密碼」</a>。位址則無法變更。IP 位址變更時，新位址會被視為另一台設備，錄影主機也會占用錄影主機額度。此時請先刪除舊設備（見<a class="xref" href="#devices">第 4 章「設備頁與攝影機」</a>），再以新位址新增。以相同的位址、連接埠與使用者名稱再次新增時，會就地更新已儲存的設備，而不是建立第二台。既有的攝影機保留各自的開關狀態。以 RTSP 加入的攝影機，還須 RTSP 連接埠與串流路徑都相同，才視為同一台設備。在<span class="ui">名稱（選填）</span>輸入的名稱會取代已儲存的名稱；欄位留空時，保留已儲存的名稱。輸入的密碼會取代已儲存的密碼。開啟<span class="ui">使用 HTTPS</span>時，已儲存的設備改為開啟 HTTPS；未開啟時，設備的 HTTPS 設定維持不變。</p>
   </div>
 
   <h3 id="add-auto">不選品牌直接加入</h3>
@@ -286,7 +286,7 @@
     <li class="step">
       <p>在<span class="ui">設備</span>分頁中，點選右上角的 <span class="ui" data-ui="icon">＋</span> 按鈕。</p>
       <p class="check"><b class="check-label">確認：</b>選單顯示<span class="ui">新增設備</span>、<span class="ui">YouTube 直播</span>與<span class="ui">Twitch 頻道</span>。</p>
-      <figure class="phone"><picture><source type="image/webp" srcset="guide/img/devices-add-menu-780.webp"><img src="guide/img/devices-add-menu.jpg" alt="設備分頁的加號選單：新增設備、YouTube 直播與 Twitch 頻道" loading="lazy" decoding="async" width="900" height="1947"></picture><figcaption>設備分頁的加號選單</figcaption></figure>
+      <figure class="phone"><picture><source type="image/webp" srcset="guide/img/devices-add-menu-780.webp"><img src="guide/img/devices-add-menu.jpg" alt="設備分頁的加號選單：新增設備、YouTube 直播與 Twitch 頻道" loading="lazy" decoding="async" width="900" height="1956"></picture><figcaption>設備分頁的加號選單</figcaption></figure>
     </li>
     <li class="step">
       <p>選擇<span class="ui">YouTube 直播</span>。</p>
@@ -361,7 +361,8 @@
           <li>加入家中網路上的設備時，關閉手機上的 VPN。</li>
           <li>確認設備已通電，網路線或 Wi-Fi 已連上。</li>
           <li>檢查 HTTP 與 RTSP 連接埠。常見的是 <code>80</code> 和 <code>554</code>；部分設備使用 <code>8000</code>、<code>8080</code>、<code>8899</code> 或 <code>37777</code>。</li>
-          <li>在設備設定中開啟 ONVIF 與 RTSP。設備有獨立的 ONVIF 使用者清單時，在其中新增使用者。部分品牌須先在原廠 App 中開啟一項設定，並建立專用帳號，見<a class="xref" href="#brands-profiles">「清單中的品牌」</a>。</li>
+          <li>部分品牌須先在原廠 App 中開啟一項設定，並建立專用帳號，見<a class="xref" href="#brands-profiles">「清單中的品牌」</a>。</li>
+          <li>在設備設定中開啟 ONVIF 與 RTSP。設備有獨立的 ONVIF 使用者清單時，在其中新增使用者。</li>
         </ol></td>
       </tr>
       <tr>
@@ -371,7 +372,8 @@
           <li>全新的設備須先開通，通常是先設定管理員密碼，任何 App 才能登入，見<a class="xref" href="#brands-activate">「開通新設備」</a>。</li>
           <li>輸入錯誤次數過多，帳號可能被鎖定一段時間，通常約 30 分鐘。等待後，以正確的密碼只嘗試一次。</li>
           <li>將設備的時鐘校準到正確時間，例如使用網路校時。時鐘相差數分鐘會使 ONVIF 登入失敗。</li>
-          <li>在設備設定中開啟 ONVIF 與 RTSP。設備有獨立的 ONVIF 使用者清單時，在其中新增使用者。部分品牌須先在原廠 App 中開啟一項設定，並建立專用帳號，見<a class="xref" href="#brands-profiles">「清單中的品牌」</a>。</li>
+          <li>部分品牌須先在原廠 App 中開啟一項設定，並建立專用帳號，見<a class="xref" href="#brands-profiles">「清單中的品牌」</a>。</li>
+          <li>在設備設定中開啟 ONVIF 與 RTSP。設備有獨立的 ONVIF 使用者清單時，在其中新增使用者。</li>
           <li>改用<span class="ui">進階</span>中<span class="ui">連線方式</span>的其他選項：ONVIF，或從清單中選擇攝影機的品牌。</li>
         </ol></td>
       </tr>
@@ -379,7 +381,8 @@
         <td><span class="ui">不支援的設備。</span></td>
         <td><ol>
           <li>改用<span class="ui">進階</span>中<span class="ui">連線方式</span>的其他選項：ONVIF，或從清單中選擇攝影機的品牌。</li>
-          <li>在設備設定中開啟 ONVIF 與 RTSP。設備有獨立的 ONVIF 使用者清單時，在其中新增使用者。部分品牌須先在原廠 App 中開啟一項設定，並建立專用帳號，見<a class="xref" href="#brands-profiles">「清單中的品牌」</a>。</li>
+          <li>部分品牌須先在原廠 App 中開啟一項設定，並建立專用帳號，見<a class="xref" href="#brands-profiles">「清單中的品牌」</a>。</li>
+          <li>在設備設定中開啟 ONVIF 與 RTSP。設備有獨立的 ONVIF 使用者清單時，在其中新增使用者。</li>
           <li>檢查 HTTP 與 RTSP 連接埠。</li>
           <li>部分設備只能透過原廠的雲端 App 使用，不提供本機連線。Cam Hub 無法連接這類設備。</li>
         </ol></td>
@@ -568,7 +571,7 @@
 
   <h3 id="devices-list">設備清單</h3>
   <p>路徑：底部的<span class="ui">設備</span>分頁。</p>
-  <p>每一列顯示設備名稱、型號與位址。左側的圖示標示錄影主機或攝影機；右側的連線指示符號下方有標籤，標明類型：<span class="ui">錄影主機</span>或<span class="ui">攝影機</span>。指示符號顯示設備是否在 HTTP 連接埠接受連線；設備已開啟 HTTPS 時，改為檢查 HTTPS 連接埠（見<a class="xref" href="#devices-https">「已儲存設備的 HTTPS」</a>）。每次該列出現在畫面上時都會重新檢查，最多等待約 4 秒。</p>
+  <p>每一列顯示設備名稱、型號與位址。左側的圖示標示錄影主機或攝影機；右側的連線指示符號下方有標籤，標明類型：<span class="ui">錄影主機</span>或<span class="ui">攝影機</span>。指示符號顯示設備是否在 HTTP 連接埠（設備已開啟 HTTPS 時為 HTTPS 連接埠，見<a class="xref" href="#devices-https">「已儲存設備的 HTTPS」</a>）或 RTSP 連接埠接受連線。每次該列出現在畫面上時都會重新檢查，最多等待約 4 秒。</p>
   <div class="table-wrap"><table>
     <thead><tr><th>指示符號</th><th>意義</th></tr></thead>
     <tbody>
@@ -579,11 +582,11 @@
     </tbody>
   </table></div>
   <div class="callout note">
-    <strong class="t">指示符號只測試一個連接埠</strong>
-    <p>設備不接受所測試連接埠的連線時，即使影像正常，也可能顯示紅色符號，例如以清單中的品牌加入的攝影機。範例攝影機的位址為 <code>demo</code>，並非網路上的設備，一律顯示紅色符號。</p>
+    <strong class="t">綠色符號的意思</strong>
+    <p>有任何一個連接埠接受連線時，即顯示綠色符號。它不代表使用者名稱、密碼或影像沒有問題。範例攝影機並非網路上的設備，該列以綠色勾選標記取代指示符號。</p>
   </div>
   <p>右上角的加號按鈕會開啟選單。<span class="ui">新增設備</span>用於加入錄影主機或攝影機，見<a class="xref" href="#add">第 3 章「加入設備」</a>。在提供這兩項服務的地區，選單中還有<span class="ui">YouTube 直播</span>與<span class="ui">Twitch 頻道</span>，可將直播加入為攝影機，見<a class="xref" href="#add-streams">「加入 YouTube 直播與 Twitch 頻道」</a>。</p>
-  <figure class="phone"><picture><source type="image/webp" srcset="guide/img/devices-list-780.webp"><img src="guide/img/devices-list.jpg" alt="設備清單，列出三台錄影主機與兩支攝影機；每列右側有連線指示符號與類型標籤，上方有編輯與加號按鈕" loading="lazy" decoding="async" width="900" height="1956"></picture><figcaption>設備清單</figcaption></figure>
+  <figure class="phone"><picture><source type="image/webp" srcset="guide/img/devices-list-780.webp"><img src="guide/img/devices-list.jpg" alt="設備清單，列出三台錄影主機與兩支攝影機；每列右側有綠色勾選標記與類型標籤，上方有編輯與加號按鈕" loading="lazy" decoding="async" width="900" height="1956"></picture><figcaption>設備清單</figcaption></figure>
 
   <h4>開啟設備</h4>
   <ol class="steps">
@@ -626,7 +629,7 @@
     <li class="step">
       <p>點選<span class="ui">刪除</span>。</p>
       <p class="check"><b class="check-label">確認：</b>出現對話框<span class="ui">要刪除這台設備嗎？</span>，內容列出設備名稱與攝影機數量，並說明此動作無法復原。該設備有儲存密碼時，也會說明密碼會一併刪除。</p>
-      <figure class="phone"><picture><source type="image/webp" srcset="guide/img/devices-delete-confirm-780.webp"><img src="guide/img/devices-delete-confirm.jpg" alt="設備清單上方的確認對話框「要刪除這台設備嗎？」，附有刪除按鈕" loading="lazy" decoding="async" width="900" height="1947"></picture><figcaption>刪除設備前的確認</figcaption></figure>
+      <figure class="phone"><picture><source type="image/webp" srcset="guide/img/devices-delete-confirm-780.webp"><img src="guide/img/devices-delete-confirm.jpg" alt="設備清單上方的確認對話框「要刪除這台設備嗎？」，附有刪除按鈕" loading="lazy" decoding="async" width="900" height="1956"></picture><figcaption>刪除設備前的確認</figcaption></figure>
     </li>
     <li class="step">
       <p>點選對話框中的<span class="ui">刪除</span>。要保留設備時，改點對話框以外的任何地方。</p>
@@ -639,7 +642,7 @@
   <p>設備頁上方是資訊卡片；支援的設備在其下方顯示<span class="ui">硬碟健康</span>列；再往下，在<span class="ui">攝影機</span>標題下以縮圖顯示該設備的各支攝影機。標題為設備名稱。縮圖的欄數依畫面寬度自動調整。</p>
   <figure class="phone"><picture><source type="image/webp" srcset="guide/img/device-detail-780.webp"><img src="guide/img/device-detail.jpg" alt="錄影主機的設備頁：上方為資訊卡片，其下為攝影機標題與三支攝影機的即時縮圖，右上角有三個按鈕" loading="lazy" decoding="async" width="900" height="1956"></picture><figcaption>設備頁</figcaption></figure>
   <ul>
-    <li><b>資訊卡片</b>：顯示設備名稱與類型，以及<span class="ui">型號</span>、<span class="ui">IP 位址</span>、<span class="ui">連接埠</span>（設備的 HTTP 連接埠）、<span class="ui">HTTPS</span>（HTTPS 連接埠，只在開啟 HTTPS 時顯示）、<span class="ui">序號</span>、<span class="ui">韌體</span>與<span class="ui">攝影機</span>（攝影機數量）。序號與韌體只在設備有回報時顯示。YouTube 直播或 Twitch 頻道以<span class="ui">連結</span>列取代<span class="ui">IP 位址</span>與<span class="ui">連接埠</span>。</li>
+    <li><b>資訊卡片</b>：顯示設備名稱與類型，以及<span class="ui">型號</span>、<span class="ui">IP 位址</span>、<span class="ui">連接埠</span>（設備的 HTTP 連接埠）、<span class="ui">HTTPS</span>（HTTPS 連接埠，只在開啟 HTTPS 時顯示）、<span class="ui">使用者名稱</span>（僅在已儲存使用者名稱時顯示）、<span class="ui">序號</span>、<span class="ui">韌體</span>與<span class="ui">攝影機</span>（攝影機數量）。序號與韌體只在設備有回報時顯示。對於以純 RTSP 加入的攝影機或處於攝影機模式的裝置，頁面會顯示<span class="ui">RTSP 連接埠</span>，取代原本的<span class="ui">連接埠</span>。YouTube 直播或 Twitch 頻道以<span class="ui">連結</span>列取代<span class="ui">IP 位址</span>與<span class="ui">連接埠</span>。</li>
     <li><b><span class="ui">硬碟健康</span></b>：開啟設備的硬碟報告，見<a class="xref" href="#devices-health">「硬碟健康」</a>。該列右側的橘色三角形或紅色符號，表示上一次讀取時最嚴重的硬碟判定結果。</li>
     <li><b>縮圖</b>：錄影主機的每支攝影機各顯示一個縮圖；獨立攝影機只有一支攝影機，顯示一個縮圖。每個縮圖的左下角顯示攝影機編號與名稱。縮圖依<span class="path"><span class="ui">設定</span> › <span class="ui">預設畫質</span> › <span class="ui">多支攝影機</span></span>使用 SD 或 HD，未變更時為 SD。設定變更後，此頁立即套用；此頁本身沒有 SD 與 HD 的切換按鈕。</li>
     <li><b>重新整理</b>：開啟設備頁時（同一台設備每分鐘最多一次），以及每次在頁面上向下拉時，Cam Hub 會向設備重新讀取攝影機清單。名稱與連線狀態會更新，設備新增的攝影機會出現，設備已移除的攝影機會消失。新出現的攝影機只有在方案還有空的名額時才會啟用，並由有訊號的攝影機優先取得名額（見<a class="xref" href="#devices-plan">「方案限額與啟用攝影機」</a>）；沒有取得名額的新攝影機顯示為<span class="ui">已停用</span>。原有的攝影機維持原本的啟用或停用狀態，在 Cam Hub 中設定的名稱也會保留。設備沒有回應，或回傳的清單看起來不完整（完全沒有攝影機，或以單一攝影機取代多支攝影機）時，清單維持原狀，也不顯示訊息。</li>
@@ -776,7 +779,7 @@
     <li>設備沒有透過 HTTPS 回應時，畫面以橘字顯示<span class="ui">這台設備剛才沒有透過 HTTPS 回應。</span>，開關無法開啟。</li>
     <li>區塊下方的說明為<span class="ui">除非您開啟，否則維持關閉。開啟 HTTPS 後，Cam Hub 與這台設備之間的通訊會加密，而且只接受這裡顯示的憑證，或公開憑證機構為此位址簽發的憑證（因此憑證自動續期後仍可連線）；可以的話，請與設備自己網頁上顯示的憑證比對。透過 RTSP 傳送的影像不會因此設定而加密。</span></li>
     <li><b>關閉 HTTPS</b>：關閉<span class="ui">使用 HTTPS</span>，再點選<span class="ui">儲存</span>。Cam Hub 會先確認設備能以已儲存的帳號密碼透過一般 HTTP 回應；不能時不做任何變更，畫面顯示<span class="ui">這台設備沒有透過一般 HTTP 回應，因此 HTTPS 維持開啟。</span>關閉 HTTPS 會忘記已信任的憑證，再次開啟時會重新檢查憑證。</li>
-    <li><b>憑證變更</b>：設備出示的憑證與信任的憑證不同，而且不是公開憑證機構為該位址簽發的憑證時，Cam Hub 不會連線，縮圖顯示<span class="ui">這台設備的安全憑證已變更。請到設備編輯選單中的「HTTPS」檢查。</span>此時 HTTPS 畫面顯示新的指紋與<span class="ui">這台設備目前出示的憑證，與開啟 HTTPS 時信任的憑證不同。只有在您知道它為何改變時（例如設備重置後），才點選「儲存」信任它。</span>點選<span class="ui">儲存</span>後，經過與開啟 HTTPS 相同的確認，才會信任新的憑證。</li>
+    <li><b>憑證變更</b>：設備出示的憑證與信任的憑證不同，而且不是公開憑證機構為該位址簽發的憑證時，Cam Hub 不會連線，縮圖顯示<span class="ui">這台設備的安全憑證已變更。請到設備頁面的「HTTPS」檢查。</span>此時 HTTPS 畫面顯示新的指紋與<span class="ui">這台設備目前出示的憑證，與開啟 HTTPS 時信任的憑證不同。只有在您知道它為何改變時（例如設備重置後），才點選「儲存」信任它。</span>點選<span class="ui">儲存</span>後，經過與開啟 HTTPS 相同的確認，才會信任新的憑證。</li>
     <li>設備改在其他 HTTPS 連接埠以相同憑證回應時，畫面顯示新的連接埠，點選<span class="ui">儲存</span>即儲存，不會出現警告。</li>
     <li>HTTPS 設定連同連接埠與信任的憑證，會隨 iCloud 備份與分享代碼一起帶走，但還原或匯入一律不會關閉 HTTPS，見<a class="xref" href="#share-contents">「備份與代碼的內容」</a>。</li>
   </ul>
@@ -1169,7 +1172,7 @@
   <h4>分頁沒有內容時</h4>
   <ul>
     <li>尚未加入任何設備：畫面顯示<span class="ui">沒有設備</span>與<span class="ui">請先在「設備」分頁新增設備。</span>加入方式見<a class="xref" href="#add">第 3 章「加入設備」</a>。</li>
-    <li>設備沒有已啟用的攝影機，或所有攝影機都被<span class="ui">隱藏無訊號攝影機</span>隱藏：畫面顯示<span class="ui">沒有已啟用的攝影機</span>與<span class="ui">請在設備頁面啟用攝影機。</span>見<a class="xref" href="#devices-choose">「選擇顯示哪些攝影機」</a>。</li>
+    <li>設備沒有已啟用的攝影機：畫面顯示<span class="ui">沒有已啟用的攝影機</span>與<span class="ui">請在設備頁面啟用攝影機。</span>見<a class="xref" href="#devices-choose">「選擇顯示哪些攝影機」</a>。所有攝影機都被<span class="ui">隱藏無訊號攝影機</span>隱藏時，畫面顯示<span class="ui">所有攝影機都已隱藏</span>。</li>
   </ul>
   <div class="shots pair">
     <figure class="phone"><picture><source type="image/webp" srcset="guide/img/live-empty-780.webp"><img src="guide/img/live-empty.jpg" alt="尚未加入設備時的即時分頁，顯示沒有設備的訊息" loading="lazy" decoding="async" width="900" height="1956"></picture><figcaption>沒有設備時的即時分頁</figcaption></figure>
@@ -1276,12 +1279,12 @@
     </li>
     <li class="step">
       <p>點選<span class="ui">即時</span>分頁。</p>
-      <p class="check"><b class="check-label">確認：</b>沒有訊號的攝影機不再出現在牆面上。設備的攝影機全部被隱藏時，畫面顯示<span class="ui">沒有已啟用的攝影機</span>。</p>
+      <p class="check"><b class="check-label">確認：</b>沒有訊號的攝影機不再出現在牆面上。設備的攝影機全部被隱藏時，畫面顯示<span class="ui">所有攝影機都已隱藏</span>。</p>
     </li>
   </ol>
   <ul>
     <li><b>哪些攝影機會被隱藏</b>：設備回報沒有訊號的攝影機，以及串流連續兩次無法開啟的攝影機。攝影機被隱藏之前，Cam Hub 會再試一次。</li>
-    <li><b>被隱藏的攝影機何時回來</b>：被隱藏的攝影機不會再被嘗試，直到 App 回到前景、將開關關閉後再開啟，或為該設備儲存新的帳號密碼、儲存變更後的 HTTPS 設定為止（見<a class="xref" href="#devices-credentials">「變更設備的使用者名稱與密碼」</a>與<a class="xref" href="#devices-https">「已儲存設備的 HTTPS」</a>）。此時攝影機會再試一次：有畫面時留在牆面上，再次失敗時又被隱藏。設備回報沒有訊號的攝影機，在設備再次回報有訊號時回來；回報的內容在設備頁讀取攝影機清單時更新。</li>
+    <li><b>被隱藏的攝影機何時回來</b>：被隱藏的攝影機不會再被嘗試，直到 App 回到前景、將開關關閉後再開啟，或為該設備儲存新的帳號密碼、儲存變更後的 HTTPS 設定為止（見<a class="xref" href="#devices-credentials">「變更設備的使用者名稱與密碼」</a>與<a class="xref" href="#devices-https">「已儲存設備的 HTTPS」</a>）。此時攝影機會再試一次：有畫面時留在牆面上，再次失敗時又被隱藏。如果攝影機因設備回報無訊號而隱藏，設備再次回報有訊號時，攝影機就會重新顯示。每次在設備頁面讀取攝影機清單時，Cam Hub 都會更新訊號狀態。Cam Hub 開啟期間，也會約每 5 分鐘更新一次。</li>
     <li><b>適用範圍</b>：即時分頁與全螢幕牆，包含設備頁的全螢幕牆。此設定屬於 App 設定的備份內容，並會被<span class="ui">還原預設設定</span>重設，見<a class="xref" href="#settings-reset">「重設：還原預設設定、刪除所有資料、刪除 iCloud 備份」</a>。</li>
   </ul>
 </section>
@@ -1619,7 +1622,8 @@
     <li>每個視窗都是獨立的觀看畫面，有各自的時間軸與回放。同一支攝影機的兩個視窗共用設備的即時影像。</li>
     <li>設備頁上每支攝影機的選單都提供<span class="ui">在新視窗中開啟</span>，已停用或已暫停的攝影機也不例外。已停用的攝影機在視窗中顯示其靜態畫面、<span class="ui">由於授權數量不足，無法播放</span>與<span class="ui">查看方案</span>，即使方案仍有名額也是如此。要觀看該攝影機，請在設備頁上啟用（見<a class="xref" href="#devices-plan">「方案限額與啟用攝影機」</a>），再關閉視窗並重新開啟。以<span class="ui">暫停畫面</span>暫停的錄影主機攝影機，在視窗中照常播放。</li>
     <li>以系統的視窗控制項目關閉視窗。</li>
-    <li>攝影機已被刪除時，視窗顯示黑色畫面，中央有帶斜線的攝影機符號。</li>
+    <li>還原備份後，若備份中有這支攝影機，視窗會繼續顯示它。</li>
+    <li>視窗開啟期間刪除攝影機時，視窗會自動關閉。系統重新開啟視窗，而攝影機已不存在時，視窗顯示黑色畫面，中央有帶斜線的攝影機符號。</li>
   </ul>
 
   <h3 id="single-duo">摺疊 iPhone Duo 時的單機畫面</h3>
@@ -1731,10 +1735,10 @@
       <tr><td><span class="ui">使用者名稱或密碼錯誤。</span>與<span class="ui">重試</span></td><td>設備拒絕了帳號。Cam Hub 對一台設備的所有攝影機只登入一次；被拒絕後，約一分鐘內不會再登入該設備，以免帳號被鎖定，因此這段時間內點選<span class="ui">重試</span>會顯示相同的訊息。設備上的密碼變更後，請以<span class="ui">編輯帳號密碼</span>輸入新密碼，見<a class="xref" href="#devices-credentials">「變更設備的使用者名稱與密碼」</a>。</td></tr>
       <tr><td><span class="ui">短時間內要求太多次，請稍候一分鐘再試。</span>與<span class="ui">重試</span></td><td>短時間內有過多要求送到設備或其服務。此情況下 Cam Hub 不會自行重試。等待一分鐘後，點選<span class="ui">重試</span>。</td></tr>
       <tr><td><span class="ui">沒有儲存密碼，請到「設備」重新輸入。</span>與<span class="ui">重試</span></td><td>這部 iPhone 或 iPad 上沒有儲存該設備的密碼，例如換用新機之後。Cam Hub 不會向設備送出任何請求。請重新輸入密碼，或還原 iCloud 備份，見<a class="xref" href="#devices-password-missing">「沒有儲存密碼的設備」</a>。</td></tr>
-      <tr><td><span class="ui">這台設備的安全憑證已變更。請到設備編輯選單中的「HTTPS」檢查。</span>與<span class="ui">重試</span></td><td>該設備已開啟 HTTPS，而設備出示的憑證與信任的憑證不同。在檢查憑證之前，Cam Hub 不會連線，見<a class="xref" href="#devices-https">「已儲存設備的 HTTPS」</a>。</td></tr>
+      <tr><td><span class="ui">這台設備的安全憑證已變更。請到設備頁面的「HTTPS」檢查。</span>與<span class="ui">重試</span></td><td>該設備已開啟 HTTPS，而設備出示的憑證與信任的憑證不同。在檢查憑證之前，Cam Hub 不會連線，見<a class="xref" href="#devices-https">「已儲存設備的 HTTPS」</a>。</td></tr>
       <tr><td><span class="ui">無法載入這台設備已儲存的密碼。</span>與<span class="ui">重試</span></td><td>無法讀取已儲存的密碼。請在設備頁以<span class="ui">編輯帳號密碼</span>重新輸入，見<a class="xref" href="#devices-credentials">「變更設備的使用者名稱與密碼」</a>。</td></tr>
       <tr><td><span class="ui">此錄影主機的影像經過加密，Cam Hub 無法透過它專用的協定讀取。請重新新增，並在「連線方式」選擇 ONVIF。</span></td><td>錄影主機以其專用的協定傳送加密的影像。請以 ONVIF 作為連線方式重新加入，見<a class="xref" href="#add-methods">「連線方式的選擇」</a>。</td></tr>
-      <tr><td><span class="ui">錄影主機沒有播放這段錄影，可能已被覆寫——請選擇其他時間。</span></td><td>錄影主機拒絕播放該段錄影，例如錄影已被覆寫。請在時間軸上選擇其他時間。</td></tr>
+      <tr><td><span class="ui">錄影主機沒有播放這段錄影，可能已被覆寫——請選擇其他時間。</span>與<span class="ui">重試</span></td><td>錄影主機拒絕播放該段錄影，例如錄影已被覆寫。請在時間軸上選擇其他時間。</td></tr>
       <tr><td>靜態畫面與<span class="ui">由於授權數量不足，無法播放</span>、<span class="ui">查看方案</span></td><td>方案未涵蓋這支攝影機，例如單機畫面開啟期間訂閱已到期，見<a class="xref" href="#plans-locked">「方案未涵蓋的攝影機」</a>。點選<span class="ui">查看方案</span>開啟方案頁，或依<a class="xref" href="#devices-plan">「方案限額與啟用攝影機」</a>的說明釋出名額。方案重新涵蓋該攝影機時，錄影從停止時的位置繼續播放。</td></tr>
       <tr><td><span class="ui">這支攝影機的 HD 畫面正被其他裝置使用，已改用 SD。</span>與<span class="ui">重試 HD</span></td><td>其他裝置正在使用這支攝影機的 HD 串流，見<a class="xref" href="#single-hd-busy">「HD 畫面被其他裝置使用時」</a>。</td></tr>
       <tr><td><span class="ui">錄影已播完</span>與<span class="ui">回到即時</span></td><td>播放中的錄影沒有後續內容，見<a class="xref" href="#playback-playing">「播放錄影期間」</a>。</td></tr>
@@ -1742,7 +1746,7 @@
     </tbody>
   </table></div>
   <div class="shots pair">
-    <figure class="phone"><picture><source type="image/webp" srcset="guide/img/single-reconnecting-780.webp"><img src="guide/img/single-reconnecting.jpg" alt="串流重新連線時的單機畫面：黑色的影像區顯示轉圈圖示與「重新連線中…」，右上角為「即時」標籤，右下角為鏡頭控制按鈕；其下為控制列，左側為「快照」與紅色錄製按鈕，右側為 SD 與 HD 切換，再下為「無法連線到這台設備。」與時間軸是空的錄影區塊" loading="lazy" decoding="async" width="900" height="1956"></picture><figcaption>重新連線時的畫面</figcaption></figure>
+    <figure class="phone"><picture><source type="image/webp" srcset="guide/img/single-reconnecting-780.webp"><img src="guide/img/single-reconnecting.jpg" alt="串流重新連線時的單機畫面：黑色的影像區顯示轉圈圖示與「重新連線中…」，右上角為「即時」標籤；其下為控制列，左側為「快照」與紅色錄製按鈕，右側為 SD 與 HD 切換，再下為「無法連線到這台設備。」與錄影區塊，其中時間軸是空的，下方有「重試」按鈕" loading="lazy" decoding="async" width="900" height="1956"></picture><figcaption>重新連線時的畫面</figcaption></figure>
     <figure class="phone"><picture><source type="image/webp" srcset="guide/img/single-failed-780.webp"><img src="guide/img/single-failed.jpg" alt="單機畫面：深色的影像區顯示失敗訊息與重試按鈕" loading="lazy" decoding="async" width="900" height="1956"></picture><figcaption>失敗訊息與重試按鈕</figcaption></figure>
   </div>
   <ol class="steps">
@@ -1936,9 +1940,9 @@
       <tr><td><span class="ui">這一天沒有事件。</span></td><td>該日沒有事件，適用於其他所有設備。</td></tr>
       <tr><td><span class="ui">此設備無法搜尋人員事件索引。</span></td><td>設備不回應偵測到人員的搜尋時（例如沒有人員索引的較舊錄影主機），在<span class="ui">事件錄影</span>下取代清單顯示。此時設備因事件而產生的錄影不會列出，但仍可從時間軸上的紅色長條播放。連續錄影的清單不受影響。</td></tr>
       <tr><td><span class="ui">此設備無法搜尋其事件。</span></td><td>同上，適用於標示移動與警報輸入的設備。</td></tr>
-      <tr><td>時間軸上方帶警告符號的訊息：<span class="ui">這個帳號無法讀取這台設備上的錄影。</span>、<span class="ui">無法連線到這台設備。</span>、<span class="ui">這台設備無法辨識這支攝影機的錄影。</span>或<span class="ui">這支攝影機離線。</span></td><td>該日的搜尋因訊息所述的原因而失敗。訊息顯示期間，仍可更換日期，嘗試其他日期。帳號的問題，請檢查使用者名稱、密碼，以及帳號在設備上的權限；連線的問題，見<a class="xref" href="#trouble">第 15 章「疑難排解」</a>。</td></tr>
-      <tr><td><span class="ui">短時間內要求太多次，請稍候一分鐘再試。</span></td><td>設備或其服務因要求過多而拒絕了搜尋，或設備仍在處理先前的搜尋。等待一分鐘後，重新選擇日期。</td></tr>
-      <tr><td>同一位置的其他訊息，例如<span class="ui">設備回覆了非預期的內容。</span>、<span class="ui">連線逾時。</span>或<span class="ui">發生錯誤。請再試一次。</span></td><td>搜尋因其他原因而失敗。請重新選擇日期。訊息持續出現時，見<a class="xref" href="#trouble">第 15 章「疑難排解」</a>。</td></tr>
+      <tr><td>時間軸上方帶警告符號的訊息：<span class="ui">這個帳號無法讀取這台設備上的錄影。</span>、<span class="ui">無法連線到這台設備。</span>、<span class="ui">這台設備無法辨識這支攝影機的錄影。</span>或<span class="ui">這支攝影機離線。</span></td><td>該日的搜尋因訊息所述的原因而失敗。訊息顯示期間，仍可更換日期，嘗試其他日期。清單的位置會出現<span class="ui">重試</span>，點選後再次搜尋同一天。帳號的問題，請檢查使用者名稱、密碼，以及帳號在設備上的權限；連線的問題，見<a class="xref" href="#trouble">第 15 章「疑難排解」</a>。</td></tr>
+      <tr><td><span class="ui">短時間內要求太多次，請稍候一分鐘再試。</span></td><td>設備或其服務因要求過多而拒絕了搜尋，或設備仍在處理先前的搜尋。等待一分鐘後，點選<span class="ui">重試</span>。</td></tr>
+      <tr><td>同一位置的其他訊息，例如<span class="ui">設備回覆了非預期的內容。</span>、<span class="ui">連線逾時。</span>或<span class="ui">發生錯誤。請再試一次。</span></td><td>搜尋因其他原因而失敗。請點選<span class="ui">重試</span>。訊息持續出現時，見<a class="xref" href="#trouble">第 15 章「疑難排解」</a>。</td></tr>
     </tbody>
   </table></div>
 
@@ -2016,8 +2020,8 @@
   <ol class="steps">
     <li class="step">
       <p>開始播放一段錄影，並將 iPhone 轉為橫向。</p>
-      <p class="check"><b class="check-label">確認：</b>影像佈滿螢幕。影像下緣有一條控制條，包含標籤<span class="ui">回放 15:00:03</span>、速度按鈕、<span class="ui">回到即時</span>與時間軸。</p>
-      <figure class="land"><picture><source type="image/webp" srcset="guide/img/playback-landscape-1100.webp 1100w, guide/img/playback-landscape-1600.webp 1600w" sizes="(min-width: 800px) 760px, 94vw"><img src="guide/img/playback-landscape.jpg" alt="橫向的錄影回放：影像佔滿螢幕高度，上方有返回按鈕、中央的回放標籤與紅色錄製按鈕；下緣的控制條包含回放標籤、速度按鈕、回到即時與時間軸" loading="lazy" decoding="async" width="1600" height="736"></picture><figcaption>橫向的錄影回放</figcaption></figure>
+      <p class="check"><b class="check-label">確認：</b>影像佈滿螢幕。影像上方顯示標籤<span class="ui">回放 15:00:03</span>；影像下緣有一條控制條，包含速度按鈕、<span class="ui">回到即時</span>與時間軸。</p>
+      <figure class="land"><picture><source type="image/webp" srcset="guide/img/playback-landscape-1100.webp 1100w, guide/img/playback-landscape-1600.webp 1600w" sizes="(min-width: 800px) 760px, 94vw"><img src="guide/img/playback-landscape.jpg" alt="橫向的錄影回放：影像佔滿螢幕高度，上方有返回按鈕、中央的回放標籤與紅色錄製按鈕；下緣的控制條包含速度按鈕、回到即時與時間軸" loading="lazy" decoding="async" width="1600" height="736"></picture><figcaption>橫向的錄影回放</figcaption></figure>
     </li>
     <li class="step">
       <p>在控制條中拖曳時間軸，並在想看的時間放開手指。</p>
@@ -2215,7 +2219,7 @@
       <tr><td>攝影機列</td><td>每台設備一個區塊，每支攝影機一列：圓圈、縮圖、攝影機編號與名稱。縮圖只對方案涵蓋且可以播放的攝影機顯示即時畫面，其餘顯示與牆上格子相同的底板：<span class="ui">已暫停</span>、<span class="ui">已停用</span>、超出方案的攝影機的靜態畫面，或<span class="ui">無訊號</span>，見<a class="xref" href="#lvm-states">「格子無法顯示攝影機時」</a>。YouTube 與 Twitch 直播只顯示名稱。</td></tr>
       <tr><td>勾選順序</td><td>新勾選的攝影機放進牆上第一個未使用的格子；沒有未使用的格子時，放在最後一個有內容的格子之後。要把攝影機放進指定的格子，在<span class="ui">排列牆面</span>使用<span class="ui">在這裡放攝影機</span>，見<a class="xref" href="#lvm-arrange">「排列牆面與格子」</a>。</td></tr>
       <tr><td>重複</td><td>同一支攝影機在同一面牆上只能放一次。</td></tr>
-      <tr><td><span class="ui">SD</span> ｜ <span class="ui">HD</span></td><td>勾選後，該列右側出現畫質選擇鈕，新加入的攝影機預設為 <span class="ui">SD</span>。YouTube 與 Twitch 直播沒有選擇鈕，畫質依格子的大小而定。</td></tr>
+      <tr><td><span class="ui">SD</span> ｜ <span class="ui">HD</span></td><td>勾選後，該列右側出現畫質選擇鈕；寬度不足以並排時，選擇鈕位於名稱下方。新加入的攝影機預設為 <span class="ui">SD</span>。YouTube 與 Twitch 直播沒有選擇鈕，畫質依格子的大小而定。</td></tr>
       <tr><td><span class="ui">全部 SD</span>、<span class="ui">全部 HD</span></td><td>頁面上方的兩個按鈕，一次改變所有已選攝影機的畫質。</td></tr>
       <tr><td><span class="ui">沒有設備</span></td><td>尚未加入任何設備時顯示，並提示先新增設備。</td></tr>
     </tbody>
@@ -2417,7 +2421,7 @@
   <p>預期結果：牆面依自己畫的版面呈現，大格中是重要的攝影機。控制面板見<a class="xref" href="#webhook">第 9 章「控制面板與 Webhook」</a>。牆面的格子、大格的位置與每格的內容都儲存在這台裝置；換裝置時，備份與還原可一併帶走，見<a class="xref" href="#lvm-settings">「設定中的 LiveView Mix」</a>。</p>
 
   <h3 id="lvm-arrange">排列牆面與格子</h3>
-  <p>路徑：<span class="path"><span class="ui">LiveView Mix</span> › <span class="ui">調整版面</span> › <span class="ui">排列牆面</span></span>。此處決定每個格子放什麼。標題為<span class="ui">排列</span>，畫面由上而下為：版面列、畫布、<span class="ui">提示</span>與<span class="ui">順序</span>清單。<span class="ui">排列牆面</span>在已選攝影機，或已有設備時即可使用。</p>
+  <p>路徑：<span class="path"><span class="ui">LiveView Mix</span> › <span class="ui">調整版面</span> › <span class="ui">排列牆面</span></span>。此處決定每個格子放什麼。標題為<span class="ui">排列</span>，畫面由上而下為：版面列、畫布、<span class="ui">提示</span>與<span class="ui">順序</span>清單。iPhone 橫拿時，畫布位於<span class="ui">提示</span>與<span class="ui">順序</span>清單的旁邊。<span class="ui">排列牆面</span>在已選攝影機，或已有設備時即可使用。</p>
   <figure class="phone clip"><video class="clip" src="guide/vid/rec-arrange-swap.mp4" poster="guide/img/rec-arrange-swap-780.webp" aria-label="調整牆面順序：把一個畫面拖到另一個畫面上，兩者互換；拖到空格則移到該處。" muted loop playsinline preload="metadata"></video><figcaption>調整牆面順序：把一個畫面拖到另一個畫面上，兩者互換；拖到空格則移到該處。</figcaption></figure>
   <figure class="phone"><picture><source type="image/webp" srcset="guide/img/lvm-arrange-full-780.webp"><img src="guide/img/lvm-arrange-full.jpg" alt="排列頁面：上方是版面列，中間的畫布顯示十個格子，第 9 格為控制面板、第 10 格為時鐘，下方是提示與順序清單" loading="lazy" decoding="async" width="900" height="1956"></picture><figcaption>排列頁面</figcaption></figure>
   <ul>
@@ -2426,8 +2430,8 @@
     <li><b>尚未使用的格子</b>：以虛線與 + 標示，是沒有任何內容的格子，可能位於有內容的格子之間，也可能在最後一格之後。點選後可選擇要放入的內容，見下表。</li>
     <li><b>頁面切換</b>：格子多於版面容量時，畫布下方出現左右箭頭與<span class="ui" data-ui="value">第 1 頁，共 2 頁</span>；也可以左右滑動換頁。目前這一頁完全沒有內容時，箭頭旁出現<span class="ui">刪除這一頁</span>：刪除這一頁後，其後的頁面各往前移一頁，格子位置不變。排列頁面上的<span class="ui">取消</span>可以復原。</li>
     <li><b><span class="ui">提示</span></b>：可收合的說明。收合狀態會被記住。</li>
-    <li><b><span class="ui">順序</span>清單</b>：只列出有內容的格子，每列標示自己的格子編號。攝影機列上方是攝影機名稱，下方是設備名稱。其他列顯示內容種類（<span class="ui">控制</span>、<span class="ui">時鐘</span>、<span class="ui">標籤</span>、<span class="ui">格子圖片</span>，只有顏色的格子則為<span class="ui">空格</span>）；控制面板列另外顯示面板標題，標籤列顯示標籤的文字，方便分辨同種類的格子。</li>
-    <li>工具列：左上角<span class="ui">取消</span>，右上角<span class="ui" data-ui="system">編輯</span>與<span class="ui">完成</span>。</li>
+    <li><b><span class="ui">順序</span>清單</b>：只列出有內容的格子，每列標示自己的格子編號。攝影機列上方是攝影機名稱，下方是設備名稱；兩者相同時只顯示一個名稱。其他列顯示內容種類（<span class="ui">控制</span>、<span class="ui">時鐘</span>、<span class="ui">標籤</span>、<span class="ui">格子圖片</span>，只有顏色的格子則為<span class="ui">空格</span>）；控制面板列另外顯示面板標題，標籤列顯示標籤的文字，方便分辨同種類的格子。</li>
+    <li>工具列：左上角<span class="ui">取消</span>，右上角<span class="ui">完成</span>。<span class="ui" data-ui="system">編輯</span>位於標題<span class="ui">順序</span>旁。</li>
   </ul>
   <figure class="phone"><picture><source type="image/webp" srcset="guide/img/lvm-arrange-pages-780.webp"><img src="guide/img/lvm-arrange-pages.jpg" alt="排列頁面：牆面有兩頁時，畫布下方出現左右箭頭與第 1 頁，共 2 頁" loading="lazy" decoding="async" width="900" height="1956"></picture><figcaption>牆面有兩頁時的頁面切換</figcaption></figure>
   <p>點選尚未使用的格子，會出現以格子編號為標題的選單，例如<span class="ui" data-ui="value">第 7 格</span>：</p>
@@ -2480,7 +2484,7 @@
   <p>以清單互換位置與清空格子：</p>
   <ol class="steps">
     <li class="step">
-      <p>點選右上角的<span class="ui" data-ui="system">編輯</span>。</p>
+      <p>點選標題<span class="ui">順序</span>旁的<span class="ui" data-ui="system">編輯</span>。</p>
       <p class="check"><b class="check-label">確認：</b><span class="ui">順序</span>清單的每一列出現排序把手與移除按鈕。</p>
     </li>
     <li class="step">
@@ -2783,7 +2787,7 @@
     <li>在 LiveView Mix 分頁中，每張畫布都依自己的版面顯示牆面，並有自己的牆面頁，與全螢幕牆面相同。沒有預覽說明，也沒有<span class="ui">排列：自動</span>按鈕。</li>
     <li>點選畫布上的攝影機，會在該畫布內開啟這支攝影機的單機畫面，說明見<a class="xref" href="#lvm-closeup">「開啟單一攝影機」</a>中的「從全螢幕牆面開啟」。點選超出方案的攝影機的靜態畫面沒有作用。</li>
     <li><span class="ui">全螢幕</span>以滿版方式同時開啟兩張畫布，上方畫布左上角有 <span class="ui" data-ui="icon">✕</span> 按鈕。</li>
-    <li>只容得下一張畫布時（iPhone Duo 完全展開、闔上，或像書本一樣直拿），全螢幕牆面與分頁相同，一次顯示一張畫布。只有上方畫布（或取代它的直向頁面）有 <span class="ui" data-ui="icon">✕</span>。畫面顯示下方畫布時，要關閉牆面，先在它的第一個牆面頁往回滑，回到上方畫布，再點選 <span class="ui" data-ui="icon">✕</span>。</li>
+    <li>只容得下一張畫布時（iPhone Duo 完全展開、闔上，或像書本一樣直拿），全螢幕牆面與分頁相同，一次顯示一張畫布。畫面上的畫布都有 <span class="ui" data-ui="icon">✕</span>，點選即可關閉牆面。</li>
     <li>顯示兩張畫布期間，編輯頁面沒有<span class="ui">橫向頁面</span>與<span class="ui">直向頁面</span>切換鈕。</li>
     <li>下方畫布的控制面板只在兩張畫布開啟期間計入方案額度，並出現在 Apple Watch 上。</li>
     <li>下方畫布會隨備份帶走。在 iPhone 或 iPad 上還原時會保留但不顯示；再次在 iPhone Duo 上還原時，下方畫布隨之恢復。</li>
@@ -3535,7 +3539,7 @@ Content-Type: application/json
   <ol class="steps">
     <li class="step">
       <p>在裝有 Cam Hub 的 iPhone 或 iPad 上，點選收到的分享連結。</p>
-      <p class="check"><b class="check-label">確認：</b>Cam Hub 開啟<span class="ui">匯入攝影機</span>頁面，代碼已填入文字框。代碼已鎖定時，顯示對應的鎖頭提示。</p>
+      <p class="check"><b class="check-label">確認：</b>Cam Hub 開啟<span class="ui">匯入攝影機</span>頁面，代碼已填入文字框。點選<span class="ui">完成</span>會關閉頁面，不進行匯入。代碼已鎖定時，顯示對應的鎖頭提示。</p>
     </li>
     <li class="step">
       <p>點選<span class="ui">匯入攝影機</span>，已鎖定時再輸入 PIN 或密碼。</p>
@@ -3648,7 +3652,7 @@ Content-Type: application/json
     <li><b>兩個目的地各自獨立</b>。每次對<span class="ui">我的備份</span>點選<span class="ui">立即備份</span>，都會新增一份備份，先前的備份保留到刪除為止（見<a class="xref" href="#share-versions">「多份具名備份：重新命名與刪除」</a>）。<span class="ui">Apple TV</span>目的地只保留一份，每次備份都會取代它。備份到其中一個目的地，不會改動另一個。</li>
     <li><b>iPhone 與 iPad 可以還原任何一份備份，Apple TV 只能還原<span class="ui">Apple TV</span>那一份</b>。在 iPhone 或 iPad 上改了設備或牆之後，須再備份一次到<span class="ui">Apple TV</span>，電視才會取得新的內容。</li>
     <li><b>備份空間有上限</b>。所有備份，也就是<span class="ui">我的備份</span>的每一份與 Apple TV 副本，合計共用約 <code>1 MB</code> 的 iCloud 空間，其中大部分由格子圖片占用。空間已滿時，頁面顯示<span class="ui">Cam Hub 在 iCloud 的備份空間已滿。請刪除較舊的備份或移除一些格子圖片後再試。</span></li>
-    <li>這台裝置未登入 iCloud 時，頁面顯示橘色的<span class="ui">僅儲存在這台裝置上。登入 iCloud 後才會在雲端保留一份備份。</span>無法儲存備份時，顯示<span class="ui">無法儲存備份。請確認您已登入 iCloud。</span>或<span class="ui">備份失敗。請確認已登入 iCloud 後再試一次。</span></li>
+    <li>這台裝置未登入 iCloud 時，頁面顯示橘色的<span class="ui">僅儲存在這台裝置上。登入 iCloud 後才會在雲端保留一份備份。</span>無法儲存備份時，顯示<span class="ui">無法儲存備份。請再試一次。</span></li>
     <li><b>刪除所有資料之前先備份</b>。<span class="ui">刪除所有資料</span>會移除這台裝置上的所有設備與已儲存的密碼，iCloud 備份不受影響，之後可依<a class="xref" href="#share-restore">「從 iCloud 還原」</a>還原。沒有 iCloud 備份時，設備密碼無法找回。見<a class="xref" href="#settings">第 13 章「設定」</a>。</li>
   </ul>
   <div class="callout note">
@@ -3695,7 +3699,7 @@ Content-Type: application/json
     <li>名稱開頭與結尾的空格會被移除。重新命名只改變名稱，備份的內容與日期維持不變。</li>
     <li>在使用同一個 Apple 帳號的其他裝置上建立、重新命名或刪除的備份，會在 iCloud 同步後反映在清單中，頁面開啟時也是如此。</li>
     <li>以較早版本的 Cam Hub 製作的備份，會以其中一份備份的形式出現在清單中。</li>
-    <li>新名稱無法儲存時，出現警示<span class="ui">無法儲存備份。請確認您已登入 iCloud。</span></li>
+    <li>新名稱無法儲存時，出現警示<span class="ui">無法儲存備份。請再試一次。</span></li>
     <li>要一次刪除所有備份，見<a class="xref" href="#share-delete">「刪除所有 iCloud 備份」</a>。</li>
   </ul>
 
@@ -3708,7 +3712,7 @@ Content-Type: application/json
     </li>
     <li class="step">
       <p>在<span class="ui">備份與還原</span>區塊點選<span class="ui">從 iCloud 還原</span>。</p>
-      <p class="check"><b class="check-label">確認：</b>畫面顯示<span class="ui">從 iCloud 還原</span>頁面，<span class="ui">來源</span>選擇器已選取<span class="ui">我的備份</span>，其下是<span class="ui">選擇備份</span>清單與<span class="ui">還原</span>按鈕。最新的備份標有勾號。找不到備份時，清單顯示<span class="ui">iCloud 中找不到備份。請先用登入相同 Apple 帳號的 iPhone 進行備份。</span>，<span class="ui">還原</span>按鈕無法點選。</p>
+      <p class="check"><b class="check-label">確認：</b>畫面顯示<span class="ui">從 iCloud 還原</span>頁面，<span class="ui">來源</span>選擇器已選取<span class="ui">我的備份</span>，其下是<span class="ui">選擇備份</span>清單與<span class="ui">還原</span>按鈕。最新的備份標有勾號。找不到備份時，清單顯示<span class="ui">iCloud 中找不到備份。請先用登入相同 Apple 帳號的 iPhone 或 iPad 進行備份。</span>，<span class="ui">還原</span>按鈕無法點選。</p>
     </li>
     <li class="step">
       <p>點選要還原的備份。</p>
@@ -4159,7 +4163,7 @@ Content-Type: application/json
     <thead><tr><th>項目</th><th>意義</th></tr></thead>
     <tbody>
       <tr><td>大字數字</td><td>速度，單位為 <code>km/h</code>，四捨五入為整數。第一次量測之前顯示 <span class="ui" data-ui="value">—</span>。裝置靜止時顯示 0。</td></tr>
-      <tr><td><code>km/h</code> 與含有 <code>mph</code> 的一行</td><td>同一速度的兩種單位，兩者一律顯示，沒有單位的設定。第一次量測之前，該行顯示 <span class="ui" data-ui="value">0 mph</span>。</td></tr>
+      <tr><td><code>km/h</code> 與含有 <code>mph</code> 的一行</td><td>同一速度的兩種單位，兩者一律顯示，沒有單位的設定。第一次量測之前，該行顯示 <span class="ui" data-ui="value">— mph</span>。</td></tr>
       <tr><td>羅盤</td><td>羅盤在頂端固定的指標下方轉動，指標下方就是裝置移動或朝向的方向。圓環每 5 度有一個刻度，並標有<span class="ui">北</span>、<span class="ui">東</span>、<span class="ui">南</span>、<span class="ui">西</span>四個字。</td></tr>
       <tr><td>羅盤中央的文字</td><td>方向名稱（<span class="ui">北</span>、<span class="ui">東北</span>、<span class="ui">東</span>、<span class="ui">東南</span>、<span class="ui">南</span>、<span class="ui">西南</span>、<span class="ui">西</span>或<span class="ui">西北</span>），以及從正北起順時針計算的方位角度。取得方位之前顯示 <span class="ui" data-ui="value">–</span>。</td></tr>
     </tbody>
@@ -4189,7 +4193,7 @@ Content-Type: application/json
       <p class="check"><b class="check-label">確認：</b><span class="ui" data-ui="system">位置</span>項目顯示<span class="ui" data-ui="system">使用 App 期間</span>。</p>
     </li>
     <li class="step">
-      <p>回到 Cam Hub，點選時速表的返回按鈕，再次點選<span class="ui">時速表</span>列。</p>
+      <p>回到 Cam Hub，時速表仍在畫面上。</p>
       <p class="check"><b class="check-label">確認：</b>畫面顯示<span class="ui">等待 GPS 中…</span>，接著顯示速度與方位。</p>
     </li>
   </ol>
@@ -4212,7 +4216,7 @@ Content-Type: application/json
     <li><b>高速時才開啟</b>：在高速時開啟語音，已經超過的數字不會補報，第一個報告的是下一個十位數。</li>
     <li><b>語音的語言</b>：語音使用 App 的語言（<span class="path"><span class="ui">設定</span> › <span class="ui" data-ui="value">Language</span></span>）。裝置沒有該語言的語音時，改用英文語音。</li>
     <li><b>其他聲音</b>：同時播放的音樂或其他聲音，在語音報出數字時會變小聲，之後繼續播放。</li>
-    <li><b>備份與重設</b>：此開關不屬於備份內容，<span class="ui">還原預設設定</span>也不會變更它。</li>
+    <li><b>備份與重設</b>：此開關不屬於備份內容，<span class="ui">還原預設設定</span>會將它重新開啟。</li>
   </ul>
 
   <h4>離開時速表</h4>
@@ -4228,7 +4232,7 @@ Content-Type: application/json
   </ul>
 
   <h3 id="tools-widgets">主畫面小工具與控制中心</h3>
-  <p>LiveView Mix 控制面板的按鈕，也可以不開啟 Cam Hub，直接從主畫面、控制中心、鎖定畫面或動作按鈕按下。Cam Hub 為此提供兩種系統小工具：放在主畫面、顯示一個面板按鈕的<span class="ui">控制面板</span>小工具，以及送出單一按鈕請求的<span class="ui">Cam Hub 按鈕</span>控制項目。控制面板見<a class="xref" href="#webhook">第 9 章「控制面板與 Webhook」</a>。</p>
+  <p>LiveView Mix 控制面板的按鈕，也可以不開啟 Cam Hub，直接從主畫面、控制中心、鎖定畫面或動作按鈕按下。Cam Hub 提供兩種方式。您可以在主畫面或鎖定畫面加入<span class="ui">控制面板</span>小工具，依小工具的尺寸顯示面板上的部分或全部按鈕，也可以用 <span class="ui">Cam Hub 按鈕</span>控制項目送出單一按鈕的請求。控制面板見<a class="xref" href="#webhook">第 9 章「控制面板與 Webhook」</a>。</p>
 
   <h4>設計主畫面小工具</h4>
   <p>前提：LiveView Mix 至少有一個控制面板，否則頁面顯示<span class="ui">請先在 LiveView Mix 加入控制面板，它的按鈕會出現在這裡。</span></p>
@@ -4247,10 +4251,11 @@ Content-Type: application/json
     </li>
     <li class="step">
       <p>在主畫面以設計時的尺寸加入 Cam Hub 的<span class="ui">控制面板</span>小工具，長按它並選擇<span class="ui" data-ui="system">編輯小工具</span>，再於<span class="ui">面板</span>中選擇設計好的小工具。</p>
-      <p class="check"><b class="check-label">確認：</b>小工具顯示這些按鈕。點選按鈕即送出請求，與在牆上按下相同。</p>
+      <p class="check"><b class="check-label">確認：</b>小工具顯示這些按鈕。點選按鈕即送出請求，與在牆上按下相同。設定為送出前先詢問的按鈕會變成琥珀色並顯示<span class="ui">再點一次確認</span>，5 秒內再點一次才送出。</p>
     </li>
   </ol>
   <p>編輯頁最後的<span class="ui">刪除小工具</span>可刪除設計。已從牆上移除的按鈕，在編輯頁顯示<span class="ui">已不在 LiveView Mix 牆面上</span>。</p>
+  <p>放在鎖定畫面時，<span class="ui">控制面板</span>小工具是圓形或長方形：圓形顯示面板的第一個按鈕，長方形顯示前兩個。圓形小工具中，需要確認的按鈕在點第一下後顯示驚嘆號，5 秒內再點一次才送出。</p>
 
   <h4>控制中心的按鈕</h4>
   <ol class="steps">
@@ -4282,7 +4287,7 @@ Content-Type: application/json
     <li><b>只會加入一次</b>：點選之後，按鈕變暗。示範設備已經存在時，按鈕不會再加入任何設備。</li>
     <li><b>與真實設備同樣計算</b>：示範錄影主機計入方案的錄影主機數量，已開啟的示範攝影機也計入方案的攝影機數量。在免費方案下加入真實的錄影主機之前，請先刪除示範設備，見<a class="xref" href="#devices-list">「設備清單」</a>。</li>
     <li><b>跟隨方案</b>：App 每次啟動，以及方案每次變更時，都會重新開關示範攝影機，使它們一律顯示方案可使用的內容。在示範攝影機上以手動變更的開關不會被保留。</li>
-    <li><b>功能有限</b>：示範設備沒有錄影回放、鏡頭控制與快照，設備頁也無法重新整理它們的攝影機清單。</li>
+    <li><b>功能有限</b>：示範設備沒有錄影回放與鏡頭控制，設備頁也無法重新整理它們的攝影機清單。</li>
   </ul>
 </section>
 
@@ -4490,8 +4495,8 @@ Content-Type: application/json
   <div class="table-wrap"><table>
     <thead><tr><th>項目</th><th>移除的內容</th><th>保留的內容</th></tr></thead>
     <tbody>
-      <tr><td><span class="ui">還原預設設定</span></td><td>下表所列的設定，包含每一個 LiveView Mix 頁面。</td><td>設備、攝影機與其啟用狀態和名稱、已儲存的密碼與 SNMP 設定、iCloud 備份、訂閱。</td></tr>
-      <tr><td><span class="ui">刪除所有資料</span></td><td>所有設備及其攝影機、所有已儲存的密碼與 SNMP 設定、已下載的錄影、在單機畫面錄製的片段，以及儲存的最後畫面。之後再重設<span class="ui">還原預設設定</span>所重設的一切。</td><td>iCloud 備份與訂閱、已儲存的設備報告、首次使用設備報告前對說明的確認、在 YouTube 與 Twitch 說明中所做的同意，以及<span class="ui">語音報速</span>開關。</td></tr>
+      <tr><td><span class="ui">還原預設設定</span></td><td>下表所列的設定，包含每一個 LiveView Mix 頁面。</td><td>設備、攝影機與其啟用狀態和名稱、已儲存的密碼與 SNMP 設定、iCloud 備份、切換備份的地點與時間、訂閱。</td></tr>
+      <tr><td><span class="ui">刪除所有資料</span></td><td>所有設備及其攝影機、所有已儲存的密碼與 SNMP 設定、已下載的錄影、在單機畫面錄製的片段、儲存的最後畫面、已儲存的設備報告，以及切換備份的地點與時間。之後再重設<span class="ui">還原預設設定</span>所重設的一切。</td><td>iCloud 備份與訂閱、首次使用設備報告前的說明確認紀錄，以及 YouTube 與 Twitch 的使用同意紀錄。</td></tr>
       <tr><td><span class="ui">刪除 iCloud 備份</span></td><td>iCloud 中的所有備份，包括<span class="ui">我的備份</span>的每一份與另外為 Apple TV 製作的副本。沒有任何備份時，此列無法使用。</td><td>這台裝置上的一切。</td></tr>
     </tbody>
   </table></div>
@@ -4517,13 +4522,13 @@ Content-Type: application/json
       <tr><td>網路掃描儲存的範圍</td><td>重新帶入裝置所在的網路，見<a class="xref" href="#tools-overview">「工具分頁的內容」</a></td></tr>
     </tbody>
   </table></div>
-  <p>時速表的<span class="ui">語音報速</span>開關不會被此動作變更。</p>
+  <p>此動作也會將時速表的<span class="ui">語音報速</span>開關重新開啟。</p>
 
   <h4>還原預設設定</h4>
   <ol class="steps">
     <li class="step">
       <p>在<span class="ui">重設</span>區塊中，點選<span class="ui">還原預設設定</span>。</p>
-      <p class="check"><b class="check-label">確認：</b>設定頁上方出現對話框<span class="ui">要將所有設定還原為預設值嗎？</span>，有<span class="ui">還原預設值</span>按鈕。無論在 iPhone 或 iPad 上，對話框都沒有取消按鈕。對話框的文字說明所有設定（包含語言）都會回到預設值，LiveView Mix 牆（版面、控制面板、Webhook 按鈕與圖片）會被清空，設備與 iCloud 備份則會保留。</p>
+      <p class="check"><b class="check-label">確認：</b>設定頁上方出現對話框<span class="ui">要將所有設定還原為預設值嗎？</span>，有<span class="ui">還原預設值</span>按鈕。無論在 iPhone 或 iPad 上，對話框都沒有取消按鈕。對話框的文字說明所有設定（包含語言）都會回到預設值，LiveView Mix 牆（版面、控制面板、Webhook 按鈕與圖片）會被清空，設備、iCloud 備份，以及切換備份的地點與時間則會保留。</p>
       <figure class="phone"><picture><source type="image/webp" srcset="guide/img/settings-restore-defaults-780.webp"><img src="guide/img/settings-restore-defaults.jpg" alt="設定頁上方的對話框「要將所有設定還原為預設值嗎？」，其中有「還原預設值」按鈕" loading="lazy" decoding="async" width="900" height="1956"></picture><figcaption>還原預設設定前的確認</figcaption></figure>
     </li>
     <li class="step">
@@ -4533,7 +4538,7 @@ Content-Type: application/json
   </ol>
 
   <h4>刪除所有資料</h4>
-  <p>這個動作用來清空 App，例如在轉讓裝置之前。此動作不會刪除已儲存的設備報告；要刪除這些報告，請在報告頁面點選<span class="ui">刪除已儲存的報告</span>，見<a class="xref" href="#add-report">「設備報告（實驗性功能）」</a>。此動作無法復原。沒有 iCloud 備份或匯出代碼時，攝影機的密碼無法找回，因為這個動作會將密碼從這台裝置上移除。</p>
+  <p>這個動作用來清空 App，例如在轉讓裝置之前。此動作也會刪除已儲存的設備報告；僅刪除這些報告時，請在報告頁面點選<span class="ui">刪除已儲存的報告</span>，見<a class="xref" href="#add-report">「設備報告（實驗性功能）」</a>。此動作無法復原。沒有 iCloud 備份或匯出代碼時，攝影機的密碼無法找回，因為這個動作會將密碼從這台裝置上移除。</p>
   <ol class="steps">
     <li class="step">
       <p>在<span class="ui">重設</span>區塊中，點選<span class="ui">刪除所有資料</span>。</p>
@@ -4804,7 +4809,7 @@ Content-Type: application/json
   <p>在清單中選取設備，即開啟它的設備頁。設備名稱位於右上角，下方是一排按鈕：</p>
   <ul>
     <li><span class="ui">返回</span>回到清單。</li>
-    <li><span class="ui">顯示詳細資訊</span>或<span class="ui">隱藏詳細資訊</span>顯示或隱藏詳細資訊：<span class="ui">型號</span>、<span class="ui">IP 位址</span>（若為 YouTube 或 Twitch 直播，則為<span class="ui">連結</span>）、<span class="ui">類型</span>（<span class="ui">錄影主機</span>或<span class="ui">攝影機</span>）、設備有回報時的<span class="ui">序號</span>與<span class="ui">韌體</span>、<span class="ui">攝影機</span>（攝影機數量），以及 HTTPS 開啟時的<span class="ui">HTTPS</span>（連接埠）。</li>
+    <li><span class="ui">顯示詳細資訊</span>或<span class="ui">隱藏詳細資訊</span>顯示或隱藏詳細資訊：<span class="ui">型號</span>、<span class="ui">IP 位址</span>（若為 YouTube 或 Twitch 直播，則為<span class="ui">連結</span>）、<span class="ui">類型</span>（<span class="ui">錄影主機</span>或<span class="ui">攝影機</span>）、<span class="ui">使用者名稱</span>（僅在已儲存使用者名稱時顯示）、設備有回報時的<span class="ui">序號</span>與<span class="ui">韌體</span>、<span class="ui">攝影機</span>（攝影機數量），以及 HTTPS 開啟時的<span class="ui">HTTPS</span>（連接埠）。</li>
     <li><span class="ui">重新命名</span>開啟<span class="ui">重新命名設備</span>，內有<span class="ui">名稱</span>欄位與<span class="ui">儲存</span>。</li>
     <li><span class="ui">編輯帳號密碼</span>：設備有自己的登入帳號時提供，用來儲存新的使用者名稱與密碼，見<a class="xref" href="#devices-credentials">「變更設備的使用者名稱與密碼」</a>。沒有儲存密碼的設備，縮圖上顯示<span class="ui">沒有儲存密碼，請到「設備」重新輸入。</span>；在 Apple TV 上，密碼在這裡輸入。</li>
     <li><span class="ui">HTTPS</span>：設備提供 HTTPS 或已開啟 HTTPS 時出現，開啟該設備的 HTTPS 設定，見<a class="xref" href="#devices-https">「已儲存設備的 HTTPS」</a>。</li>
@@ -4813,7 +4818,7 @@ Content-Type: application/json
   <p>牆面下方的<span class="ui">刪除設備</span>會詢問<span class="ui">要刪除這台設備嗎？</span>訊息列出要移除的設備與其攝影機數量，有儲存密碼時也一併移除密碼，並說明此動作無法復原。選取<span class="ui">刪除</span>即移除設備，或選取<span class="ui">取消</span>。</p>
 
   <h3 id="appletv-single">單機畫面、錄影回放與事件</h3>
-  <p>從牆面開啟的攝影機占滿整個螢幕。從即時分頁或設備頁開啟時，以<span class="ui">單支攝影機</span>的畫質開始；從 LiveView Mix 開啟時，以 HD 開始。左上角的標記顯示<span class="ui">即時</span>，播放錄影時則顯示錄影的時間。按鈕位於右上角：</p>
+  <p>從牆面開啟的攝影機占滿整個螢幕。從即時分頁或設備頁開啟時，以<span class="ui">單支攝影機</span>的畫質開始；從 LiveView Mix 開啟時，以 HD 開始。右上角的標記顯示<span class="ui">即時</span>，播放錄影時則顯示錄影的時間。按鈕位於標記旁：</p>
   <div class="table-wrap"><table>
     <thead><tr><th>按鈕</th><th>出現時機</th><th>作用</th></tr></thead>
     <tbody>
@@ -4837,8 +4842,8 @@ Content-Type: application/json
       <p class="check"><b class="check-label">確認：</b>中心線所在的時間移動目前顯示範圍的二十分之一，且不會超出所選的日期。此時尚未播放。</p>
     </li>
     <li class="step">
-      <p>選取<span class="ui">播放</span>。</p>
-      <p class="check"><b class="check-label">確認：</b>從中心線所在的時間開始播放錄影。左上角的標記改為顯示錄影的時間，不再顯示<span class="ui">即時</span>，按鈕列中出現<span class="ui">即時</span>按鈕。</p>
+      <p>選取時間軸後，按下遙控器的「選取」按鈕或「播放／暫停」按鈕，也可以選取時間軸上方的<span class="ui">播放</span>。</p>
+      <p class="check"><b class="check-label">確認：</b>從中心線所在的時間開始播放錄影。右上角的標記改為顯示錄影的時間，不再顯示<span class="ui">即時</span>，按鈕列中出現<span class="ui">即時</span>按鈕。</p>
     </li>
     <li class="step">
       <p>選取<span class="ui">即時</span>。</p>
@@ -4891,7 +4896,7 @@ Content-Type: application/json
   <h4>重設</h4>
   <p><span class="ui">還原預設設定</span>會詢問<span class="ui">要將所有設定還原為預設值嗎？</span>，<span class="ui">刪除所有資料</span>會詢問<span class="ui">要刪除所有資料嗎？</span>。這兩個對話框及其效果都與 iPhone 或 iPad 相同，分別以<span class="ui">還原預設值</span>與<span class="ui">全部刪除</span>確認，見<a class="xref" href="#settings-reset">「重設：還原預設設定、刪除所有資料、刪除 iCloud 備份」</a>。因此，<span class="ui">還原預設設定</span>也會清除 Apple TV 上的 LiveView Mix 牆。<span class="ui">刪除 iCloud 備份</span>會詢問<span class="ui">要刪除 iCloud 備份嗎？</span>，只移除 Apple TV 那一份備份；<span class="ui">我的備份</span>中具名的備份會保留，Apple TV 上的設備與設定也不受影響。沒有 Apple TV 那一份備份時，這一列無法使用。</p>
   <h4>隱藏無訊號攝影機</h4>
-  <p><span class="ui">隱藏無訊號攝影機</span>開啟時，沒有訊號的攝影機不會出現在即時分頁與設備頁的牆面，也不會出現在 LiveView Mix 分頁的預覽中。只有全螢幕的 LiveView Mix 牆面保留它們的位置。這一點與 iPhone 及 iPad 不同，在 iPhone 與 iPad 上設備頁仍會列出這些攝影機，見<a class="xref" href="#live-hide">「隱藏無訊號攝影機」</a>。牆面上沒有任何攝影機剩下時，牆面保持空白。開啟或關閉這個開關時，所有攝影機都會重新檢查。</p>
+  <p><span class="ui">隱藏無訊號攝影機</span>開啟時，沒有訊號的攝影機不會出現在即時分頁與設備頁的牆面，也不會出現在 LiveView Mix 分頁的預覽中。只有全螢幕的 LiveView Mix 牆面保留它們的位置。這一點與 iPhone 及 iPad 不同，在 iPhone 與 iPad 上設備頁仍會列出這些攝影機，見<a class="xref" href="#live-hide">「隱藏無訊號攝影機」</a>。牆面上的攝影機全都隱藏時，會顯示<span class="ui">所有攝影機都已隱藏</span>。開啟或關閉這個開關時，所有攝影機都會重新檢查。</p>
   <h4>方案</h4>
   <p>Apple TV 的方案頁面與 iPhone、iPad 相同，見<a class="xref" href="#plans-choose">「選擇顯示哪些攝影機」</a>：<span class="ui">選擇方案</span>、附購買按鈕的一次買斷，接著是<span class="ui">訂閱方案</span>下的攝影機方案與 NVR 方案。方案會立即列出；App Store 回應後才出現購買按鈕。選取購買按鈕，即以 Apple TV 的 Apple 帳號購買。頁面最後是<span class="ui">還原購買項目</span>、<span class="ui">使用條款</span>與<span class="ui">隱私權政策</span>；兩份文件在 App 內開啟。</p>
   <p>未完成的購買會在該方案的卡片上顯示說明：<span class="ui">購買失敗。請再試一次。</span>、<span class="ui">購買處理中</span>與<span class="ui">購買處理中，完成後方案會自動生效。</span>，或<span class="ui">App Store 無法確認這筆購買。請試試「還原購買項目」。</span>沒有<span class="ui">管理訂閱項目</span>；這一項在 iPhone 與 iPad 上提供，見<a class="xref" href="#settings-subscription">「訂閱」</a>。一次買斷與訂閱都涵蓋使用同一個 Apple 帳號的每一台裝置。</p>
@@ -4922,7 +4927,7 @@ Content-Type: application/json
       <tr><td>設備頁</td><td>重新命名、<span class="ui">編輯帳號密碼</span>、設備提供時的<span class="ui">HTTPS</span>、設備有回報時的<span class="ui">硬碟健康</span>，以及每支攝影機的選單：重新命名、啟用或停用、暫停。設備從清單中刪除。</td><td>詳細資訊、<span class="ui">重新命名</span>、<span class="ui">編輯帳號密碼</span>，以及提供時的<span class="ui">HTTPS</span>等按鈕，其下是牆面與<span class="ui">刪除設備</span>。攝影機沒有選單，也沒有<span class="ui">硬碟健康</span>。攝影機的開關在<span class="path"><span class="ui">設定</span> › <span class="ui">選擇顯示哪些攝影機</span></span>。見<a class="xref" href="#appletv-devices">「設備分頁與設備頁」</a>。</td></tr>
       <tr><td>即時影像與單機畫面</td><td>SD 與 HD、聲音、快照、錄製片段、雙向對講、PTZ、捏合縮放、橫向畫面。</td><td>SD 與 HD、聲音，以及符合畫面與填滿螢幕的選擇。沒有快照、錄製片段、對講、PTZ 與縮放。見<a class="xref" href="#appletv-single">「單機畫面、錄影回放與事件」</a>。</td></tr>
       <tr><td>YouTube 與 Twitch</td><td>在格子、單機畫面與全螢幕中，以各服務自己的播放器播放。</td><td>只顯示名稱，並附上<span class="ui">YouTube 直播只能在 iPhone 和 iPad 上播放。</span>或<span class="ui">Twitch 直播只能在 iPhone 和 iPad 上播放。</span>；設備清單標示<span class="ui">僅限 iPhone 或 iPad</span>。在 Apple TV 上一律不會播放，見<a class="xref" href="#trouble-streams">「YouTube 與 Twitch」</a>。</td></tr>
-      <tr><td>錄影回放</td><td>標出有錄影日期的月曆、可拖曳的時間軸、2×、4× 與 8× 的速度、事件清單。</td><td>以遙控器移動、以<span class="ui">播放</span>開始播放的時間軸；設備提供時，另有<span class="ui">事件錄影</span>按鈕開啟的清單。沒有月曆，也沒有加速，必須先下載的錄影不會播放。見<a class="xref" href="#appletv-single">「單機畫面、錄影回放與事件」</a>。</td></tr>
+      <tr><td>錄影回放</td><td>標出有錄影日期的月曆、可拖曳的時間軸、2×、4× 與 8× 的速度、事件清單。</td><td>用遙控器在時間軸上選擇時間。按下「選取」按鈕或「播放／暫停」按鈕，或選取畫面上的<span class="ui">播放</span>，即可開始播放。若設備支援事件錄影，選取<span class="ui">事件錄影</span>即可查看清單。沒有月曆，也沒有加速，必須先下載的錄影不會播放。見<a class="xref" href="#appletv-single">「單機畫面、錄影回放與事件」</a>。</td></tr>
       <tr><td>LiveView Mix</td><td>選擇攝影機、排列、繪製版面、編輯格子、浮水印、保持攝影機連線、直向頁面，以及 iPhone Duo 的兩張畫布。</td><td>只顯示橫向的牆面。分頁以格狀排列顯示攝影機，不依牆面的版面；控制面板只在全螢幕牆面上出現並可按下，無法編輯。<span class="path"><span class="ui">設定</span> › <span class="ui">LiveView Mix</span></span>的編輯頁面可選擇攝影機與 SD 或 HD、所有現成版面與黑邊；在 iPhone 或 iPad 繪製的自訂版面可以選用，但無法編輯。排列、編輯格子、設定浮水印與保持攝影機連線都沒有提供。見<a class="xref" href="#appletv-lvm">「LiveView Mix 分頁」</a>。</td></tr>
       <tr><td>備份與分享</td><td>建立具名的備份、還原、匯出代碼、匯入代碼。</td><td>還原備份中<span class="ui">Apple TV</span>那一份，以及匯入輸入的代碼。無法建立備份或代碼。<span class="ui">刪除 iCloud 備份</span>只會移除 Apple TV 那一份。</td></tr>
       <tr><td>方案</td><td>方案頁面與<span class="ui">管理訂閱項目</span>。</td><td>相同的方案頁面，含<span class="ui">還原購買項目</span>。沒有<span class="ui">管理訂閱項目</span>。超出方案可使用數量的攝影機以提示拒絕，不會開啟方案頁。見<a class="xref" href="#appletv-settings">「設定分頁」</a>。</td></tr>
@@ -4972,19 +4977,20 @@ Content-Type: application/json
     <tbody>
       <tr><td><span class="ui">設備</span>分頁</td><td><span class="ui">沒有設備</span>與<span class="ui">新增第一台攝影機或錄影主機，開始使用。</span></td><td>尚未加入任何設備。點選<span class="ui">新增設備</span>，見<a class="xref" href="#add-form">「新增設備表單」</a>。</td></tr>
       <tr><td><span class="ui">即時</span>分頁</td><td><span class="ui">沒有設備</span>與<span class="ui">請先在「設備」分頁新增設備。</span></td><td>尚無設備。請先在<span class="ui">設備</span>分頁新增。</td></tr>
-      <tr><td><span class="ui">即時</span>分頁</td><td><span class="ui">沒有已啟用的攝影機</span>與<span class="ui">請在設備頁面啟用攝影機。</span></td><td>所選設備沒有已啟用的攝影機，或<span class="ui">隱藏無訊號攝影機</span>隱藏了全部攝影機。依<a class="xref" href="#devices-menu">「攝影機選項（長按）」</a>啟用攝影機、關閉<span class="ui">隱藏無訊號攝影機</span>，或以左上角的選單改選其他設備，見<a class="xref" href="#live-tab">「即時分頁」</a>。</td></tr>
+      <tr><td><span class="ui">即時</span>分頁</td><td><span class="ui">沒有已啟用的攝影機</span>與<span class="ui">請在設備頁面啟用攝影機。</span></td><td>所選設備沒有已啟用的攝影機。依<a class="xref" href="#devices-menu">「攝影機選項（長按）」</a>啟用攝影機，或以左上角的選單改選其他設備，見<a class="xref" href="#live-tab">「即時分頁」</a>。</td></tr>
+      <tr><td><span class="ui">即時</span>分頁與全螢幕牆；Apple TV 上也包含設備頁</td><td><span class="ui">所有攝影機都已隱藏</span></td><td><span class="ui">隱藏無訊號攝影機</span>已開啟，目前牆面上沒有任何攝影機有畫面。畫面恢復後，攝影機會回到牆面上。要查看全部攝影機時，關閉<span class="ui">隱藏無訊號攝影機</span>，見<a class="xref" href="#live-hide">「隱藏無訊號攝影機」</a>。</td></tr>
       <tr><td>設備頁</td><td><span class="ui">找不到攝影機。</span></td><td>設備沒有回報任何攝影機。在頁面向下拉動，重新讀取攝影機清單，並檢查連線與設備，見<a class="xref" href="#devices-page">「設備頁」</a>。</td></tr>
       <tr><td><span class="ui">LiveView Mix</span>分頁</td><td><span class="ui">LiveView Mix</span>、<span class="ui">挑選不同設備的攝影機，它們就會一起出現在這面牆上。</span>與按鈕<span class="ui">設定 LiveView Mix</span></td><td>尚未設定牆面。點選<span class="ui">設定 LiveView Mix</span>，見<a class="xref" href="#lvm-tab">「LiveView Mix 分頁與預覽」</a>。</td></tr>
       <tr><td>LiveView Mix 牆，以及<span class="ui">LiveView Mix</span>分頁中的預覽</td><td><span class="ui">LiveView Mix 是空的</span></td><td>牆上沒有任何格子。在預覽中，每一格都是顯示<span class="ui">攝影機已移除</span>的攝影機時，也會出現這段文字。到<span class="path"><span class="ui">設定</span> › <span class="ui">LiveView Mix</span></span>新增攝影機。</td></tr>
       <tr><td>LiveView Mix 牆</td><td><span class="ui">這些攝影機不在這台裝置上</span>與<span class="ui">請在 iPhone 或 iPad 的「設定 → LiveView Mix」加入攝影機。</span></td><td>從第一格到最後一個已填入的格子，每一格都是無法顯示的攝影機：<span class="ui">無訊號</span>、<span class="ui">已停用</span>、<span class="ui">由於授權數量不足，無法播放</span>或<span class="ui">攝影機已移除</span>。有任何一格是其他類型（即使是空格）時，牆面照常顯示。請檢查設備與方案，或重新選擇攝影機，見<a class="xref" href="#lvm-states">「格子無法顯示攝影機時」</a>。</td></tr>
       <tr><td><span class="ui">選擇攝影機</span>與<span class="ui">選擇顯示哪些攝影機</span>；Apple TV 上為<span class="path"><span class="ui">設定</span> › <span class="ui">LiveView Mix</span></span>與<span class="ui">選擇顯示哪些攝影機</span></td><td><span class="ui">沒有設備</span></td><td>尚無設備。請先新增設備。</td></tr>
       <tr><td>Apple TV 的<span class="ui">即時</span>分頁</td><td><span class="ui">沒有設備</span>與<span class="ui">在「設備」分頁新增攝影機或錄影主機。</span></td><td>Apple TV 上沒有任何設備。請還原備份中的 Apple TV 副本、匯入代碼，或以<span class="ui">新增 IP 設備</span>加入設備，見<a class="xref" href="#appletv-bring">「把設定帶到 Apple TV」</a>。</td></tr>
-      <tr><td>Apple TV 的<span class="ui">即時</span>分頁與設備頁</td><td><span class="ui">沒有已啟用的攝影機</span>，以及<span class="ui">請在 iPhone 或 iPad 上為這台設備啟用攝影機。</span>或<span class="ui">在「設定」中選擇要顯示哪些攝影機。</span></td><td>該設備沒有已啟用的攝影機。在 Apple TV 上以<span class="path"><span class="ui">設定</span> › <span class="ui">選擇顯示哪些攝影機</span></span>開啟攝影機（方案的兩項額度都不限數量時，不提供此列），或在 iPhone 或 iPad 上開啟後重新備份，見<a class="xref" href="#appletv-settings">「設定分頁」</a>。</td></tr>
-      <tr><td>Apple TV 的<span class="ui">LiveView Mix</span>分頁</td><td><span class="ui">LiveView Mix 是空的</span>與<span class="ui">請在 iPhone 或 iPad 的「設定 → LiveView Mix」加入攝影機，再用「備份與還原」帶過來。</span></td><td>尚未設定牆面。在 Apple TV 的<span class="path"><span class="ui">設定</span> › <span class="ui">LiveView Mix</span></span>選擇攝影機，或還原備份中的 Apple TV 副本，見<a class="xref" href="#appletv-bring">「把設定帶到 Apple TV」</a>。</td></tr>
+      <tr><td>Apple TV 的<span class="ui">即時</span>分頁與設備頁</td><td><span class="ui">沒有已啟用的攝影機</span>，以及<span class="ui">在「設定」中選擇要顯示哪些攝影機。</span></td><td>該設備沒有已啟用的攝影機。在 Apple TV 上以<span class="path"><span class="ui">設定</span> › <span class="ui">選擇顯示哪些攝影機</span></span>開啟攝影機（方案的兩項額度都不限數量時，不提供此列），或在 iPhone 或 iPad 上開啟後重新備份，見<a class="xref" href="#appletv-settings">「設定分頁」</a>。</td></tr>
+      <tr><td>Apple TV 的<span class="ui">LiveView Mix</span>分頁</td><td><span class="ui">LiveView Mix 是空的</span>與<span class="ui">在「設定 → LiveView Mix」加入攝影機。</span></td><td>尚未設定牆面。在 Apple TV 的<span class="path"><span class="ui">設定</span> › <span class="ui">LiveView Mix</span></span>選擇攝影機，或還原備份中的 Apple TV 副本，見<a class="xref" href="#appletv-bring">「把設定帶到 Apple TV」</a>。</td></tr>
       <tr><td>Apple TV 的<span class="ui">LiveView Mix</span>分頁</td><td><span class="ui">開啟全螢幕</span>與<span class="ui">您的 LiveView Mix 面板會顯示在全螢幕牆上。</span></td><td>牆面已設定，但沒有任何一格是這台 Apple TV 上有的攝影機，例如牆上只有控制面板、圖片與標籤，或攝影機所屬的設備不在這台 Apple TV 上。選擇<span class="ui">全螢幕</span>查看牆面，見<a class="xref" href="#appletv-lvm">「LiveView Mix 分頁」</a>。</td></tr>
       <tr><td><span class="ui">工具</span>分頁的掃描</td><td><span class="ui">掃描中…</span>與<span class="ui">尚未找到設備。</span></td><td>掃描進行中，或沒有找到任何設備。結果為空時，見<a class="xref" href="#add-scan">「以網段掃描尋找設備」</a>與<a class="xref" href="#trouble-permissions">「權限要求與系統對話框」</a>。</td></tr>
       <tr><td>錄影面板</td><td><span class="ui">正在載入錄影…</span>、<span class="ui">這一天沒有連續錄影。</span>、<span class="ui">這支攝影機本身不保存錄影。如果有錄影主機替它錄影，請從錄影主機回放。</span>、<span class="ui">這一天未偵測到人員。</span>、<span class="ui">這一天沒有事件。</span>、<span class="ui">選取的時間點沒有錄影。</span>與<span class="ui">錄影已播完</span></td><td>見<a class="xref" href="#trouble-playback">「錄影回放」</a>。</td></tr>
-      <tr><td>iCloud 備份與還原頁面</td><td><span class="ui">iCloud 中還沒有備份。</span>與<span class="ui">iCloud 中找不到備份。請先用登入相同 Apple 帳號的 iPhone 進行備份。</span></td><td>見<a class="xref" href="#trouble-share">「分享、匯入與 iCloud 備份」</a>。</td></tr>
+      <tr><td>iCloud 備份與還原頁面</td><td><span class="ui">iCloud 中還沒有備份。</span>與<span class="ui">iCloud 中找不到備份。請先用登入相同 Apple 帳號的 iPhone 或 iPad 進行備份。</span></td><td>見<a class="xref" href="#trouble-share">「分享、匯入與 iCloud 備份」</a>。</td></tr>
       <tr><td><span class="ui">硬碟健康</span></td><td><span class="ui">此設備沒有硬碟。</span></td><td>設備沒有回報任何硬碟。請在設備上確認已裝上硬碟且已被辨識，見<a class="xref" href="#trouble-health">「硬碟健康」</a>。</td></tr>
       <tr><td>縮圖與格子</td><td><span class="ui">已暫停</span>、<span class="ui">已停用</span>、<span class="ui">無訊號</span>、<span class="ui">由於授權數量不足，無法播放</span>、<span class="ui">攝影機已移除</span>、<span class="ui">連線中…</span>與<span class="ui">重新連線中…</span></td><td>設備頁見<a class="xref" href="#devices-states">「縮圖的狀態」</a>，牆面見<a class="xref" href="#lvm-states">「格子無法顯示攝影機時」</a>。</td></tr>
     </tbody>
@@ -4996,11 +5002,11 @@ Content-Type: application/json
   <div class="table-wrap"><table>
     <thead><tr><th>畫面顯示</th><th>可能的原因</th><th>處理方式</th></tr></thead>
     <tbody>
-      <tr><td>設備清單中出現紅色、帶斜線的 Wi‑Fi 符號</td><td>設備在約 4 秒內沒有在 HTTP 連接埠接受連線。設備可能未開機、位於其他網路，或被防火牆擋住。在<span class="ui">連線方式</span>選擇品牌加入的設備，或影像使用其他連接埠的設備，影像可以播放，指示符號仍可能為紅色。</td><td>檢查電源與網路。影像可以播放時，可以忽略此符號。見<a class="xref" href="#devices-list">「設備清單」</a>。</td></tr>
+      <tr><td>設備清單中出現紅色、帶斜線的 Wi‑Fi 符號</td><td>設備在約 4 秒內未透過網頁連接埠（已啟用 HTTPS 時使用 HTTPS，否則使用 HTTP）或 RTSP 連接埠接受連線。設備可能未開機、位於其他網路，或被防火牆擋住。</td><td>檢查電源與網路。見<a class="xref" href="#devices-list">「設備清單」</a>。</td></tr>
       <tr><td>昨天還能用的設備，今天連不上</td><td>設備的位址改變了。設備沿用加入時的位址。</td><td>在路由器查出新位址，刪除舊設備，再以新位址重新加入，見<a class="xref" href="#add-form">「新增設備表單」</a>。在設備或路由器設定固定位址，可避免再次發生。</td></tr>
       <tr><td>已儲存的密碼失效，設備頁顯示<span class="ui">使用者名稱或密碼錯誤。</span>與按鈕<span class="ui">編輯帳號密碼</span></td><td>設備上的密碼或使用者名稱已變更。</td><td>點選<span class="ui">編輯帳號密碼</span>，輸入新的帳號。新的帳號會先在設備上確認後才儲存；攝影機、攝影機名稱與牆面都維持不變。見<a class="xref" href="#devices-credentials">「變更設備的使用者名稱與密碼」</a>。</td></tr>
       <tr><td>所有縮圖都顯示<span class="ui">沒有儲存密碼，請到「設備」重新輸入。</span>，例如在新的 iPhone、iPad 或 Mac 上</td><td>設備清單搬過來了，密碼卻沒有，例如新機沒有沿用舊機的鑰匙圈。</td><td>還原 Cam Hub 的 iCloud 備份（備份包含所有密碼），或在每台設備的設備頁點選<span class="ui">重新輸入密碼</span>逐台輸入。在 Apple TV 上，選擇設備頁的<span class="ui">編輯帳號密碼</span>。見<a class="xref" href="#devices-password-missing">「沒有儲存密碼的設備」</a>。</td></tr>
-      <tr><td>縮圖顯示<span class="ui">這台設備的安全憑證已變更。請到設備編輯選單中的「HTTPS」檢查。</span></td><td>該設備已開啟 HTTPS，而設備出示的憑證與信任的憑證不同，例如設備重置後，或在設備上產生了新憑證。</td><td>從設備頁的鉛筆選單開啟<span class="ui">HTTPS</span>，先將新的指紋與設備網頁的憑證比對，再點選<span class="ui">儲存</span>。在 Apple TV 上，選擇設備頁攝影機牆上方的<span class="ui">HTTPS</span>。見<a class="xref" href="#devices-https">「已儲存設備的 HTTPS」</a>。</td></tr>
+      <tr><td>縮圖顯示<span class="ui">這台設備的安全憑證已變更。請到設備頁面的「HTTPS」檢查。</span></td><td>該設備已開啟 HTTPS，而設備出示的憑證與信任的憑證不同，例如設備重置後，或在設備上產生了新憑證。</td><td>從設備頁的鉛筆選單開啟<span class="ui">HTTPS</span>，先將新的指紋與設備網頁的憑證比對，再點選<span class="ui">儲存</span>。在 Apple TV 上，選擇設備頁攝影機牆上方的<span class="ui">HTTPS</span>。見<a class="xref" href="#devices-https">「已儲存設備的 HTTPS」</a>。</td></tr>
       <tr><td>加入錄影主機時開啟方案頁</td><td>方案的錄影主機額度已用完。範例設備與真實設備一樣計入額度。</td><td>見<a class="xref" href="#trouble-plans">「方案與購買」</a>。</td></tr>
       <tr><td>設備完全無法加入，而且只能在原廠的 App 使用</td><td>設備不提供區域網路上的連線，或只接受 HTTPS，但加入時沒有開啟<span class="ui">使用 HTTPS</span>。</td><td>只接受 HTTPS 的設備，加入時開啟<span class="ui">使用 HTTPS</span>，見<a class="xref" href="#add-https">「透過 HTTPS 加入設備」</a>。其他情況見<a class="xref" href="#brands-requirements">「需求與限制」</a>。</td></tr>
     </tbody>
@@ -5010,7 +5016,7 @@ Content-Type: application/json
   <div class="table-wrap"><table>
     <thead><tr><th>畫面顯示</th><th>可能的原因</th><th>處理方式</th></tr></thead>
     <tbody>
-      <tr><td>灰色縮圖，有劃掉的攝影機圖示與<span class="ui">無訊號</span></td><td>設備回報此攝影機沒有影像訊號。攝影機已關機、與錄影主機斷線，或網路連結中斷。</td><td>檢查攝影機的電源，以及網路線或網路連線。恢復後，開啟設備頁，或在設備頁向下拉動，重新讀取攝影機清單。攝影機完全沒有出現在<span class="ui">即時</span>分頁時，檢查<span class="ui">隱藏無訊號攝影機</span>是否已開啟，見<a class="xref" href="#live-hide">「隱藏無訊號攝影機」</a>。</td></tr>
+      <tr><td>灰色縮圖，有劃掉的攝影機圖示與<span class="ui">無訊號</span></td><td>設備回報此攝影機沒有影像訊號。攝影機已關機、與錄影主機斷線，或網路連結中斷。</td><td>檢查攝影機的電源，以及網路線或網路連線。Cam Hub 開啟期間，約每 5 分鐘重新讀取一次攝影機清單；要立即讀取時，開啟設備頁，或在設備頁向下拉動。攝影機完全沒有出現在<span class="ui">即時</span>分頁時，檢查<span class="ui">隱藏無訊號攝影機</span>是否已開啟，見<a class="xref" href="#live-hide">「隱藏無訊號攝影機」</a>。</td></tr>
       <tr><td>帶警告符號的訊息，以及按鈕<span class="ui">重試</span></td><td>串流無法開啟。訊息指出原因，用字與加入設備時相同。</td><td>在<a class="xref" href="#add-failed">「加入失敗時的檢查清單」</a>或<a class="xref" href="#trouble-errors">「其他錯誤訊息」</a>找到該句，排除原因後，點選<span class="ui">重試</span>。</td></tr>
       <tr><td>原本可用的設備出現<span class="ui">使用者名稱或密碼錯誤。</span></td><td>設備上的密碼已變更，或帳號已被鎖定或移除。遭拒絕一次後，同一台設備的其他縮圖會立即顯示失敗，不再各自登入，以免設備替每個縮圖都記一次登入失敗。約一分鐘後，或 App 回到前景時，才會再詢問設備一次。</td><td>在設備上修正帳號，或等待鎖定結束，通常約 30 分鐘。要儲存新密碼時，點選設備頁的<span class="ui">編輯帳號密碼</span>，見<a class="xref" href="#devices-credentials">「變更設備的使用者名稱與密碼」</a>。</td></tr>
       <tr><td><span class="ui">連線中…</span>停留很久，或<span class="ui">重新連線中…</span>一再出現</td><td>網路訊號弱，或設備沒有回應。Cam Hub 以逐漸拉長的間隔重試，最長約 15 秒；連續失敗十次後，最長約一分鐘。串流約 15 秒沒有任何畫面時，視為中斷並重新連線；攝影機仍有回應、但畫面已凍結時也一樣。設備同時可服務的觀看者數量也可能有限。</td><td>檢查 Wi‑Fi 訊號。關閉同一支攝影機的其他觀看者。攝影機很多的牆面，改用 SD 而非 HD，見<a class="xref" href="#devices-quality">「設備畫面上的 SD 與 HD」</a>。</td></tr>
@@ -5043,11 +5049,11 @@ Content-Type: application/json
       <tr><td><span class="ui">這一天未偵測到人員。</span>或<span class="ui">這一天沒有事件。</span></td><td>設備在這一天沒有記錄任何事件。</td><td>改用連續錄影清單或時間軸，見<a class="xref" href="#playback-list">「錄影清單與事件」</a>。</td></tr>
       <tr><td><span class="ui">此設備無法搜尋人員事件索引。</span>或<span class="ui">此設備無法搜尋其事件。</span></td><td>設備沒有回應事件的搜尋，或沒有保存偵測到的人員索引。</td><td>重新選擇日期。改從連續錄影清單或時間軸播放錄影，見<a class="xref" href="#playback-list">「錄影清單與事件」</a>。</td></tr>
       <tr><td><span class="ui">這個帳號無法讀取這台設備上的錄影。</span></td><td>設備拒絕了登入：該帳號沒有回放錄影的權限，或使用者名稱或密碼錯誤，例如密碼已在設備上變更。</td><td>在設備頁以<span class="ui">編輯帳號密碼</span>檢查使用者名稱與密碼，見<a class="xref" href="#devices-credentials">「變更設備的使用者名稱與密碼」</a>。兩者都正確時，改用有回放權限的帳號，或在設備上授予權限。</td></tr>
-      <tr><td><span class="ui">無法連線到這台設備。</span>或<span class="ui">連線逾時。</span></td><td>設備沒有回應當日錄影的搜尋。</td><td>檢查網路，再重新選擇日期。</td></tr>
+      <tr><td><span class="ui">無法連線到這台設備。</span>或<span class="ui">連線逾時。</span></td><td>設備沒有回應當日錄影的搜尋。</td><td>檢查網路，再點選時間軸下方的<span class="ui">重試</span>。</td></tr>
       <tr><td><span class="ui">這台設備無法辨識這支攝影機的錄影。</span></td><td>設備找不到這支攝影機的錄影，例如攝影機沒有儲存空間，或以非預期的方式回報錄影。</td><td>在設備上確認攝影機有錄影。換一支攝影機或換一天可能可行。</td></tr>
       <tr><td><span class="ui">錄影主機沒有播放這段錄影，可能已被覆寫——請選擇其他時間。</span></td><td>清單中列出了這段錄影，但設備拒絕播放，通常是因為已被較新的錄影取代。</td><td>選擇較晚的時間，或其他日期。</td></tr>
       <tr><td><span class="ui">這支攝影機離線。</span></td><td>該攝影機沒有訊號。</td><td>見<a class="xref" href="#trouble-live">「即時影像」</a>。</td></tr>
-      <tr><td><span class="ui">短時間內要求太多次，請稍候一分鐘再試。</span></td><td>設備或其服務因要求過多而拒絕。</td><td>等待一分鐘，再重新選擇日期。</td></tr>
+      <tr><td><span class="ui">短時間內要求太多次，請稍候一分鐘再試。</span></td><td>設備或其服務因要求過多而拒絕。</td><td>等待一分鐘，再點選時間軸下方的<span class="ui">重試</span>。</td></tr>
       <tr><td><span class="ui">選取的時間點沒有錄影。</span></td><td>放開時間軸的時間點沒有錄影，而且之後也沒有其他錄影。</td><td>將時間軸移到藍色或紅色的長條，或點選清單中的一列，見<a class="xref" href="#playback-timeline">「使用時間軸」</a>。</td></tr>
       <tr><td><span class="ui">錄影已播完</span></td><td>正在播放的錄影之後沒有其他錄影。</td><td>點選<span class="ui">回到即時</span>，或選擇其他時間。</td></tr>
       <tr><td>時間與手機的時鐘不同</td><td>所有時間都是設備自己的時鐘，原樣顯示，不會轉換成手機的時區。</td><td>在設備上設定日期、時間與時區，例如使用網路校時，見<a class="xref" href="#playback-playing">「播放錄影期間」</a>。</td></tr>
@@ -5139,10 +5145,10 @@ Content-Type: application/json
       <tr><td><span class="ui">無法儲存攝影機，請再試一次。</span></td><td>代碼中的設備無法儲存。</td><td>再試一次。訊息持續出現時，重新啟動 App 再試一次，見<a class="xref" href="#trouble-contact">「聯絡開發者」</a>。</td></tr>
       <tr><td>匯入或還原之後，攝影機顯示靜態畫面與<span class="ui">由於授權數量不足，無法播放</span>，或顯示<span class="ui">已停用</span></td><td>匯入與還原都不檢查錄影主機的數量。在免費方案下，超出免費數量的攝影機維持開啟並顯示靜態畫面，直到方案涵蓋為止；在 <span class="ui" data-ui="system">App Store</span> 尚未回報購買的新裝置上也是如此。已購買或訂閱時，超出可使用數量的攝影機會被關閉。</td><td>等待方案出現，或點選<span class="ui">還原購買項目</span>。方案涵蓋之後，依<a class="xref" href="#plans-choose">「選擇顯示哪些攝影機」</a>重新開啟這些攝影機。</td></tr>
       <tr><td><span class="ui">部分密碼無法儲存到這台裝置。請打開這些設備，使用「編輯帳號密碼」重新輸入。</span></td><td>還原已帶回設備，但其中部分設備的密碼無法儲存在這台裝置上。</td><td>逐一開啟這些設備，以<span class="ui">編輯帳號密碼</span>輸入密碼，見<a class="xref" href="#devices-credentials">「變更設備的使用者名稱與密碼」</a>。</td></tr>
-      <tr><td><span class="ui">無法儲存備份。請確認您已登入 iCloud。</span>或<span class="ui">備份失敗。請確認已登入 iCloud 後再試一次。</span></td><td>裝置未登入 iCloud，或無法連上 iCloud。</td><td>在系統設定中登入 iCloud，檢查連線後再備份一次。見<a class="xref" href="#share-icloud">「備份到 iCloud」</a>。</td></tr>
+      <tr><td><span class="ui">無法儲存備份。請再試一次。</span></td><td>備份無法儲存。</td><td>再試一次。訊息持續出現時，重新啟動 App 再試一次，見<a class="xref" href="#trouble-contact">「聯絡開發者」</a>。見<a class="xref" href="#share-icloud">「備份到 iCloud」</a>。</td></tr>
       <tr><td><span class="ui">Cam Hub 在 iCloud 的備份空間已滿。請刪除較舊的備份或移除一些格子圖片後再試。</span></td><td>Cam Hub 的所有備份，包括具名的備份與 Apple TV 那一份，共用 iCloud 中約 <code>1 MB</code> 的空間。牆面格子中的圖片占用其中大部分。</td><td>在<span class="ui">iCloud 中的備份</span>清單刪除較舊的備份（見<a class="xref" href="#share-versions">「多份具名備份：重新命名與刪除」</a>），或移除牆面格子中的部分圖片，再備份一次。</td></tr>
       <tr><td><span class="ui">僅儲存在這台裝置上。登入 iCloud 後才會在雲端保留一份備份。</span></td><td>裝置未登入 iCloud。備份只保留在這台裝置上，不會傳到其他裝置。</td><td>在系統設定中登入 iCloud，再備份一次。</td></tr>
-      <tr><td><span class="ui">iCloud 中還沒有備份。</span>或<span class="ui">iCloud 中找不到備份。請先用登入相同 Apple 帳號的 iPhone 進行備份。</span></td><td>這個 Apple 帳號沒有備份、備份尚未同步完成，或備份建立在另一個目的地（<span class="ui">我的備份</span>或<span class="ui">Apple TV</span>）。</td><td>先在來源裝置以相同的 Apple 帳號備份，並選擇相符的目的地。等待 iCloud 同步，再重新開啟還原頁面。見<a class="xref" href="#share-restore">「從 iCloud 還原」</a>。</td></tr>
+      <tr><td><span class="ui">iCloud 中還沒有備份。</span>或<span class="ui">iCloud 中找不到備份。請先用登入相同 Apple 帳號的 iPhone 或 iPad 進行備份。</span></td><td>這個 Apple 帳號沒有備份、備份尚未同步完成，或備份建立在另一個目的地（<span class="ui">我的備份</span>或<span class="ui">Apple TV</span>）。</td><td>先在來源裝置以相同的 Apple 帳號備份，並選擇相符的目的地。等待 iCloud 同步，再重新開啟還原頁面。見<a class="xref" href="#share-restore">「從 iCloud 還原」</a>。</td></tr>
       <tr><td>備份清單中少了某一份備份</td><td>該備份已在登入相同 Apple 帳號的另一台裝置上刪除，或<span class="ui">設定</span>分頁的<span class="ui">刪除 iCloud 備份</span>移除了所有備份，包括 Apple TV 那一份。</td><td>在存有這些設備的裝置上重新備份。見<a class="xref" href="#share-versions">「多份具名備份：重新命名與刪除」</a>。</td></tr>
       <tr><td><span class="ui">無法讀取這個備份，請重新備份以取代它。</span></td><td>備份已損壞，或由舊版 App 建立。</td><td>在原來的裝置上重新備份。</td></tr>
       <tr><td><span class="ui">還原失敗。請再試一次。</span>或<span class="ui">沒有可還原的備份。</span></td><td>沒有可讀取的備份，或還原過程中斷。</td><td>確認 iCloud 已登入並完成同步，再試一次。</td></tr>
@@ -5184,7 +5190,7 @@ Content-Type: application/json
       <tr><td><span class="ui" data-ui="value">錄影主機回應 HTTP 500。</span></td><td>錄影主機以錯誤狀態回應要求。</td><td>稍後再試，必要時重新啟動錄影主機，並檢查其韌體。</td></tr>
       <tr><td><span class="ui">此錄影主機的影像經過加密，Cam Hub 無法透過它專用的協定讀取。請重新新增，並在「連線方式」選擇 ONVIF。</span></td><td>錄影主機是透過它專用的協定加入的，而它以該方式傳送的影像經過加密。</td><td>刪除該設備，再於<span class="path"><span class="ui">進階</span> › <span class="ui">連線方式</span></span>選擇<span class="ui">ONVIF</span>重新加入。</td></tr>
       <tr><td><span class="ui">沒有儲存密碼，請到「設備」重新輸入。</span></td><td>這部 iPhone 或 iPad 上沒有儲存該設備的密碼，Cam Hub 沒有向設備送出任何請求。</td><td>在設備頁點選<span class="ui">重新輸入密碼</span>輸入密碼，或還原 iCloud 備份，見<a class="xref" href="#devices-password-missing">「沒有儲存密碼的設備」</a>。在 Apple TV 上，選擇設備頁的<span class="ui">編輯帳號密碼</span>。</td></tr>
-      <tr><td><span class="ui">這台設備的安全憑證已變更。請到設備編輯選單中的「HTTPS」檢查。</span></td><td>已開啟 HTTPS，而設備出示的憑證與信任的憑證不同。</td><td>在<span class="ui">HTTPS</span>畫面檢查新的憑證，見<a class="xref" href="#devices-https">「已儲存設備的 HTTPS」</a>。</td></tr>
+      <tr><td><span class="ui">這台設備的安全憑證已變更。請到設備頁面的「HTTPS」檢查。</span></td><td>已開啟 HTTPS，而設備出示的憑證與信任的憑證不同。</td><td>在<span class="ui">HTTPS</span>畫面檢查新的憑證，見<a class="xref" href="#devices-https">「已儲存設備的 HTTPS」</a>。</td></tr>
       <tr><td><span class="ui">這台設備剛才沒有透過 HTTPS 回應。</span></td><td>Cam Hub 尋找 HTTPS 時，沒有任何連接埠出示憑證。</td><td>檢查 HTTPS 連接埠，或不開啟<span class="ui">使用 HTTPS</span>加入設備，見<a class="xref" href="#add-https">「透過 HTTPS 加入設備」</a>。</td></tr>
       <tr><td><span class="ui">這台設備沒有透過一般 HTTP 回應，因此 HTTPS 維持開啟。</span></td><td>要關閉 HTTPS，但設備不透過一般 HTTP 回應，例如設備上的 HTTP 已關閉。</td><td>先在設備上開啟 HTTP，或保持 HTTPS 開啟，見<a class="xref" href="#devices-https">「已儲存設備的 HTTPS」</a>。</td></tr>
       <tr><td><span class="ui">無法載入這台設備已儲存的密碼。</span></td><td>無法讀取儲存在這台 iPhone 或 iPad 上的密碼。</td><td>以<span class="ui">編輯帳號密碼</span>重新輸入密碼，見<a class="xref" href="#devices-credentials">「變更設備的使用者名稱與密碼」</a>。</td></tr>
@@ -5539,9 +5545,9 @@ Content-Type: application/json
 
   <h3 id="brands-compat">App 內的相容性參考</h3>
   <p>路徑：<span class="path"><span class="ui">設備</span> › <span class="ui" data-ui="icon">＋</span> › <span class="ui">新增設備</span> › <span class="ui">相容性參考</span></span>。<span class="ui">相容性</span>頁面列出開發者聲明支援與不支援的項目。</p>
-  <figure class="phone"><picture><source type="image/webp" srcset="guide/img/brands-compat-780.webp"><img src="guide/img/brands-compat.jpg" alt="相容性頁面：支援區塊列出標示「建議使用」的 Hikvision 與 Dahua、Synology、雄邁（XMEye）、僅限區域網路連線的品牌、多數 RTSP 攝影機與多數 ONVIF 攝影機，下方為不支援區塊" loading="lazy" decoding="async" width="900" height="1947"></picture><figcaption>相容性頁面</figcaption></figure>
+  <figure class="phone"><picture><source type="image/webp" srcset="guide/img/brands-compat-780.webp"><img src="guide/img/brands-compat.jpg" alt="相容性頁面：支援區塊列出標示「建議使用」的 Hikvision 與 Dahua、Synology、雄邁（XMEye）、僅限區域網路連線的品牌、TP-Link Tapo、多數 RTSP 攝影機與多數 ONVIF 攝影機，下方為不支援區塊" loading="lazy" decoding="async" width="900" height="1956"></picture><figcaption>相容性頁面</figcaption></figure>
   <ul>
-    <li><span class="ui">支援</span>：Hikvision 與 Dahua，兩者都標示<span class="ui">建議使用</span>，接著是 Synology、<span class="ui">Xiongmai (XMEye)</span>、附註為區域網路連線的 <span class="ui" data-ui="value">SoCatch (iWatch)</span>、<span class="ui">多數 RTSP 攝影機</span>與<span class="ui">多數 ONVIF 攝影機</span>。</li>
+    <li><span class="ui">支援</span>：Hikvision 與 Dahua，兩者都標示<span class="ui">建議使用</span>，接著是 Synology、<span class="ui">Xiongmai (XMEye)</span>、附註為區域網路連線的 <span class="ui" data-ui="value">SoCatch (iWatch)</span>、<span class="ui" data-ui="value">TP-Link Tapo</span>、<span class="ui">多數 RTSP 攝影機</span>與<span class="ui">多數 ONVIF 攝影機</span>。</li>
     <li><span class="ui">不支援</span>：<span class="ui" data-ui="value">SoCatch (iWatch)</span> 的廣域網路連線，因為它經由原廠的遠端存取服務，而該服務不對其他 App 開放。這類攝影機請在區域網路上加入。</li>
     <li>Hikvision 的項目有按鈕<span class="ui">如何讓它不連上網際網路</span>，內容是不給攝影機閘道、阻擋攝影機連上網際網路，以及這樣做之後只能在攝影機所在的網路中觀看。在部分地區，這個按鈕不會顯示。</li>
     <li>頁面底部的說明指出：名稱為各權利人的商標，Cam Hub 為獨立開發，成功連線僅代表技術相容。</li>
@@ -5552,7 +5558,7 @@ Content-Type: application/json
   <p>這些設備的使用者最常問的問題，簡短回答如下；詳細內容見上方各節。</p>
   <details class="faq">
     <summary>不用 Hik-Connect，也能用 iPhone 看 Hikvision 的 NVR 監視主機嗎？</summary>
-    <p>可以。Cam Hub 用設備本身的使用者名稱與密碼，直接連接 Hikvision 錄影主機或攝影機，不需要 Hik-Connect、它的雲端或任何其他帳號。錄影主機會列出所有攝影機的名稱與訊號狀態；提供即時影像、SD 與 HD、錄影回放、快照與錄製片段；倍速播放、錄影日曆、PTZ、點畫面轉向，以及透過獨立攝影機對講，則依設備支援而定；<span class="ui">硬碟健康</span>會顯示硬碟狀態。iPad 與 Apple TV 也一樣能用。見<a class="xref" href="#brands-matrix">「各方式可使用的功能」</a>。</p>
+    <p>可以。Cam Hub 用設備本身的使用者名稱與密碼，直接連接 Hikvision 錄影主機或攝影機，不需要 Hik-Connect、它的雲端或任何其他帳號。錄影主機會列出所有攝影機的名稱與訊號狀態；提供即時影像、SD 與 HD、錄影回放、快照與錄製片段；倍速播放、錄影日曆、PTZ、點畫面轉向，以及透過獨立攝影機對講，則依設備支援而定；<span class="ui">硬碟健康</span>會顯示硬碟狀態。iPad 與 Apple TV 也能直接連線。Apple TV 不支援部分功能，詳見<a class="xref" href="#brands-matrix">「各方式可使用的功能」</a>與<a class="xref" href="#appletv-differs">「Apple TV 上有哪些不同」</a>。</p>
   </details>
   <details class="faq">
     <summary>需要雲端帳號嗎？</summary>
@@ -5560,7 +5566,7 @@ Content-Type: application/json
   </details>
   <details class="faq">
     <summary>支援錄影回放嗎？</summary>
-    <p>支援。Hikvision、Dahua、Synology Surveillance Station、ACTi 與 Xiongmai (XMEye) 都能回放；其他品牌透過 ONVIF 時，錄影主機需提供 ONVIF 的搜尋與回放服務。單純的 RTSP 沒有回放。Hikvision、Dahua 與 ONVIF 錄影主機在主機允許時，可用 2×、4×、8× 播放；會回報錄影日期的 Hikvision 錄影主機，日曆上會標出有錄影的日子。</p>
+    <p>支援。Hikvision、Dahua、Synology Surveillance Station、ACTi 與 Xiongmai (XMEye) 都能回放；其他品牌透過 ONVIF 時，錄影主機需提供 ONVIF 的搜尋與回放服務。單純的 RTSP 沒有回放。在 iPhone 和 iPad 上，如果 Hikvision、Dahua 或 ONVIF 錄影主機支援倍速播放，就能以 2×、4× 或 8× 回放。若 Hikvision 錄影主機會回報錄影日期，日曆上就會標出有錄影的日子。</p>
   </details>
   <details class="faq">
     <summary>人在外面，也能看家裡的監視器嗎？</summary>

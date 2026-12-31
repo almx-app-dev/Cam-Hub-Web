@@ -173,8 +173,8 @@ The section Reset has three rows. Each one asks for a confirmation before it act
 
 | Row | Removes | Keeps |
 | --- | --- | --- |
-| Restore Default Settings | The settings listed in the table below, including every LiveView Mix page. | Devices, cameras with their enabled state and names, saved passwords and SNMP settings, iCloud backups, subscriptions. |
-| Delete All Data | Every device with its cameras, every saved password and SNMP setting, the downloaded recordings, the clips recorded in the single-camera view and the stored last pictures. Then everything that Restore Default Settings resets. | iCloud backups and subscriptions, the saved device reports, the confirmation of the notice that the device report shows before its first use, the agreement given in the notices of YouTube and Twitch, and the switch Announce speed. |
+| Restore Default Settings | The settings listed in the table below, including every LiveView Mix page. | Devices, cameras with their enabled state and names, saved passwords and SNMP settings, iCloud backups, the places and times set for switching backups, subscriptions. |
+| Delete All Data | Every device with its cameras, every saved password and SNMP setting, the downloaded recordings, the clips recorded in the single-camera view, the stored last pictures, the saved device reports, and the places and times set for switching backups. Then everything that Restore Default Settings resets. | iCloud backups and subscriptions, the confirmation of the notice that the device report shows before its first use, and the agreement given in the notices of YouTube and Twitch. |
 | Delete iCloud Backup | Every backup in iCloud: all backups of My Backup and the separate copy for Apple TV. The row is unavailable while no backup exists. | Everything on this device. |
 
 **Restore Default Settings also deletes every LiveView Mix page**
@@ -197,12 +197,12 @@ The confirmation dialog states that the LiveView Mix wall is cleared, with its l
 | Device of the Live tab and Layout of the Full Screen Wall | The first device, and two tiles per row |
 | Stored range of the network scan | Filled in again with the network of the device; see [“What the Tools tab contains”](https://cam-hub.almx.cc/guide/tools.html#tools-overview) |
 
-The switch Announce speed of the speedometer is not changed by the action.
+The action also turns the switch Announce speed of the speedometer on again.
 
 ### Restoring the default settings
 
 1. In the section Reset, tap Restore Default Settings.
-   **Check:** The dialog Restore all settings to defaults? appears over the settings page, with the button Restore Defaults. On both iPhone and iPad, the dialog has no Cancel button. The text of the dialog states that every setting, including the language, returns to its default, that the LiveView Mix wall (layouts, control panels, webhook buttons and pictures) is cleared, and that the devices and the iCloud backup are kept.
+   **Check:** The dialog Restore all settings to defaults? appears over the settings page, with the button Restore Defaults. On both iPhone and iPad, the dialog has no Cancel button. The text of the dialog states that every setting, including the language, returns to its default, that the LiveView Mix wall (layouts, control panels, webhook buttons and pictures) is cleared, and that the devices, the iCloud backups, and the places and times set for switching backups are kept.
    ![The dialog Restore all settings to defaults? over the settings page, and the button Restore Defaults](https://cam-hub.almx.cc/guide/img/settings-restore-defaults.jpg)
    The confirmation before the default settings are restored
 2. Tap Restore Defaults. To keep everything as it is, tap anywhere outside the dialog instead; the dialog closes and nothing changes.
@@ -210,7 +210,7 @@ The switch Announce speed of the speedometer is not changed by the action.
 
 ### Deleting all data
 
-Use this action to empty the app, for example before the device is passed on. The action does not delete the saved device reports. To delete them, tap Delete saved reports on the report page; see [“Device report (experimental)”](https://cam-hub.almx.cc/guide/add.html#add-report). The action cannot be undone. Without an iCloud backup or an export code, the passwords of the cameras cannot be recovered, because this action removes them from this device.
+Use this action to empty the app, for example before the device is passed on. The action also deletes the saved device reports. To delete only the reports, tap Delete saved reports on the report page; see [“Device report (experimental)”](https://cam-hub.almx.cc/guide/add.html#add-report). The action cannot be undone. Without an iCloud backup or an export code, the passwords of the cameras cannot be recovered, because this action removes them from this device.
 
 1. In the section Reset, tap Delete All Data.
    **Check:** The dialog Delete all data? appears over the settings page, with the button Delete Everything. On both iPhone and iPad, the dialog has no Cancel button. Its text depends on the iCloud backup. With a backup, it reads This removes every device, camera, and saved password from this app. Your iCloud backup and subscription are not affected. Without a backup, it reads There's no iCloud backup, so this can't be undone — camera passwords live only on this device and can't be recovered. Your subscription is not affected.

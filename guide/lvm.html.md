@@ -157,7 +157,7 @@ Path: LiveView Mix › Choose Cameras. The page can also be opened from Settings
 | Camera rows | One section per device and one row per camera: a circle, a thumbnail, the camera number and the name. The thumbnail shows a live picture only for cameras that the plan covers and that can play. Otherwise it shows the same plate as a tile on the wall: Paused, Disabled, the still picture of a camera beyond the plan, or No signal; see [“When a tile cannot show a camera”](https://cam-hub.almx.cc/guide/lvm.html#lvm-states). YouTube and Twitch streams are listed with their name only. |
 | Order of ticking | A newly ticked camera goes into the first unused tile of the wall, or after the last filled tile when no tile is unused. To put a camera in a particular tile, use Put a camera here in Arrange the wall; see [“Arranging the wall and its tiles”](https://cam-hub.almx.cc/guide/lvm.html#lvm-arrange). |
 | Duplicates | A camera can be placed on a wall only once. |
-| SD \| HD | After a camera is ticked, a quality selector appears on the right of its row. A newly added camera is set to SD. YouTube and Twitch streams have no selector; their quality follows the size of their tile. |
+| SD \| HD | After a camera is ticked, a quality selector appears on the right of its row, or below the name when both do not fit side by side. A newly added camera is set to SD. YouTube and Twitch streams have no selector; their quality follows the size of their tile. |
 | All SD, All HD | Two buttons at the top of the page that set the quality of all selected cameras at once. |
 | No Devices | Shown when no device has been added yet, with a prompt to add one first. |
 
@@ -324,7 +324,7 @@ Expected outcome: the wall follows the layout that was drawn, and the large tile
 
 ## Arranging the wall and its tiles
 
-Path: LiveView Mix › Adjust the Layout › Arrange the wall. This page decides what goes into each tile. Its title is Arrange. From top to bottom, the page holds the layout row, the canvas, Tips and the Order list. Arrange the wall is available as soon as cameras have been selected or a device exists.
+Path: LiveView Mix › Adjust the Layout › Arrange the wall. This page decides what goes into each tile. Its title is Arrange. From top to bottom, the page holds the layout row, the canvas, Tips and the Order list. On an iPhone held sideways, the canvas stands beside Tips and the Order list. Arrange the wall is available as soon as cameras have been selected or a device exists.
 
 Arranging the wall: dragging a tile onto another swaps the two, and dragging a tile to an empty cell moves it there.
 
@@ -337,8 +337,8 @@ The Arrange page
 - **Unused tiles**: shown with a dashed outline and a +. They are tiles with nothing in them, either between filled tiles or after the last one. Tapping one offers what to put in it; see the table below.
 - **Changing pages**: when there are more tiles than the layout holds, arrows and Page 1 of 2 appear below the canvas. Swiping left or right also changes the page. When the page shown holds nothing at all, Delete This Page appears next to the arrows: it removes the page, and the pages after it move up one, with their tiles in the same places. Cancel on the Arrange page restores it.
 - **Tips**: a note that can be folded away. The folded state is remembered.
-- **Order list**: the filled tiles only, each under its own tile number. A camera row shows the camera name over the device name. Other rows show the kind of content (Control, Clock, Label, Slot image or Empty slot for a tile that only has a color); a control panel row also shows the panel title, and a label row the text of the label, so tiles of the same kind can be told apart.
-- Toolbar: Cancel in the top-left corner, Edit and Done in the top-right corner.
+- **Order list**: the filled tiles only, each under its own tile number. A camera row shows the camera name over the device name, or a single name when both are the same. Other rows show the kind of content (Control, Clock, Label, Slot image or Empty slot for a tile that only has a color); a control panel row also shows the panel title, and a label row the text of the label, so tiles of the same kind can be told apart.
+- Toolbar: Cancel in the top-left corner, Done in the top-right corner. Edit is beside the heading Order.
 
 ![The Arrange page for a wall of two pages: arrows and Page 1 of 2 below the canvas](https://cam-hub.almx.cc/guide/img/lvm-arrange-pages.jpg)
 
@@ -380,7 +380,7 @@ To swap the places of two tiles:
 
 To change places and empty tiles with the list:
 
-1. Tap Edit in the top-right corner.
+1. Tap Edit beside the heading Order.
    **Check:** Every row of the Order list shows a reorder handle and a remove button.
 2. Drag the reorder handle on the right of a row to a new position in the list.
    **Check:** The row moves to the new position, and each row in between moves up or down by one place. The contents change places among the same filled tiles; the empty tiles stay empty. The canvas is updated, across wall pages as well.
@@ -616,7 +616,7 @@ To switch on the two canvases and set up the lower one:
 - In the LiveView Mix tab, each canvas shows its wall in its own layout, with its own wall pages, as on the full-screen wall. There is no preview note and no Arrangement: Automatic button.
 - Tapping a camera on a canvas opens the single-camera view of that camera inside the canvas, as described under "From the full-screen wall" in [“Opening a single camera”](https://cam-hub.almx.cc/guide/lvm.html#lvm-closeup). Tapping the still picture of a camera beyond the plan does nothing.
 - Full screen opens both canvases edge to edge, with the ✕ button in the top-left corner of the upper canvas.
-- While only one canvas fits (the iPhone Duo opened flat, closed or held upright like a book), the full-screen wall shows one canvas at a time, as in the tab. Only the upper canvas, or the portrait page in its place, carries ✕. To close the wall while the lower canvas is on screen, swipe back past its first wall page to return to the upper canvas, then tap ✕.
+- While only one canvas fits (the iPhone Duo opened flat, closed or held upright like a book), the full-screen wall shows one canvas at a time, as in the tab. Tap ✕ on the visible canvas to close the wall.
 - While the two canvases are shown, the editors have no Landscape page and Portrait page switch.
 - The control panels of the lower canvas count toward the plan, and appear on the Apple Watch, only while the two canvases are switched on.
 - The lower canvas travels in a backup. Restored on an iPhone or an iPad, it is kept but not shown; restored on an iPhone Duo again, it returns.

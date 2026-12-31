@@ -83,7 +83,7 @@ Prerequisite: the iPhone or iPad has a clear view of the sky. Indoors, the posit
 | Element | Meaning |
 | --- | --- |
 | Large number | The speed in `km/h`, rounded to whole numbers. The number shows — until the first measurement. A device at rest shows 0. |
-| `km/h` and the line with `mph` | The same speed in both units. Both are always shown. There is no setting for the unit. Before the first measurement, the line reads 0 mph. |
+| `km/h` and the line with `mph` | The same speed in both units. Both are always shown. There is no setting for the unit. Before the first measurement, the line reads — mph. |
 | Compass dial | The dial turns below a fixed pointer at the top. The direction in which the device moves or points is the one below the pointer. The ring has a tick every 5 degrees and the letters N, E, S and W. |
 | Text in the middle of the dial | The name of the direction (N, NE, E, SE, S, SW, W or NW) and the heading in degrees, counted clockwise from north. The text shows – until a heading is available. |
 
@@ -108,7 +108,7 @@ The speedometer without location access
    **Check:** The system settings of Cam Hub open.
 2. Tap Location and select While Using the App.
    **Check:** The entry Location shows While Using the App.
-3. Return to Cam Hub, tap the back button of the speedometer and open the row Speedometer again.
+3. Return to Cam Hub. The speedometer is still open.
    **Check:** The screen shows Waiting for GPS… and then the speed and the heading.
 
 ### Announcing the speed by voice
@@ -125,7 +125,7 @@ The switch Announce speed at the bottom of the screen is on by default. Its text
 - **Switching on at speed**: when the voice is switched on at a high speed, numbers that have already been passed are not announced. The next multiple of ten is the first one.
 - **Language of the voice**: the voice follows the language of the app (Settings › Language). When the device has no voice for that language, the English voice is used.
 - **Other audio**: music or other audio that plays at the same time becomes quieter while a number is spoken and continues afterwards.
-- **Backup and reset**: the switch is not part of the backups, and Restore Default Settings does not change it.
+- **Backup and reset**: the switch is not part of the backups, and Restore Default Settings turns it on again.
 
 ### Leaving the speedometer
 
@@ -137,7 +137,7 @@ The switch Announce speed at the bottom of the screen is on by default. Its text
 
 ## Home Screen widgets and Control Center
 
-The buttons of the LiveView Mix control panels can also be pressed from the Home Screen, from Control Center, from the Lock Screen and with the Action button, without opening Cam Hub. Cam Hub offers two system widgets for this: the Control Panel widget for the Home Screen, which shows the buttons of a panel, and the Cam Hub Button control, which sends the request for one button. See [Chapter 9, “Control panels and webhooks”](https://cam-hub.almx.cc/guide/webhook.html).
+The buttons of the LiveView Mix control panels can also be pressed from the Home Screen, from Control Center, from the Lock Screen and with the Action button, without opening Cam Hub. Cam Hub offers two options. On the Home Screen or Lock Screen, the Control Panel widget shows as many of the panel’s buttons as will fit. The Cam Hub Button control sends the request for a single button. See [Chapter 9, “Control panels and webhooks”](https://cam-hub.almx.cc/guide/webhook.html).
 
 ### Designing a Home Screen widget
 
@@ -150,9 +150,11 @@ Prerequisite: LiveView Mix has at least one control panel. Otherwise the page sh
 3. Under Look, set the button size, Show Labels, Solid Buttons, One Colour for All Buttons and Custom Background. Tap a button to change its Label or give it its Own Colour.
    **Check:** The preview follows every change. Changes are saved as they are made.
 4. On the Home Screen, add the Cam Hub Control Panel widget in the size of the design, touch and hold it, choose Edit Widget, and pick the design under Panel.
-   **Check:** The widget shows the buttons. Tapping one sends its request, as on the wall.
+   **Check:** The widget shows the buttons. Tapping one sends its request, as on the wall. If a button requires confirmation, it turns amber and displays Tap again to confirm. Tap it again within 5 seconds to send the request.
 
 Delete Widget at the end of the editor removes a design. A button that has been removed from the wall shows No longer on your LiveView Mix wall in the editor.
+
+On the Lock Screen, the Control Panel widget is a circle with the first button of the panel, or a rectangle with the first two. In the circle, a button that requires confirmation shows an exclamation mark after the first tap. Tap it again within 5 seconds to send the request.
 
 ### A button in Control Center
 
@@ -177,4 +179,4 @@ The button Add Demo Devices (App Review) is at the end of the menu. Its note sta
 - **Added once**: after a tap, the button is dimmed. When the sample devices already exist, it adds nothing.
 - **Counted like real devices**: the sample recorders count toward the number of recorders of the plan, and switched-on sample cameras count toward its cameras. Delete the sample devices before a real recorder is added on the free plan; see [“The device list”](https://cam-hub.almx.cc/guide/devices.html#devices-list).
 - **Follow the plan**: the app switches the sample cameras on and off again whenever it starts and whenever the plan changes, so that they always show what the plan covers. A switch that was changed by hand on a sample camera is not kept.
-- **Limited functions**: sample devices have no recording playback, no camera control and no snapshot, and the device page cannot refresh their list of cameras.
+- **Limited functions**: sample devices have no recording playback and no camera control, and the device page cannot refresh their list of cameras.
